@@ -1,0 +1,339 @@
+0:00Hi everyone, very good evening and welcome to today's program coordinator
+0:10Connect. How are you all? How are you doing? Very good evening and I hope this week was great
+0:21in terms of your work, your learning, your family. So very good evening from my side. So I'd like to
+0:30start today's program KodiTech Connect by asking me a question that how was the last
+0:38tutorial session which we have which happened on Tuesday by miss Divya Shri guys how was the
+0:46tutorial connect if you want you can unmute if you want you can put in the chat I have eyes on
+0:51my on the chat box okay Rajesh I request you to use please
+0:59use host and panelists so that everyone can see the chat we know issues I'll change the
+1:06setting you can do chat with everyone yeah okay guys please drop in chat or unmute so we have
+1:15people joining in Anjali hi Anjali how are you how's your learning going on we have Parth Nilema
+1:29Rahul Yub. Hi Yub. How are you? Vishal.
+1:41Good evening, good evening, Yub.
+1:47Hi, Rashmi. Hi, Rashmi.
+1:50Last tutorial session was great. I was able to understand clearly. She explained very well. Oh, great.
+1:56Hi Anjali. All good. That's great.
+1:58That's great. And guys, we have Aditya from my team. And also we have Chandramali right from the curriculum. So I request you guys. If you have any questions, any questions related to the academic thing or non-academic. Please raise it. We are here to answer the same. And also the feedbacks, very important, the feedbacks. Please keep them going because from your feedbacks only, we are
+2:28able to improve the experience week by week. And that's the goal.
+2:33Hi, Manchu. Hi, everyone. I just wanted to add one point for the students like you mentioned.
+2:40So like for support wise, we all are there for you guys all the time, every time. Right.
+2:47Whenever you raise a ticket, till any lectures, support, meet anything. Right. There is one thing
+2:54which I would like to mention. A lot of you are actively taking the sessions.
+2:58sessions and like there is some like two or three things which I would like to highlight
+3:05that if you could do it more actively. So the first thing is that most of you take the sessions
+3:10active, I mean, sorry, live life. Otherwise if you may say due to X, Y, Z reasons, which I know
+3:16already know, a lot of people are working professions as well. So you can watch the recorded
+3:21sessions. But there's one thing I would like to highlight that keep pushing your attendance
+3:28the maximum you could, okay, never miss a session, never miss a recorded lecture if you've missed the live session.
+3:35And whenever you are there in the live session, such as an academic session or a doubt session, the tutorial one, which Divya Man takes,
+3:42always each and every time, do give your feedback there in the, when they release a poll in the last.
+3:50Okay, do give it. Because he, Himanshu, sir, be it me, be it the curriculum team, Chandramali, sir.
+3:56everyone reads each one of your feedbacks. So it matters a lot to us. So do give it, okay?
+4:03Do focus on your attendance part as well. And yes, you all have my number. If anyone don't have it,
+4:12you can take it from Himanshu, sir, or you can directly let me know I can put it in the chat as well.
+4:18So that if anything comes up, like many of you reach out to me directly on WhatsApp. So I resolve concerns there as well.
+4:26So thanks for all the feedbacks which you keep sharing for your continuous learning and improvements if you need any in your learning part.
+4:37Over to you, Manchu. Thanks.
+4:39Thank you so much, Aditya. I request you to please share your number again in the chat. That will be very helpful.
+4:44So Swasti, Sharma, we have. Hi, Swasti. Swasti, ask. Need some guidance for some books to refer as long-term companion.
+4:52To read further and some practice paper, that will be good. So I request,
+4:56chasmoli can you please take this up with this question
+4:59so yeah when it comes to the question so if you are asking for references so all this
+5:07we are pro from our side we are providing all the let's just keep as well as notices if you're
+5:13referring for other than this so we have few sites so there is one more site called as i think is
+5:19python is ongoing so you can refer a site called as python tutorials the python
+5:23me the tutorial name itself python tutorials so that's actually a very good tutorial uh if needed
+5:28we can able to provide uh session mean those reference links and references links for the
+5:34referrals uh can you share that link on the chat in the chat and if possible yeah i'm working on
+5:40that yeah yeah thanks and also swastti in case you need you know uh if you want to dig it more
+5:48then please do ask the same question to miss dvui sri right so she's all
+5:53already aligned on it right if you need more resources more guidance she can do the same although
+5:58we are sharing the links here whenever you face this type of question just raise it to miss
+6:04divyhya shri in the tutorial on tuesdays so guys please uh i would request that please raise uh
+6:15come up with the next question or any feedback that you need to give so we have shalini we have
+6:21Sikana Shudhya Yash and Abhisheek how are you guys
+6:32if you want you can unmute if you want you can put it in chat
+6:38we'll be happy to read your feedbacks
+6:42hi Abhisheek yes thank you so much
+6:46hi sir shikanda hey hey hi Sikandah how are you how are you how are you
+6:50yeah i'm good sir how are you i'm fine sir it has been told in the beginning like we'll be getting
+6:58the cloud credentials and other so that we can uh work on this any assignment site which will be useful
+7:08for us but i have raised the ticket but i was not getting any response regarding on that
+7:14so while taking the admissions right they have told like these credentials could be provided
+7:20so you can use it for your learning or building some uh brown ways application
+7:28okay as far as i know second i do not have info in this right now aditya can you check
+7:35second this ticket that he has raised he is as far as um yeah thanks so seconder basically i'm
+7:42i'm the person who resolves most of your queries and tickets uh i don't think so that you have raised
+7:47specifically any uh concern regarding the cloud
+7:50these IDs but as for my understanding while see as of now what i understand that the
+7:58very basic of your fundamentals are going on in your periculum right so i'm not sure about the
+8:03cure like clod credentials but definitely you will get something which can help while like doing the
+8:11coding and this part maybe gentleman if you could add something in this that do they will be the require
+8:17clot thing actually we are
+8:20having some weekly connect also for some like projects are going on that i got some
+8:27invitation are you talking about Study life yes Study life that's a different thing that is not
+8:32connected yeah that is different no no i was not talking about that so that is good for practice
+8:38so whatever we have we are learning python and other data science and all right so that will be
+8:45it's a kind of very useful if you wanted to build some prototype like a
+8:50prong based applications so that way we can practically understand the what is going on
+8:57right so that's right that's the reason i just wanted to add one point in this as for my understanding
+9:03if you want to if you like you're taking that classes that's completely fine uh if you wish to
+9:08use that there is some 200 rupees subscription which you need to pay because i believe that that's
+9:13something which is a whole lot of different than uh what is being taught to you and in that was i
+9:19life also it is mentioned that if you wish to take the subscription there's some
+9:23200 rupees payment i have taken that is my concern is not talk about Study life what i was
+9:30asking is so when i when i was joining this this course right i have been
+9:36some of the subscriptions will be given for free like claude claude is a just like we have
+9:44chat gpt right so it's we have a free subscription that is a free subscription that is
+9:49say but with that free subscription will not be able to uh work on i know some uh big projects
+9:59so i understood understood that you as you are saying that you were promised about this
+10:06like on the time of admission what i'm getting your query right so but uh as i ditha mentioned
+10:13currently uh what information we have we this is not something we are giving right
+10:19although uh i'll check with the team also i'd like to request chandramali uh to put some light on this
+10:27if you have to add yes so when it comes to the learning spot so we're not in this case a plot or any of
+10:35these heirlums doesn't have anything to do with their learnings so unless these have been used if
+10:39there is even involvement of learning through the examples or else through the scenario based or else to
+10:45show in context of how artificial intelligence works
+10:49so there is no need of going with pro versions okay yeah thanks and chandramali for adding this
+10:57although secander i understood your query that there was something which told to you and now you're
+11:02asking whether it is available or not got that query seconder i'll talk to the theme right if there is
+11:09something i'll get i'll get in touch with you but as far as my knowledge chandramal's knowledge
+11:14or dithia's knowledge it is not there right clearing it right right
+11:19but i'll get in touch with the team if there is something like that i'll surely get uh
+11:24connect with you okay i'm noting down your issue yeah thanks thanks thanks second all
+11:33those again how how is your like those workshops and sessions in this particular program how is it
+11:39going can you please share some uh share some feedback about it how is it going
+11:45tutorial sessions and your academic sessions yeah academic sessions is going good as
+11:53for the so we are able to understand whatever i've been thought and also the tuesday's class right
+12:03that is also very interactive and the questions will be whatever they are asking in that the
+12:09end of the session that is very useful okay so overall it's good uh
+12:15so great also one thing i would like to chandrum molly if you are here so uh can you give us
+12:22some brief about uh this master class that we are having this on this sunday some brief about it
+12:30some sneak pick so we are bit excited about this that master class yes with respect your master class i
+12:37think everyone has noted that so we have a master class in sunday so on saturday we have this
+12:43a session with adjche sir so then following that we have one more session on
+12:47my i mean sunday which is correct sorry ardi chagian session will be on the
+12:52saturday and then one more session will be on sunday which is a master class so in this case
+12:55the master class turns around how revolutionary this uh autonomous vehicles have
+13:01turned out to be in this case we have seen most of the vehicles in today's life so most of the
+13:06companies aid as technology one l2 l3 l4 and then we have heard a lot of technologies that
+13:11has been integrating into the cars so which enables them to go with self-frames so that particular
+13:17session will be concentrating on how this autonomous technologies has been integrated into the
+13:23cars in this case in a regular life so cars are simple like so whenever we are we are planned to go with
+13:29any journeys or whenever we want to go somewhere else we use this for transportation so how these
+13:34technology which is basically artificial intelligence along with our other sensor technology and sensor integration
+13:40how this revolutionize the entire autonomous vehicles so and then where we are at this
+13:46point of time so there is any further advancements will be happening in the technologies or not how what
+13:51kind of vehicles we can expect further into the future so this particular session or master class
+13:56will be turned around this conceptual understandings
+14:02thank you so much and for adding that that we are truly excited for the first master class
+14:07which is again i'm guys i'm telling you the
+14:10master class is on 20th right it's a master class first introduction to autonomous vehicle
+14:16right so thank you so much and then molly for joining today's program can program coordinator connect
+14:23thank you so much yeah maybe maybe with my explanation i might have made it much more complex but
+14:28it's not like that guy so it's actually very much interesting technology i was a technology enthusiast
+14:34so i might have used some of the terminologies but in this case don't worry about that the session will be so
+14:39much light and then so much engaging so you learn a lot about this artificial
+14:44intelligence integration into the cars so that is what yeah having said yeah thank you so much
+14:53thank you so much and for joining today's pc connect uh so guys as as we said uh we have noted down
+15:01your feedback you know every week i do this session right we take your feedback and we act upon so like
+15:07this i i would also like to inform you uh there is a monthly feedback form right which
+15:13will come towards the you know most probably in the next week right it will come to your email
+15:19id it will come into your WhatsApp DM right you may receive calls right just a reminder to fill it so
+15:27what is this basically what are about so this monthly feedback form is is a kind of you can say a monthly
+15:34health checkup of the batch right
+15:37that how is it going right how is it going how how is your TA sessions are going combined
+15:43if i talk about September right how how was your September how was your August right that we wanted
+15:49to check every end of the month we check it right so this is the first time that we are checking
+15:55this in the batch right it's monthly feedback form which will come to your email ID registered
+16:01email ID and your WhatsApp DM also right in that you will see you will see you have
+16:07have to rate all the supports that that you are getting how is the quality of your you
+16:12know support from me how is the quality of the support from your tickets that you are raising
+16:18are you getting responses on right time what's the quality of responses how is how are the
+16:23academic sessions right how are the tutorial session doubt clearing what we take right so
+16:29these are some basic questions which will take only two minutes that you have to devote and you
+16:34have to fill it right because that
+16:37really help us to shape your next month right and address any major concern or any
+16:44feedback right so for me uh for us see uh anything below nine is what we consider like even
+16:51eight we consider out of 10 rating if you have to give anything below nine we consider that we
+16:58need to work more right so if the experience is very good very nice please rate it before uh right
+17:05more than eight or if there is anything you want to get us address you can rate it below nine
+17:12that is eight or seven anything will take care of the comments and everything right so this was just an
+17:18intro that i wanted to give you in today's this week so that you won't feel in the next week that
+17:24what is this form that we need to fill it right all together it came to my email or dm so this is
+17:31just a intro to that particular activity that we do
+17:35once our month is ending right so from the from the august month experience right from the
+17:41the september how is it going will judge from that particular form so i can i get uh why in the chat
+17:49yes or why in the chat if you have understood that what is it all about which we you'll be
+17:56you'll be getting it in the last 10 days of the month normally right guys you got it what i explained any
+18:05Hello, hi Pat.
+18:10Hello, Iman sir, good evening.
+18:12Good evening.
+18:13How are?
+18:14I'm okay.
+18:15How are you?
+18:16Badiya.
+18:17Badae.
+18:18Actually, I have a query regarding the data science course.
+18:22Actually, in this course, that is AML with autonomous vehicle system.
+18:27And the last master class we got the knowledge about the data science.
+18:31So could you please confirm whether this data science is included as much as well as well,
+18:34is included as part of this course curriculum or just for the knowledge?
+18:39Those sessions are basically you're taken by Aditya Janser, right?
+18:45Yes.
+18:46Those are basically I am academic sessions.
+18:48The master class first is on upcoming Sunday, right?
+18:53Which which I told you that is the introduction to autonomous vehicle.
+18:57Now why the data science is there, right?
+19:01This I think Chandramali can answer it.
+19:03Yeah, I was actually about to take this question.
+19:08So, guys, that's actually a good question, by the way.
+19:11So first of all, let's confirm this.
+19:13So whenever there is a revolutionary technology that has been heard about drone technology,
+19:18revolution in this case, vehicles, drones, or any military technology,
+19:22or data science or artificial intelligence, people often misconcepts.
+19:26So whenever we're learning about artificial intelligence and integrations of artificial intelligence,
+19:32he'll directly go to the advanced levels and then we'll discuss on to that level.
+19:36But in this case, we want to know about basics.
+19:38So basic starts with data science because of, for the technologies, in this case,
+19:43all this revolutionary technology, which we are talking about,
+19:46so all this have the basis in the data science.
+19:50So that is where we are starting with the data science and then starting with the Python.
+19:53So in this case, take it as a basic buildup for your career.
+20:00So all these basics are necessary.
+20:02in order to understand what is happening around the entire technology.
+20:06So whenever we need to understand the major components, we have to take care of even the minor components,
+20:11small bricks. So in this case, this Python, and then data science and statistics,
+20:15and then a Numpai Pandas, all these things are basic bricks, which builds up to entire
+20:22AI autonomous vehicles and the drone technology or any other technologies.
+20:26So those are actually basically needed.
+20:31Okay.
+20:32So you mean to say this data science is required as the part of this vehicle system, autonomous vehicle system, or is it the only curiosity for the knowledge?
+20:43No, no, I'll tell you, I'll give an example in this case.
+20:46So for suppose, in this case, autonomous vehicles.
+20:49So, but suppose, you know, the technologies of LiDAR or self-driving cars.
+20:53So even, I think you have gone, you have seen this, even Tesla cars are struggling in Indian roads.
+21:01roads.
+21:02Yes, correct.
+21:03Can you, yeah, can you able to suggest this, suggest a few reasons why it is happening?
+21:08Because that's dependent on the roads as compared to other countries as compared India.
+21:16So there's, you know, you know the entire topic.
+21:20So in this case, there are far more components on the road to take care of when it comes to Indian roads.
+21:26And apart from all the Western, Western roads are Western, Western networks are, you know,
+21:31road networks. So that is why, so in this case, even Tesla is struggling to be in Indian
+21:38roads. So in this case, I'll ask one more question, how the integrations is taking place,
+21:44how many sensors technologies we are using. So we are using a lot of,
+21:47so maybe radars or Liders, or in this case, cameras. So then how they've been integrated. In this case,
+21:53in this case, sometimes. So car will learn how to pass up to how close we can park. And that's all
+22:01these things are learnings which will be done by machine learnings or deep learnings.
+22:06And then what are the core unit for all this machine learning are deep learnings?
+22:09Python, NAMPY, statistics. So that is where we are as of now.
+22:14We are building block by block.
+22:17Okay. So in the coming master class, you mentioned we just, we are going to learn about
+22:26a atomic vehicle system. Yes. Okay. So after the coming master class, uh, you mentioned, we just, we are going to learn about, uh,
+22:27autonomous vehicle system yes okay so after that is the data science is
+22:33continue or yeah go on go on the question uh i just want i just want to know key in the
+22:43coming master class uh we are going to learn about the autonomous vehicle system
+22:49and previously uh we just go on through the uh data science analysis yes
+22:55yes so my question is that this is only for the you know like encourage us to about the
+23:05a system how a system is actually working for the data science and autonomous vehicle system
+23:11later on the course will be going on like the python will continue and after that um the lld
+23:17rhts react it also we continue in the middle of the session
+23:22so in this case so the academic sessions will continue
+23:25as well as the master classes it's not we in this case we have multiple master classes in the
+23:30middle of the entire course in curriculum okay so you'll be having engaging through masterclass
+23:35as well as the i.m sessions in this case academic sessions okay so and then what we are
+23:42building towards is so all this academic sessions builds from basis all the master classes in
+23:48this case the master classes will be taken from uh doctorates from i. i.t hydrava okay so because
+23:55of this so you'll be getting exposed to the much more experienced people and then how they see
+24:01this technology integrated into the domain so and then based on the paralle you will upscale
+24:07yourself through these academic sessions okay so then we have this uh paralleli master
+24:12sessions as well as academic sessions okay okay because i i why i am asking this key
+24:19because in this AIML this course we are the new on that the new technology we just want
+24:25to learn and there are so many of basic things we need to understand before
+24:30implemented the AI agent like you know like the autonomous vehicle system or there so in
+24:36you so you want to say that in the middle of the the master class is the thing in which they
+24:42have the like understand to ask how the AI works in the autonomous vehicle system
+24:52or data science like and in the and and and and and
+24:55simultaneously the basic things also going on right yes yeah in this case it's not only about
+25:01learning about python or coding or status and you you didn't you need to know about how
+25:06this applications work so in this case you know you have a tool it's not only about learning
+25:12how to use the tool it's also about what can you do with the tool so that is why we are focusing on
+25:18okay got it and then yeah we are we are glad to answer any of the questions yeah sure
+25:23definitely so yeah my doubt is clear thanks thanks thank you much thanks so thank you so
+25:30much for raising that question because that was really helpful to connect the dots that why we are
+25:36why is question right because once your why is clear you're more into it right so thanks partha
+25:45thanks so guys moving ahead in the connect so i request anyone any on view if you want if you want to
+25:53raise such questions like what partha did like umak so sorry for the interruption i have another
+25:59question yeah please go yeah so uh in the Study dashboard session there are four things that there
+26:05like lectures assignment resource and discussions so in the discussion when the lecture
+26:10lecture had started so that time i just raised one question so till now i didn't get reply anything
+26:17on this so can i miss something can you please repeat once more
+26:23so in the Study dashboard there are four things sub component like lecture section
+26:29assignment resources and discussions right so in the discussion uh when the class had started
+26:36so that time i had rise one question um but till now i didn't get any reply on that so can i miss
+26:43something okay so you're talking about lms where we have a section called discussion
+26:49yes correct yeah got it got it so you're saying you are raised you're
+26:53raised or discussion related any lecture you're not good reply on it right yes correct
+26:58okay don't worry just let me check once so why it is not replied just one minute just checking it out
+27:23Okay.
+27:53cannot see but there any discussions open from your side right although what is the discussion all
+27:59about it so if you keep your discussion there public anyone can answer it right like anyone
+28:05any fellow student also from your batch can answer it actually i don't exactly so if you want
+28:11then uh can i share me screen so that it will be easy to visible to you okay how is there's
+28:18anything missing from my end uh
+28:23i'll see because sharing screen here is a issue just i'll check you have opened your lms yes
+28:33okay partha just i request you that uh allow me some time right after eight right
+28:41will that be possible that i can come on a call with you uh for five minutes to check the
+28:47lms and everything yes sure definitely okay so uh can you please drop me you you
+28:53your email id in the chat please dm me so that i can save your details and just after
+28:59this around eight i'll call you okay sure yeah thanks for sharing it i'm just saving your details
+29:23okay i've saved your details just to around 8 p.m i'll give you a call okay
+29:468 5 or 10 okay okay thanks bartha thanks thanks thanks yep
+29:53anybody else would like to add anything or ask any question so i'm here till 730
+30:01guys you feel free to unmute or put it in the chat thank you so much you manchu hi
+30:13yes uh yeah last time i asked you regarding the attendance report for the whole
+30:20course yeah so you uh what i have discussed it same with the internal team right so the
+30:28attendance is basically uh currently that feature is not active on the lms that is why we are
+30:35but i have talked to the tech team once it is active we'll show it to you okay attendance report
+30:40first thing that uh rest we are looking into it that how we can you know by 30 days or you know 15
+30:47days we can show it share a email to you right that this is your current attendance
+30:53right so some some some alternative we are trying to create it once approved i'll do it but
+30:59that feature is currently not working that is why we have uh not able to show that exact attendance
+31:05oh i just wanted some alternative option will do it yeah i just wanted to you yeah visibility to you
+31:12will be better now so that you can even if you miss some classes you get an idea okay this is a
+31:17how miss or like this percentage i'll be lacking in i'll cover it up yeah i just wanted to know
+31:22like uh as you have given the option of knowing the whole attendance i just wanted to know the
+31:28what's going on with the update and that correct correct but that that feature is currently not
+31:32in production right once it is done it will show okay thank thanks
+31:47you know.
+32:17Thank you.
+32:47Thank you
+33:17Thank you
+33:47Thank you
+34:17uh hey ian thanks for asking that question so ian asks that so ian asks that sir i wanted to ask whether the exams will be computer based or online where we have to do programming and coding will be there written theory based exams okay so uh see ian uh so the first of all your evaluations right uh there are two types of evaluation right first is your online exams which will be there on lms right in the lms right in the lms it will be
+34:47in normal computer based exam right coding can be there uh mcq or objective can be there
+34:54as the pattern right or in the exam in that online exam now after after every as you know module
+35:02one two ends then you have one online exam then three four ends you have one then fifth ends you have one
+35:10online exam after this you will be having your offline exam right now what is this offline exam right now what is this
+35:16offline exam just like you can compare it with let's a cat right so when you fill
+35:22the form of cat and everything you have centers across india right so you have to visit those centers
+35:29one admit card will be generated for you right at that time and you have to go to there will be a computer
+35:36base exam only in that center where you attempt the exam okay proper instructions and everything
+35:42will be given to you the pattern and all everything will be explained to you
+35:46explained to you before in hand prior to the exams right whether it's online or whether
+35:52it's offline exam okay even the offline exam is on computer-based system okay i hope i have answered
+36:00ayan right any other queries on this ayan
+36:05wejay kumar ask autonomous autonomous vehicle live practical session available in
+36:13hydrabah uh wej no we have this online session on zoom that we do right
+36:25live practical session oh so you are asking about whether we have a session in like offline so we
+36:32do not have offline session which so this will be a live session online okay
+36:39and thank you so much hi kalyan sir how are you so you joined bit late i see yeah a little late i came
+36:54from hospital yeah actually it was little hectic day for me in the hospital oh
+37:02at the moment i was about to leave was i'm in an emergency area i stuck a case some young boy
+37:10boy had some heart attack and i was stuck around there so i came just came and just came in before
+37:18having my tea i just entered in your classroom great sir so very good evening and welcome to the
+37:25this thank you thank you thank you so just to inform you sir we have our first master class on sunday
+37:31right so i have put a notification on the lms too i hope you read that sir yeah i had
+37:36i had so do attend that sir on sat yeah yeah yeah well sundays i'm on i'm at home only oh great
+37:48yeah this is okay thank you so much sir thank you thank you so

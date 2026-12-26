@@ -1,0 +1,1111 @@
+0:00Hey, hi guys.
+0:18Very, very good afternoon.
+0:20Welcome you all.
+0:26How are you guys doing?
+0:30Thank you.
+0:32Thank you.
+1:02Good afternoon, good afternoon, guys.
+1:10How are you all?
+1:11First of all, guys, can you all see my screen?
+1:16Is my screen clearly visible to you all?
+1:32Thank you.
+2:02Perfect, good afternoon, guys.
+2:13So let's get started. So how many few have attended yesterday's session?
+2:20And how was your experience with it?
+2:32Very interesting.
+2:48Awesome, awesome, guys, awesome.
+2:51So, let's continue with today's session.
+2:54So, how many few have gone through the agenda for today?
+3:02Wow, Mavish, that's really great.
+3:06Today we're going to be focusing on the concept of Pandas.
+3:10Okay?
+3:11Hmm.
+3:16The Axis concept we'll talk about at the right time, okay?
+3:21I have that in mind.
+3:23I'll cover that in the upcoming sessions.
+3:26Okay, okay?
+3:27Today we'll start this topic and then we'll cover the concept of access.
+3:31Because that axis concept of access.
+3:32that will also come back in Pandas as well.
+3:35Okay.
+3:36So we'll cover it at there or here somewhere.
+3:38Okay.
+3:39Don't worry.
+3:40Cool.
+3:41So first of all, let's talk about something called tabular data.
+3:46So according to you, what is a structured data?
+3:49There is something called as structured data and unstructured data.
+3:56So what exactly is structured data?
+4:01Structured data is arranged in rows and columns. Very good.
+4:22So structured data is nothing but your tabular data.
+4:28And I should say, tabular data is called structural data.
+4:30Structural data.
+4:31data, okay?
+4:32A data in the form of rows and columns.
+4:34Okay?
+4:35Data in the form of rows and columns.
+5:01So, one of the very famous language to work with structured data is what?
+5:10What?
+5:14Pandas, Excel, SQL.
+5:26SQL.
+5:27SQL.
+5:28What is the full form of SQL?
+5:30Thank you.
+6:00Structured query language.
+6:04So as the name suggests, structured query language.
+6:07So SQL is one of the most preferred language whenever you want to work with the structured data
+6:13or whenever you want to query a structured data.
+6:16So structured data is data that is stored in the form of rows and columns, like in tables,
+6:22okay?
+6:23And then in order to fetch data out of it, we have something called SQL, right?
+6:27Now why I said that is
+6:29Because I want to honestly understand how many of you are good at SQL or not good at SQL or like studied SQL at
+6:37SQL at least, yes or no.
+6:59I studied but forgotten maybe here here is SQL.
+7:15Okay, learning SQL for the first time.
+7:29Again.
+7:47So why I said that is because
+7:51Pandas that you're about to study is
+7:56is
+7:59Okay, is very, very similar to SQL.
+8:04Okay?
+8:05And let's talk about that.
+8:07So in Pandas also will work with tabular data.
+8:11What we call it as is Panda's data frame.
+8:15Okay.
+8:16So suppose you have information about thousand students.
+8:22You store information like their rule number, their marks in three subjects, their address, so many other information.
+8:28Okay.
+8:29Is it a good idea to store it in a file?
+8:33Will we open the file?
+8:34We'll read and write to a file again and again.
+8:59That's not a good idea.
+9:25So this is where we need database.
+9:28Okay?
+9:29or I should say this is where we need the tabular data, okay?
+9:33So that we have a file, usually we use a CSV file or an Excel file, which is the data, which is having the data in the tabular format.
+9:42And over there, we store it in rows and columns format.
+9:48Okay?
+9:49I have one such example or sample of data which I'll share here with you.
+9:55Okay?
+9:56Because in Pandas, we will be actually working with
+9:59structured data only. So do you agree this is a good example of structured data?
+10:29Thank you.
+10:59Okay, so you understand the data, we have student ID, we have name, we have branch,
+11:08we have marks, and the attendance, so 2, Pryas, EC, 78, 88 and so on.
+11:14Okay?
+11:15Now this is what we call as tabular data, okay?
+11:19And we will be working with tabular data.
+11:22Okay, now let's see how to work, how to work around with the tabular data.
+11:27Okay, let's understand that.
+11:28So what is Pandas? Pandas is designed or Pandas is a Python-based library
+11:35specifically designed to working with structure or tabular data.
+11:39Okay?
+11:40So let's dive deep into Pandas.
+11:58Okay? It's a Python-based library that is specifically designed to work with tabler data.
+12:08Now, what are the different functionalities that it can perform?
+12:12It can be used for analyzing the data, okay?
+12:16It can be used for data cleaning because cleaning the data is more important before you analyze,
+12:22then you can analyze the data analysis analysis.
+12:26tell me what else EDA exploratory data analysis okay that part that's
+12:38part of the EDA only okay so these are some of the use cases data manipulation yeah yeah
+12:44everything got covered within this only okay now how we used to work with the NAMPI
+12:50what what used to be the first important step to work with NMPI
+12:56Import number as NB.
+13:26Okay, import number as NB. Here we have something called import Pandas as PD.
+13:42Okay?
+13:45So import Pandas as PD.
+13:48Pandas is the name of the library.
+13:50PD is the most widely used.
+13:55Alias.
+13:56for it.
+13:57Okay?
+13:58So import Pandas as PD.
+14:00Okay?
+14:01Now whatever Pandas function we need to apply, we will do it PD dot.
+14:05The same way we will doing np.
+14:07Okay?
+14:08Okay.
+14:10Yeah.
+14:11Now the question is, sir, what is the major difference between Numpai and Pandas?
+14:17Okay.
+14:18In Numpai, we were working with Numpai arrays and what was the restriction with the arrays?
+14:25Thank you.
+14:27Thank you.
+14:34Very good.
+14:57that that data should be of the same data type.
+15:00Okay?
+15:11Either all string, all integer, or floating point, okay?
+15:16It used to convert the entire data set into the same data type, okay?
+15:20But do you agree that when we are working with realistic data, like above, like this, okay, we might
+15:27not have the entire data set in the same format. And that's pretty, that's pretty obvious, right?
+15:33That's pretty practical use case. We might have integer, we might have string, we might have
+15:39floored, lots of different data types together. So this is why we need something called a data
+15:46frame. Okay? So what is a data frame? What is a data frame? It is a way
+15:57to store tabular data, data in the form of rows and columns. That's what we'll call
+16:04us data frame. In Pandas, we call it data frame. Now, the first question is, how do we create a data frame?
+16:11Okay? So, to save your time, I will paste the sample data set that I have created for you guys, okay?
+16:18And I want you to wish, I want you to read and understand what exactly I have done, because then I
+16:24will explain it to you. Okay? Just try to read and understand what I have done. Observe the syntax.
+16:54Thank you.
+17:24Very good. So, first of all, data equals to curly brackets. So do you agree that
+17:39data equals to curly brackets. So do you agree that this is a dictionary? Say yes or no. Curly
+17:46bracket and within curly bracket, we have key value pairs. This is my key, colon, the value.
+17:56So the key is representing the row name or column name. What do you think? The row values
+18:02or columns? From the common sense you can tell.
+18:09The column name.
+18:20So this is the name of the column.
+18:24Okay. And these are the different values in that column.
+18:30100, 100, 200 and 3. Like that. Name is the second column. Three different values, branch, mark.
+18:39So what is the shape of this data frame if you can decode from this much?
+19:09Thank you.
+19:39Uli.
+19:54We?
+19:55very good 4 cross 4 gaseva guys so there are 4 columns and 3 rows headersko we will not count for now
+20:24Okay, headers, we will not count for now.
+20:31So, do you see that?
+20:47So, do you see that this looks like a tabular data, really amazing?
+20:53Really amazing tabular data, okay?
+20:57Three rows and four columns, student ID name, branch, marks.
+21:04Somewhat similar to what we were trying to achieve here.
+21:08So this is what we call as a Pandas data frame.
+21:11Okay, what is the syntax?
+21:13We will create a dictionary where the column names would be the key and the value would be the list of the numbers, list of the elements.
+21:21And then we'll do PD.
+21:22Then we'll do PD dot data frame and we'll pass that dictionary within it.
+21:27So it will create me a Pandas data frame.
+21:30Okay?
+21:31If you don't do print, let me show you magic.
+21:34If you don't do print, if you just say DF, it will look more like a table to you.
+21:39Understood?
+21:41This looks more like a table.
+21:45Okay?
+21:46More format, well-formatted.
+21:51Thank you.
+22:21Wow, right?
+22:39Many of you are like, wow, okay?
+22:41Chalo.
+22:44Do you see something extra which you didn't provide in this?
+22:50this what is that?
+23:20Very good.
+23:25The serial numbers, 012, you know?
+23:28We never added this column.
+23:31We never added this column.
+23:33It automatically came here to 012.
+23:38Okay?
+23:39012 automatically came here.
+23:42So these are called row indices.
+23:44They get automatically created.
+23:47They are the by default.
+23:48They by default start from 0.
+23:49from 0.
+23:50Okay, row indices.
+23:52So 0, 1, 2.
+23:53Okay?
+23:54And the other columns are student ID, name, branch, etc.
+23:56And the remaining things are value.
+24:01Okay?
+24:03Okay?
+24:04Huh.
+24:05We also call this as record.
+24:07Each row we call as record.
+24:10Okay.
+24:15Okay?
+24:16There is something called Panda series as well.
+24:18series as well.
+24:19The panda series restriction is that it is 1D.
+24:22So when you, it's like when you combine multiple panda series, you get something called a,
+24:27tell me, what do you get when you combine multiple columns?
+24:34A data frame.
+24:39Okay?
+24:40You get a data frame.
+24:48See, you get a data frame.
+24:51Now, let's understand something called a CSV file.
+24:57What does CSV stands for?
+25:18comma separated value.
+25:32CSV stands for comma separated values.
+25:45Let me give you one example of CSV.
+25:47of CSV. So basically every value,
+25:50this copy is
+25:53every value,
+25:55every value will be separated by
+25:59comma.
+26:00The student, name,
+26:02branch,
+26:03comma, marks, 101,
+26:05rahul, CAC, comma, 85,
+26:07okay?
+26:08So do you see?
+26:09Everything is separated by a comma?
+26:17Same, same thing, same data I have represented in the CSV file format.
+26:47You know,
+26:48you know,
+26:49Thank you.
+26:51Thank you.
+26:53Thank you
+27:23Thank you
+27:25Hmm
+27:27.
+27:29There is a way we can convert or load a way we can convert or load us.
+27:59CSV file as well, okay, I'll write, I'll share the code with you, I'll share the code for you,
+28:06okay? So first of all, all you have to do is you have to import files. So what you can do is,
+28:11you can write from Google.combe import files. Once you've imported files, you can upload a file.
+28:25You can say upload equals to files, dot, call the upload function.
+28:33Do you see, it is giving an option to choose the file?
+28:37This is how you can do it using code.
+28:55You know, you know, and then we're going to be, you know,
+29:25Okay, I can just click on Cancel upload for now.
+29:31Okay, okay.
+29:47Now, suppose you have a CSV file.
+29:49So what you would like to do, you would like to read a CSV file, okay?
+29:53So all you have to do is you have to call VASV file.
+29:54Okay.
+29:55if it goes to pd dot read underscore c sv and data dot c sv okay and then you can print the
+30:07data frame again we will get an error because there is no data dot csv but you got an idea so what
+30:12i'm trying to explain you is you have the you have the option to create a data frame or you have the
+30:18option to load a CSV file as a data frame can i have a quick yes those two
+30:25I'm just sharing different ideas with you.
+30:32You can do it either way.
+30:51Now, do you want to create a CSV file yourself.
+30:55Let's do that, okay?
+30:58Because rather than downloading it from somewhere, okay?
+31:01So I have created some text.
+31:06So what I've done is I'll tell you so that we can save our time.
+31:12What I have done is I have just written that same comma separated values, okay?
+31:22Which I can pass to create the data, okay?
+31:25So, we will write it in this format, student ID, name, branch, marks, attendance, and these are my different rows.
+31:33Now, with open, with open, let's call it students.s.v, the name of the file, pharma.
+31:44If I want to create a file and put data into it, which mode should I use? Prefer, prefer?
+31:55Right mode.
+32:13Right mode as file.
+32:18So will open students.
+32:19. . . . . . . . . . . . . . . . . . . . . . . . . data.
+32:24Okay?
+32:26Let me show you the magic.
+32:30Let me show you the magic.
+32:31Do you see some magic those too?
+32:33Thank you.
+33:03Okay?
+33:07Okay?
+33:08So you have the students.csv file. Isn't that crazy guys?
+33:16No, Ron it.
+33:18If you write in this mode without closing a file, then it will not vanish.
+33:23First, you are writing each and then you are closing it.
+33:26Do you see something crazy guys?
+33:30You have created a CSV file.
+33:32CSV file yourself.
+33:37Give me a few case.
+34:02No.
+34:09See, that's a good observation.
+34:28It is not mandatory for you to write flows here.
+34:31here in this syntax.
+34:33When you write using with open, okay?
+34:36When you use this syntax, there is no need for you to close the file explicitly every time.
+34:42Is that clear?
+34:43My dear, so?
+35:01Sir, but as you said,
+35:31swing tabloor okay see guys
+35:34CSV file is comma separated values for you
+35:37when you want to create it
+35:39when you want to write the data but it will be shown to you
+35:42as a tabular data only
+35:44in the display
+35:46but ultimately it is comma separated values only
+35:50it is differentiating between both
+35:53as comma separated values only
+35:56is that clear
+36:00Can I have a quick guess?
+36:05Okay.
+36:12Okay?
+36:13Okay?
+36:31What do we need to do we need to do next?
+36:34Once we have.
+36:35Return the data. What's the next step?
+37:05Read.
+37:16So, we have to read this CSV file.
+37:23So DF is the same code, same code which I've shared with you.
+37:28Okay?
+37:31DF, DF equals to read CSV.
+37:34students.cs. Isn't that crazy guys? I told you. So either you can create a data frame from scratch or you can load it like this.
+37:44Whatever your, whatever, whatever, in whatever form, you are given the data in.
+37:51Okay, so. So now, now we are done with this much. Now we'll directly jump on to understanding the concepts, understanding the various functions.
+38:01Now ready for it?
+38:04Yes, correct. The first thing is head. The first thing is head.
+38:33So in SQL, whenever you want to look at the data, like what are the different columns and what is the sample data, what do you do?
+38:46Many things over here, I will try to relate it to SQL, okay?
+38:57Because it is very, very similar to SQL.
+39:03You used to do limit 5. Limit 5 is one of the limit. You use limit, limit 5, limit 10.
+39:12That's your choice.
+39:16Okay? Here we have something called head.
+39:21Okay? Here we have something called head.
+39:24Actually, the problem is that in my data set, let me do one thing.
+39:28I will just add duplicate entries, okay?
+39:32Just to make it.
+39:33it just to make it larger. Is that fine? I have duplicated the data, okay? So there are 15 rows,
+39:41no to 14, 15. Now, if I do df dot head, okay, by default, it gives me the top five rows.
+39:53Keep saying yes or no. Now I'll explain you some important functions.
+40:03head will give me the first five rows.
+40:10Okay?
+40:11Yeah.
+40:12By default.
+40:13First five rows by default.
+40:17Okay?
+40:18Why by default?
+40:19Because I have the liberty to customize it as per my requirement.
+40:26Okay.
+40:27We have that liberty to customize it.
+40:31I can do df.f. Head 10. I can do Df.F. Head 10. I can do DF.F.D. Head B. Okay. That is completely up to me.
+40:54Nakhakash, as I said, I think you were not there at the beginning.
+41:02So I told you that one concept about the axis I will cover in the upcoming sessions.
+41:08I'll also touch upon that in the Pandas as well.
+41:10So don't worry.
+41:11I will cover that.
+41:12Okay.
+41:13So by default, the number of rows are five.
+41:16Okay?
+41:17Suppose I ask you, to give me the last five rows.
+41:22How will you do that?
+41:23that what is the opposite of head?
+41:42Opposite of head?
+41:44Opposite of head is tail.
+41:49So we'll do DF dot tail.
+41:52Okay?
+41:53and can you see something? How many rows at the bottom from the bottom?
+42:14The bottom five rows, take it?
+42:17So tail gives you the bottom five rows.
+42:22Okay.
+42:22Okay. But as for heads, you also have that liberty of selecting how many rows you want.
+42:31So you can also customize this yourself.
+42:34Okay.
+42:35Now, in Nampai, how we used to check the, what should I say?
+42:45The structure, like the dimensions, the number of entries across the,
+42:51the number of entries across each dimension?
+42:55No, number of entries across each dimension.
+43:02Shape, very good.
+43:04Here also we have something called shape.
+43:07Okay?
+43:10Here also we have something called shape.
+43:13So you can do df.
+43:1515.5.
+43:19Notice one important.
+43:20important, notice one important point. I'm not doing shape with brackets.
+43:26I am not doing shape with brackets. It's an attribute dot shape.
+43:33Okay. Without any brackets.
+43:38Okay. So write a code which can give me the rows and columns. Separately. I want rows in the variable row,
+43:48row. Columns in the variable column.
+43:49in the variable column. Write the code for that and share.
+44:19shape of zero shape of one again that's good
+44:39that's good you can do shape of zero shape of one take that's good you can do shape of zero shape of one
+44:43okay so df dot shape of zero of zero
+44:47we'll give you roles.
+45:05So you can use it further ahead to get the work done.
+45:11Like whenever you want to loop over the rows or columns or anything like that, okay?
+45:16Now.
+45:17How many column names do I have?
+45:25One, two, three, four, five, five.
+45:28Will I consider this as a column name?
+45:31Is this having any column name here?
+45:33No. Okay?
+45:37So if I want to have the names of the columns, I will simply do df.
+45:42DF.
+45:43Columns.
+45:44Understood also?
+45:46You can.
+45:47have a list of the names of all the columns.
+45:59List of names of all the columns.
+46:17Okay.
+46:30Okay.
+46:31Okay.
+46:32Now extract me the last two column names.
+46:46Thank you.
+46:48Thank you.
+47:18Very good.
+47:23Very good.
+47:48Okay?
+47:49So do you agree that past knowledge is helping you out here?
+47:57What I'm trying to show you is that what I'm trying to show you is that whatever you have learned
+48:00over there will help you here as well.
+48:03That will help you here as well.
+48:05Okay.
+48:06Cool.
+48:07But guys, do you see that this is not a proper list?
+48:09Do you all notice that?
+48:12This is not a proper list that I have here?
+48:18Okay.
+48:22Anyone who knows how I can convert this to a list so that I can apply all the basic list functionalities?
+48:48Thank you.
+49:18There is something called two list.
+49:30So all you have to do is do is DF dot columns dot two list.
+49:38And it will give you a Python list out of it.
+49:42So there are many such things which you can play around with.
+49:48Okay.
+49:49Now.
+49:50Okay.
+49:51So, won't it be really interesting if you can have information about the data types of each of
+50:01the columns because sometimes it might be a number, sorry, it might be a text, but it might look
+50:07like a number written in the form of number, but it's a text, right?
+50:13So for this we have something called what we used to have in NumPy.
+50:18I'll try to relate it with Nambai so that it's easy for you.
+50:48Thank you.
+51:18D type.
+51:36So here we have something called D types.
+51:37So here we have something called D types.
+51:40If I do DF dot D types.
+51:45It tells.
+51:47It tells me.
+51:48each of the column. Can I say it is quite useful also?
+52:18Okay.
+52:22Again, Int 64 refers to Int 64 refers to integer, name, Nx4 refers to integer, name, object, branch, object, in 164.
+52:45Text.
+52:46Object refers to text.
+52:47Is that clear? Everyone?
+53:17Okay, friends,
+53:27Object.
+53:28Okay.
+53:46Okay.
+53:47Very good.
+53:50Okay?
+53:51Okay?
+53:52So in quote Pandas, whenever you see object, that is the text or string format, okay?
+54:00You can keep that in mind.
+54:02Okay?
+54:03Okay.
+54:04Okay?
+54:05Cool.
+54:06Actually, here we don't have any floating point data.
+54:10So let me paste one sample data free that I have created, okay?
+54:16If I do D types here, it will be float 64, okay?
+54:19Because this is floating one number, student is text or object.
+54:25Okay?
+54:26We have something called bullion data as well.
+54:29So, if I make it, is, is, is, uh, uh,
+54:45Topper.
+54:47Okay?
+54:49So I can have true, false, true, false.
+54:51So true, false.
+54:53Okay, but if you check, it's Boolean data type.
+54:57Cool. So you can have bullion, flow,
+54:59or whatever data types you have learned, you can have to be here as well.
+55:03Now, ready to go one step ahead, guys.
+55:05No, so, Smith.
+55:09This is the by default.
+55:15You know,
+55:16you know,
+55:17Thank you.
+55:19Thank you.
+55:49Okay.
+55:56Okay.
+55:57Okay.
+55:58Now, now,
+56:15I'll show you, and then you'll show you, and then you need to tell you, and then you need to tell me,
+56:18need to tell me what all information you are getting. Ready? So if I do DF or not this data
+56:24frame, not this data frame. You tell me what all information can you decode from here.
+56:42You tell me what all information can you decode from your.
+56:48Thank you.
+56:50Thank you.
+57:20Thank you.
+57:50Thank you.
+58:20Thank you.
+58:50What
+58:58What is it?
+58:59How is it good?
+59:04That's a very good.
+59:05That's a very good.
+59:19So for each of the column, okay, for each of the column, it is telling you how many non-null values does it has and what is the data type of it?
+59:32Non-null means not missing value.
+59:36Null means missing values.
+59:37So not null means not missing values.
+59:39So if you have the not-null and if you have the total like 0 to 14 means 15, so can you find the null values?
+59:45So can you find the null values?
+59:47And I'll show you another way to find the null values.
+59:48to find the null values. So in Pandas, many things can be done in multiple ways. Okay?
+59:54But we'll learn one way at a time. So how is your experience with Pandas so far? Because these are some basic setting for Pandas.
+1:00:03And we will dive into a bit advanced concepts after the break. So in the meanwhile, you please go through these notes.
+1:00:10Divisv can you please share me the access to write comment to the entire audience.
+1:00:17entire audience. Yeah. Got it. So guys, here I'm pasting the link to the notebook.
+1:00:24Please go through this and then we'll continue with some advanced concepts in Pandas.
+1:00:29But honestly tell me, how is your understanding so far? Is it clear? Are you understanding points?
+1:00:40Okay, sure. So we'll be back at T10 Shar. Okay.
+1:00:47Before we go for a break, let me know if you have any queries.
+1:01:17you back on time.
+1:01:47Thank you.
+1:02:17Thank you.
+1:02:47Thank you.
+1:03:17Thank you.
+1:03:47Thank you.
+1:04:17Thank you
+1:04:47Thank you
+1:05:17Thank you
+1:05:47Thank you
+1:06:17Thank you
+1:06:47Thank you
+1:07:17Thank you
+1:07:47Thank you
+1:08:17Thank you
+1:08:47Thank you
+1:09:17Thank you
+1:09:47Thank you
+1:11:17Thank
+1:11:20Thank
+1:11:24Thank
+1:11:28Thank you.
+1:11:58So in the meanwhile others are back. Do you have any
+1:12:01do you have any queries.
+1:12:02So anything that you have not understood or not clear?
+1:12:32Okay.
+1:12:45I hope you guys are back.
+1:12:47So how many found you found this info to be useful to be useful.
+1:12:50It is telling you so many information.
+1:12:51It is telling you so many information for each column.
+1:12:55How many non-nals and what is the data type for each.
+1:13:00It also tells you the number of rows and
+1:13:02columns, right?
+1:13:03It tells you the number of rows as well.
+1:13:07Okay?
+1:13:08Chalo.
+1:13:09Let's go ahead.
+1:13:12Okay?
+1:13:15So whenever we are working with any data set, the first step is we will check the data set.
+1:13:21The first step is we will check the data using head, okay?
+1:13:26Then we'll check the shape.
+1:13:28Okay?
+1:13:29That's the basic things we do.
+1:13:31And then we check the info.
+1:13:32Are we all on the same page?
+1:13:33This is the basic things that we explore while working with any data set to get some clarity about it.
+1:13:41Okay?
+1:13:42To get some clarity about it.
+1:13:49Okay?
+1:13:52Okay?
+1:13:53Okay.
+1:13:54Okay.
+1:13:55Let's talk about some more functions.
+1:14:01Okay, guys, can you type something?
+1:14:16I don't see the chat getting updated.
+1:14:19Can you type something on the chat, please?
+1:14:23Okay, yeah, now it's getting updated.
+1:14:28So let me import another data set.
+1:14:31dataset. So here we have another data set, okay? Students data set. Please have a look at it once.
+1:15:01Again.
+1:15:08Again?
+1:15:31So we have information about 1, 2, 3, 4, 5.
+1:15:35We have information about 5 different students.
+1:15:38We have their name, age, marks and attendance.
+1:15:45Okay?
+1:15:46Now, are you ready for something really crazy?
+1:15:49Like, this is the most crazy thing that you will find today.
+1:15:54Okay?
+1:15:56Most crazy thing.
+1:15:57And this is something which saves a lot of time for any
+1:16:00time for any programmer as well, for any data analyst. So if I do, students dot describe, listen very carefully. Just have a look at it. What do you observe? And then I'll tell you the details.
+1:16:30Mind blowing.
+1:16:36Okay.
+1:17:00I agree awesome, right?
+1:17:30So what all do we get?
+1:17:34First of all, we get count.
+1:17:37Count tells me, count tell me how many non-null values are there.
+1:17:46It simply counts the number of the number of non-nulls
+1:17:54within each of the columns.
+1:18:00Okay?
+1:18:03Okay?
+1:18:04So 5, 5, 5.
+1:18:05Okay, do you agree?
+1:18:06Come on, we will go very step by step.
+1:18:09Rishi, that's the syntax, okay?
+1:18:12That's the problem.
+1:18:13At some places you need to have brackets.
+1:18:15Sometimes it's fine to not have brackets, okay?
+1:18:18But I prefer.
+1:18:20Okay?
+1:18:21Second is mean.
+1:18:23Mean means average.
+1:18:25Average, average.
+1:18:26Now tell me, this mean is defined.
+1:18:29defined for what type of data? Will it be defined for every type of data?
+1:18:59No.
+1:19:01It will be defined for only numerical data.
+1:19:04It will not be defined for textual data or categorical data.
+1:19:08Okay?
+1:19:10It does not make any sense for textual or categorical data.
+1:19:16Right?
+1:19:20So that's why you might have observed that the name column has not participated in this describe.
+1:19:28Are you observing these small, small things?
+1:19:35Okay?
+1:19:36Then we have standard deviation, which you all know.
+1:19:39How much of it is from the mean?
+1:19:41Then we have mint, you all know.
+1:19:42Then we have max, you all know.
+1:19:44Now, we have 25%, 50%, 75%.
+1:19:48These are actually percent tiles.
+1:19:51Now, how many of you are clear with the concept of percentile?
+1:19:56Say yes or no?
+1:19:57or no? Because, accordingly, I will explain.
+1:20:05Have you appeared for any what to call it?
+1:20:10Competitive exams in which the scores are percentile-based?
+1:20:20In many competitive exams, the final scores are percentile-based.
+1:20:26Okay?
+1:20:28So what is meaning of percentile?
+1:20:31Percentile tells you what percentage of the data is above or below a value?
+1:20:41Somewhat got clarity.
+1:20:48What percentage of data is above or below a value?
+1:20:55that particular value.
+1:21:02That's what percent type tells you.
+1:21:06So when we say that this is 25th percentile, this value,
+1:21:10that means 25 percent of the data is below this value, 20 percent of the data is below this value, 20.
+1:21:1820 percent of the data is below this value 20.
+1:21:2150 percent time means 50 percent of the data is below this value.
+1:21:24of the data is below this value.
+1:21:2675 percent, I mean 75 percent of the data is below this value.
+1:21:31Okay?
+1:21:32So, if 50 percent of the data is below certain value, what also can you call that metric?
+1:21:40What, right?
+1:21:43It's a very important statistical term.
+1:21:46What do we call it when 50 percent of the data is below something?
+1:21:53Mean?
+1:22:05How are you guys?
+1:22:07We call it median.
+1:22:08The definition of median is the center value in the sorted data.
+1:22:14Right?
+1:22:18When you sorted data,
+1:22:20okay?
+1:22:22So, the median is the median is the center value.
+1:22:23center valued it.
+1:22:24Yes or no those two?
+1:22:28Okay.
+1:22:53That is something clear, okay?
+1:22:55So 75% means 75% of the data is below this value.
+1:22:59And if you want, you can check 85.
+1:23:01Check 85.
+1:23:02Do you agree?
+1:23:0385 is the middle value?
+1:23:05First we have 70, we have 78, then we have 85, then we have 88, and then we have 92.
+1:23:09Okay?
+1:23:10Okay?
+1:23:11Okay.
+1:23:12Okay?
+1:23:13Hmm.
+1:23:18Okay.
+1:23:19Alright, very good.
+1:23:21Now, how do we select a particular column?
+1:23:22a particular column. So how do we use to select a particular element?
+1:23:52indexing.
+1:24:10Similarly, the same way, we can extract the column.
+1:24:15So students of, take it, age.
+1:24:19So if we will students of age, we will get to students of age, we will get
+1:24:22the entire age column.
+1:24:24Okay?
+1:24:26If I want to access marks, okay?
+1:24:30I will simply do students of marks.
+1:24:34And I will get the entire marks column.
+1:24:38Clear, you, so?
+1:24:52Okay, okay?
+1:25:09So this is how you can access a particular column.
+1:25:11Okay?
+1:25:13Now whenever you want to apply any aggregation, there we use to do np.
+1:25:18. . .
+1:25:19Np.
+1:25:20N.
+1:25:21Okay.
+1:25:22Here also we can do it like this.
+1:25:25So suppose I wanted the average marks.
+1:25:27So we'll do students.
+1:25:29Yeah, something random is getting copied.
+1:25:32Yeah.
+1:25:33I don't know what is problem.
+1:25:37This is happening for the second time.
+1:25:40No worries.
+1:25:42Students marks .
+1:25:45Mean.
+1:25:48Okay?
+1:25:526.
+1:25:54That gives me the main, the average of this column.
+1:26:00Okay.
+1:26:01Do you want to manually calculate it?
+1:26:04Can you manually calculate it once?
+1:26:10It is the average of this entire column.
+1:26:17Okay?
+1:26:18Suppose you want to calculate the medium.
+1:26:21students let me copy this and you just have to change this to medium.
+1:26:29And as you can see the values can be validated from here.
+1:26:33See the average marks are 82.6 and the median is 85.
+1:26:3982.6 and 85.
+1:26:42Clear is, though?
+1:26:51So if you want specific things, you can access it from here, but I will still prefer info because it gives you all the information at once.
+1:27:16Is that clear?
+1:27:18The use case of info is clear to your.
+1:27:20info and describe.
+1:27:22Sorry, describe is more useful because it gives you all the statistical information at once.
+1:27:28You can find Min, you can find Max, anything can be done.
+1:27:35You just have to copy, paste, and type Min.
+1:27:40You'll get the minimum marks.
+1:27:41You want Max, you've got maximum marks.
+1:27:45So you can perform aggregation functions like this.
+1:27:48Clearhead also?
+1:27:49Let me know before we proceed ahead.
+1:27:56And it out.
+1:28:01And it outs.
+1:28:18Thank you.
+1:28:48Okay,
+1:29:06Now, can you write me a code?
+1:29:09Let me write me a code.
+1:29:14If I want to write me a code if I want to access the name of the student.
+1:29:17name of the student and their attendance.
+1:29:19Only these two things are about.
+1:29:21Their name and attendance.
+1:29:22How can I do that?
+1:29:23Tell me from your own experience.
+1:29:47Very good.
+1:30:17Okay, so there are multiple ways, take.
+1:30:20Some of you have written very basic code, but okay, we'll learn something about.
+1:30:26See, one way is you can do students, students, name, and you can do students, attendance.
+1:30:38But did I want to have data in this format, separate, separate columns.
+1:30:46Is this what I was looking for?
+1:30:48No.
+1:30:49Okay?
+1:30:50I want a data frame with these two columns.
+1:30:54I want a data frame with these two columns.
+1:30:56I want a data frame with these two columns.
+1:31:01How can I do that?
+1:31:16So,
+1:31:18So,
+1:31:25So what I'll do is
+1:31:44students, name, comma, attend. This is what many of you have suggested.
+1:31:55But here I'm getting some error.
+1:31:58Now why am I getting error?
+1:32:00Many of you have suggested code like this.
+1:32:03So why am I getting error?
+1:32:05So why am I getting error?
+1:32:14You know,
+1:32:16Thank you.
+1:32:46So,
+1:32:58So, guys, whenever you are performing multi-indexing, you need to provide a list of all the endices, okay?
+1:33:06So I will do students of, students of a list of a list of list.
+1:33:12Okay?
+1:33:13The first would be named.
+1:33:15And then.
+1:33:16Attendance.
+1:33:23Is that my idea, friends?
+1:33:27Name come.
+1:33:30Attendance.
+1:33:32Isn't this exactly what we were looking for?
+1:33:35And you can explore this in any order.
+1:33:38Okay?
+1:33:39You can do this in any order any way you want.
+1:33:43Okay?
+1:33:44Suppose I want attendance first, name later.
+1:33:47You can write in that way.
+1:33:49Because many people think,
+1:33:51as name is given first, so you should have name first, no.
+1:33:55Nothing like that.
+1:33:57Okay?
+1:33:58You can have it as per your own choice.
+1:34:02Like I want attendance first and I want name later.
+1:34:05I can have it that way as well.
+1:34:09Super clear, friends.
+1:34:13Super, deeper clear, he can just too.
+1:34:16Is this making sense, my dear, also?
+1:34:19Okay?
+1:34:25Someone told me about the students of colon, comma, 1.3.
+1:34:40Okay?
+1:34:42Okay?
+1:34:43Is this working?
+1:34:50Is this working?
+1:34:51Is this working?
+1:34:54No.
+1:34:59But it used to work in NN.
+1:35:01Do you agree?
+1:35:03So, this used to work in NAMPi, although it is not working here, you know?
+1:35:07This used to work in NAMPi, right?
+1:35:13Okay?
+1:35:20So here, we have a different syntax.
+1:35:26Here we have a different syntax to access it.
+1:35:29Are you ready to witness that?
+1:35:32Because this is a very advanced concept, but I'll try to simplify as much as possible.
+1:35:38Okay?
+1:35:39Come on, come on, can I have a quick?
+1:35:41Yes or no on the chat?
+1:35:42Just up.
+1:35:43Ready for some advanced concepts?
+1:35:45Yes, no?
+1:36:13Thank you.
+1:36:43Thank you.
+1:37:13okay so there is this concept of lock and i lock
+1:37:23have you heard of it before
+1:37:25have you heard of it before lock and i lock
+1:37:28it's very interesting
+1:37:32okay so lock you
+1:37:35so lock you use
+1:37:38to access rows and
+1:37:41using the labels
+1:37:45okay using the labels what are labels
+1:37:49the name of the columns are its labels
+1:37:53the name of the columns that you write
+1:37:57ID name SQL like that okay
+1:38:00those are called the labels
+1:38:03so let me
+1:38:05paste the dataset one more time
+1:38:09let's say we
+1:38:10are working with this data frame, students data frame.
+1:38:14Okay?
+1:38:15If I want to access, listen very carefully,
+1:38:18listen very, very carefully.
+1:38:20I will always follow the standards, okay?
+1:38:24So if I want to access the 0th row,
+1:38:29what I will write, I will write
+1:38:31students dot lock and I will write 0 within it.
+1:38:35Zero is the label, do you see?
+1:38:37By default, the labeling here also is
+1:38:39The labeling here also is from 0, okay, by default, okay?
+1:38:43So 0, 1, 2, and so on.
+1:38:45You can change that, but it is by default, this.
+1:38:48And you have got the information about the first student.
+1:38:52It is row, but it is getting, but it is giving you output as column.
+1:38:56Don't worry about that.
+1:38:57But can you read the information?
+1:39:04You understand the information?
+1:39:09Thank you.
+1:39:11Thank you.
+1:39:13Thank you.
+1:39:43Thank you.
+1:40:13Okay, cool.
+1:40:18Suppose I want you to give me all the information about travel.
+1:40:22How will you do that?
+1:40:24Write the code and share.
+1:40:26Thank you.
+1:40:56Thank you.
+1:41:26Is this working?
+1:41:46Come on.
+1:41:47Come on.
+1:41:49I am telling you the most common mistakes that people are doing.
+1:41:53Can I directly.
+1:41:54Can I directly write like this?
+1:41:56No, what is needed?
+1:41:58What is needed?
+1:42:01I can't directly write like testosterone.
+1:42:26Thank you.
+1:42:56Very good.
+1:42:59Lock.
+1:43:00Okay, I'll keep that mistake so that you can recall it.
+1:43:07So I need to do lock.
+1:43:09Now once you use log, okay?
+1:43:12Once you use log, you are allowed to, you are allowed to use all the concepts that you have learned.
+1:43:20Okay?
+1:43:21So you can also do students dot lock.
+1:43:25Okay?
+1:43:26Suppose I ask you give me information about the second and the third student.
+1:43:32Priya and Rahul.
+1:43:34How will you do that?
+1:43:37Give me information about Priya and
+1:43:40Rahul.
+1:43:55Thank you.
+1:44:25Thank you.
+1:44:27Thank you.
+1:44:57I can also do 2.3 or I can also do 2 colon 3
+1:45:07I can also do 2 colon 3
+1:45:10I can also do 2 colon 3
+1:45:14is that clear?
+1:45:20I can also do 2 colon 3
+1:45:243
+1:45:27Okay, so all the concepts, huh, you can, I'm telling me, all the concepts that you have learned over the NAMPI, okay, like 1D, like 1D2D, you can use, okay?
+1:45:57Okay, okay?
+1:46:01You can use by writing lock.
+1:46:05Is that clear?
+1:46:07Multi-indexing and all.
+1:46:09Is that clear?
+1:46:11So suppose
+1:46:13Suppose I give your task,
+1:46:17okay, suppose I give your task,
+1:46:20he gave me the name of the last two students specifically.
+1:46:25Thank you.
+1:46:55The students
+1:47:22.
+1:47:25minus 2 colon.
+1:47:27Okay?
+1:47:28minus 2 colon
+1:47:29to
+1:47:30Let me
+1:47:34tell you,
+1:47:36you,
+1:47:37what is?
+1:47:38What are
+1:47:39what are?
+1:47:40What are?
+1:47:43These are
+1:47:44these last two rows?
+1:47:49This is,
+1:47:51these last two rows,
+1:47:52you know,
+1:47:54let's?
+1:47:56Come on.
+1:47:57Come on, come on, come on.
+1:47:59You can do it.
+1:48:00No.
+1:48:02This last two rows, not.
+1:48:04Okay?
+1:48:05This is.
+1:48:07Okay?
+1:48:08This last two rows
+1:48:14is not.
+1:48:15And I've it intentionally
+1:48:16did it.
+1:48:17Okay?
+1:48:19Me.
+1:48:20Me,
+1:48:21minus two,
+1:48:22there is,
+1:48:23there,
+1:48:24there?
+1:48:25What?
+1:48:26What makes use of label?
+1:48:29So, minus two, is
+1:48:31a label?
+1:48:32Do you?
+1:48:33No, no level is no
+1:48:35no level
+1:48:37not a label?
+1:48:38Okay?
+1:48:39Minus 2 is not a label.
+1:48:41Okay?
+1:48:42So,
+1:48:43so I'm,
+1:48:44here,
+1:48:45I'm this one
+1:48:46these concepts
+1:48:47not use
+1:48:48because minus 2 is not a label.
+1:48:49So I'm
+1:48:50negative indexing
+1:48:51the thing
+1:48:52not use
+1:48:53I'm.
+1:48:54Okay?
+1:48:55I, if I'm,
+1:48:56if I'm,
+1:48:57if I'm,
+1:48:58so two colon,
+1:49:00to look
+1:49:01on
+1:49:02is it
+1:49:03is
+1:49:04it
+1:49:05will
+1:49:06it work
+1:49:07if I use
+1:49:11two colon?
+1:49:12Okay?
+1:49:13So when I write
+1:49:14minus two
+1:49:15it won't work
+1:49:16because
+1:49:17minus two
+1:49:18is not a label
+1:49:20okay?
+1:49:21minus two is not a label,
+1:49:23guys.
+1:49:24As sir,
+1:49:25you're,
+1:49:26if you're,
+1:49:27but I'll continue in English.
+1:49:29So guys, minus 2 is not a label.
+1:49:31Okay?
+1:49:32And Locke uses label.
+1:49:34Are you all on the same page?
+1:49:39Minus 2 uses label.
+1:49:43Lock uses label.
+1:49:52Okay?
+1:49:57Very good. So, give me the last two columns.
+1:50:13Sorry, give me specifically,
+1:50:15the last two columns.
+1:50:17Please write the code for that.
+1:50:20Give me the last two columns.
+1:50:27You know,
+1:50:29you know,
+1:50:30and
+1:50:31you
+1:50:32know,
+1:50:33and
+1:50:34you
+1:50:35You know.
+1:50:36Thank you.
+1:50:38Thank you
+1:50:40Thank you
+1:50:42Thank you
+1:50:44Thank
+1:50:46You
+1:50:47Thank
+1:50:49You
+1:50:51Thank
+1:50:53You
+1:50:55Thank
+1:50:57You
+1:50:59Thank you.
+1:51:01Thank you.
+1:51:31Thank you.
+1:52:01Very good.
+1:52:03So students dot log.
+1:52:13All the rows, comma, I want the last two columns.
+1:52:20But the labels are marks and Tran.
+1:52:28Are you all on the same page, so?
+1:52:30I know that this is very basic, but you need to understand and you need to get comfortable with this lock and I lock concepts.
+1:52:39Are you all on the same page with that?
+1:52:43Comfortable now?
+1:52:55Sir, please repeat again.
+1:52:57Which part do you want me to repeat, guys?
+1:52:59Last one. Okay.
+1:53:14Have you attended to the sessions, Nambai sessions?
+1:53:21Because this I've covered there.
+1:53:23Colon means all the rows, comma, a list of the columns that you want.
+1:53:28So I want Mark.
+1:53:29and I want branch.
+1:53:31So all the rows and specifically marks and branch column.
+1:53:34So this is what I get.
+1:53:36Okay?
+1:53:37Cool.
+1:53:39So thank you so much.
+1:53:42That's it for it guys.
+1:53:44How was your experience with the Nampai?
+1:53:47Sorry, with the Pandas.
+1:53:49Are you feeling, are you finding it interesting?
+1:53:52Here is the link to the notebook.
+1:53:55It was superb.
+1:53:57Thank you.
+1:53:58Thank you.
+1:53:59Please, please keep practicing.
+1:54:01Yes, yes, you can launch the poll.
+1:54:03Please let us know how is your experience with the session.
+1:54:06And more importantly, please keep practicing as much as possible.
+1:54:12Okay?
+1:54:13Please keep practicing as much as possible.
+1:54:17The more you practice, the more comfortable you will get
+1:54:20and the lesser you will have to memorize.
+1:54:22I know that there are lots of functions.
+1:54:25So people get overwhelmed.
+1:54:26Okay, sir, how will we remember these much concepts?
+1:54:28Okay.
+1:54:29But don't worry, you will be able to do it once you practice enough.
+1:54:34So the key is to learn and to practice as much as possible.
+1:54:39Okay?
+1:54:39Try to practice as much as possible, guys.
+1:54:43Is that clear?
+1:54:48Is that clear my idea, those two?
+1:54:52Is that clear my idea those two?
+1:54:58Okay?
+1:54:59I'll cover some more concepts in the next session.
+1:55:02Okay?
+1:55:03Till then, please practice.
+1:55:05I have already shared the link to the notes.
+1:55:07You can try to access it from there.
+1:55:09Okay?
+1:55:10Good.
+1:55:11Thank you so much, guys.
+1:55:12Goodbye.
+1:55:13Wish you all the very, very best.
+1:55:15Thank you so much.
+1:55:17Keep practicing, keep rocking.
+1:55:19All the best.
+1:55:20Thank you.
+1:55:21Goodbye.
+1:55:22Thank you, guys.
+1:55:24Thank you.
+1:55:25Goodbye.
+1:55:29Thank you.

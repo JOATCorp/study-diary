@@ -1,0 +1,1047 @@
+0:00Thank you.
+0:02Thank you.
+0:32Thank you.
+1:02Thank you.
+1:32Thank you.
+2:02Hey, hi, guys. Very, very good afternoon. Welcome back.
+2:11How are you all doing?
+2:17Good afternoon. Good afternoon, good afternoon.
+2:32Okay, guys, first of all, how many few have attended yesterday's session?
+2:45Can I have a quick yes or no?
+2:49I hope you all have attended yesterday's session.
+3:02Sir, you know,
+3:13Sir, you're,
+3:30this session will be getting more interesting. Okay,
+3:37thank you so much. I'm really happy about your great experience also. I'm really
+3:42really happy about it. Okay, so we'll continue. We'll continue learning these amazing concepts.
+3:59Okay. Sure. So can you all see my coding screen? Can I have a click? Yes, no, on that.
+4:13Chalo, great, great, great, great. Okay. So how many you have gone through today's agenda? What are we going to talk about today?
+4:21What is the major focus on today for today?
+4:29probability, okay? Today focus is on probability. One of those topics that are one of the simplest, but if you don't study them well, they can become one of the most complicated as well, right? I hope you all have this experience from the past with the probability. It can be the easiest or it can be the toughest if you don't study it the right way, okay?
+4:59So let's start with it. Okay?
+5:04Okay, cool. So if I ask you, guys, what's the probability that sun is going to rise tomorrow?
+5:14What will be your answer?
+5:29100%. Okay. And if I ask you, what is the priority that it's going to be a snowfall tomorrow?
+5:410%? Are you sure? May or may not be? Okay? So can I say we cannot come up with the number? We can say that it is very low. And for rising sun, we can say very high. Okay? We cannot come up with a number. But we can say, we can say, we can say, we can say, we can't say, we cannot come up with a number. But we can say,
+5:59there is a very high probability or there is a very low probability.
+6:03Okay? But let's say I give you a fair coin. What is a fair coin?
+6:11A coin which is having heads on one side and tails on the other side. Okay? That is a fair coin.
+6:19So if I ask you what is the probability that when you toss a fair coin, you will get heads.
+6:29That is going to be 50% for sure. Okay? There is a 50% probability.
+6:36Okay. There's a 50% probability that the coin toss will result in our heads. The remaining 50% will go to a
+6:42takes. Okay. So sometimes our answer to a probability will be very high, very low. And sometimes
+6:50we will be able to come up with the accurate answer for that. Okay. So what is probability?
+6:59In very simple terms, what is probability according to you?
+7:29measure of how likely an event is to occur.
+7:40That's an absolutely correct answer.
+7:42Okay.
+7:43So what is probability?
+7:47Probability.
+7:49Okay?
+7:50It is a number that tells us the likelihood that tells us the likelihood
+7:59that tells us how likely is a certain event about to occur.
+8:15Okay?
+8:19Hmm.
+8:20That is the simple definition.
+8:22What is the range of this number?
+8:26What is the range of probability?
+8:290 to 1 okay so it ranges from 0 to 1.
+8:39Okay, probably will range from 0 to 1.
+8:42Okay, what is 0, what is 1?
+8:45What is 1?
+8:46Yes.
+8:51What is 0? What is 1?
+8:52What does this extreme values denote?
+8:59Thank you.
+9:29Zero means?
+9:590 means quite impossible, okay, impossible.
+10:05Okay?
+10:06Impossible.
+10:08Okay?
+10:09And one means, for sure, certain, draw.
+10:15Okay?
+10:16And anything in between is a likelihood.
+10:20So we can't say yes or no.
+10:24Okay?
+10:25But do you agree that higher the number, the more it is, higher the number, the more it is, higher the
+10:28higher the number, the more it is.
+10:30Okay?
+10:31And usually when we say 0.5, it is a fraction, okay?
+10:35But this is like 50% okay?
+10:38This is like 100% short and this is like 0% chances.
+10:45Okay?
+10:46So fractions are converted into percent pages for better understanding.
+10:52Okay, so you will always multiply a fraction by 100 to get
+10:58it in probability to get it in percentage terms and you will always divide a percentage by
+11:04100 to get the probability is that clear?
+11:07The conversion, 80% probability means the probability value is 0.8.
+11:15Okay, okay?
+11:19Now let's talk about some basic terminologies in probability.
+11:23So what is an experiment?
+11:26Again, these are some terms which we use a lot.
+11:32What's an experiment?
+11:56trying to get some specific outcome.
+12:16Very.
+12:20So experiment in terms of probability is an action.
+12:25An action.
+12:26or a process whose outcome we want to observe.
+12:31That is an experiment in context of probability.
+12:36So tossing a coin is an experiment, rolling a dice is an experiment.
+12:41Can you give me some examples of more probability based experiments that we can refer to as experiments?
+12:49Thank you.
+13:19Rolling a dice, finding cards and hards in cards.
+13:47Drawing a card.
+13:48Very good.
+13:50Okay, okay.
+13:55So whenever we are we are picking something,
+14:14whenever we want to check, whenever we want to check whether we want to check whether the email will be spam or not.
+14:17So that is also an experiment.
+14:19Okay?
+14:20What is an outcome?
+14:23What is an outcome?
+14:27Outcome is, can I say, a specific result?
+14:32Take if one possible result of the experiment is an outcome.
+14:37Okay?
+14:38So for a coin, what are the possible outcomes?
+14:41If the experiment is about tossing a coin.
+14:46heads or tails?
+14:51Heads and tails are the outcomes.
+14:54Okay?
+14:56If I'm ruling a dice, what are my outcomes?
+15:16Thank you.
+15:46One, two, three, four, five, six.
+16:16one to six numbers
+16:25very good
+16:28so when I'm rolling a dice
+16:30six face dies
+16:32so the possible values are one, two, three, four, five and six.
+16:36Very good.
+16:37So you know what a particular outcome is.
+16:40Sample space.
+16:42What is the sample space?
+16:44What is the sample space?
+16:45What is a sample space?
+16:50So let me write these terms, okay?
+16:54So first was experiment, second was outcome.
+17:00Third is sample space.
+17:04What is a sample space?
+17:07All the possible outcomes of an experiment.
+17:12Okay?
+17:13Outcome was one specific.
+17:14one specific thing, sample space is collection of all the possible outcomes.
+17:20Collection of all possible outcomes is a sample space.
+17:26Okay?
+17:27Okay?
+17:28Very good.
+17:29What is an event?
+17:31Sir Coldplay concert is an event?
+17:43So, Coldplay concert is an event.
+17:45Is that the event we are talking about?
+17:47No.
+17:48Event is like, say, an outcome or a group of outcomes that we are interested in, enough?
+18:03So what is the probability that after tossing a coin, we will get heads?
+18:08So do you agree that getting a heads is an event?
+18:12The favorable?
+18:13outcome is an event. What we are expecting is an event.
+18:17Okay?
+18:19So are these four terms clear to you?
+18:22Very important.
+18:24So, experiment, outcome, sample, space, event.
+18:28Okay?
+18:29Okay?
+18:30Okay.
+18:42Okay?
+18:43So if this is clear, what is the formula of probability, the most generalized?
+18:50What is probability formula in simple terms?
+18:59In general form.
+19:12You know,
+19:14you know,
+19:16and
+19:17Thank you.
+19:19Thank you.
+19:21Thank you
+19:51So probability
+20:00equals to number of
+20:03number of
+20:06outcomes
+20:08okay,
+20:10divided by
+20:12total number of possible
+20:15outcomes.
+20:16Do you agree
+20:18of
+20:20defining the probability number of favorable outcomes right total possible outcomes
+20:25and this total possible outcomes is what it is the size of the sample space
+20:31because sample space is having all the possible outcomes right this total possible outcomes
+20:38is actually the size of the sample space
+20:46okay so this is what we call as
+20:50This is what we call as the simple probability definition.
+20:54Okay?
+20:55So if I ask you, what is the probability of getting a heads?
+20:58You said, so how you came up with the 0.5 answer?
+21:03Can not tell me the walk two of it?
+21:06How you came up with the answer half?
+21:09As for this logic.
+21:1450 by 100?
+21:2150 where from where?
+21:3950 where?
+21:4150 and 100
+21:43From where are you getting $5,800?
+21:473x, 3x, 3x, where are we getting 3 by 6, guys?
+21:52I'm asking, what is the probability of getting a heads?
+22:10Okay?
+22:12Okay.
+22:13So probability will be half. How half?
+22:16So there are two possibilities, heads and tails.
+22:19Out of that, we are interested in heads.
+22:22Okay? Okay?
+22:26As we are interested in heads.
+22:30So out of the two, we are having only one favorable outcome.
+22:33So 1 divided by total, which is 2.
+22:36That's how we get the probability as half.
+22:42Again, on the other side, what is the probability of getting a 3 on a fair dice?
+23:12Okay? How 1 by 6?
+23:17So there are 6 total possibilities and out of that you are interested in only getting one possibility, which is 3.
+23:26So is, will you do 3 by 6?
+23:29Many people do 3 by 6.
+23:30Sir, you are saying 3. So we'll say 3 by 6.
+23:33That's a wrong answer.
+23:35That is a wrong, wrong answer.
+23:42Okay, that is a wrong answer.
+23:45Okay?
+23:461 by 6 means there is one favorable outcome out of the 6 total outcomes.
+23:52That is how you call it 1 by 6.
+23:55Okay?
+23:56That is how we call it 1 by 6.
+23:59If I change my question, what is the probability of getting an even number on a dice throw?
+24:11Now tell me how many favorable outcomes do I have?
+24:20I have three favorable outcomes.
+24:24Okay?
+24:25Two, four and six.
+24:28There are two, there are three favorable outcomes, two, four and six.
+24:31Out of how many?
+24:32Out of six.
+24:34Out of six.
+24:38Okay?
+24:39So then the probability will be.
+24:40the probability will be 3 by 6 which is 1 by 2 3 by 6 which is 1 by 2
+24:47getting it guys okay I'm starting with very very basics I'm starting from very very basics
+24:56what will be probability of getting an odd number on a dice throw
+25:06same 3 by 6 because there are again 3 odd numbers
+25:101, 3 and 5.
+25:32What is the probability of getting a number greater than 4 on a dice throw?
+25:40Why 1 by 3?
+25:473?
+25:50Okay.
+25:54Very good.
+26:10So out of total six possibilities, out of a total of six possibilities, out of a total of six possibilities,
+26:20ones, 5 and 6, okay? We are only interested in 5 and 6.
+26:27We are only interested in 5 and 6.
+26:32We are only interested in 5 and 6, okay?
+26:36Hmm, very good.
+26:40So 2 divided by 6.
+26:43Take it?
+26:46Sure, very.
+26:47Now, this brings me to another.
+26:49me to another question, can I have a different perspective to solve this? Can you come up with a different perspective to solve the previous question? Two by six? How I can come up with the same answer? What is another way to think?
+27:02One way is that there are two favorable outcomes out of six. What is other thing?
+27:19Compliment?
+27:26Compliment?
+27:28What I'm saying?
+27:45Can I say probability of getting a number greater than 4?
+27:484 is probability of getting 5 plus probability of getting 6 like that. Probability of 5 plus getting probability of 6. I can think like that.
+27:59Either 5 or 6. See, I'm teaching you different perspectives.
+28:03So one very important perspective is that it is probability of getting 5 plus probability of getting a 6.
+28:14Okay? Now what is probability of getting a 5?
+28:171.6.6. Very good. And what is probability of getting a 6? Again 1 by 6.
+28:32Okay? So 1 by 6 plus 1 by 6 is 2 by 6, which is 1 by 3. Getting the same answer, but from a very different perspective. So when I say probability of something,
+28:46can I say it can be some of the probabilities of each of the individual favorable outcomes.
+28:55There are different ways to think about.
+28:59There are different ways to think about it.
+29:02Just oh, clear here or not?
+29:04Are you clear or not?
+29:06Yes or no?
+29:07Yes or no.
+29:09Okay?
+29:10Okay?
+29:11Okay.
+29:12So how do we calculate probability in Python?
+29:15So,
+29:16Suppose I give it this data. Outcome is 1-2-3-5-6 because I am rolling a dice and favorable outcomes are even numbers 24-6.
+29:25So how would you define my probability?
+29:46Okay.
+30:01Very good.
+30:06Lent.
+30:08And a count is nothing but length here.
+30:10So I can say probability equals to length of
+30:14favorable divided by length of outcomes.
+30:21Clear that?
+30:280.5.
+30:31Okay?
+30:32This is exactly the meaning of probability based on the count of favorable and count of total.
+30:40Okay?
+30:41If I ask you to convert the same thing.
+30:43the same thing to a percentage value. What will you do?
+30:50Multiply by 100. Okay. So 50. That means there is a 50% probability of this event to occur.
+31:09There is a 50% probability for this to occur.
+31:12for this to occur.
+31:15Make sense also?
+31:17Now I want you to write, so I will always give you outcomes and favorable as a list.
+31:23I want you to write a reusable code, which I can always call to get my probability.
+31:31Please create that function.
+31:42Thank you.
+32:12F probability outcomes,
+32:21favorable.
+32:42Thank you.
+33:12Very good.
+33:16Okay?
+33:17So that's absolutely correct.
+33:19Def, probability, favorable and total outcome.
+33:24Okay?
+33:27So I can say that F equals to length of favorable and
+33:33length of outcome.
+33:36And I just need to return F by N.
+33:39This is my formula.
+33:41Okay?
+33:42So if I give it any input, let's say this, and if I say print, probability
+33:49passing favorable, comma, outcomes, and it will give me the required probability.
+34:01And if you ask me to multiply it by 100, if you ask me to give it in the percentage format,
+34:07I can just multiply it by 100.
+34:09Clear has those two?
+34:11100% yes.
+34:25Cool.
+34:27If I call this with
+34:30What will do the outcome?
+34:39What will the outcome?
+34:404x, 2 by 3.
+34:47Yes, 2 by 3 is recurring 66666.
+34:50So what I want is, I want you guys to help me to round this off to 2 decimal places.
+34:57Please help me do that.
+34:59How can I do it?
+35:10Thank you.
+35:40using the round but how that's what I want to
+35:49I want you to tell me the exact answer
+36:10Thank you.
+36:12Thank you.
+36:42You can simply use a round function, guys.
+36:53Okay, you can simply say round this
+36:57round this comma 2.
+37:01Make sense?
+37:04So you should be able to do such things.
+37:07You should be able to perform such calculations.
+37:11Because we should be able to perform such calculations because we want to do.
+37:12present the probability in an understandable manner.
+37:15Okay?
+37:16So I can do it like this.
+37:19I can do it like this.
+37:21Okay.
+37:22Cool.
+37:24Now suppose I toss two coins.
+37:27Okay?
+37:28Suppose I toss two coins.
+37:30Will the ordering matter?
+37:32If I toss two coins, will the ordering matter?
+37:35If I toss two coins, will the ordering matter?
+37:41No, yes, no, yes, no.
+37:47The answer is yes.
+37:50Okay? Okay?
+37:51Obviously, don't you think both are different events?
+37:56If I toss a coin, I get heads.
+37:59If I toss the second coin, I get ticks.
+38:01On the other hand, if I toss the first coin, I get tails, and on the second point, I get a head.
+38:06Aren't both the different cases?
+38:10aren't both of the different cases?
+38:17Both are very different cases, right?
+38:24Both are very, very different cases.
+38:32Okay?
+38:35So ordering matters guys.
+38:37We need to understand that ordering does.
+38:39ordering does matter.
+38:44Okay? But on the other, if I ask you, if you toss two coins, okay?
+39:09What is the priority of getting abused?
+39:14One hence?
+39:15How 50%?
+39:301%?
+39:311 by 4?
+39:33How?
+39:34Please also explain your answers, guys.
+39:36Please also explain your answers.
+39:38answers. Whatever you are sharing, please also explain your answers.
+40:08Very good.
+40:25Head sets, tails, heads, heads, tails, heads.
+40:30These are the four possibilities.
+40:32Okay?
+40:33At least one head means, there are three favorable outcomes.
+40:36Head sets, tails, tails, heads heads, heads, tails, heads, heads, heads,
+40:38heads, tails, okay?
+40:40So out of total four, so tails, tails, heads,
+40:43heads, heads, okay?
+40:46Out of these, there are three favorable, so three by four.
+40:50Will you be able to solve this question?
+40:53So one by four, one by two, two by four, all are wrong answers.
+40:58All are wrong answers.
+41:00Okay, guys.
+41:01You need to understand the question.
+41:03This isn't this time that you,
+41:06Right.
+41:08Okay?
+41:13Now, whenever you are working with
+41:16complementary cases, what are complementary cases?
+41:20The opposite cases.
+41:23Take in?
+41:25The opposite cases.
+41:27What do I mean by opposite?
+41:28So let's say, if this is the entire space,
+41:32so one part is belonging to one,
+41:35the remaining part is the remaining part is.
+41:36wrong to the other. In such cases, we can use the concept of complementary probability.
+41:42So if I say, the probability of getting a hedge is 0.3 or 30%. Let's say there is a very different coin
+41:51where the probability of hedge is 30%. What will be probability of tails?
+41:59total minus its probability.
+42:06Okay?
+42:08It will automatically become 70%.
+42:11Okay?
+42:12So we can say probability of heads equals to 1 minus probability of 8.
+42:20Okay?
+42:21Okay.
+42:22These are called, this is called complementary probability.
+42:29This works very well when there are two possible outcomes, okay?
+42:34Like if the probability of getting a spam email is 30%, 40%.
+42:40What is the probability of getting a non-spam email?
+42:441 minus 0.4 or 100 minus 40, 60%.
+42:52Okay?
+42:57Okay?
+42:58Okay.
+42:59The probability of occurring, sorry, the probability of package occurring today is 30%.
+43:06What is the priority of package occurring tomorrow?
+43:10That can't be determined. That can't be determined. That can't be determined.
+43:25We can't be determined. We can't conclude anything on that.
+43:28anything on that.
+43:30We can't conclude anything on that.
+43:35These are two completely unrelated events.
+43:41But, so are you understanding?
+43:44You should not always do 1 minus.
+43:46Some people have this habit.
+43:48They know something, they apply it everywhere.
+43:51Okay?
+43:53Here we will not apply that.
+43:55Here we will not apply that.
+43:57not apply that.
+43:59Okay?
+44:00But if I ask you, what is the probability of the package not appearing today?
+44:10For that, can I say one minus?
+44:27Thank you.
+44:57Okay, guys. So I hope you understand that today's class is going to be around some,
+45:07means in the quiz format, right?
+45:10Today is not that coding heavy.
+45:12You can write simple code, length of this divided by length of that and so on.
+45:17Okay?
+45:18Okay.
+45:23Okay?
+45:25So let me give you some quizzes that I have to do.
+45:26some quizzes that I have prepared for you. Are you ready for those?
+45:30Okay? We'll learn concepts via quizzes.
+45:33Okay?
+45:38Today we'll learn concepts via quizzes.
+45:56Can.
+46:26One by four. Why one by four?
+46:40Because there are total four possibilities and out of that, the probability of that, the probability of getting two heads.
+46:48Two heads means only HH.
+46:52Only HH falls into this criteria of two heads.
+46:55heads very very very good guys very very very guys
+47:13you can write code solving the question okay
+47:21feel free to write code
+47:24T3 to write code with all the question that should.
+47:54Thank you.
+48:24Thank you.
+48:54Thank you.
+49:24Thank you
+49:54Thank you
+50:24Guys, can you hear me? Hello, hello?
+50:32Can you hear me?
+50:33Can you hear me?
+50:35Do you?
+50:36Okay, perfect.
+50:38Can you see me, by the way?
+50:40I hope you can see me?
+50:42Yes.
+50:43Sure.
+50:45Thanks so confirmed.
+50:47Yes.
+50:48The correct answer is
+50:50the favorable outcomes divided by
+50:53by total outcome.
+50:57That is going to be the priority in this case.
+51:23Tell me the probability for this.
+51:53Very good.
+51:58Take it?
+51:59A bag contains 5 red balls, 3 blue balls and 2 green balls.
+52:03One ball is selected randomly.
+52:06What is the priority of selecting a blue ball?
+52:09What is the probability of selecting a blue ball?
+52:15Take it?
+52:17It is the probability of selecting a blue ball divided by the total number of walls.
+52:21How many blue balls are there?
+52:22blue balls are there?
+52:233.
+52:24Very good.
+52:25And how many total balls are there?
+52:293 plus 5 plus 2.
+52:33That means 10.
+52:35So 3 by 10.3.
+52:393 by 10.3.
+52:43Okay, okay.
+52:50Let's go.
+52:51Let's move on to our different type of question.
+52:52Ready? Ready guys? Ready?
+52:54Slightly different question?
+52:56Question?
+52:57Tell me about this.
+53:22Thank you.
+53:24Thank you.
+53:26Thank you.
+53:56Yeah.
+54:26is rolled once, what is the product of getting a number that is either even or greater than 4?
+54:33So whenever you solve a question which is either or either or types question
+54:38Okay, whenever a question is either or a question is either or or, that means you have to take the sum of the probabilities.
+54:44Do you agree?
+54:45In such cases, we'll take the sum of the probabilities.
+54:49Okay?
+54:50Because both are favorable.
+54:53Okay?
+54:54Okay? So first is either even. So for even, the probability is 1 by 2. And for greater than 4, it is 2 by 6. So in a way, I should write 3 by 6 plus 2 by 6. So which is 5 by 6.
+55:17Right or wrong?
+55:24Right or wrong? Right or wrong? Right or wrong? It's a wrong answer. It is a wrong answer.
+55:45Okay? And many of you have done like this. And many of you have done like this. And many of you have done like this, okay?
+55:53so this is a very big misconception okay you will not solve like this guys you will try to come up with the favorable outcome first can i have a quick yes you will first try to come up with a favorable outcome
+56:08you will first try to come up with a favorable outcome and then we will find the final probability okay so even means even means to 4 6
+56:21Okay. And greater than 4 means 5.6. So 4 means 2 4 5 5 6. That means 4 5.6. That means 4 favorable outcomes. Okay. So now the probability will be 4 out of 6. Is this making sense, guys? The previous case is incorrect because you are individually computing and adequate. But they are overlapping in nature.
+56:51When is it, when is it fine to directly add?
+56:55There is a, there's a way, there's a type of question in which you can directly add.
+56:59What is that type?
+57:00Type?
+57:00What is that type?
+57:06It's not and.
+57:14When you are dealing with two events which are non-overlapping, mutually exclusive.
+57:20Is that clear?
+57:20I mean, they will have nothing in common. Then it is direct. Then it is completely fine to add like that.
+57:29Okay? Okay. Yes. Here I have intentionally taken this question and intentionally made you do that mistake so that you never ever do that. Is that fine?
+57:43Okay, yes.
+57:52Paca, yes. Okay, yes. Paca, yes. Pagapaka, yes, Pagos, Pagos, Pagos.
+58:13This is another type of question.
+58:20I have brought different different types so that you have clarity about each type.
+58:43Thank you.
+59:13Thank you.
+59:43Okay. Very good.
+1:00:00So, here we're here we're here we're doing two different, two type of two color of balls to deal
+1:00:04are we are doing, blue ball and red balls.
+1:00:06Okay?
+1:00:08And one ball is selected at random.
+1:00:10One ball is selected at random.
+1:00:11What is the priority that the same ball is selected?
+1:00:13selected ball is not red. So indirectly, can I reframe this question as what is the
+1:00:21probability of selecting a blue ball?
+1:00:23Do you agree? I can reframe my question as asking the probability of selecting the blue ball.
+1:00:33Okay? So there are six blue balls out of 10. So six by 10.
+1:00:43It is 6 by 10.
+1:00:48Clear, friends?
+1:00:51It is 6 by 10.
+1:00:52Suppose I go back to this question.
+1:00:56Ah, got that question.
+1:01:00Hmm.
+1:01:05Tell me of not selecting a blue wall.
+1:01:13Thank you.
+1:01:43Thank you.
+1:01:45Thank you.
+1:02:15Thank you.
+1:02:457 by 10 very
+1:02:51How can it?
+1:02:535 red of 3
+1:02:545 red of 3 blue and 2 green
+1:02:571
+1:02:581 ball is selected randomly
+1:03:00what is the probability of not selecting a blue ball
+1:03:04not selecting a blue ball
+1:03:07Okay
+1:03:08So this could
+1:03:09two perspectives
+1:03:10So first the probability of
+1:03:13the probability of blue ball
+1:03:14What is?
+1:03:15Let me tell you. What is probability of blue ball?
+1:03:223 by 10.
+1:03:23So the probability of not blue
+1:03:26it is a mutually, sorry, it is a
+1:03:30what to call it?
+1:03:32Opposite even.
+1:03:33Okay, it's a contradiction.
+1:03:35So 1 minus 3 by 10, which is 7 by 10.
+1:03:39This is one way to think of it.
+1:03:42Okay, this is one way to think of it.
+1:03:44Or
+1:03:45If blue not,
+1:03:46if
+1:03:47If blue not
+1:03:48then
+1:03:49Red
+1:03:50and
+1:03:51the probability of
+1:03:53red
+1:03:54plus probability
+1:03:55of green
+1:03:56has my question
+1:03:57because
+1:03:58blue
+1:03:59is
+1:04:00either red or green
+1:04:01or green
+1:04:02Okay
+1:04:03so the probability of red
+1:04:045 by 10
+1:04:05plus
+1:04:06probability of green
+1:04:072 by 10
+1:04:08which is again
+1:04:097 by 10
+1:04:10Are you getting
+1:04:11there are multiple ways
+1:04:12to solve the scheme
+1:04:13question
+1:04:14Okay?
+1:04:15Now I'm
+1:04:16this
+1:04:17I'm here here
+1:04:18here
+1:04:19you're
+1:04:20here to add
+1:04:21so you
+1:04:22here
+1:04:23you're
+1:04:24here you're
+1:04:25you're
+1:04:26here
+1:04:27you're
+1:04:28here you're
+1:04:29not
+1:04:30here
+1:04:31you're not
+1:04:32you're
+1:04:33here
+1:04:34so?
+1:04:44Non
+1:04:45overlapping
+1:04:46It is non overlapping.
+1:05:00It is non overlapping.
+1:05:01It is non overlapping.
+1:05:02Okay, so non-homer labing is,
+1:05:21so I don't overlapping, so I don't individually add
+1:05:23can't, okay?
+1:05:25So, I'm what I want to,
+1:05:27that don't memorize an approach, don't fix an approach.
+1:05:31Be very flexible.
+1:05:32That the question will be, that's how it will tackle it.
+1:05:37Whatever the way the question is, I will tackle the question that way.
+1:05:40I will not fix any approach.
+1:05:42Is that clear?
+1:05:51Is that clear?
+1:05:53Okay, let's call this question.
+1:06:02Interesting question?
+1:06:32Two where are guys?
+1:06:40How can probability be two?
+1:06:42Sometimes I don't understand your answers guys.
+1:06:47How can probability be two?
+1:06:49So only same two.
+1:07:02A fair dice is rolled twice.
+1:07:06A fair dice is rolled twice.
+1:07:11What is the probability of getting a six on both the rolls?
+1:07:17Probability of getting a six on both the rolls.
+1:07:27Okay?
+1:07:28To those two, do you agree?
+1:07:31The possible combinations will be more.
+1:07:32one one two one three and so on up till one four one five one six then two one two two two
+1:07:43and so on then three one and so on there four one and so on five one and so on six one
+1:07:51and so on are you able to understand this are you able to understand this what is
+1:07:57one one or sorry what is one two what is the meaning of one two in my context
+1:08:02So.
+1:08:04Very good.
+1:08:32got one and when you roll the dice next time you got two so that is the meaning
+1:08:37of one to her so out of these how many total combinations will be there how many total
+1:08:43such combinations will be there six 36 36 combinations will be there six times six and
+1:08:52out of that how many will have be favorable six on both one there is only one so one by 36
+1:08:59six clear is also clear
+1:09:03are those two
+1:09:04okay so let's have a quick break
+1:09:09I'll share this with you and after the break
+1:09:12I'll touch upon some advanced concepts
+1:09:13advanced in this okay but please be very honest
+1:09:17are you comfortable with the level so far
+1:09:21because probability is something that we should go
+1:09:25step by step otherwise nothing nothing will be clear
+1:09:29okay so let's have a break please be back at
+1:09:46p16 shot we'll continue from there if you have any doubts please let us know in the
+1:09:54in the Q&A part we will answer you during the break okay but please be back on time
+1:09:59thank you so much guys please try to come with a very very fresh mind okay
+1:10:29I don't know.
+1:10:59Thank you.
+1:11:29Thank you.
+1:11:59Thank you.
+1:12:29Thank you
+1:12:59Thank you
+1:13:29Thank you
+1:13:59Thank you
+1:14:29Thank you
+1:14:59Thank you
+1:15:29Thank you
+1:15:59Thank you
+1:16:29Thank you.
+1:16:31Thank you.
+1:17:01Thank you.
+1:17:31Thank you.
+1:18:01Thank you.
+1:18:31Thank you.
+1:19:01Thank you.
+1:19:31Thank you.
+1:20:01Thank you
+1:20:31Okay.
+1:20:35Hello, guys.
+1:20:40I hope you guys are back.
+1:20:44Yes, no.
+1:21:01So guys, now I'll focus on a concept of joint and conditional probability.
+1:21:19Okay.
+1:21:22Give me a second.
+1:21:23I have an image for you.
+1:21:25Okay. Do you all see this image?
+1:21:38Okay.
+1:21:39Let's try to understand this.
+1:21:42So this is a very, very famous formula.
+1:21:45And how many of you are already aware of this?
+1:21:48Because then I will understand whether to dive deep or not.
+1:21:52It's a very famous formula.
+1:21:55Okay, so this is called conditional probability.
+1:22:00P of A given B.
+1:22:05Probability of A given B.
+1:22:09How will you read it as?
+1:22:11It is probability of A given the information that event B has already occurred.
+1:22:21Given the information that event B has already occurred, given the information that event B has already occurred.
+1:22:24that event B has already occurred, then what is the probability of A?
+1:22:31So it is probability of A, intersection B divided by probability of B.
+1:22:38There are many ways to think of this, but I'll tell you the very easy way.
+1:22:43So if B has already occurred, do you need to care about the sample size now?
+1:22:49Is that of any matter to us?
+1:22:53See guys, I'm intentionally teaching you something tough, otherwise the session will be of no use to you.
+1:23:08So please be ready for some tough.
+1:23:09Are you ready?
+1:23:10Well, yes or no?
+1:23:12I'm ready.
+1:23:13I'm intentionally teaching you something advanced so that I feel good that I covered something new for you.
+1:23:19Okay?
+1:23:20Otherwise, I can just cover what is the quality of head, tails.
+1:23:22It will be of no.
+1:23:23use, right? So let's talk about something really tough. So what I'm saying is,
+1:23:29P of A given B means probability of event A to occur given that B has already occurred.
+1:23:37Okay? So what I'm asking you is, if probability, if event B has already occurred,
+1:23:44do we care about the original sample size? Is that of any matter to us? No.
+1:23:52No. Why no? Because B has occurred. So now we need to think within B. Are you getting it?
+1:24:01B has occurred. So B is like working like a sample size for us. Okay. B is working like the sample for us.
+1:24:11So B has already occurred.
+1:24:14Okay. So on top we have probability of a intersection B.
+1:24:21Okay.
+1:24:21a probability of A intersection B. What does that mean? That means, I want to
+1:24:29originally find the probability of A, but B has already occurred. So B along with A or A along
+1:24:36with B. So A intersection B is the joint probability, probability of them occurring together.
+1:24:46Okay. Let's take one example to understand this better.
+1:24:51I'll give you a question. I will not tell you anything. You have to think about what is being asked. Don't write anything on the chat. Just write done once you are done.
+1:25:21Thank you.
+1:25:51Done. Tell me the entire working guys. How you have solved this question?
+1:26:21Okay.
+1:26:51Very good.
+1:27:21Okay.
+1:27:51Okay. Forty students are from CSE and 30 students are from CSE and no Python.
+1:27:59So what we have to do is the first and the most important step is for us to decode what is exactly
+1:28:06given to us. Okay. What is exactly given to us. So let's say, let's say I say probable, so I say A
+1:28:15equals to CSE and B equals to B is
+1:28:21Python, knows Python. Okay, this is my indicate. This is my terminology. So what is
+1:28:27given to me tell me? 40 students are from CSE. So can I say probability of A equals to 40 by 100?
+1:28:40This is what I can say. And 30 students are from CAC and no Python. So can I say this is a intersection B given to probability of a
+1:28:51I am writing intersection like this. Intersection V equals to 30 by 100.
+1:28:58Quickly, yes or no? We should be able to decode the question, guys. We should be able to decode the question.
+1:29:08Now the question is, priority that a student knows Python, given that they are from CAC.
+1:29:17So what is asked? Which by what?
+1:29:21What do I got is asked?
+1:29:51Thank you.
+1:30:21B given A or A given B given A is asked.
+1:30:34Given that they are from CAC. So probability of B given A. What is asked? Probability of B given A is asked.
+1:30:51Priority of B given A is asked.
+1:31:21of A. So it is 0.4 divided by 0.3.
+1:31:30Sorry, 0.3 divided by 0.4, which is 3 divided by 0.4, which is 3 divided by 4, which is 75.
+1:31:40Okay.
+1:31:43Confused still.
+1:31:46Why confused?
+1:31:48Once you know what is A, what is B, there should not be.
+1:31:50There should not be any confusion, right?
+1:31:53Guys, give me a second, someone is at the door.
+1:31:55Just give me one minute, okay?
+1:31:57Sorry.
+1:32:20Yeah,
+1:32:50Okay. So the first step, whenever you are solving a conditional probability question, the first step you will do is you will assign A and B. Can you type? Yes. I am telling you from my own experience.
+1:33:03The first step is to assign A and B.
+1:33:07Okay? That will automatically give you a lot of clarity about what is given, what is asked, and so on. Okay? We will very easily focus on what is given, what is asked, and so on. Okay? We will very easily focus on what is given, what is given, what is asked.
+1:33:20and so on.
+1:33:22Okay?
+1:33:50Thank you.
+1:34:20Um, what way do you want to understand?
+1:34:32Let me know what part is not clear?
+1:34:36Please ask Perry so that I can help you out.
+1:34:39Otherwise, I will not know what your doubt is.
+1:34:41Okay.
+1:34:50So take a standard tag of 52 cards, there are 26 red, 26 black, obviously, and within those cards, 13 red, 13 red, 13, 13 hearts, 13 diamonds, 13 club, 13 space.
+1:35:04Okay, this is a standard card.
+1:35:06What is the priority of selecting a heart?
+1:35:09So selecting a heart is 13 divided by 52 the total, which is 0.25, 1-5th, 1-4th.
+1:35:19Make sense? Make sense, make sense, make sense, my sense, my chance.
+1:35:26Okay? Okay. Now, if I ask you, what is the probability of selecting a red card?
+1:35:4926 by 52 half.
+1:36:0226 by 52, we know that both red and black are equal, so half.
+1:36:09Now my question is a mixture of both.
+1:36:14What is the priority of selecting a heart given that the card is red?
+1:36:19Thank you.
+1:36:34Thank you.
+1:36:49206 by 52 plus 13 by 52 where is this coming from
+1:37:13given that the card is red so why are you adding the
+1:37:19two probabilities. That's a wrong answer. Very good. Guys, do I have your full attention?
+1:37:26I'll teach your shortcut. Chalo. I'll teach your shortcut. Do I have your full attention? Forget about
+1:37:31conditional probability for now. Don't forget it. Forget it for now. You don't know what conditional
+1:37:39probability is, but you know common sense, right? There are how many red cards?
+1:37:49So, it is given to you that the card is a red card. That's it. So, you are having a sample space of 26. Out of those 26, how many are cards?
+1:38:0313. Kheel katham, guys. Khyl kathom?
+1:38:06Khyl kathom without involving conditional probability. Because what you have done is exactly same as conditional probability only.
+1:38:16Do you want to solve this using formula?
+1:38:19Or is it fine? Is it understood?
+1:38:27Understood, right? We don't have to unnecessarily complicate things.
+1:38:33Okay? We don't have to unnecessarily complicate things. But if you still want, what is the probability of the card being read?
+1:38:40It is 1 by 2. What is the probability of selecting a heart? It is 1 by 4.
+1:38:47So what is the required probability? It is 1 by 4 divided by 1 by 2. What is 1 by 4 divided by 1 by 2?
+1:38:581 by 2? Have we got the same answer?
+1:39:03Haven't we got the same answer? Yes. Yes, yes, yes, yes. Take it?
+1:39:17Let tell about this.
+1:39:47Thank you.
+1:40:17Okay.
+1:40:24Okay.
+1:40:25Okay.
+1:40:30Okay.
+1:40:34A class has 50 students.
+1:40:4130 students know Python. 20 students do not.
+1:40:47Python students are from CSE.
+1:40:49Non-Python students are from C.S.
+1:40:5212 non-Python students are from CAC.
+1:40:54If a student is selected randomly, what is the student that the student knows Python, given the student is from CAC?
+1:41:03So one is Python, one is CSE.
+1:41:06Always decode.
+1:41:09Okay, one is Python, one is CACC.
+1:41:12Okay?
+1:41:13Or, so you tell me, using form or without form,
+1:41:17It can be done in both the ways.
+1:41:21With formula or without formula?
+1:41:27Both.
+1:41:29Both.
+1:41:30Some students are both.
+1:41:32Sure.
+1:41:33First, let's do with formula.
+1:41:35Okay?
+1:41:37First, let's do with formula.
+1:41:38So A is, let's say, CAC.
+1:41:43Or let's say, CAC.
+1:41:46It's A is knowing Python, okay?
+1:41:51And B is knowing, they are from CAC.
+1:41:55Okay?
+1:41:56So 30 students from no Python.
+1:41:59So P of A equals to 30 by 50 by 50.
+1:42:15A bar, okay?
+1:42:18A dash.
+1:42:21A dash, how can?
+1:42:23Minas A is 20 by 50.
+1:42:25Okay, minus A is 20 by 50.
+1:42:28Okay?
+1:42:29Python students.
+1:42:3118 Python students are from CSE.
+1:42:3518 Python students are from CAC.
+1:42:39What is this given?
+1:42:40How will you represent this?
+1:42:44A.5.
+1:42:49It is A intersection B, guys.
+1:42:53Okay?
+1:42:54It is A intersection B.
+1:42:5918.
+1:43:04And 12 non-Python students are from CAC.
+1:43:07So, A and not B.
+1:43:13B is 12. Is this clear, those folks? Come on, I am going very slow because I don't want you to make mistakes in this step.
+1:43:43Okay.
+1:43:44Are you on the same page so far?
+1:43:58Sorry, yeah, it is.
+1:44:04Sorry, it is probability.
+1:44:09Hmm.
+1:44:11Correct.
+1:44:12Okay.
+1:44:13Now, what is asked?
+1:44:15If a student is selected at random, what is the ability that the student knows Python, given
+1:44:20the story is from CAC.
+1:44:21So what is asked?
+1:44:23First, denote what is asked.
+1:44:25Otherwise, you will not understand what to do.
+1:44:43Okay.
+1:44:47Variability that the student knows Python.
+1:45:11Given that the student is from CAC, what is the word is that the student knows Python?
+1:45:17What is the probability that the students knows Python, given that they are from CAC?
+1:45:24So given B, A, do you agree this is asked?
+1:45:28A given B is asked.
+1:45:41Thank you.
+1:46:11So what is A given B? Probability of A intersection B divided by probability of B.
+1:46:19Just you have to put the values.
+1:46:21So 18 by 50 divided by, so I'm not dividing by 50 because it will be getting cancelled.
+1:46:29divided by probability of B.
+1:46:31Now what is P of B?
+1:46:33Now this is where people can make mistake.
+1:46:36What is P of B?
+1:46:38P of CAC.
+1:46:40Sorry.
+1:46:41It is not given, sir.
+1:46:42And sir, it is not given.
+1:46:45It is not given.
+1:46:47But can I figure it out?
+1:46:49Can I figure it up?
+1:46:52Yes, I can figure it out.
+1:46:56How?
+1:46:57So B of B, it is called law of total probability.
+1:47:01Law of total probability it is called.
+1:47:04Okay.
+1:47:06So 18 students are Python with CSE.
+1:47:10again and 12 students are Python, non-Python from CAC.
+1:47:18So Python from CAC and non-Python from CAC.
+1:47:21Okay.
+1:47:22Guys, here I am bit of mistake.
+1:47:25A is Python.
+1:47:28So this should be minus A intersection B. Do you agree?
+1:47:32Give me a quick yes.
+1:47:34The notation should be minus a intersection B.
+1:47:39Okay.
+1:47:40probability says P of A intersection B plus P of minus A intersection B.
+1:47:48Okay, both.
+1:47:50Okay, both.
+1:47:53So 18 plus 12 divided by 50, which is 30 by 50.
+1:48:02So just divide this by 30 and that's your answer.
+1:48:05Underestrude guys.
+1:48:07Trust me, I have never taught this concept in so much basic.
+1:48:09so much basic than this. So now it has to be clear. It has to be clear. It has to be clear. It has to be clear. So it has to be clear. Okay, okay. Nice,
+1:48:37Nice, nice, nice, nice.
+1:48:38Nice.
+1:48:39Okay?
+1:48:40So this was with formula.
+1:48:42This was Am Zindigui.
+1:48:44Do you want Mentos Zendigy?
+1:48:46Direct.
+1:48:48Okay?
+1:48:49Direct.
+1:48:50Okay?
+1:48:52Given that the student is from CAC.
+1:48:55So this thing you will have to do.
+1:48:57This thing you will have to understand
+1:48:59that 18 are from CAC with Python.
+1:49:02It will not Python.
+1:49:03So the denominator is definitely 30.
+1:49:06Okay?
+1:49:07What is about it that the student knows Python?
+1:49:11Okay?
+1:49:12So CSE is fixed.
+1:49:14CSE is fixed.
+1:49:15You don't have to deal with non-CSE students.
+1:49:18So you are only dealing with this much data.
+1:49:21Can I say yes?
+1:49:22Forget about everything else.
+1:49:24This is the only data that you have.
+1:49:27Out of them, how many people know Python?
+1:49:30How many people know Python?
+1:49:3318. That's it.
+1:49:3518 by 30.
+1:49:36Guys.
+1:49:37no, you might think I'm joking, but it is as simple as this.
+1:49:42Eight five star do nothing.
+1:49:45Yes, eight five star do nothing, right?
+1:49:49Dear I can honestly tell me.
+1:49:52I'll give you some more question to gain you, to gain some confidence.
+1:49:58Who wants to solve some more questions?
+1:50:02Trust me, you just have to solve two, three more questions.
+1:50:06this concept will never be forgotten by you.
+1:50:10You'll never forget this concept.
+1:50:11Ready?
+1:50:12Because I know that I have taught you in the simplest possible way.
+1:50:16Ready?
+1:50:36Thank you.
+1:51:06Thank you.
+1:51:36sir the answer for this
+1:52:06A standard dice is rolled once.
+1:52:13What is the probability of getting an even number given that the number is greater than 2?
+1:52:17Now I will not apply formula guys.
+1:52:19I'm not applying any formula.
+1:52:21I'm going by common cells.
+1:52:23So given that the number is greater than 2.
+1:52:27So what is my sample space?
+1:52:29What is my sample space?
+1:52:31What is my sample space?
+1:52:353, 4, 6, okay?
+1:52:393, 4, 5, 6.
+1:52:42Out of that, what is the probability of getting an even number?
+1:52:45So only among this.
+1:52:47Now forget about remaining.
+1:52:49Forget about remaining other.
+1:52:51Only among these, who are the even numbers?
+1:52:564 and 6.
+1:52:58Okay, only among this, 4 and 6.
+1:53:02So 2 divided by 4, 1 by 2.
+1:53:042.
+1:53:05This is why I taught you with formula without formula both.
+1:53:09Because it is not always about the formula.
+1:53:12Sometimes it is just common sense.
+1:53:17So once you understand, once you understand that your given criteria is the universe.
+1:53:25It's a new universe. Things become very easy.
+1:53:28Clear here?
+1:53:30Your given data is your universe.
+1:53:34Okay.
+1:53:35That is the simplest way to imagine that.
+1:53:39Okay?
+1:53:42Simplest way to imagine that.
+1:54:05Very interesting question.
+1:54:12Think about it.
+1:54:15Careful.
+1:54:35One by two, one by three.
+1:54:49Confusion, he, confusion, hey, guys.
+1:54:52Confusion, he, confusion, hey.
+1:54:54Confusion, he, confusion, hey.
+1:54:58One by two or one by three?
+1:55:01One by three, very good.
+1:55:04Two.
+1:55:05coins are tossed. So four possibilities. But what is about you getting two heads?
+1:55:11Given that at least one head has occurred. So now the only possibilities are the only sample
+1:55:18spaces, heads, heads, heads, heads, heads, forget about everything else. I don't care about anything
+1:55:25else. These are the only possibilities. These are the only possibilities. These are the only possibilities.
+1:55:35the only possibilities. Now, what is the probability of getting two heads? So, one among three, one by three.
+1:55:43Clear head? Clear head? If this given part was not given then, then what would have been in the answer?
+1:55:54Saipa 1, because it is given, okay, given here, conditional probability.
+1:55:59Very good. Then it would be 1 by 4 if this part was not given. Okay?
+1:56:05Awesome, guys. So can you write people on the chat that you will practice whatever I've talked to today?
+1:56:11Specifically, the conditional probability part.
+1:56:14Okay?
+1:56:15Okay? So probability and statistics, please revise before we move, before we meet in the next week.
+1:56:22Okay? How was our experience, guys? Please let us know. And yeah, thank you so much.
+1:56:29Swati, I'm not sharing any practice question because I want you to revise this only.
+1:56:35Okay? Please revise this only because people try to consume so many things, but they don't revise what is needed. Okay?
+1:56:44If you want, you can solve anything from the internet on these topics. Okay? Yeah. But first, focus on what we have covered today.
+1:56:55That should be your first priority, okay?
+1:57:00Poof. Okay, cool cool, cool, cool, cool, cool. So thank you so thank you. So thank you for you.
+1:57:05much, guys. Is the feedback pool launched? Yeah, I think it is. Okay. So please share your honest
+1:57:13feedback. And yeah, thank you so much, guys. Wish you a great Sunday ahead. This helped a lot in
+1:57:22visualizing and understanding probability. Thank you, guys. Thank you. It means a lot.
+1:57:26Excellent session. Probability made very easy. E. J. Sarki, Jay. Okay. Thank you, guys. Thank you. It means a lot.
+1:57:34Thank you so much.
+1:57:35Yeah. And the Google Collab Notebook is there on the chat. Okay. I hope that it's accessible for you.
+1:57:45Have a great Sunday, guys. Thank you. Goodbye. Take care. All the best.
+1:58:05Thank you.

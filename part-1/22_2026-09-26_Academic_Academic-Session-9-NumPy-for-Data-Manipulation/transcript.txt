@@ -1,0 +1,747 @@
+0:00Hey, hi, friends. Very, very good afternoon. How are you all?
+0:30Alright, great.
+0:35Good afternoon, good afternoon.
+0:38Let me quickly share my screen, friends.
+0:42Okay, can you all please quickly confirm if you can see my screen?
+0:50okay first of all guys how has your week been we are meeting after around a week
+1:09so how has your week been what all did you do what all did you learn what all did your device
+1:20it.
+1:50Awesome.
+2:00First of all, guys, can you all see my screen?
+2:06Thank you so much.
+2:09Oh, okay, please take care.
+2:11I hope everything is fine now.
+2:17Okay, okay.
+2:20So, guys, how many of you have gone through today's agenda?
+2:23Can all confirm what are we going to talk about today?
+2:27Let's see how many if you remember?
+2:45Okay, we're going to talk about.
+2:46Okay?
+2:47We are going to talk about Nampai for data manipulation.
+2:50and data manipulation. And if you remember, we have already started discussing NAMPI in the last session. Can you all recall that? You have already got started with NAMPI, right?
+3:20So, first of all, whenever we are working with Nampa, what is the first and the most important step that you do?
+3:50they need to import Numbai. So import Numbai as NB.
+3:56Again, the first and the most important step is to import Numbai.
+4:20Okay, let's discuss this in detail.
+4:33So we're going to talk about some variety of concepts around NUMPI today.
+4:41So do you agree that NMAPI provides us with way much more efficient way of dealing with the numerical data as compared to Python.
+4:50Whatever we are doing in NMPy, most of the things can be done in Python as well.
+4:54But still we prefer NUPI because it is optimized. It is efficient for working with numerical data.
+5:12Okay, okay? The full screen is not visible.
+5:15Guys, I think full screen is visible, right? Because I am sharing my full screen only.
+5:20I don't know what's the issue.
+5:32Everything perfect, right? Okay, cool. So let's run this. If I do type of marks, what will I get?
+5:50This.
+6:08List. List is wrong answer. This is a Numbai. NDL.
+6:20This is a Numpai array. You need to understand the difference.
+6:25Specifically, this is a one-dimensional Numbai array.
+6:28If I want to confirm that, all I have to do, I have to do Marks.
+6:32And when I do N-Dim, it tells me the number of dimensions that it has.
+6:38So it has one dimension.
+6:40The another important functionality is I want to check the shape.
+6:44Shape tells me what is the structure of the Numbai array.
+6:49Okay.
+6:50So any case, if I do marks dot shape, what will I get?
+7:061.5, okay?
+7:09In 1.5, how many dimensions are there?
+7:121.5 only 1? Think about it? That's the wrong answer?
+7:24There are two, right? There are two. You are writing 1.5.
+7:36So there are two dimensions, right? First dimension, it is one. Second dimension, it is 5.
+7:54Okay.
+8:11So, it will be five only, five comma.
+8:24So it is a tuple with a single value.
+8:30It is a tuple with a single value.
+8:34Okay, 5 comma means there is only one dimension and across that dimension, it is of the length 5.
+8:43Okay, that is a meaning of 5 comma.
+8:46Okay, a tuple having a single value.
+8:50Is that clear?
+8:511.5 is the wrong answer.
+8:53When you say 1.5, 5,
+8:54it means how many dimensions? Again, repeat.
+8:591.5 means 2 dimensions.
+9:01First dimension 5.
+9:03Sorry, first dimension 1, second dimension 5.
+9:06So 1 cross 5.
+9:08It means 1 cross 5.
+9:09Okay?
+9:10Sure.
+9:12Now, what is a 2D number area?
+9:24Yeah, two dimension. But what exactly? What exactly is it made of?
+9:54It is made up of lists.
+9:58It is a list of list.
+10:00So if I talk about a 2D list, which is something which we call as metrics,
+10:08okay, it will look like somewhat like this.
+10:24Okay, so what I've done is, I have created a 2D list.
+10:45If I just copy this much, okay, this is this is a 2D list.
+10:54This is a 2D list.
+10:58If I check type of this, what will be type of A?
+11:04Type of A I'm seeing type of A.
+11:13And here I'm seeing A, I'm seeing A, A, and here to, I'm seeing A, guys, A, not marks.
+11:18You need to be very careful with the questions, guys.
+11:23You need to understand what I'm asking.
+11:24Very good.
+11:26List.
+11:27Okay?
+11:28Because it is a Python list.
+11:29It is a list of lists.
+11:31Okay?
+11:32It's a 2D list.
+11:33But when I say NP. Errik and then I provide this Python list within it, see, one syntax is you can write A within it as well.
+11:40Okay?
+11:41You can just simply write A.
+11:43Understood this syntax as well?
+11:45You can create a Python list, store it in A, and then you can provide that A over here.
+11:53Okay?
+11:54created a Numbai array out of it.
+12:04Okay?
+12:05So if I do marks.
+12:07.
+12:08What will I get now?
+12:09Think about it?
+12:24Two.
+12:26Okay?
+12:28Because there are two dimensions.
+12:54Okay?
+13:05If I do marks.
+13:08What will it give me?
+13:10Rose comma column.
+13:13When you're working with 2D, the first will be row, the second will be row.
+13:18The second would be column.
+13:23Okay.
+13:39Very good.
+13:423.4?
+13:43How many rows do I have, Nileima?
+13:45How many rows do I have here?
+13:47Four rows.
+13:50So first will be four.
+13:52and then 3.
+13:54Those who are saying 3.4, that's a wrong answer.
+13:57There are 4 rows each having 3 elements.
+14:00So the dimension will be 4 cross 3.
+14:03The size would be 4 cross 3.
+14:07Clear ahead those 2?
+14:09Please confirm my dear those 2.
+14:19It will be 4 cross 3.
+14:21Okay.
+14:27Now, what is the meaning of this?
+14:30Can you tell me what a 2D number array can be used for?
+14:36What it can be used for?
+14:42for?
+14:59Tabular data.
+15:04But can you give me some example where they're storing such type of 2D data would be useful?
+15:10Story marks of students, absolutely amazing.
+15:18Even I have got you the same example, okay?
+15:22Even I have got you the same example, that's beautiful, okay?
+15:26So imagine, imagine that you are having four students data, right?
+15:37Marks of four students, okay?
+15:40you are having marks of four students in three different subjects.
+15:46So can you imagine the data?
+15:50Can you imagine such a data?
+15:53Marks of four students in three different subjects.
+15:58Okay?
+16:01So this data is representing that only marks of four students and for students and for each we have
+16:10three data points. That is day 1, marks 1, marks 2, marks 3. See, here I've got
+16:35your sample data. I'm seeing it is what it can represent. There are many things.
+16:40Maybe it can represent some reading of a machine, reading on three different days for four different machines.
+16:48What I'm saying is you need to understand the use case of 2D, that it can help you save multiple data points together.
+16:56Is that making sense?
+16:57So?
+16:58Okay, so student 1, Maths, Python, SQL marks, student 2, Maths, Python, SQL marks, 3, and 4.
+17:13And we can do lots of data analytics over this data, like with students scored the highest average mark,
+17:19with students scored the maximum marks in Python, which student scored the least marks in maths,
+17:25what are the least marks in maths, etc.
+17:27Okay?
+17:28So what helps me get it or extract data from a NumPy array?
+17:40How can I extract data from an umpire array?
+17:43Indexing.
+17:53Okay, using the concept of indexing.
+17:58In one dimensional, like we had here, like we had here, like we had here, how many dimensions are needed to access the element in 1D?
+18:17Suppose I want to access this 95.
+18:19How can I do that?
+18:24It's very similar to list Python.
+18:28Marks of 2.
+18:42Marks of 2, we'll get the size, so we will get the size, we will get the index 2 element of the marks, which is 91.
+18:52If you don't want this NP dot end, you can actually print it.
+18:57Print it.
+18:58So it will not show you the detailed nb dot in 10 of it, okay, 91.
+19:04Making sense?
+19:05So we need just one number, one index.
+19:09We just need one single index to access element in a 1D number array.
+19:14Similarly, when I talk about 2D, and if I want to access a particular element, let's say 92,
+19:20how can I choose that those two?
+19:24How can I do that those two?
+19:26How many?
+19:28Thank you.
+19:58very good two dimensions
+20:04okay so two dimensions so two dimensions so two D means two dimensions okay so if I come
+20:12come back to this see if I come back to these okay if I come back to these okay if I come
+20:19back to the and if I print marks again what does the row index and column
+20:28index starts from 0. Row index and column index both starts with 0.
+20:39Okay, both row and column index starts with zero. Okay. So one way is this zero and zero and zero. If I do
+20:50zero zero, that means in the 0th row and the 0th column column. So what will I get?
+20:5880 very good okay i will get 80 if i do marks of uh i wanted 92 right so for
+21:0892 what should i write two comma one very good two and one okay 92 perfect so are we all
+21:16clear on the construction is this clear making change dot too okay because now i'm about
+21:22to show you some really crazy thing are you ready for some crazy thing so this is the
+21:27arm Zendig. This is how he usually write. But in Nampai, we have the functionality of writing
+21:35like this as well, comma separated, row, comma, column.
+21:44If you have any doubts on the GST question, we can discuss that as well. Yeah, you can let me know.
+21:51Okay, if you any, if you anyone of you have doubt in the GST question, you can let me know. I will
+21:57help you out, okay? So I can do marks of 2 comma 1. Understood the difference. Here I am
+22:03providing two different brackets. First bracket across first dimension, second for second dimension.
+22:10But here I am writing both just by separating comma, 2, comma, 1. Under is stood.
+22:27Again, you know what's beautiful? Let's go one more step ahead. If I just do marks of two, what will this give me?
+22:57Thank you.
+23:27Very good. It will give me the entire second, it will give me the entire index 2 list, which itself is a Numbai array, which itself is a Python list.
+23:575. It's a part of the number area actually. Okay. So are we on the C page so far?
+24:08If I do marks of 2, I get this entire row and if I want a specific element, I can just write another index
+24:17and I can grab it. That's how it works. Okay. So indexing concept is pretty clear to us.
+24:27Okay. Okay. Okay. Okay. Okay. Okay. Now if I ask you, that guys, guys, guys, let me go back to 1D. Let me go back to 1D.
+24:46Hmm. Guys, I want to access 88. Can you write different ways that you are aware of to access 88?
+24:57of this whatever ways you are aware of.
+25:27Thank you.
+25:57marks of 4 is one way any other way any other way
+26:27Thank you.
+26:57Okay.
+27:10So, if you know, so if it's from zero. So, so if it's from zero. So if indexing starts from zero, and if indexing starts from zero and then, and
+27:27there are total n elements, what would be the index of the last element?
+27:43N minus 1. Tell me in generalized terms. In generalized terms, the index of the last element.
+27:57Okay. So there are so many different ways. There are so many different ways for us to access the elements.
+28:27I'll show you.
+28:40The first one is you you can say N equals to, here also you have the function functionality of length.
+28:48Okay. You can do length of marks and you can print N. It is five. So first phase you can do marks of
+28:54n minus 1, you will get the last 80. Or second way is you can do marks of, if there are
+29:01five, you know that four is the last. So you can do like that. But the most crazy is that,
+29:07did I tell you that Python has this concept of negative indexing? I told you right. In Python,
+29:14we have negative indexing. So negative indexing means it starts from the right. So last element
+29:20has minus one. So if I do marks of minus one,
+29:24I will get 88. So what will happen if I do marks of minus 2? If this is my marks, these are my marks.
+29:33Second last. Okay. Second last. So can I say this becomes very much more easy? Here I don't have to find
+29:39N. I don't have to check anything. Just I can do minus 1, minus 2, minus 3, minus 4 and so on.
+29:52Make sense also.
+29:54So this is the concept of negative indexing. You can start from the right end with negative
+30:01indexes. Okay. So right to left. We can go from right to left.
+30:08You can go from right to left.
+30:13Okay. So if I ask you, let's let's do one thing. Let's change the name. So let's do it.
+30:24goes to np.d. Array A. M1. So that we have a 2D number array. Okay. If I ask to give me the last row, what will you do? Give me the entire last row.
+30:42A of 3. Okay, but can you use something better? Can you use some better concept to get it done?
+31:12Thank you.
+31:42Okay.
+31:54So M1 of minus 1, guys.
+31:57So you can use the same knowledge over 2D as well.
+32:03You can simply do marks of minus 1 and we'll give you the last row.
+32:12Here, clearly. So what will be M1 of minus 1 comma minus?
+32:34Whenever you are dealing with 2D, imagine it.
+32:39as if marks of minus 1 is giving you the last row and the next minus 1 is giving you the
+32:48last element of that last row okay so you will get 75 making sense see guys you don't
+32:57have to memorize anything that's why I'm teaching me very step by step okay don't
+33:02memorize all this you don't have to you don't have to memorize all this okay
+33:09Very good. Okay. Okay. So how many of you are comfortable extracting the entire row? You just have to provide one.
+33:23One index and that's it. Okay. This brings me through the concept of slicing. How many of you remember the concept of slicing?
+33:39I told you it's similar to the loop range.
+33:44Start and end and and size, step size.
+33:49Yes or no? Remember slicing?
+33:57Yes or no, guys? Either yes or no? Simple.
+34:00Yes. Okay, very good. Sure. So if I ask you, give me the first three elements. How will you do it?
+34:30Thank you.
+35:000 3. Marks of 0.3 start to end 0 colon 3. But the thing you need to understand is what is the by default starting point if I don't provide anything.
+35:30Ha ha. Well, that makes sense.
+35:33Zero, I just write colon 3.
+35:36Instead of 03, I write colon 3.
+35:38It will give me the same answer.
+35:40It will give me the exact same answer.
+35:46It will give me the exact same answer.
+36:00Okay.
+36:04Okay.
+36:05Suppose I give, suppose I ask you, give me this 82, 968 specifically write code for this.
+36:15Okay.
+36:16Mm-hmm.
+36:46Marks of 1.
+37:16Very good.
+37:31Very good. So do you agree that the end part?
+37:45Okay, to 1.4. Okay? Now, my last question to give me the last three marks. How will you do that?
+38:03The last three marks I want, guys.
+38:15Thank you.
+38:45Go on 4.
+38:52Okay, come on, go on, go on, go on, go on, keep sharing your ideas.
+38:56Keep sharing your ideas because when I will give you the answer, you will be shocked.
+39:03You will be shocked how simple it can be.
+39:15Thank you.
+39:45Listen very carefully, if I don't provide any, if I don't provide any, if I don't provide any thing in the end, do you agree?
+40:00It will go till the last, till the end of the error.
+40:05Okay.
+40:06Okay.
+40:07So we'll do marks of I azulize three, right?
+40:10So two colon, two colon will give me the last three, right?
+40:14But what is the problem?
+40:15with this? What is the problem with this? Come on, I am teaching you from industry perspective.
+40:21What could be the potential problem with this code? If I always want the last three,
+40:30works only for length five. Wow, what a beautiful answer, guys. What a beautiful answer, guys. Do you agree?
+40:39Let's say, if on daily basis, this number array gets extended.
+40:44extended daily basis, the numpai array gets expanded. So do you agree the index 2 will no longer be correct? Because the nampi will keep changing.
+41:14Thank you.
+41:16Thank you.
+41:46it will go infinite if there is n numbers no that's not the right answer the problem is
+41:54the problem is that if i keep adding elements to the end okay the size of the area will keep changing
+42:02and that's why two will not be the right always is that clear the problem is clear then
+42:10then i will tell you the solution okay i want a code which will work
+42:16no matter what the length of the Numpai array is. Can you share that code with me?
+42:21And to tell you, to give you some confidence, you already know that, you already know that code.
+42:46Very good. Right, very good. So my data, so we know for sure that the last, that the third last element will be having index minus three. So I will write minus three colon that's it. Negative based indexing use case. Are you getting? Are you getting the use case of negative based indexing?
+43:08That no matter what, no matter what, you can write minus three.
+43:16and it will always work because no matter what the size of the number by array is, it will always, it will always have the third last element at index minus 3.
+43:28If clear is, tell me yes.
+43:46Okay? Okay? Hmm. Very good. So no matter what the sizes, minus three will always work. And that is why we need to understand the use case of negative indexing.
+44:16So if I, if this is clear, I would like to proceed ahead.
+44:25Hubibh, it will definitely work. You can just try.
+44:29Because it's obvious, right?
+44:31Minus 3 means third element from the right end. So no matter if it is a 5,000 length or 10,000 length or 1,000 length,
+44:39minus 3 will always point to the last third element.
+44:43Is that clear? You're asking right?
+44:45is or will it work for 5,000? Yes, it will. Because it is independent of the limit.
+45:15Thank you.
+45:45Why only back indexing that is not clear?
+46:01Sorry, I didn't get your doubt.
+46:15Explain 2. Again, see, okay. Okay, let me, let me, guys, I'll wait for two minutes so that I can answer everyone's doubt, okay, before proceeding ahead.
+46:36Someone is asking, sir, what is 2 colon?
+46:45Okay. So when I write 2 colon, what is 2? What is 2? Start and what?
+46:58Starting point. Okay? So 2 is the starting point. So 2 to 2 to end to exactly why 2 is working.
+47:07Now the question is, sir, why not 2? Why not 2? Because if the number arrays of length 10, will this same code work to?
+47:15give it the last three elements. Yeah, Yadne Ishne, Yand-Dati-Bala-ji,
+47:21it's your doubt, right? Will you write 2-colon for a 10-size number array as well? No. So that's
+47:31why it is not going to work. You understand now? Perfect. Awesome. That's good, guys. That's good.
+47:38That's why I like when you asked doubts, so that so that you are on same page.
+47:42anyone else having any doubt?
+47:48Anyone else having any doubt?
+48:12Okay, sure. So, ready for working for working with 2D now? Slightly advanced concept?
+48:28Okay? Okay. Okay. So let me print the Mark's number number A Reduce T. Okay. And let me print the Mark's number A reduce T. Okay. And let me print the M1 number.
+48:42This is the M1 Empire. Suppose the task is to get the first column. I just want to know how you do it.
+48:52Let it wrong, that's fine. But what would be your thought process?
+49:12Thank you.
+49:42Come on, go on, try it out. Although we have not, although we have not got the correct answer so far. But it's fine.
+50:12So please repeat the question. The question. The question is to extract the first column.
+50:42Marks of 0.0.0.0.1.
+51:12give you the first column. Think about it. 0.1. No. Okay. So do you agree with that? It's it's kind of a struggle.
+51:42You kind of a struggle. Okay. Now, listen very careful. Let me again print marks.
+51:57Okay. Okay. Suppose I write marks. Suppose I write marks.
+52:12What will it denote?
+52:23There is no starting. There is no ending.
+52:27There is no starting. There is no ending. Everything is the default one.
+52:42Okay.
+53:12Okay. Now, if I do M1, okay? If I do M1, all colon means all the rows,
+53:22comma, specifically 0th column. Anything before comma is for row or column?
+53:42R. Anything before comma is row. Anything after comma is column. Okay. So colon is row. So, colon is row. So this is row. So this is row. So this means all the rows.
+54:12this means zeroth index column. So if I extract this, do you understand this piece
+54:21of code? Isn't this crazy guys? When I first learned this, I was shocked. I was like,
+54:28this is crazy. No loop, nothing. Mind blowing, right? MB. Mb means mind blowing.
+54:39Look at it. Look at it. Try to decode it.
+54:42Look at it, try to be coded.
+55:12I'm again repeating.
+55:23Polan means all. So all the rows, comma, zero means first column, index zero column.
+55:33Index zero column. So, 80, 65, 88 and 70. This is what I get. All. This is what I get. All the rows. All the rows. All the rows. All the rows.
+55:42and first column. If I ask you, give me the third column, I will you do that?
+56:12Thank you.
+56:42Very good. Okay. So M1 of Poland means all the rows and two means the last column.
+56:58So 90, 70 to 85 and 75. This is how it can work out. This is how it can work out. This is how it can work out. If I ask you give me the last column.
+57:10Although here, the two is the last column. But how can we do it? Give me the last column.
+57:40Very good.
+58:10gives us the last column. So are you all on the same page, though? Slowly and steadily,
+58:17are you getting everything? Slowly and steadily? Slowly and steadily are you getting everything? Slowly and slowly.
+58:22Slowly and steadily are you getting everything? Very, very beautiful concept guys. Very,
+58:28very beautiful concept. Okay? It's interesting, right? Just imagine. Just imagine how difficult
+58:34it would be. If you try doing this using Python, we will have to write a loop.
+58:40We'll have to decide which index to keep, which index to not keep, and so on.
+58:44And it would be really difficult.
+58:48So, I'll give you some reference data.
+58:55So let's say this is some students data. And these are the columns.
+59:01Okay? These are the columns. So write a code to extract, to extract four different entities.
+59:10Take it to extract all four columns in one one in one one variable. Please do that.
+59:40Thank you.
+1:00:10Thank you.
+1:00:40Thank you.
+1:01:10Okay. Please. Please write code and write on the chat on the chat and write down on the chat and share the code with me actually.
+1:01:40Very good.
+1:02:10Very good. So I can say student ID or simply ID, ID equals to
+1:02:24students of students of first column means all rows comma 0. So are you able to students of first column means all rows comma 0th column. So are you able to understand this now?
+1:02:33Take it and print ID. So I get all the IDs. So I get all the IDs. Similarly,
+1:02:39I can access Python.
+1:02:41I can say Python equals to colon 1.
+1:02:47Python.
+1:03:09Hmm.
+1:03:22Okay?
+1:03:23Hmm.
+1:03:27Chalo.
+1:03:28I hope this makes sense to you all.
+1:03:30Any doubts, guys, before I proceed.
+1:03:34Before I proceed, any doubt?
+1:03:39Okay. So we have accessed each of the columns, okay? We have accessed each of the columns, okay? We have accessed each of the columns in a separate, what to call it, variable? In separate, separate variables, okay?
+1:04:09please confirm.
+1:04:26Okay?
+1:04:27Sure.
+1:04:28Now my question is, you have to print the last two Python marks.
+1:04:38Thanks.
+1:05:08Thank you.
+1:05:38Thank you.
+1:06:08Thank you.
+1:06:38Thank you.
+1:07:08minus 2 colon 1 minus 2 colon 1
+1:07:12comma 1
+1:07:14comma 1
+1:07:15you can do you can directly do not
+1:07:18you can directly do not
+1:07:19you can directly do
+1:07:20Python
+1:07:22of minus 2 colon
+1:07:24these are the last two marks of
+1:07:26does that make sense
+1:07:29does that make sense
+1:07:32also?
+1:07:38So, please have a look at this code. Let's have a short break.
+1:07:45Let's have a short break and then we'll continue from where we have left. Okay?
+1:08:04Before we go for break, any doubt, any queries, so?
+1:08:07also. Here is the link to the notebook and it out.
+1:08:14Yes, Shalini, you can do that as well. You can directly extract from there as well, okay?
+1:08:32That's also, that's also possible. Okay? Yes.
+1:08:36Yes.
+1:08:37Unkush, because as I said, it is very much more efficient, okay?
+1:08:44And all these functionalities are provided to you in NAMPai area only.
+1:08:49What we are doing?
+1:08:50This, comma, this, all that.
+1:08:54Is that clear?
+1:09:06Okay.
+1:09:22Sure.
+1:09:25Yes, Githendra will cover it at some point.
+1:09:30Okay.
+1:09:31Sure.
+1:09:32So let's be back at 316.
+1:09:35Everyone.
+1:09:36chart, please is back on time. And you can go through the notebook and please try to come with a very, very fresh mind. We'll cover some new concepts. Okay. Thank you. See you there.
+1:10:06Thank you.
+1:10:36Thank you.
+1:11:06Thank you.
+1:11:36Thank you.
+1:12:06Thank you.
+1:12:36Thank you.
+1:13:06Thank you
+1:13:36Thank you
+1:14:06Thank you
+1:14:36Thank you
+1:15:06Thank you
+1:15:36Thank you
+1:16:06Thank you
+1:16:36Thank you
+1:17:06Thank you
+1:17:36Thank you
+1:18:06Thank you
+1:18:36Thank
+1:19:06Good guys, I hope that you have gone through the notebook.
+1:19:36Let's go ahead.
+1:19:43Let's continue.
+1:20:01Ready to continue, guys.
+1:20:04Let's cover some more amazing topics.
+1:20:05topics.
+1:20:06Okay?
+1:20:07Okay?
+1:20:10So, now from students, give me information about the first two students, write the code.
+1:20:26To give me all the information about the first two students only.
+1:20:34Thank you.
+1:20:36Thank you.
+1:21:06Thank you.
+1:21:36Thank you.
+1:22:06Thank you.
+1:22:10Students of first two, see,
+1:22:22students of first two, see, split the question.
+1:22:28Split the question.
+1:22:31So information about the first two rows.
+1:22:36information about the first two rows.
+1:22:46Okay?
+1:22:49So, colon two for first two rows.
+1:22:53And now we will do colon two for the first two rows.
+1:22:57And now we will do colon two for the first two rows.
+1:23:01And for those specifically two rows, how many columns do I want?
+1:23:05All right.
+1:23:35So colon, whenever there is something all, you need to write colon.
+1:23:40Okay?
+1:23:43Do you want to learn one more crazy thing?
+1:23:46Are you ready to learn one more crazy thing?
+1:23:49Okay?
+1:23:51So if I say give me information about the second and the fourth student,
+1:23:56specifically second and fourth student.
+1:23:59Thank you.
+1:24:29Thank you.
+1:24:59Very good, guys,
+1:25:09Okay, see, guys, listen very carefully.
+1:25:27So I said one and so second and fourth.
+1:25:34Now do you agree that slicing?
+1:25:37It's not contiguous part, although it can be done using slicing.
+1:25:42How it can be done using slicing?
+1:25:44It's complicated, but it can be done.
+1:25:46How?
+1:25:47How?
+1:25:48Any guess?
+1:25:50Any random guess?
+1:25:51How?
+1:25:56Thank you.
+1:26:26Thank you.
+1:26:56No idea.
+1:27:11That's a very good answer.
+1:27:13No idea.
+1:27:14Honesty at its peak, no idea.
+1:27:25See, guys.
+1:27:28How can I do it using slicing?
+1:27:32I can do students.
+1:27:34I can start from 1.
+1:27:36I can go till 4 and I can write 2.
+1:27:391.4.2.
+1:27:42Say yes or no?
+1:27:44Because I have the liberty to stop at where I want and to jump by however I want.
+1:27:52Jump by however amount I want.
+1:27:54amount I want. Makes sense? Make change? Make change? Take it?
+1:28:20Okay.
+1:28:22Okay.
+1:28:23Okay.
+1:28:24that if I ask you, give me second, fourth and fifth, will you be able to do it using slicing?
+1:28:30See, guys, I am telling you what can be done, what cannot be done as well, so that you have the most powerful knowledge.
+1:28:39You should have the most powerful knowledge, guys, about this topic.
+1:28:54Thank you.
+1:28:56Thank you.
+1:28:58Thank you.
+1:29:28Thank you.
+1:29:58So there is this concept of this concept of multiple indexing.
+1:30:13So there is this concept of multiple indexing.
+1:30:17Okay, multiple indexing. What I mean by that?
+1:30:25If I do students, listen guys, this is the most crazy thing that you will see.
+1:30:29If I do 1 colon 3, 4, ta-da, ta-da, just see what is this?
+1:30:37What is this?
+1:30:47Thank you.
+1:31:17Thank you.
+1:31:47Okay.
+1:31:54Okay.
+1:32:03Crazy, right?
+1:32:04Mind blowing.
+1:32:06How many of your likes are how?
+1:32:07How it can be more mind blowing?
+1:32:09Like, this is crazy already, you know?
+1:32:12This is crazy already.
+1:32:14Suppose I want you to access.
+1:32:16Suppose I wanted to access the marks of the first subject and the third subject.
+1:32:29Please do that.
+1:32:31Marks of first subject and the third subject.
+1:32:45We are providing the list of indices.
+1:33:01Within student, instead of a single index, we are providing with a list of index.
+1:33:06Okay.
+1:33:08It is a list of index.
+1:33:14Thank you.
+1:33:16Thank you.
+1:33:46Thank you.
+1:34:16Thank you.
+1:34:46very good students all
+1:34:55all rows of
+1:34:57a list of columns
+1:35:00so i want second i want the first and the third
+1:35:04make sense
+1:35:07come
+1:35:09i'm teaching you so many different different combinations
+1:35:16Thank you.
+1:35:46Thank you.
+1:36:16Okay.
+1:36:46So let's have some questions. Are you ready for some questions?
+1:36:51Okay?
+1:36:52I just want to do that you can perform aggregations as well.
+1:36:54I just want to do that you can perform aggregations as well.
+1:36:58So if I ask you some of all the Python marks.
+1:37:04Okay?
+1:37:06So Python marks are in which column or we have Python right?
+1:37:11Right?
+1:37:12So we can do np.
+1:37:13.
+1:37:14and understood nb. sum. So np.
+1:37:17So, np.
+1:37:18Aggregation function.
+1:37:19Okay?
+1:37:20Okay.
+1:37:21We can do np.
+1:37:26.
+1:37:28and any aggregation function we can apply.
+1:37:43Okay?
+1:37:55So np. Dot mean of Python 82.6.
+1:38:02Okay?
+1:38:03Np. Dot median of Python.
+1:38:07What is median actually?
+1:38:09What exactly is median?
+1:38:12which deviates data into two equal parts, central value of an ascending order list.
+1:38:38Ascending way or descending how doesn't matter.
+1:38:40But the middle value is the
+1:38:42median value.
+1:38:45The middle value is the median value.
+1:38:49Okay?
+1:38:54The middle value of the sorted list is the median value.
+1:38:57The middle value of the sorted list is the median value.
+1:39:02So you can perform such aggregations over it as well.
+1:39:05Okay?
+1:39:06So suppose I asked what are the maximum and minimum marks.
+1:39:10Can you tell me manually?
+1:39:11Then we'll check it.
+1:39:12via hold what are the minimum and the maximum marks
+1:39:42I can do np.min of Python, which is 70, and np.
+1:39:48.
+1:39:50So, minimum is 70, and maximum is 70, and maximum is 92.
+1:39:57Is that clear?
+1:39:59Does that make sense, so?
+1:40:11Let's do some, let's do some test.
+1:40:33Let's do some test.
+1:40:36Okay.
+1:40:37Are you ready for some test?
+1:40:39Okay?
+1:40:40So, what I'll do is, I'll give you some question.
+1:40:45Again, just solve these four questions.
+1:41:00Just solve these four questions first.
+1:41:09Just write
+1:41:39to each and every question.
+1:41:43First question, second question, third question, fourth question.
+1:42:09Thank you.
+1:42:11Thank you.
+1:42:13Thank you.
+1:42:43Go on, go on.
+1:42:50We'll solve, we'll solve each and every question.
+1:43:13Let
+1:43:20Extract the marks of the third
+1:43:23the third student
+1:43:41Okay,
+1:43:53Okay?
+1:43:54So, what are the data what are
+1:43:575 students in three marks, in three subjects.
+1:44:00Okay, not?
+1:44:02To extract the marks of the third student.
+1:44:04So I don't understand that we actually saw such questions in
+1:44:08exam as well, right?
+1:44:10Right?
+1:44:11We actually solve such questions in exam or in job role as well?
+1:44:20Right?
+1:44:40Thank you.
+1:44:42Thank you.
+1:44:44Thank you.
+1:45:14Marks of 2.
+1:45:25Extract all Python marks
+1:45:28Marks all Python marks.
+1:45:30So see guys, in industry known will tell you
+1:45:33extract the second column, extract the first column.
+1:45:35You will have to decode the question yourself.
+1:45:38You will have to decode the question yourself.
+1:45:43You will have to decode the question.
+1:45:44yourself. Are you getting it?
+1:46:14Okay, so Python marks
+1:46:26First column.
+1:46:30So we have to extract the first column.
+1:46:32So we have to extract the first column.
+1:46:34So marks of
+1:46:39colon
+1:46:41colon, comma, 0, okay.
+1:46:4585, 72, 92, 65, and so on.
+1:47:11Okay, so.
+1:47:25Extract SQL and Numbai marks of all students.
+1:47:28SQL and Nampai marks.
+1:47:31Okay?
+1:47:32So can I say second and third column?
+1:47:34So marks of
+1:47:36colon,
+1:47:37comma, 2 colon 3.
+1:47:39Sorry.
+1:47:401.
+1:47:41free.
+1:47:43Ha ha ha.
+1:47:45Makes sense also?
+1:47:46Does that make sense?
+1:47:49Are you getting it?
+1:47:50How we can extract?
+1:47:52How we can decode these questions to extract the data that we want?
+1:48:10Cool.
+1:48:14Super cool.
+1:48:16Calculate the average mark of each student.
+1:48:40Okay, this I will give you as homework because this is something which will take you some,
+1:48:47which will take us some more knowledge.
+1:48:51You have to figure it out.
+1:48:53There is a concept of access which we will have to understand.
+1:48:57Okay?
+1:48:59There is this concept of access which we will understand.
+1:49:03Or are you ready?
+1:49:04Are you ready to learn now?
+1:49:09You know,
+1:49:11you know,
+1:49:13and
+1:49:14Thank you.
+1:49:16Thank you.
+1:49:18Thank you
+1:49:20Thank you
+1:49:22Thank you
+1:49:24Okay
+1:49:28Okay
+1:49:29Okay
+1:49:33Okay
+1:49:36So I'll
+1:49:37So I'll teach you know,
+1:49:40I'll also I'll also I'll explain.
+1:49:43I'll explain.
+1:49:44I'll explain, I'll explain.
+1:49:58Okay.
+1:49:59Ready for it?
+1:50:00Today, I'll just give you a hint.
+1:50:02Tomorrow also I will explain.
+1:50:04Okay?
+1:50:05So there is this concept of axis, axis 0, axis 1.
+1:50:11Axis 0, axis 1, okay?
+1:50:15And now I want complete attention onto the screen.
+1:50:18How much attention do I have onto the screen?
+1:50:20The last concept of the day and the most advanced concept of the day.
+1:50:24The most advanced concept.
+1:50:25Or let's do one thing, let's study this tomorrow only.
+1:50:28unnecessary there will be confusion, okay? So wait, let me give you a question.
+1:50:35We'll cover the X's concept tomorrow only because it will take us some more time, okay?
+1:50:43Tomorrow we have a very less time.
+1:50:47So this is the data given to you.
+1:50:50Please have a look at the dataset.
+1:50:58and solve these questions, solve these three questions.
+1:51:06This is the last part for today.
+1:51:28Thank you.
+1:51:58Thank you.
+1:52:28Thank you.
+1:52:58Okay.
+1:53:05So, here is the sales data.
+1:53:26extract sales for product A.
+1:53:32So column 0 is representing column A.
+1:53:35The sales of first column means all the rows and 0th column 0.
+1:53:40All the rows and 0th column.
+1:53:42Extract sales for the first three months.
+1:53:45First three months means I have monthly data.
+1:53:48So I need to apply it over rows.
+1:53:51I need to apply it over rows.
+1:53:54I need to apply it over rows.
+1:53:55or rows. So sales of colon 3 comma, nothing, or can I say I don't have to write anything?
+1:54:02First three rows, three colon is sufficient.
+1:54:07Zero people thinking is everything guys. You don't even have to write zero. That's what I'm saying.
+1:54:11You don't even have to write zero. Because by default, the starting point is colon.
+1:54:25Okay.
+1:54:31Extract product B and product C sales for the last three months.
+1:54:37So specifically B and C, that means the last two columns of the last three rows.
+1:54:44So last three rows means minus three column, comma.
+1:54:48Last two column means minus two column.
+1:54:52Okay.
+1:54:53Does that make sense?
+1:54:54You are extracting this.
+1:54:55part, this part, okay? So spend some time understanding this, spend some time understanding
+1:55:03this. And if you don't understand this, please ask me tomorrow. But how many few really understood
+1:55:08it? Because that's the last question of the day. And with that, we would like to conclude today's
+1:55:14session, Dostom. So how is our experience also? Because this is one of the most interesting
+1:55:20topic that you will ever come across. And I tried to make it as simple as possible.
+1:55:25So, thank you so much, guys. Goodbye. Take care. Please share your honest feedback with us about how you have found the session. And please write Paka promise on the chat.
+1:55:37Please write Paka promise on the chat that you will keep practicing this. Okay. Divyasri, we can launch the feedback pool.
+1:55:45Thank you so much, guys. Goodbye. Take care. Wish you a great, great day ahead.
+1:55:51Keep practicing. Keep rocking.
+1:55:55Okay, can please launch the poll? Oh, cool.
+1:56:08Thank you so much, guys. Goodbye. Take care. All the best.
+1:56:13Thank you so much. See you all tomorrow. Take care. Take care. I hope this
+1:56:26session added value to you. Okay. Great session as always. Thank you, sir. Thank you guys.
+1:56:31Thank you so much. It means a lot.
+1:56:43Thank you. Thank you. Thank you. Thank you. Thank you. You are also great, guys. You are also participating and learning, right?
+1:56:57Thank you so much. Goodbye, check care. See you all tomorrow. Tomorrow we are meeting at the same time too, right? So please be there tomorrow. We'll discuss some amazing concepts.
+1:57:13Okay. Bye.

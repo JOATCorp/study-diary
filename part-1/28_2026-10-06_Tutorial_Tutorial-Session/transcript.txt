@@ -1,0 +1,392 @@
+0:00very good evening everyone i hope i'm audible we'll be starting the session in next five minutes
+0:20let others also join meanwhile and whatever doubts you are having you may please mention in the chat box
+0:25we'll start the glass by seven five please wait in the meeting thank you
+0:30Thank you.
+1:00Thank you.
+1:02Thank you.
+1:32Thank you.
+2:02Thank you.
+2:32Thank you.
+3:02Thank you.
+3:32Thank you.
+4:02Thank you.
+4:32Thank you
+5:02Thank you
+5:32Thank you
+5:34Thank you
+5:36Thank you
+5:38Thank you
+5:40Thank you
+5:42Thank you
+5:44Thank you
+5:46Thank you
+5:48Thank you
+5:50Thank you
+5:52Thank you.
+5:54Thank you.
+6:24Thank you very good evening everyone. I hope I'm audible. Kindly please acknowledge in the chat box. Everyone, am I audible? Yes. Please confirm me in the chat box.
+6:54I've just waited for one more minute today because strength is a bit less.
+6:59But no problem. We'll be starting with the class anyway. I don't want to delay your time.
+7:05All right guys. So how's class is going and how is Python? How is advanced Python going?
+7:13Everyone? Confirm me in the chat box. How is it going?
+7:19Thank you, Ankush.
+7:22Hope you'll be having a great.
+7:24day today? Good, great. What about others? Everyone please respond in the chat,
+7:31folks. How is everything going? Yes. All right, as one of you is asking regarding the
+7:45master class. So regarding today's tutorial, masterclass things will not be covered, guys,
+7:51because let me just clear you out. In the first,
+7:54first masterclass, many of you have faced issues. That's the reason why we have
+7:59escalated and again, the faculty has been changed, right? But the second time also, I do understand
+8:06that we have a few problems which we are facing. And still, the second time also we have escalated.
+8:13And actually, the management is taking an action on it. And soon we'll get a resolution,
+8:19but don't worry about the masterclasses and all. Currently, let's focus on Python.
+8:24But whatever feedback which you have given, I hope it is always, always taken.
+8:29Because in the first class, you're facing issues. That's why in the second class, the faculty has been changed.
+8:34If you're facing the same issue, then definitely the unnecessary action will be taken.
+8:39All right? Yes. I just wanted to clear it out because, as you have asked me about this.
+8:46So I hope things are clear, right? Yes, everyone.
+8:52Okay. To talk about few.
+8:54more things exactly how things went off. So now tell me, how was Python? Yes. We'll go through it,
+9:05dear, don't worry. You're asking about oops. Yes, how is Python going? As already pandas are also
+9:16started, right? Python. You have multiple things which are covered over there in the previous class.
+9:24we have covered Nump pipe and we are talking about Python. But in again in the next class,
+9:29we have also covered Pandas. If I'm not wrong. Confirm me everyone? Yes. Is Pandas concept
+9:38covered and are you clear with the concept or not? Yes, please acknowledge in the chat books. Are you clear with all the things?
+9:54Okay. Okay. So can anyone tell me initially what is the main use of pandas? Why do we use pandas? For what reason do we use pandas?
+10:08Yes. Tell me everyone in the chat books.
+10:17Yes. Everyone? To handle structures, data,
+10:24manipulation is okay. Data manipulation. Absolutely correct. To change the data,
+10:33we definitely use this, right? Yes. I would prefer in it dear. It depends again on the
+10:42problem statement, Angush, but why do we use in it? Because in it actually initializes the
+10:48variables, right? When we are talking about object oriented program, earlier we used to have this
+10:54procedural programming. But right now, as Python follows object-oriented programming,
+10:58to create a class or to initialize the class, I would recommend you to use init. Right?
+11:05And again, as per the problem statement, we have to use at some point meta-differ. Meta-class differ,
+11:11but meta-class, that is very much different with In-It. I usually use In-It, and I prefer
+11:18in-it also, because the most use cases of mine, and I have been always using.
+11:24this in it itself. I hope this point is clear. But I hope oops concept is not there currently,
+11:30but still, if you do want to learn, do let me know. I'll definitely teach oops as well.
+11:37Okay, data cleaning. Do you know about EDA? Do you know about EDA? Do you know about EDA?
+11:47Exploratory data analysis? Do you know about it? Or have you heard in the class? Or is this
+11:54completely new for you. Yes, please acknowledge in the chat box, not yet discussed, new.
+12:02Okay. So, you know about null values, you know about duplicate values, all these things, right?
+12:09So what are that called? Do we call it as data cleaning? Isn't it? Do we call it as data cleaning?
+12:20Missing data? Missing data or duplicates data?
+12:24or we do have something called outliers. All these things we call, majority of you call data cleaning.
+12:31But let me be very clear. You think directly we have to clean the data. But many, many, many people will
+12:38confuse here at this point. Pandas usually follow two steps, which is EDA, exploratory data analysis.
+12:47Second one is pre-processing. Have you heard of this terms? Pre-processing.
+12:54processing, exploratory data analysis.
+12:58Okay. In my experience, majority of the people would confuse here, because they have a different
+13:05understanding on this. Let me be very clear with you. First, let me put you into a question.
+13:11Okay? Let me ask a question, guys.
+13:16So imagine we have one question. Imagine you're sick. Imagine you're having some. Imagine you're having some.
+13:24stomach pain, okay? Imagine you're having some sort of stomach pain. Your stomach is
+13:30completely upset. Do you directly go and get a surgery? Or do you actually go and understand
+13:38where the problem is? You'll go for a checkup and if something got worse, if required, then
+13:45surgery, otherwise medicines. Which would you prefer? Checkup or surgery? Everyone? Checkup or surgery? Everyone?
+13:51checkup or surgery?
+13:55We do go for checkup guys, right?
+13:57So we cannot, okay, I'm getting a stomach pain. Please do a surgery for me.
+14:01That's not how it works. Right.
+14:03Okay. In the second situation, in the same second situation, we have something like, let's say,
+14:11for example, you got a new house. Okay?
+14:17First of all, would you directly go with a broomstick and a mom?
+14:21and go for cleaning or would you check whether the room is already cleaned or what is the
+14:27condition? Do I have to get all the equipment for cleaning or all the things? First, would you
+14:33check about how the room condition is or would you directly go and start cleaning? Yes. Would you
+14:40directly go and start cleaning or would you actually go and check first? Equipment ready or
+14:48not we have to check absolutely correct right yes or no confirm in the chat
+14:54box everyone do you agree with me yes all right great good exactly we have to check first
+15:10absolutely correct guys good so now in the same so now in the same way whenever you got a data
+15:17would you go ahead and first clean the data or first you would understand the data what exactly the data is whether it is required cleaning or not whether the data is good or not would you first analyze it which one would you go for
+15:31understanding the data status right so understanding the data status or analyzing the data is nothing but e d a exploratory data analysis you have to explore your data and you have to explore your data and you have to analyze
+15:47your data how exactly patterns are in your data what is the data type how is the shape is there any null
+15:53values or is there any duplicate values every single thing you'll be checking initially then what you'll be doing
+16:00once everything got checked up then you'll be going ahead okay there are null values found in my analysis then okay
+16:07let's remove it there are some duplicates in my data okay let's remove it so understand the data this cleaning and all
+16:15will comes under pre-processing clear yes everyone do let me know in the chat
+16:23books pre-processing is this point clear to every single one here yes data cleaning and pre-processing
+16:33this is how it goes clear right clear right
+16:45great good hope these things are pretty much clear to every single one now so first of all
+16:54do you know how to load the data or do you know how exactly we have to take the data from yes
+17:00can we do that can we start taking the data and implement it yes first let's import the necessary
+17:08libraries we already know nampai let's import nampai as well let's import pangai as well let's import pander
+17:15as well and i have my data so i will be loading my data over here let it load it load
+17:45so i have opened my data where you can see i'll be sharing the data with you as well so don't
+17:50worry so what i am doing here my data name was df i'm just writing it as df pd dot read underscore
+17:59csv and over there i'm just copying this copy path and paste it over here okay now let's run this
+18:12see you got the data right yes this is how the data is is this point clear to everyone
+18:21yes is this point clear to everyone kindly acknowledge in the chat box i hope this particular
+18:31point is clear to everyone right all right good so data got loaded now because this is a tutorial class
+18:42i want you to also do this can you also do this thing let me open the drive and i'll be
+18:48sharing these things to you as well can i share you the data set and i'll be giving you two minutes
+18:54time i hope you can do this as well from your end because i like the way when you are also doing along
+19:01with me i wouldn't recommend in the lecture classes but definitely in tutorial classes i want
+19:07you to do along with me i've shared you the data set can you please quick
+19:12I quickly load this from your end and just acknowledge in the chat box once you're done.
+19:18I'm giving you two minutes guys as the time is 719 now.
+19:23I'll be giving you two more minutes please check and do let me know.
+19:42everyone please do it and just drop me a message done once you have loaded the
+19:53data set and can i ask you few questions here can i ask you few questions here yes can i ask you a few
+20:03questions here let's try if you can do it good i'll be allowing you some time because if i
+20:10explain it would be again lecture what is tutorial you also have to experiment here right so
+20:16can you tell me what was the shape of the data how many null values we have in the data and how many
+20:27duplicates we have in the data doplicates okay can you just check and tell me yes can you just check and
+20:39check and tell me all these three things in next five minutes i want the answer not the
+20:45commands but good good dear but i want you to give me the answers i've shared the data set
+20:53file once again so tell me what was the shape of the data tell me how many null values we have
+20:59tell me how many duplicates we have yes in another four minutes which is by 725 i need this
+21:09by 725 p m i need this how many null values we have how many duplicates we have what
+21:20was the shape of the data give me quickly you have next four minutes time please do it and
+21:26please share your answers here
+21:39you know.
+22:09I have added few more questions here.
+22:39guys how to get the column names how to get the first 10 rows how to get the bottom 10
+22:45rows all these things three more minutes please do it it's okay gowro if you don't if it
+22:51didn't thought to you no problem i'll teach rest of the questions you may try please check
+23:09you know.
+23:39Hope everyone of you are doing your answers in the chat box in the chat box.
+24:09then please do let me know all right if you have any difficulty in any particular question that you
+24:17couldn't able to answer skip that question and try to answer the other things i'll be explaining you
+24:39you know,
+25:09you know,
+25:39guys another two more minutes i got very less responses from you so not only comments i need what is the answer let's say for example shape how many null values how many duplicates are there
+25:52you can give me the output what you got but for other things if you couldn't able to paste the output then you may give the command as well
+26:00two more minutes others also please try to share your answers in the chat box
+26:09I don't know
+26:39Thank you.
+26:41Thank you.
+27:11Thank you.
+27:41all right guys let me answer this question then initially first to get a shape what we have to do df dot shape simple comment why we are not putting bracket after shape can anyone tell me because it is an attribute
+28:11it is not a function it's an attribute right after that how many null values we are having can you tell me how many null values we are having now to identify the number of null values in the data how exactly we can do this
+28:30simply we have to find out df dot is null dot sum when you do in this way you will be getting null values in each column let's
+28:41say for example in age column you are having nine null values in sex column there are zero null values in bmi column there are three null values in children column there are five null values but if you want to know the complete number of null values in a particular data what you have to do what you have to do simply dot sum again run this you got it you got the answer 52 overall 52 null values you're having
+29:11again a very very very important question here out of imagine if we are having 100 data points guys among 100 data points imagine if 40 null values are there what would you do in this case what would you do in this case can you tell me what would you do in this case everyone
+29:36very good replace there is a
+29:41no way to identify it's an attribute or function mom but the simple point is shape is
+29:48giving you what exactly what exactly we have in the data i mean it's just the number of rows and
+29:54columns that's the property that's an attribute but when we are talking about null values or
+30:00null we are retrieving it we are not directly getting it we are actually applying some comment
+30:05and then retrieving it the difference is whether it is a function or an attribute you'll understand it
+30:11how exactly it is signifying okay so if there are 40 null values what we have to do
+30:18definitely the null values count is around 40 percentage so in this case if you're removing the data
+30:24or if you're removing the null values you'll be facing data leakage or data loss issue not
+30:29leakage data loss issue so to deal it what you have to do let me tell you it's always not average guys
+30:39data can be of two different types data can be of two different types either it could be
+30:46numeric or either it could be object or categorical which is nothing but a string data types am i right
+30:55am i right on this confirm everyone in the chat box am i right on this either it is
+31:02numeric or categorical right so when we are discussing with numeric numeric numeric means it can be
+31:09integer or it can be float it can be integer or it can be float it can be integer or it can be float
+31:17guys just to confirm did i explain this thing in your previous tutorial class did i explain this
+31:25thing in the previous tutorial class because when i'm taking multiple patches or multiple classes
+31:30i sometimes confuse what i thought so did i discuss this thing in your previous class
+31:39not pandas right sure everyone can you please give a confirmation accordingly i'll
+31:45be going through this if i've not covered this i'll teach this if you feel like i've already
+31:51covered this repetitive things would be boring for you okay no great thanks for confirming
+31:56so whenever you have an integers or float data whenever you are having imagine there is a column age
+32:04imagine i mean age may not be very small values but still take
+32:09making average is easy in this case imagine there are two null values in this data
+32:17so how would you deal with this you have to do the average average means average or mean
+32:24or median one plus two plus three plus four plus five divided by five what would be the
+32:33value tell me everyone what would be the value
+32:3915 by 5 which is ultimately the answer is absolutely correct the answer is three
+32:50the correct answer is three so what i'll be doing wherever the null values are there rather
+32:56than you know putting it as blank i'll be putting it as three so because if you are
+33:04removing it data leakage problem can be there so rather than that two
+33:09deal with it what we can do either we can replace it with mean which is nothing but
+33:14average or median even if you are considering the median of this data what would be the median
+33:20median is middlemost value already this is an ascending order so what is the middlemost value
+33:26that is also three so whenever there are more null values in a set in particular data
+33:32which is numerical you have to either replace it with mean or median
+33:39am i clear about it yes am i clear about it okay the other case is categorical
+33:46imagine you have something called gender column gender or six column which is there in our data right
+33:53so imagine female female blank male blank male blank male if you have in this particular way
+34:06so now three females are there two males are there am i right three females are
+34:13there two males are there what is the majority who is who is leading here females or males
+34:18tell me so can you do an average here you cannot write f plus f plus m plus m plus f you cannot
+34:27do medium also you cannot do because for median you have to do in ascending order and median or mean
+34:33actually deals when you're dealing with numerical data right but here you're having categorical
+34:39data so whenever you are having a null values in the categorical data you have to check the mode of the
+34:46particular data what is mode here tell me what is mode here
+34:51mode is nothing but the most repeated value most repeated values females so this blank will
+34:57be replaced with f that's how this particular system will work i hope this particular
+35:03point is clear to everyone but here if you see we have less number of null values
+35:10so what we can do tell me what we can do can do can i directly drop can i directly drop tell me
+35:21can i directly drop can i do it in this way no i cannot can't i do it in this way why what is the reason
+35:33see if you want to check first of all shape of the data 52 out of 1338 let's see 52 out of 1338
+35:44in 200 you can see the percentage of null values
+35:51it is 3.8 percentage so the null values are less null values are less am i right so whenever the null values
+36:02are less can't i do this particular dropna yes can't i do this drop now we have a command called
+36:14in place equals to true definitely guys see you don't have to replace it each and every time
+36:22whenever you are having huge data of null values only then you have to go and go and do that particular
+36:29approach of replacing otherwise you don't have to do that.
+36:32getting my point otherwise each and every time you should not replace it whenever
+36:38null values are very less why do you have to replace and do all the things you can simply remove it
+36:47right so let's run now let's check again if there are any null values in the data
+36:56we got this particular error but what is the error here why do we got this error this error can anyone tell me
+37:02simple logic mistake we have done can you tell me yes can you tell me everyone let me just
+37:13restart and run all yes everyone please confirm me in the chat box
+37:22because earlier what i have done i have assigned df equals too we should not do it in that way
+37:29whatever the null values are there i'm removing it now once again i'm checking earlier the
+37:34null values count is 52 where the currently the null values are zero clear clear everyone
+37:42null values question i hope for everyone it is clear second thing duplicates duplicates what you
+37:52have to do with duplicates first of all how to find the duplicates simple guys duplicated
+37:59have you followed for that simply here also duplicated dot sum are there any duplicates for us
+38:09in the data yes are there any duplicates in our data no right there are no duplicates in our data
+38:17so for this what we have to do again for example if you have duplicates so currently there are no
+38:25duplicates so you don't have to do anything if you have duplicates
+38:29done how to deal with it let me explain you simply df dot drop duplicates you have to use
+38:37when you're finding the duplicates the command is duplicated when you want to remove the duplicates
+38:44the command is drop duplicates in place equals to true we will be doing for a permanent change
+38:52here and after this command the duplicates has to completely remove not only for this step after this
+38:59whatever we are executing it has to remove permanently that is what we were trying to do
+39:04here is this point clear any doubts to remove the duplicates first to find whether how many
+39:13duplicates we are having this is the command dfdplicated dot sum via this you will be getting to know
+39:21how many duplicates are there in your data currently are there any duplicates yes currently is there any
+39:28duplicates no it is already giving zero in my data there are no duplicate data
+39:35but if you have duplicates how to deal with it this is the command
+39:41df dot drop duplicates is the command to remove the duplicates if you have it in your data
+39:48am i clear yes shivani is there any other doubt please be comfortable to ask me if you if you're
+39:55having any other doubts here yes shivani is there any other doubts here yes
+39:58clear right okay then if i want to retrieve the top 10 rows if i want to get the top 10 rows
+40:09but first can you also quickly do this from your end null values duplicates can you also quickly
+40:16do this from your end till this particular point yes can you also do it from your end till this point
+40:24good gore what about others are you done or are you doing sure are you done
+40:35sure are you done everyone are you done okay all right good let me tell you about the
+40:45other questions also if i want to get the columns of the data if i want to get the columns of the
+40:51data see simply df dot columns will give you all the column names that are existing in our
+40:59particular data if you want to retrieve the top 10 rows df dot head inside that you want top 10 rows
+41:07so 10 you have to give see you got the top 10 rows similarly bottom 10 rows the command is df
+41:16tail tail will give you by default 5 if you are asking
+41:21bottom 10 rows then you have to mark for 10 okay after this particular point what other
+41:29things we are having df dot head df dot 10 after that we have something called info to retrieve
+41:36the information from the data set we have to go for info it will give you the information for this
+41:44particular column age 1287 non null values you are having and the data type is float
+41:51for a column 6 1287 non-null these will give non-null values how many non-null values you're
+41:59having and also the data type of a column okay this is float this is object this is object again
+42:06it will give you the data types of a specific column clear everyone till this particular point
+42:16is everything clear kindly acknowledge in the chat box is everything clear
+42:21everything clear any other doubts till this particular point if it is clear please
+42:34mention clear if you're having doubt please mention your doubt but please respond accordingly
+42:39i'll understand if you are clear with it or not okay so this is about pandas guys
+42:47you still have something called outliers so many things are left
+42:51but before that although regarding your master class this is not a tutorial for your
+42:57masterclass but still i want to let you know about few things few things let me tell you
+43:05what are those few things okay for example now when you're learning autonomous vehicles
+43:13there are many concepts which are actually on deep learning you can consider neural networks activation
+43:21functions all these things are actually a part of deep learning but do you really know
+43:28what is deep learning yes do you really know what is deep learning yes do you really know what is deep learning
+43:35yes do you really know what is deep learning many of us may not okay access concept is nothing
+43:44guys if you want to remove a row specifically give access as zero axis zero means it is marking as
+43:51row axis one means it is pointing out to column that's all nothing else in it when you are
+43:57removing row give axis zero to specify okay you're removing a direction of row if you're removing a direction
+44:03of column give axis equals to one that's all simple okay simple guys let's say here you have
+44:12removed the null values right now here are you removing the null values from the columns or from the rows
+44:18tell me are you removing here null values from the columns are rows you can
+44:25give access equals to what are you removing rows zero simply you can give this
+44:31but let's say whenever i want to remove a column let me just open remove a column imagine we are
+44:45removing age column okay
+44:48equals to what what exactly you want to remove here age column right df dot drop what
+44:56exactly you want to remove here tell me what exactly you want to remove here yes age column
+45:04you will be giving age and age means is it a row or is it a column it is it a column it is
+45:12column you will be simply giving axis equals to one so it doesn't have to be you you
+45:18you need not to give always the axis but giving access is good it isn't like you always
+45:26have to give access if you see for example okay when i give access in graph
+45:40so when you see the general axis so rows and all you'll be pointing out with zero am i right this will
+45:48go from zero one to three when you're talking about axis zero axis zero always point out
+45:55to rows axis one will always point out to the columns this is the logic here even when we are
+46:01talking about x-axis and y-axis x-axis here is talking about rows where y-axis here is talking about
+46:07the columns that is how it exactly goes i hope you're getting my point here right it simply
+46:15point out to zero and one whether you want to remove if you want to remove z if you want to remove
+46:22the rows you simply have to put axis as zero if you want to remove the column you simply have to put
+46:28access equals to one simple logic it is just pointing out towards it okay yeah it is not
+46:39necessary mohammed that's what i'm telling you it is not necessary to give the access all the time
+46:45no it's not that's why giving it is a very good practice i'm not saying it's a bad
+46:51practice it's a very good practice but you don't have to give it every time i hope you are
+46:56understanding my point here right yes it isn't mandatory for rose as well dear it isn't mandatory
+47:08but giving it is a good practice without doing it also you can still give
+47:15let me tell you a main idea of deep learning guys it is sort of interesting and you'll just
+47:23understand where all these things are coming from because even you are not introduced to machine learning
+47:29but i'll just tell you a core idea of it where few things in deep learning actually amazes
+47:34you know it actually has that thing which machine learning couldn't do or exactly what is the
+47:40core of this deal we'll understand a simple logic here
+47:45tell me for example in our brain as i told you even earlier as well our brain will not
+47:52remember all the things in a similar way am i right do you remember all the things in a similar
+47:59way yes tell me my birthday i know your birthday you know but do you know your 12th class
+48:08friend's birthday or do you know in fifth class what you have done or do you know at the age of three
+48:15what you have you used to play no we don't and also at this point also maybe today a few
+48:22things imagine joining the classes are very important to me so my brain will think a lot about the
+48:28class but maybe going for a shopping or doing a random things or playing with my pet isn't something which
+48:35i'll remember for sure they are equally important but maybe it depends again priority matters
+48:41sometimes few things we give high priority few things we give high priority few things we
+48:45may not give that priority right deep learning will also give something in a similar
+48:52way when we are having multiple features multiple variables depending upon the importance it will
+48:58give a weight to it it will give a weight to it if the weight is higher that means this particular
+49:07thing is very important i have to remember this well if the weight is less what does that mean it is not
+49:14that important we don't have to remember that much that's how deep learning will
+49:19think deep learning neural networks are some amazing concepts guys which actually i mean i really
+49:27love learning it or teaching it because they're very fun concepts very logical concepts i would say
+49:33see isn't it interesting how your brain is working the similar concept the deep learning is replicating
+49:40via models via systems via weights isn't it
+49:44yes learning it is actually interesting guys but whatever happened in the master classes you might
+49:50you might be a bit confused of all the things but again team is taking action on it so don't worry
+49:56but my main point is please don't hate the subject it is fascinating it is really really interesting
+50:04and once the master classes got started even i'll be also there for you to teach few concepts of deep learning
+50:10activation functions and all and even previous class a few people have mentioned that
+50:16when we are talking about activation functions you couldn't able to understand and it's a fair point
+50:22because you initially don't know what deep learning is am i right yes so these things are there
+50:30which we have also noticed i have informed to the team but deep learning is very interesting concept guys
+50:36so please learn it i'll be also definitely helpful
+50:40yes gawro i'll do my best whenever i got a time and whenever i got a confirmation from the team
+50:45i'll definitely teach all right and one more few more things i want to mention your brain is
+50:56filled with something called neurons when you're thinking or when you're speaking something
+51:00thousands of neurons will be there in your brain so many signals will go into your brain and then
+51:06you'll speak before doing any action your brain will let you know what you are
+51:10exactly letting am i right so the same neuron concept itself is the base of this deep learning
+51:17it's really good concept guys you'll be having a layer called input hidden output layers okay input is where
+51:28you'll the input is taken hidden is where the patterns and all will be answered output is where
+51:34the prediction you'll be getting i don't want you to trouble right now but yeah this is the core concept
+51:40of deep learning learn deep learning also good the team is also taking necessary action don't
+51:46worry about it it is interesting trust me on it it is very interesting subject any other doubts
+51:54are you having in pandas or anything that i can take with yes please acknowledge in the chat box
+52:03and even taking the data set cleaning the data set understanding the data set understanding the data set getting the
+52:10the patterns of data set is very good concept so slowly we have started using data sets
+52:16and even more and more commands will come outliers you have to understand and we'll be learning
+52:22everything slowly because if a topic is not covered in the lecture if i'm going in more advanced way
+52:27that would be tougher you to relate and all so i'll be going with the lecture paces itself so
+52:33but if you want to learn any other things then do let me know i'll definitely help you out of
+52:40it thank you gawra any other doubts to anyone and meanwhile i hope all of you have enjoyed the
+52:47session please give your feedback if we want to bring back a row okay that's a good question
+52:54what if we want to bring back a particular row then how do we deal with let me let me answer that question
+53:00for you let's say if i am removing a row okay removing completely a row then you have to save that particular
+53:09data as df you have to get df one you cannot directly get back in that way in real life
+53:15sada so what you have to do always you have to save that particular data let's say df one is my
+53:21original data when i'm dropping a column save it in df2 so you'll be having two different data sets
+53:28df with complete data df2 with the column which one i have removed so you can easily retrieve it from
+53:35the df one that's how things will work do not remove
+53:39it completely okay because here it is easy in google call up you will just rerun all the
+53:45things it's easy but in real life that's not how it was supposed to go okay any other doubts to
+53:53anyone please confirm in the chat box yes any other doubts
+54:03all right then i hope all the things are clear and we'll see what we can do with the master
+54:09and all and enjoy learning learn new things okay and if you face any difficulty
+54:16in any particular topic be comfortable to share it with me i'll help you out in the
+54:21tutorials all right is there any other doubts still we have time if you have any other
+54:28doubts you may please ask in the chat box otherwise we can wrap up today's class
+54:32okay lock and i lock is useful for retrieving the data
+54:39if you want to if you want a particular row or if you want a particular index index if you are
+54:46having then you have to bring i lock if you want to bring particular row with a name or particular
+54:52column with a name in it then you have to use lock can you confirm is group by topic is
+54:58covered in your lecture class yes group by is covered no okay only sort is covered
+55:09don't worry because when you are learning group by then i lock and lock will be combined
+55:15with it so i would recommend learning group by and these things would work at the same time to give you
+55:21a basic idea of what is group by group by is nothing but when you are actually working with two columns
+55:27at the same time you are having 10 columns guys but you only want two columns how can you group by with
+55:33these two columns that is how group by will work on it when you want to retrieve a certain index
+55:39or when you want to retrieve a separate row then you will use this lock and dialogue don't worry
+55:43just remind me once again in next tutorial class even though if it is covered in your class or not i'll
+55:50still cover the topic in the tutorial all right great then thank you thank you once again have a
+55:58great great day we'll meet you in the next class guys thank you thank you
+56:04Thank you, Gaurup, thank you, thank you, everyone, thank you Garima, Saddha, Ankush,
+56:09Vijay, Kiran, everyone.
+56:11Vishal, thank you, have a good day, thank you.

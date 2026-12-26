@@ -1,0 +1,974 @@
+0:00How are you all, friends? How are you all?
+0:16Great, great, great, great. We're good, we're good.
+0:22Nice, very good, we're good, we're good, very good.
+0:28Good to see you. Thank you. Thank you.
+0:30Same here, I'm also very happy to see you guys.
+0:37Good afternoon, good afternoon, guys. How are you all?
+1:00Totally. Awesome. So, guys, first of all, how was your experience with the very first session?
+1:05Do you know, please confirm quickly? I was really happy. I was really happy to see your feedback,
+1:13and I was really amazed that you liked it a lot. But still, would like to know your first-hand honest
+1:19experience as well. Was it really amazing? Okay, nice, nice, thanks. Thank you.
+1:30Actually, I'm really happy, guys. Thank you so much. I'm really, really happy about it.
+1:36So let me do one thing. Let me create my screen.
+1:41And we'll get started. Okay.
+2:00Okay. Is my coding screen visible, you know? Awesome. Thanks for me.
+2:30Tell you, today is 1.2.
+2:37Let me connect and let me make it full stream.
+2:41Okay. So guys, how many of you have revised all the past concepts? Can you all give me a quick yes or no on the chat?
+2:47I hope you all have revised the past concepts that we have known.
+2:51Let me be very honest with you. Every lecture is going to be connected.
+2:55To get, whatever I'm going to teach you, every lecture is going to be very much.
+3:00So if your knowledge about the past lecture is not clear, it would be a bit struggle
+3:04in the next lecture. Okay? So I have this one expectation from you all that you will keep
+3:11revising again and again. You will keep practicing again and again. Can we all have a quick yes
+3:17on that, do so? Oh, just give me a second. I'll get in my water bottle. Give me a second.
+3:30Okay.
+4:00So let's get started with a quick recap.
+4:02Okay?
+4:04Let's get started with a quick recap.
+4:07In recap, we started with the print function.
+4:10So we'll say hello, do so.
+4:13So this will print something onto the screen.
+4:16Hello, friends.
+4:18So we will use the print method to print something onto the screen.
+4:22Then we learned the type method.
+4:24What was the use case of the type method?
+4:26What was the type method doing?
+4:29Thank you.
+4:59type method.
+5:17Okay?
+5:18Very good.
+5:21So if I do, if I do type of one, it will be int because this tells me what is the data type of that particular
+5:28data, okay? If I do type of 3.4, what will that be?
+5:36It will be float.
+5:38Okay, type of 3.4 will be float.
+5:40If I do type of true, what will that be?
+5:46That will be bullion.
+5:48And if I do type of false, what will that be?
+5:51That will be bullion as well.
+5:57Okay.
+6:04If we do type of true, what will this be?
+6:08This will be string.
+6:21So these are the basics that we need to be very clear with.
+6:25Okay?
+6:28Okay.
+6:29So these are the previous data types that will make use of.
+6:34Okay?
+6:35Can you tell me the summary of the most basic naming rules?
+6:39Variable naming rules, the most basic variable naming rules?
+6:44What are those?
+6:45Thank you.
+7:15start with either alphabet or underscore and in between can either have alphabets or digits or underscore
+7:29are special case characters allowed anywhere in the in the name no special case characters
+7:37are not allowed hyphen is not allowed okay space is not allowed okay only alphets
+7:42underscore and digits are allowed apart from the beginning, okay?
+7:49anywhere, that is one thing that we have learned.
+7:51Okay?
+7:52Then I taught you the first thing, so if I write first name equals to Aditya, you agree that although
+7:58I can read it, but for a very unknown person who is using this variable for the first time,
+8:04it can be very difficult to decode like what other person has written.
+8:09So I told you that in industry we have two standard.
+8:12ways of doing this. The first is the camel case where we'll write it as first name
+8:18equals to aditya or we have first underscore first underscore name equals to aditya. Can you all
+8:28give me a pick? Yes on the chart just two. These are the two ways of doing it. These were
+8:35the two ways cgou edis. Yes, one who do those two?
+8:42It's under the stew.
+8:45It's another story.
+9:12Okay?
+9:14So these are the two things.
+9:16And is one always better than the other?
+9:19Is there anything like that?
+9:21This you should always use, that you should always use.
+9:23Is there any such thing?
+9:26Is there any such thing?
+9:42No. What was the conclusion?
+9:57What was the conclusion here?
+10:02It depends on the company that you're part of the ecosystem of the ecosystem of the ecosystem that you?
+10:12you're part of it depends on what the what works in that particular ecosystem right
+10:22it completely depends on what works well in that ecosystem okay some companies
+10:28follow underscore some companies follow another nomenclature whichever that
+10:32company follows you can proceed with the same clear those two okay then we
+10:41talked about the three
+10:42important differences. The first one was print 3 plus 3 or print 3 plus 4.7.
+10:49The second one was 3 plus 4 like this. What was that?
+11:123 plus 4 304 okay these were the threes okay then we learned one
+11:28more thing okay here I'm I'm about to teach you okay so then we learned the input
+11:35method so if I say key name equals to input okay okay and we'll print
+11:42hello comma name okay so it will wait for my input if i give aditya it will say hello
+11:53aditya okay if i read on this code okay if i say ria it will be hello riah okay so do you agree with
+12:03this code if i say rach you will say hello rach so this is how the code works just do this is how the
+12:12so will be all on the same page those two.
+12:18This is how the code works those two.
+12:42okay now in your question are you ready for one challenge question
+12:52are you ready for one challenge question are you ready for some challenge question the whole okay
+12:58the challenge question is write a code to take two numbers as input from the user
+13:09and print their sum
+13:12don't ask me anything just write the code and share it with me okay i'll keep my
+13:17video off but i'll keep your check i'll keep checking your code as then when you share it so please write
+13:22the entire code and share it with me okay
+13:42I don't know
+14:12Thank you.
+14:42Thank you.
+15:12Thank you.
+15:42Thank you.
+16:12Very good. Very good.
+16:23Very, very good.
+16:42good okay so what we'll do is we'll say n1 equals to input and 2 equals to input okay we have taken two numbers as input from the user okay and we'll say sum equals to or s equals to n1 plus n2 okay and then we'll print s do you agree with this code those two
+17:10simple code hey guys simple codey guys right okay so if i do four and if i do five what should be the answer
+17:21ideally what should be the answer four plus five nine ideally the answer should be nine
+17:29ideally the answer should be nine but we are getting 45 so there is something crazy happening here
+17:40There is something very crazy happening here. What is that?
+17:47What is that? What is that? What is that? What is that? What is that? What is that? What is that?
+18:10very good so here is the catch those here is the catch here is the catch here is the catch that by default
+18:30input always takes string as input can you all type yes on the chat very few people
+18:40this and that's why they keep making mistakes that's why they keep making
+18:47mistakes okay by default input function always takes integer always takes string as input
+19:10bocky bocky bocky bocky okay so if this is a string and this is a string do you agree both the strings
+19:25doing plus so what is happening is this four plus this five is happening and it is becoming
+19:3145 like this okay but do you agree we need the integer value we don't want the strings concatenation
+19:40okay so this is where the concept of type casting comes into the picture what is type casting
+19:50what is type casting what is type casting also converting one data type to another data type that is what we call as type
+20:10When we convert one data type to another data type that is what we call as typecasting.
+20:22That is what we call as typecasting.
+20:40Okay. How does that happen? How does it work? How does it work? So we have something called a int function. And if within in, you provide any integer in the form of text. And if you run this, it provides you the corresponding integer value of the app. Understood?
+21:10you with corresponding integer value for it.
+21:16Okay?
+21:17But how do you store it?
+21:19So you can say A equals to int of 35.
+21:24Okay?
+21:25And when you see print A, it will be 35.
+21:28If you check type of A, it will be integer.
+21:31So is this making sense, those two?
+21:33Is this making swines those two?
+21:36Is this making swines those two?
+21:38Is this making swine those two?
+21:39means those two. This makes points. This makes points. Just makes points. Just makes points. This makes points. It makes points. It will return me the integer value of it. Okay. If I do int of 4.5, it will return me the integer value of it. Okay. If I do int, if I do int of the int,
+22:09of minus 4.5, it will give me minus 4. So is this part clear? Integer function will return you the corresponding
+22:17integer value of it. That's it. That's something you need to understand.
+22:39Okay, very, very important.
+22:54Very, very important.
+22:56Okay.
+22:57Now, guys, can you use this concept and tell me what should I change in the above code?
+23:03What should I change in this code?
+23:05Because this is, this is not working as I expected it to work out.
+23:08it to work out. And I told you the reason. And I told you the reason that it is taking string as input. So what to do?
+23:18Scooby-d-d-d-d-be-d-d-do-what-you-do.
+23:38Very good.
+24:08We can say A equals to int value of N1, and we can say B equals to int value of N2.
+24:16And then we can say print, sorry, S equals to A plus B, and this will work out exactly the way we want.
+24:23So 4 and 5 will give you 9.
+24:26Can I say this is way much more better code, more reliable code.
+24:30Because it is converting those two strings into integer and then storing it.
+24:37We are converting it to integers and then storing it.
+24:44Okay?
+24:58But yeah, guys, do you see that this is so much unnecessary code?
+25:02Like, is there any use case of storing N1?
+25:05Do we have any use case?
+25:06use case of storing N1?
+25:09No, we don't have any use case of storing N1.
+25:12Because we wanted to take two integers as input.
+25:15So we'll combine these two concepts.
+25:18We'll combine these two concepts into a single concept and we will use typecast while taking input
+25:26whenever we are specifically, whenever we want to specifically take integer as input from the user.
+25:33Is that clear those two?
+25:35Is that very, very clear those two?
+25:40Is that very, very clear those two?
+25:46Okay?
+25:57Okay?
+25:58So how will you do that?
+25:59We'll say N1 equals to int of input.
+26:03And we'll say N2 equals to end of input.
+26:04equals to int of input and then we'll say s equals to n1 plus n2 and then we will print s
+26:14so if i get five and if you get three it will be eight make sense of two makes in those two
+26:20just make sense of those two
+26:24okay so five plus three eight
+26:34Okay?
+26:36Int input, int input.
+26:38But how does this work?
+26:40So how is this actually working?
+26:42So this input function is working?
+26:44So this input function is working first.
+26:48It is asking you to give some input.
+26:51And whatever input you give, whatever input you give, that goes within, that goes inside
+26:58int function and that gives you the output.
+27:02Is that making sense those two?
+27:03So, whatever input you give, that goes as input to the int function, and that gets converted to integers and get stored in N1.
+27:16Is that clear?
+27:19Is that clear?
+27:21Is that clear?
+27:22Is that clear?
+27:24Yes, I get this D.
+27:26D.
+27:27DPDP, yes, he gets to do.
+27:28Superba yes, I get those two.
+27:32Okay.
+27:33So let's do one thing, okay?
+27:35Solve another question.
+27:37Take it.
+27:38Take the birth year as input from the user and calculate the age.
+27:49Chalo, please do it.
+27:53Please do this code.
+27:56Please do these code those two.
+28:03Thank you.
+28:05Thank you.
+28:35All guys, please do this code.
+28:38Very good.
+28:39Some people.
+28:40Very good.
+28:55Some people have written very beautiful good.
+29:10Thank you.
+29:40Okay, very good.
+29:50Very good.
+29:53So, again.
+29:55So again, do you agree that year equals to int input is the right way to take input?
+30:01Int input.
+30:04Here equals to int input.
+30:09Here equals to int input.
+30:10input, okay? This is the right way to take the input from the user.
+30:17Int input. And then we'll say age equals to 2026 minus year. Okay, so we will print the age.
+30:31So let's say the year is 2005. So the age is 21. Okay. So this is a simple age calculator
+30:40that we have built.
+31:10Let's go ahead. Let's go ahead. Are you all on the same page? Okay. Now I'm going to give you another question that I've brought for you.
+31:25So take the length and breadth of the rectangle as input and print its area. So you have to solve this question.
+31:36Now, I want to solve this question. Now, I want to see your thought process.
+31:40So finally share the answer for this question.
+32:10Very good.
+32:17Very good.
+32:34Very good.
+32:38Very good, very good.
+32:47Okay.
+32:51Okay.
+33:07So, guys, honestly tell me how many if you have used the type, yes, how many if you have used the typecasting by putting in, say yes or no.
+33:17Okay. Okay. Now. Now, here is the catch. So let me write this code. Let me write down this code and then we'll discuss it.
+33:47Okay. So how many of you have written like L equals to input? B equals to in input? Okay. And area equals to L into B. Okay. And area equals to L into B. Print area. Right. Right. So four and six, 24. Think it works perfectly fine. Work perfectly fine those two.
+34:12Okay, sir, you have only taught us to put integer. So sir, sir, we have done this.
+34:17that. Okay. What's can what's wrong, sir? Now, what's wrong? Okay. Now, this the year is the catch. Listen
+34:23Very, very, very carefully. Listen, very, very carefully. What is the catch? What's the catch here?
+34:32The catch here is, though, why have you thought of integer? Why, why did integer came to your mind?
+34:43Because, sir, you have taught us how to, how to take input?
+34:47how to take integer as input? That's why integer came to our mind also.
+34:51And that's why integer came to your mind.
+34:56Isn't that?
+34:56That's why integer came to your mind?
+35:10That's the reason. But my idea, though, so, in this case, is it mandatory that you will be dealing with integers?
+35:17no decimals are also possible okay so in typecasting we have float function as well
+35:39we have something called float as well okay so all i have to do is i have to say a
+35:46equals to float of ticket 3.4. And when I print A, it will be actually floating
+35:53point 3.4. How do I validate that? So, sir, whether you are saying, what you are saying is
+35:58correct or not. So you tell me, how can you validate it if I'm saying, if what I'm saying is correct
+36:04or not? How can you confirm that?
+36:16By checking the type, that's the easiest way. That's the easiest way to confirm type of A.
+36:36Type of A, though, too. Type of A. Okay. So if I check type of A, it will be float. Type of A will be float.
+36:46Okay, are those to?
+37:04Type of A will be float. So this is how it will be flowed. So this is how it will work out.
+37:11Okay? So basically what we will do is do is when we are one, we are one,
+37:16working around with this question, okay, when we are working around with this question,
+37:21we will actually take float instead of int. Okay, we'll say float.
+37:28Okay? And here also will take flow. Okay. So float means 4.5 and 2. So it will be 9.0. But the
+37:39important thing is that it is taking float as input. That is important. The output doesn't add
+37:46the output is just the computation from whatever you have done okay but now the area the length
+37:52and breadth can be floating point as well the length and breath can be floating point as well so this
+37:58is working exactly as we were expecting it to be any doubts here
+38:16E-dose-2, any doubt here, any doubt here, E-tose-2?
+38:34Go on, if there is any doubt, here, please help me.
+38:46this you will do for integers yes okay this will do for floating point numbers yes this uh sorry this will do for floating point numbers yes that's correct obviously
+39:16Are we all on the same page? Can we go ahead?
+39:46Okay, very good.
+40:02Now, are you ready to increase the pace of it?
+40:06Because now I think you are you ready to increase the pace a bit because now I think you are very much
+40:08comfortable with these concepts.
+40:11Just a bit, slightly, because I want to increase the pace a bit a bit.
+40:15So if you allow me.
+40:16Okay, just a bit. Just slightly, let's increase it. Ready for it? Ready for it?
+40:23Ready for it? Just too? Okay. Chalo. Okay, okay, okay. So we have understood the concept
+40:33of typecasting and we know when to work, how to work, and all the type.
+40:40Okay? By default, it takes string as input from the user. Okay, remember that.
+40:46Okay. Now we'll move on to something called operations or operators. Are you ready for that? The operator topic is a very interesting topic and it helps you a lot. Okay? So we'll dive deep into the concept of operators.
+41:03Operators. Okay. The first type of operators are arithmetic operators. So let's start with arithmetic. Arthematic operators.
+41:15operators. Okay. What are arithmetic operators? What are arithmetic operators? What are arithmetic operators? What are arithmetic operators? What are arithmetic operators?
+41:45so yes so most of it you already know so 4 plus 5 is 9 so this is plus operator
+42:03able to print 4 minus 5 so it is minus 1 this is minus operator
+42:09check print 10 into 3 it is multiplication print 10 by 3 can you give me answer for 10 by 3 if you
+42:19have attended the past rituals what is 10 by 3 3 10 by 3 is 3
+42:39no it is 3.33 very good that will be 3.33 and it will be 3.33 okay very good then we have
+42:50something called floor division operator floor division operator so if I do print
+42:5810 double dash 3 10 double dash 3 this will be floor division what is the
+43:05meaning of floor division floor division means it gives you
+43:09floor division means it gives you the floor value
+43:13it gives you the floor value
+43:13it gives you the floor value of it gives you the floor value of it
+43:39okay so 10 by 3 will give me 3
+43:51okay now what is this flow division guys floor division means what is the floor
+44:00of a particular float value of what is the float offer value
+44:04from whatever you know what is the float of a
+44:09particular value tell me from your from your basic experience so far
+44:39You know.
+45:09Thank you.
+45:11Thank you.
+45:41rounding down no that's not the right answer so guys floor value means listen very carefully floor value means the highest integer lower than the given number
+46:11can you all type yes the highest integer lower than the given number the highest integer lower than the given number
+46:41than the given number.
+46:42So what is the flow value of 3.7?
+46:48The highest integer lesser than 3.
+46:523.
+46:53So people often understand that it is the integer value and it is very easy to understand like
+47:02that.
+47:06It is very, very easy to assume that.
+47:10It is very easy to assume that, okay?
+47:13But let me give you another example, okay?
+47:18What is the floor value of minus 3.6?
+47:40Minas 4.
+48:10So, this is where people are confusing, people are getting confused.
+48:26This is where people are getting confused.
+48:29So guys, what is the highest number lower than minus 3.6 or 3.7, whatever you want to call it?
+48:37What is the largest number lesser than minus 3.6?
+48:40largest integer lesser than 3.6, sorry.
+49:10minus 4 very very important understood those two minus 4 is the right answer
+49:22the right answer minus 4 is the right answer you can please remember that again and we will
+49:35prove that to you so if I do print minus 10
+49:40floor 3. What should be the answer for this?
+50:10minus 4.
+50:24That's absolutely correct.
+50:28Because minus 10 by 3, what is minus 10 by 3?
+50:323?
+50:33Print minus 10 by 3.
+50:353.
+50:37What is minus 10 divided by 3?
+50:403.33. Don't forget the sign guys. You are forgetting the sign. People are right.
+51:103.33. No, that's not correct. It is minus 3.33. So after minus 3.33,
+51:20the floor value of minus 3.33 would be minus 4. So that's why we are getting minus 4 here.
+51:40Thank you.
+51:55Thank you.
+52:10Sure. Let's go ahead.
+52:14Yes. So guys, can you all type yes or no? If this floor division is clear or not? Because people struggle with this a lot.
+52:21Someone is asking, sir, why minus 4 please explain again. What is the largest integer lesser than minus 3.33? Is it minus 3? Is minus 3?
+52:34Is minus 3? The lesser than minus 3.33?
+52:39No.
+52:46No.
+52:49No.
+52:50No.
+53:04No.
+53:08No.
+53:09Okay.
+53:24Sure.
+53:27Okay.
+53:32So minus 3.33, lower value is minus 4.
+53:38is minus 4, the closest integer lesser than it. I should say the closest integer lesser than or equal to it. Is this clear? Can you say yes?
+54:08Okay. Okay. So let's see if you have understood or not. So minus 10 floor division 5. What will this be?
+54:38what will be minus 10 for division 5.
+55:08So, very good.
+55:12Okay, okay.
+55:15So, okay, minus 2.
+55:29So I hope you all are getting this.
+55:31So I hope you all are getting this.
+55:34I hope you all are understanding this.
+55:36I hope you are understanding this.
+55:37Just too.
+55:38Now we'll move on to the next operator, which is power operator.
+55:50So it is double star. So if I do three double star 2, so what is 3 to the power 2?
+55:55So double star is power operator basically.
+55:58Okay, double star means power operator. Just remember that.
+56:089. So 3 to the power 2 is 9. Okay. Similarly 2, double star 3 will be what?
+56:38So double star is very simple. It is the power operator.
+56:45Okay. Now if I ask you what is print, what is print, 3, sorry, what is print 5 mod 2?
+56:57What is 5 mod 2? So mod operator gives you the remainder.
+57:08Okay?
+57:10Okay?
+57:13So what is the remainder when you divide 5 by 2?
+57:16That is the question you need to ask.
+57:18What is the remainder when you divide 5 by 2?
+57:23So 5-2 is 1.
+57:25The remainder when you divide 5 by 2 is 1.
+57:29The remainder obtained when you divide 5 by 2 is 1.
+57:37so what is print 10 mods 2 what is the remainder when you divide 10 by 2 what's the remainder
+57:45obtained when you divide 10 by 2 0 very good so the remainder obtained would be
+57:540 0 0 0 0 0
+57:57Okay, you guys too, good, okay, so, okay, so, okay,
+58:04friend, okay, so, okay, so, okay, so, okay, so, okay, thanks,
+58:11very good, very got, very got, very got, we got.
+58:13The next operator is assignment operator.
+58:17What operator?
+58:19Assignment, assignment operator.
+58:24What is an assignment operator?
+58:26Assignment means you are assigning something.
+58:32Assignment means you are assigning something to something.
+58:56Now, assignment means you are assigning a value to a variable that is one way of assigning.
+59:02Okay, so let's say x equals to 10.
+59:05Okay, do you agree this?
+59:07This is assigning like I have assigned value 10 to x variable.
+59:16I have assigned a value 10 to the variable x.
+59:26are different types of assignment operators, okay?
+59:31So for example, when you write x equals to x plus 2,
+59:38okay?
+59:39What will be the value of x?
+59:42If in continuation to the previous code,
+59:44if I write x equals to x plus 2,
+59:47it will be 12, it will be 12.
+59:56Express 2 will give me 12.
+1:00:06Okay?
+1:00:07But there is a shortcut way of writing this as well.
+1:00:26Okay, what is the shortcut way?
+1:00:44So you can simply write plus equals to 2.
+1:00:48Now what will be x?
+1:00:50So this is a shortcut.
+1:00:52This is a shortcut of writing x equals to x plus 2.
+1:00:55x plus 2 so when there is the same variable on the left and the right we write it like this simply this is the shortcut we do it
+1:01:25Okay, so what will be the answer? Many of you are saying 12.
+1:01:42Will 12 be the answer, those two?
+1:01:55Thank you.
+1:02:2512 is wrong answer.
+1:02:2912 is wrong answer.
+1:02:31That's why I'm getting for your correct answer.
+1:02:33What will be the correct answer?
+1:02:5514 is the right answer.
+1:03:07Because guys, here already 12 has happened.
+1:03:11So you are doing 12 plus 2, it will be 14.
+1:03:14Understood?
+1:03:15The ones who are giving answer is 12.
+1:03:18Understood?
+1:03:19Why 14 is correct?
+1:03:24Under East Road Y 14 is correct, those two.
+1:03:36Okay, right, right, right, right, right, right.
+1:03:47Tiki, tchikai, tkai those two.
+1:03:50Okay, tkai those two.
+1:03:52Okay, okay, ha.
+1:03:57So similarly, this plus equals to an alternative to x equals to x equals to x plus 2.
+1:04:02Similarly, you can do x minus equals to 5.
+1:04:05So, can you tell me, now use your own logic? I will not tell you.
+1:04:10If I have explained you plus equals 2, exactly the same way you have to do minus equals 2.
+1:04:16So what will be x minus equals to 5?
+1:04:359.
+1:04:40It will be 14 minus 5.
+1:04:4414 minus 5 will be 9.
+1:04:48So x minus equals to 5 will be 9.
+1:04:52X minus equals to 5 will be 9.
+1:04:56Similarly, what will be?
+1:04:58X into equals to 10.
+1:05:0490.
+1:05:11Oh, sorry.
+1:05:13Sorry, sorry, sorry, sorry, sorry, sorry.
+1:05:20It will be 90.
+1:05:22Okay?
+1:05:23And if I do print, sorry, if I do x division equals to 10, print x,
+1:05:28print x.
+1:05:319.0, not 9.
+1:05:339.
+1:05:34Guys, 9.0, not 9.
+1:05:37Is that clear?
+1:05:39It will be 9.0, not mine.
+1:05:43Clear headers 2.
+1:05:48Clear headers 2.
+1:05:54Clear headers 2.
+1:05:56Clear headers 2.
+1:05:57Clear headers 2.
+1:05:58Clear headers 2.
+1:06:02Okay.
+1:06:14Division always results in float.
+1:06:17Okay?
+1:06:18Now do, let's do comparison operators.
+1:06:21Let's check comparison operators.
+1:06:24Okay.
+1:06:30Okay.
+1:06:31Let's do.
+1:06:32and operators.
+1:06:35So comparison means all greater than equals to less than like that.
+1:07:02So 10 greater than 5 is true.
+1:07:07So comparison operators will either result in true or false.
+1:07:14Can you all type yes on that as well?
+1:07:16Comparation operators will either result in true or false.
+1:07:23Okay?
+1:07:24Why?
+1:07:25Because you are comparing.
+1:07:27You are comparing.
+1:07:29So comparing is like asking a question.
+1:07:31a question.
+1:07:32Okay?
+1:07:35Comparing is like asking a question, okay, whether this is true or false.
+1:07:41Whatever you are writing is true or false.
+1:07:45Okay?
+1:07:46Okay?
+1:07:47So is 10 greater than 5?
+1:07:48Yes.
+1:07:49So that's why the answer is true.
+1:07:51Okay?
+1:07:52That's why the answer is true.
+1:07:54Okay?
+1:07:55If I say 10 greater than 4, sorry, 10 less than 4, what will be the reply?
+1:08:00What will be the answer?
+1:08:01answer. It's like I'm asking you a question. Is 10 less than 5?
+1:08:09False. This will be false. 10 less than 4 will be false. 10 greater than 5 is true. 10 less than 4 is false.
+1:08:31Okay.
+1:08:33So we have greater than, we have greater than or equals to as well.
+1:08:38We have less than or equals to as well.
+1:08:40So 5 less than or equals to 5.
+1:08:43So it's like asking question.
+1:08:44I will listen very carefully.
+1:08:46I am asking you a question, is 5 less than or equal to 5?
+1:08:49So I am using the word or.
+1:08:51Or means either or.
+1:08:53So is it either less or equal to?
+1:08:56So yes, it is equal to?
+1:08:58So it will be true.
+1:09:00If I say 4 is less than.
+1:09:01or equal to 5? So what do you think? Is 4 either less or equal to 5? Is 4 either less or equal to 5? What do you think?
+1:09:26So the correct answer is true because it is actually less.
+1:09:31it is actually less.
+1:09:34So 5 is less than or equal to 5?
+1:09:36Okay, 2. 4 is less than or equals to 5?
+1:09:39True.
+1:09:40Okay?
+1:09:43Similarly, 5 is greater than or equals to 10.
+1:09:48What do you think?
+1:09:49Is 5 either greater than or equal to 10?
+1:09:52It's like you are asking a question.
+1:09:54Is it the case?
+1:09:55Is 5 greater than or equal to 10?
+1:10:00or equal to 10? So false. So this will be false.
+1:10:24Now, okay, this will be false.
+1:10:25Now, equals to first assignment, right?
+1:10:28But if you have to check equality.
+1:10:29check equality.
+1:10:30Okay?
+1:10:31If you have to check equality, so we have double equals to operator.
+1:10:42So if I say 4 equal to equal to 4, so is 4 actually equal to 4?
+1:10:47Yes, 4 is actually equal to 4.
+1:10:51So this will give you true.
+1:10:52It is not single equals 2.
+1:10:55I hope you have observed that difference.
+1:10:58Can you all type yes? It is not a single equals to. It is double equals to.
+1:11:28is double equals 2. So 4 equals 2 equals to 4.
+1:11:35Okay?
+1:11:36Yeah.
+1:11:37So if I ask you 5 is equal to equal to 4, what do you think?
+1:11:58Yes, not equals to 4. So it will give me false.
+1:12:15Is this making sense those 2?
+1:12:17Now, if that is for equality checking, there is also a variable, there is also an operator for checking
+1:12:23if it is not equals to.
+1:12:25So 4 not equals to 5.
+1:12:27equals to 5. Is 4 not equal to 5? What do you think? It's like I'm asking you a question. Is 4 not equal to 5? Yes or no? 4 is not equal to 5?
+1:12:42So you'll say yes, that's true. You will say that's true. 4 is not equal to 5.
+1:12:57Two.
+1:13:27not equals to 5. Habib, I think it might be some issue at your end.
+1:13:31I don't know.
+1:13:34Sir, small break.
+1:13:36Yeah, we'll have break.
+1:13:37We'll have break after completing this operator for sure.
+1:13:41We'll have a break.
+1:13:43We'll have a break.
+1:13:57Okay?
+1:14:04Yeah.
+1:14:054 not equal to 5 is true.
+1:14:085 not equals to 5.
+1:14:11What do you think?
+1:14:125 is not equal to 5?
+1:14:14What do you think?
+1:14:16What do you think?
+1:14:17What do you think?
+1:14:185 is not equals to 5.
+1:14:20So this is a false statement.
+1:14:22Okay, this is a false statement.
+1:14:24So are we on the same page, guys?
+1:14:25Because the next operator is a bit complex operator.
+1:14:26is a bit complex operator, okay?
+1:14:28So are we on the same page so far?
+1:14:30Okay.
+1:14:31So I'm sharing this notebook with you.
+1:14:33I am sharing this notebook with you, those two.
+1:14:37Okay?
+1:14:38And let's have a break and then we'll continue after the break.
+1:14:41Are you on the same page?
+1:14:42You want, I would suggest you take some rest,
+1:14:44take some tea, coffee, grab some tea coffee, take some water, okay?
+1:14:48And then we'll continue the remaining as always.
+1:14:51So link to
+1:14:55notebook.
+1:14:57Okay?
+1:14:59So we'll connect back
+1:15:01at
+1:15:03back
+1:15:05at
+1:15:06320.
+1:15:08Okay?
+1:15:09321. So everyone please
+1:15:11it back at 321. Okay.
+1:15:13Everyone please be back on time
+1:15:15at sharp 321. Okay. Yeah, cool.
+1:15:18And please go through the notebook as a quick recap
+1:15:20in the meanwhile.
+1:15:21Okay. Thank you so much.
+1:15:25And if you have any doubts, you can ask in the Q&A section so that we can help you.
+1:15:33So when you're going through Notebook and if you have any doubts, please ask that in the Q&A section.
+1:15:38Okay, team will help you out with your queries.
+1:15:40Okay.
+1:15:55Thank you.
+1:15:57Thank you.
+1:16:27Thank you.
+1:16:57Thank you
+1:17:27Thank you
+1:17:57Thank you
+1:18:27Thank you
+1:18:57Thank you
+1:19:27Thank you
+1:19:57Thank
+1:19:59You
+1:20:27Thank you.
+1:20:57Thank you.
+1:21:27Okay, guys.
+1:21:35In the meanwhile, others are back.
+1:21:37Do you have any queries?
+1:21:39Is there in doubt?
+1:21:42That is not clear.
+1:21:47Everything clear?
+1:21:57Okay.
+1:22:00Okay.
+1:22:13Okay.
+1:22:27Okay.
+1:22:34Can you please name all the arithmetic operators?
+1:22:52Addition, subtraction, multiplication, division, flow division,
+1:22:55Exponation.
+1:22:56Exponation.
+1:22:57a power operator, you can say.
+1:22:59And yeah, remainder, modulus operator is called remainder operator.
+1:23:04That's the names.
+1:23:09Let's proceed guys.
+1:23:25Let's proceed guys.
+1:23:26Guys, let's proceed.
+1:23:27Let's proceed.
+1:23:28Let's proceed.
+1:23:29Okay.
+1:23:30Okay.
+1:23:31So we will now move on to the logical operators.
+1:23:38Let's move on to the logical operators.
+1:23:42Let's move on to the logical operators.
+1:23:48What are logical operators?
+1:23:51The three main types of logical operators that we need to understand are and or.
+1:23:55and or and not.
+1:24:25Okay.
+1:24:29Okay.
+1:24:30So,
+1:24:314 is greater than 3.
+1:24:49True.
+1:24:535.
+1:24:545 is less than 3.
+1:24:55what do you think?
+1:24:57What do you think calls?
+1:25:01Okay?
+1:25:03So these were two separate conditions.
+1:25:06These were two separate conditions.
+1:25:09These were two separate conditions, right?
+1:25:13Now, when we have to create a single condition out of,
+1:25:17when we have to create a single condition out of multiple conditions,
+1:25:21we use logical operators.
+1:25:24okay?
+1:25:26So 4 is greater than 3 and 5 is less than 3.
+1:25:32So how to read it?
+1:25:34This means 4 is greater than 3 and 5 is less than 3.
+1:25:40So when you are separating 2 conditions using and
+1:25:43it would be true only when all the individual conditions are true.
+1:25:48Underestrude
+1:25:53only when all the individual conditions are true.
+1:26:04Only when all the individual conditions are true.
+1:26:07Okay?
+1:26:08Otherwise, even if one of the condition is false,
+1:26:12the overall condition would be false.
+1:26:14Please remember that.
+1:26:16Okay?
+1:26:17Please remember that.
+1:26:18So in this, do you agree that 5 less than 3 is false?
+1:26:22And 4 is false?
+1:26:23greater than 3 is true. So true and false will result in what?
+1:26:31It will be false.
+1:26:34It will be false.
+1:26:37It will be false.
+1:26:41Okay.
+1:26:53So if I change this and if I write greater than you.
+1:26:59So what do you think I?
+1:27:01What do you think ice? What do you think?
+1:27:04What do you think?
+1:27:06What do you think?
+1:27:14This will be true as well?
+1:27:16This will be true.
+1:27:18Yes, it will be true
+1:27:20because both the individual conditions are true.
+1:27:22are through because both the individual conditions are through those things.
+1:27:27So this will be true and this will be true.
+1:27:30So it will make it true.
+1:27:33Then we have something called or operator.
+1:27:36Now and operator gives you true when all the individual conditions are true.
+1:27:40Similarly, or condition gives you true when even one of the condition is true.
+1:27:46Or I should say if any one condition is false, the outcome will be false.
+1:27:51the outcome will be false.
+1:27:53Is that clear?
+1:27:54If even one condition is false, the overall outcome will be false.
+1:28:00That's how, sorry, what am I saying, guys?
+1:28:03If even one of the condition is true, the outcome will be true.
+1:28:08So when will all operator result in output as false?
+1:28:13When will the all operator result in output as false?
+1:28:26When both are false.
+1:28:30Both not all, you should say all.
+1:28:32Because not necessarily we are talking about through, two.
+1:28:35It can be more as well.
+1:28:39It can be more than two as well.
+1:28:43Okay.
+1:28:47Okay.
+1:28:48So if I copy this code, and if I just simply change, and if I just simply change, and if I just simply change this and to just,
+1:29:12this and to or what will have in those two?
+1:29:42True. Your answer is correct.
+1:29:55So, is the logical and an logical or operator clear to you?
+1:29:59Are these two operators clear to you?
+1:30:03Are these two operators clear to you?
+1:30:11Okay?
+1:30:17Now, whenever you want to combine multiple operators, here is my final suggestion.
+1:30:22Always use one operator with two different brackets and always put brackets whenever you are using the operators.
+1:30:30Have you seen that?
+1:30:31I am putting brackets. Have you seen that?
+1:30:33For each of the individual condition, I prefer to have bracket.
+1:30:38For each of the individual condition, for each of the individual condition.
+1:30:40For each of the individual condition.
+1:30:41you should prefer to have brackets.
+1:30:44You should prefer to have brackets.
+1:30:48So the types of logical operators that we will study is the first one which is and that you have already studied.
+1:30:58And the second is or and the third one is not.
+1:31:03Not operator is also called toggle operator.
+1:31:06That means it will toggle true to false and it will false.
+1:31:10It will false, it will make false to true.
+1:31:13So this is called the toggle operator.
+1:31:15True will become false, false will become true.
+1:31:18True will become false, false will become true.
+1:31:21True will become false, false will become true.
+1:31:24Okay?
+1:31:25So you have to use the not operator for that.
+1:31:28So what is 4 greater than 7?
+1:31:404 greater than 7 is.
+1:31:43True?
+1:31:44True.
+1:31:45How are you guys?
+1:31:46Come on, ya.
+1:31:47Don't do like this, guys.
+1:31:48Don't do like this.
+1:31:494 is greater than 7 is false.
+1:31:51So if I say not of 4 greater than 7, what is not of 4 greater than 7?
+1:31:56What is not of 4 greater than 7?
+1:31:587?
+1:31:59Okay.
+1:32:29Because operator false, negation is true.
+1:32:34Not of false is true.
+1:32:36Not of true is false, not of true is false, not of false is true.
+1:32:40Is that making sense to you also?
+1:32:42Not of true is false, not of false is true.
+1:32:45Okay?
+1:32:47So what is 4 equals to equal to 5?
+1:32:51Come on, guys.
+1:32:54Sorry, come on, sir.
+1:32:55What is the question?
+1:32:56It is false, right?
+1:32:57So if there's not 4 equals to equals to 5.
+1:32:59this will be true.
+1:33:01So are we all on the same page?
+1:33:03Are we all on the same page though too?
+1:33:07So it will be not of 4 less than 5 and 5 greater than 3.
+1:33:18What will be the final answer for that?
+1:33:29Think about it just too, think about it, think about it, think about it, think about it, think about it, think about it, think about it.
+1:33:59False. Because this is true.
+1:34:29Okay?
+1:34:31This condition is true.
+1:34:34So this will be false, not off-druth.
+1:34:39Clear is, friends.
+1:34:42Clear is just too.
+1:34:44Clear is just too.
+1:34:45Clear is just too.
+1:34:46Clear he is true.
+1:34:47Let's go.
+1:34:49Now we'll do something called
+1:34:51Membership.
+1:34:53Membership operators.
+1:34:56Membership operators.
+1:34:58Membership operators.
+1:35:00Okay, what is membership operators?
+1:35:03So if we do A in Aditya.
+1:35:08So this is not any formal operator actually.
+1:35:12We are using it as an operator.
+1:35:15So this is like asking, is A present in this string?
+1:35:18Is this part of this string?
+1:35:20Is this present in this string?
+1:35:21Like that.
+1:35:22So is A in Aditya?
+1:35:24Yes or no?
+1:35:28Yes, it is cap sensitive. I'll come to that.
+1:35:54So this is, yes, it is part of it.
+1:35:56It is part of it, okay?
+1:35:58But if I say is A in Adith, so people call me Adidt at my home, okay?
+1:36:04So is A present in Adith?
+1:36:07No, okay?
+1:36:11Because it is case sensitive.
+1:36:14It is case sensitive.
+1:36:15So this will be false.
+1:36:17This will be false, this will be false, this will be false, this will be false.
+1:36:21This will be false.
+1:36:26Okay.
+1:36:28Okay.
+1:36:30So are you guys ready for some quizzes?
+1:36:32Let's have some quizzes before we proceed.
+1:36:35There will be some basic quizzes as well.
+1:36:37But it is just to check your past knowledge.
+1:36:40Okay?
+1:36:41There will be basic quizzes as well.
+1:36:44But that will check your past knowledge.
+1:36:46Ready for it?
+1:36:47Ready?
+1:36:49Shut.
+1:36:56have some quiz section.
+1:36:57Okay?
+1:37:26So, the correct answer will be, the correct answer will be option.
+1:37:36The correct answer will be option B.
+1:37:39Take it for the first question, the answer will be B.
+1:37:43Tika, tiki.
+1:37:45Oh, this.
+1:37:58This.
+1:38:0012 or minus 12 it will be 12.
+1:38:18So answer will be A.
+1:38:20So answer will be A.
+1:38:23The answer will be A.
+1:38:25A.
+1:38:30What about this question?
+1:39:00I'm sorry, sorry, sorry, sorry, sir, sorry, I have based it the wrong question.
+1:39:13Wait.
+1:39:14Who?
+1:39:17Who?
+1:39:18Who?
+1:39:19Tell me this answer.
+1:39:23Tell me the answer.
+1:39:24Tell me the answer for this.
+1:39:2924? Yes. So it's a simple multiplication.
+1:39:34So answer will be B.
+1:39:37How many of you have got all the three correct answers?
+1:39:40Because now, now, now, now, you have to be very careful to get the correct answer.
+1:39:46Okay?
+1:39:48So D is none of these.
+1:39:52D is none of these. And this is five.
+1:39:58This is five.
+1:39:591.1.
+1:40:00Wait, wait, wait, wait, wait, wait.
+1:40:04Let me write the options.
+1:40:05Let me write the options.
+1:40:07BD. BD, BD, D, Bd, D, BD, BD, BD, Bd, Bde, BD, BD, Bd, Bde, Bde, Bde, BD, BD, BD, BD, BD, BD, BD, BD, BD.
+1:40:15D.
+1:40:17Again, many of you are saying D, but few are also saying B.
+1:40:20So the correct answer is, the correct answer is,
+1:40:23The correct answer is,
+1:40:27none of these
+1:40:39the correct answer is none of these because 15 by 3 will be 5.0 is the right answer
+1:40:48do you agree dosto 5.0 would be the right answer
+1:40:57Okay.
+1:41:09Chal.
+1:41:11Chal the answer to this question?
+1:41:27150, someone is saying 150.
+1:41:5515
+1:42:13the correct answer is 15
+1:42:18the correct answer will be 15 okay because x is 10 then plus 5
+1:42:25So 10 plus 5 will be 15.
+1:42:27Is that clear those so?
+1:42:37Sure. Let's go ahead.
+1:42:54So.
+1:42:55Now I will introduce you to a very interesting topic, okay, which is of effects.
+1:43:03Are you ready for that?
+1:43:04Today I will just give you introduction.
+1:43:06We'll cover the details in the next lecture, which is tomorrow's lecture.
+1:43:09Okay, I'm just giving you an overview in today's lecture.
+1:43:12So this is where the concept of decision making will come into the picture.
+1:43:22Decision making.
+1:43:24So how many of you give you?
+1:43:25that many a time we need to take a decision whether to do this or that, depending on what happens.
+1:43:32Depending on what happens, we take a decision whether we should do this or that.
+1:43:39Okay?
+1:43:41Okay.
+1:43:47So in English, what does that mean?
+1:43:55If this happens to this,
+1:44:13so can I say this is where the concept of if else comes into the picture.
+1:44:19If this happens, do this.
+1:44:24Okay?
+1:44:34So this is where the concept of decision making comes into the picture.
+1:44:41Okay?
+1:44:42If condition, if some condition, we write colon and then we write the statements.
+1:44:51And did you observe something different?
+1:44:53different? What is that something different here? Observe it carefully.
+1:45:23If this, then this, if this, then this, if this, then this, if this, then this.
+1:45:40Okay?
+1:45:43So do you see that there is some indentation over here?
+1:45:47Do you see this indentation?
+1:45:49This is called indentation.
+1:45:51When you write something in a block, that is called indentation.
+1:46:21Okay?
+1:46:22One tab.
+1:46:23Yes.
+1:46:24So syntax is like this.
+1:46:25If something, then do this.
+1:46:28Okay.
+1:46:29So let's say, if I give you a question, define, or sorry, take the age as input from the user, if they
+1:46:45are older than 18, type.
+1:46:50Type yes. That's it. Only this is the question. If they are older than 18, type yes onto the screen. How will you do that?
+1:47:20Okay.
+1:47:48So, so we'll follow the syntax.
+1:47:49will follow the syntax. We'll say age equals to input and if age is greater than 18, okay,
+1:48:00because it is saying older than 18, that means strictly greater, right? Older means strictly
+1:48:07greater. So if age is greater than 18, we just simply need to print yes onto the screen. So if age is
+1:48:1820, it will be yes. If I give input as 20, it will be yes. But if I give input as 15,
+1:48:27what should be the answer? What should be the answer? No. Are you sure? Are you sure? Should
+1:48:39no be the answer? Should no be the answer? Nothing. Take it? Nothing should happen.
+1:48:48Nothing should happen, okay? So nothing. So nothing. Because we have not said, if this does not happen, okay? So it will be no. Is that clear, those two? Can you all give me a quick case, those two?
+1:49:18So, okay? So, okay? So this is how the control flow works. I'm telling you once again. See, this line to everyone knows that you are taking some input as user from the, some number as input from the user.
+1:49:42You are taking some number as input from the user. If that number as input from the user. If that number,
+1:49:48or age is greater than 18. So this is conditioned. Do you say yes? No, see, that's why I'm teaching everything in sequence.
+1:49:55First I taught you operators. Because now operators will be used in concepts ahead.
+1:50:05These operators will be used in the concepts ahead.
+1:50:12So if age is greater than 18. If age,
+1:50:18is greater than 18. If age is greater than 18, we will simply type yes onto the screen.
+1:50:27Is that clear? So this statement is written inside the if statement. How am I seeing inside?
+1:50:34What makes me say inside? How do I come to that conclusion? How do I came to that conclusion? How do I
+1:50:48Thank you.
+1:51:18Okay.
+1:51:22How many of you have used other programming languages like C C++ Java?
+1:51:28Okay.
+1:51:42Okay.
+1:51:46So, do you?
+1:51:47that there we use brackets to define the range of a function or of a scope.
+1:51:53Take it, there we use brackets. So here, in Python, we don't use brackets.
+1:52:03Okay? Here we don't use brackets. Here we don't use brackets. Here we don't use brackets. Okay? Here we use
+1:52:11indentation. So here the block is defined using the indentation. Is that clear those though?
+1:52:17Okay. Here we use indentation.
+1:52:25Okay. Indentation defines the block.
+1:52:29Okay, whatever we are writing one indentation inside, whatever we are writing one indentation inside,
+1:52:37okay? Whatever we are writing one indentation inside, that becomes the part of that block.
+1:52:45Okay, so this is part of the if block.
+1:52:47Is this somewhat making sense also?
+1:52:53Okay?
+1:52:54So you can write multiple statements as well.
+1:52:57Okay.
+1:52:58So let's say instead of taking input, okay?
+1:53:02If I write this to be 29, or if I write this right to be 39.
+1:53:08Okay.
+1:53:09So if I write multiple print statements, print, high, print, print, print, you know?
+1:53:17what will be the output for this?
+1:53:25No, sorry, for this.
+1:53:31Yes, hi yo, okay? All three. Yes, hi, yo. Because once it enters, it will go through all through all. Okay? But if I change this code, if I change this code and if I make this
+1:53:479. Then what will happen? What will be the output or two?
+1:54:04Okay. No output. No output. Okay. There will be no output. So, there will be no output. So is this basic thing clear to everyone? Can I say yes? Can I have a yes or no? Because then we'll continue from
+1:54:17the next lecture and then it will be everything connected. So tomorrow I will expect you to know
+1:54:23these things. No output why please think about it. Tomorrow I'll continue from here. And tomorrow you can ask me if you
+1:54:29have any doubts around this. Okay? So thank you so much guys. Please write Paka promise on the chat that you
+1:54:37will practice these concepts. Please write Paka promise on the chat.2. Pee. And please share your
+1:54:44honest feedback with us. I am sharing the notebook link. So please share
+1:54:47your honest feedback with us, like how you found this session, how you found the teaching style.
+1:54:52Take it whether this session will be, uh, whether this session was value addition to you or not. Okay.
+1:54:58So you can give the feedback and then I will see you all tomorrow.
+1:55:03So thank you so much those. So goodbye. Take care. And wish you all the best.
+1:55:07Goodbye. Take care. Thank you once again.
+1:55:13And wish you a very happy Saturday, guys. Enjoy your Saturday to the fullest.
+1:55:17happy Saturday. Goodbye, goodbye. Thank you. Thank you, guys. Thank you.
+1:55:26Wish you happy Saturday as well. Thank you. Thank you. Thank you. Good. Take care. All the best. See you
+1:55:47you also take care. Goodbye. Take care, guys. All the best.
+1:55:53I hope this session added value to you. We'll continue with these topics tomorrow.
+1:55:58Okay. Thank you. Goodbye.
+1:56:17Thank you.
+1:56:47Thank you.
+1:57:17Thank you.

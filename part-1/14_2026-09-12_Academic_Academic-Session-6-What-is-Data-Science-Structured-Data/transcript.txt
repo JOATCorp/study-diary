@@ -1,0 +1,748 @@
+0:00Hey, hi guys. Very, very good afternoon. How are you all?
+0:17How are you all guys? How's everything at your end?
+0:30Thank you.
+1:00very very good afternoon guys i hope you all get to see my screen can you please confirm on the chat
+1:11awesome thanks for confirming
+1:21so very welcome
+1:25very welcome
+1:33so let's get started so first of all uh how was your experience with yesterday's
+1:39session can you please confirm i hope you all have attended the yesterday session
+2:09Okay, perfect, perfect.
+2:17So let's get started.
+2:23So, today is our sixth lecture.
+2:27So today is our sixth lecture, I guess, right?
+2:32Six lecture, yeah.
+2:36So how many of you have gone through today's agenda?
+2:38Can you please confirm if you all have gone through today's agenda?
+3:08Very good.
+3:24Very good. Descriptive statistics and basic introduction to data science.
+3:38to be understanding today okay so let's start from the very very basic and as always
+3:44i'll try to make it as intuitive as possible okay so let's start with a simple question okay so if i
+3:53ask you how many hours you started yesterday okay what would be your answer because yesterday we had a
+4:02session so you can consider that as well so how many hours we started you studied yesterday
+4:08Or you coded yesterday, if not just studied.
+4:38Do you agree? Each of the answer that you have given me is itself a data point?
+4:46Whatever answer you have given, someone has given three, someone has given four, okay?
+4:50Whatever answers you have given, each of them is a data point.
+5:01Okay? Okay. So what is data point? So what is data point? So what is data point? If I ask you in simple terms,
+5:08what exactly is data? Can we say data is nothing but information, useful information?
+5:19Data equals to information, okay? Data equals to information that we are collecting about something,
+5:25a raw information. Then we do analysis and we convert it to useful information. Okay? So data is some
+5:32information.
+5:35Data is some information.
+5:49Okay? So if you're talking about data about students, we would be interested in what is the name, what is the age, what are the marks, okay, what is the highest qualification. If we are talking about, if we are interested in what, what is the name, what is the age, what are the marks, what is the highest qualification, if we are talking about
+6:02a product, I think it will be interested in the, can you tell me some important data points about a product?
+6:32Brand, very good.
+6:50Price, brand, quantity, what is the brand of what is the brand of the brand of
+7:02the product? Okay, what is the price of the product? These are some valuable features that we have.
+7:08Okay? If I talk about cricket, in cricket, what are some important data, information points, data points?
+7:20In context of cricket.
+7:32Bad ball.
+7:39Right, bad ball, information is not information. I'm saying information.
+7:45How many runs the team has fooled?
+7:48How many wickets have fallen?
+7:52You know?
+7:53How many runs the team has scored?
+7:55How many wickets have fallen?
+7:57What is the required run rate?
+8:01What is the strike rate?
+8:02of a particular player. So all these are the important data information. All these are
+8:08information. Okay. One last thing, if I talk about any social media platform, let's say Instagram.
+8:15So what is the information that Instagram stores?
+8:32Very good. Likes, comments, followers.
+8:49So Instagram would like to take account of these data points.
+8:54On a particular profile, how many likes?
+8:56On a particular post, how many likes are there?
+8:58How many comments are there?
+8:59What are the number of followers for a particular?
+9:02uh influencer for a particular uh user right all that okay so whenever we look the world is filled with
+9:12data as they as they rightly say that data is the new oil have you heard of this statement data is the new
+9:20oil that's true right data is the new oil okay everything runs on data is the new oil okay data is the
+9:32you file. Now as you know that data is raw information. It is not, it is not
+9:43necessarily useful information. It is raw information. So how do we reach the useful information from
+9:52the, from this raw information? How can we reach?
+10:02By data cleaning.
+10:17Okay, that's it.
+10:32Okay. Okay. So suppose I ask you, let's say you, let's say you are a teacher. And if I ask you, and if I ask you, uh, suppose let's say you are a teacher or you are a manager, okay? And if I ask you, and if I ask you, how is the performance of your
+11:02team, what would be your answer? Like, what direction will you think?
+11:32Work completion, hours, work completion, hours charge. Okay, can I say that you will rely on the average, okay?
+12:02and you will resort to the average, okay? We will resort to the average, okay? So, what is average?
+12:10Average is like the cumulative score, the cumulative performance of the entire team. Do you agree on to that?
+12:18Whenever we use the average, we are referring to the cumulative representation.
+12:27Okay, we are referring to the cumulative representation.
+12:32Okay. Average refers to the cumulative representation. Okay. So suppose this happens in school as well. So let's say in school, if this is the data, okay, this is the mark scored by your batch. Okay. And if someone asked me, how is the batch performing? What would I say? I will resort to the average score. Okay, what is the average score of this batch? Can you quickly tell me?
+13:02Write the code to calculate the average.
+13:11Please write a code to calculate the average.
+13:17Please write a code to calculate the average also.
+13:3261 is the wrong answer. I don't think 61.
+14:0267 is the right answer. Okay. So you can say A, we can say marks. We can say marks equals to you can convert this to a list.
+14:22Okay. Okay. And you can say for M in marks, some, sum plus, plus.
+14:32equals to sum plus equals to M. Some plus equals to M. Some equals to 0. Okay. Some plus
+14:41equals to M. Okay. And at the end, you can find sum divided by N. What is N? N are the number of elements.
+14:52Length of marks. Okay. And that's how you can find the average. Do you agree, guys? Do you agree? This is how we will compute the average.
+15:02sum of all the numbers divided by the count of the numbers. That's how average is computed.
+15:17Okay. The average is 67. Okay. So, can I say this, this is, this is, this number is representing the overall class performance.
+15:24Okay. And forget about class performance. When you were in school, do you agree your performance used to be the person?
+15:32percentage marks. And percentage marks used to be a cumulative representation of your performance in each and every subject, maths, science, geography, history.
+15:46Okay. So this is called data-driven decision-making. That we are aggregating the data. And we are trying to come up with a single metric that would represent the overall performance.
+16:00So why the second line, some equal?
+16:02to 0. Okay. Can someone suggest, although it is not a mandatory stem in Python, but still, can someone suggest why? Why this collaborative? Why this collaborative?
+16:14initialization, okay? Because I will be storing the sum of all the elements in the variable sum.
+16:32I will be storing the sum of all the elements in this variable sum.
+16:41Okay, so that's why, that's why I'm taking this video some.
+16:47Clear, right, friends?
+16:52Okay, okay? Now, let's jump onto what exactly is data science?
+16:58Okay? What is data science?
+17:03Okay? So, data science is nothing but you trying to come up with useful analysis.
+17:11useful information for decision-making from the raw data, okay? That process is what we'll
+17:20call as data science. Okay? You are trying to understand the science behind the data. Okay? Why do we need
+17:29data science or why do we need data analytics? In a very simple term, in a very, very basic, simple
+17:38terms.
+17:52organizing data, no, not organizing data.
+18:08Thank you.
+18:38Okay?
+18:47Very good.
+18:49Predict the future step to make correct decisions.
+18:52Very good.
+18:55So absolutely correct.
+18:56Amazon is having millions and billions of data points.
+18:59What does it do with that?
+19:00So it tries to understand that whenever I usually deliver product in this particular location, the experience
+19:06of the user is bad.
+19:08The experience of the user is good.
+19:16Okay? Like that.
+19:19Okay?
+19:21Take it?
+19:22So what will Amazon do with all this data is they will try to come up with useful predictions, useful, you know, means suggestions.
+19:35Okay? Have you seen that sometimes when you look for, you know,
+19:38a product, automatically, we will have a good bifurcation, automatically
+19:47will have a good suggestions about similar products around that.
+19:57Every time, right?
+19:59Every time we look for something, automatically something more relevant pops in, okay?
+20:04And you keep getting those recommendations, okay?
+20:08Okay. Why? Because they are making use of your data, which you have given consent for obviously. Okay. So they are tracking your preferences. They are tracking your history.
+20:20Take what you have bought recently, what you have added into the card. Like if you have recently added milk into your card, so they will recommend you bread. Okay. That's that's what data analytics is all about. Data science is all about. Okay. For the time being data science
+20:38data analytics and AI, everything is same for us, okay? Just for the timing. They are very different.
+20:44But just at this stage, we can consider everything to be same. Okay. So this was from the user perspective,
+20:53but from the company's perspective, how they can further use this data.
+21:08Thank you.
+21:38useful for revenue generation.
+21:44Yeah. Can I say Amazon will have to take care of its own data security as well?
+21:50So fraud detection, fraud detection is a very good application, okay, of understanding the patterns
+21:58so that you can track the vulnerabilities.
+22:03Okay? So fraud detection is one of the amazing use cases.
+22:08Okay. Coming up with the pricing, okay? So they are analyzing what would be the best
+22:13price that would lead to profit and at the same time, it would enhance customer experience. So are
+22:21you all convinced that the more data we have, the better analysis we can perform up to 11?
+22:28And that would lead to better business decisions.
+22:38Super duper clear your head as to do.
+22:45Okay?
+22:51Okay?
+22:56Okay.
+22:57So if I talk about in very simple terms, okay?
+23:03Data science is like a process where we are making use of data.
+23:07data. We are making use of programming skills. We are making use of statistics and
+23:12we are making use of our analytical ability to understand the problem, to find the patterns and
+23:18to somehow make better decisions, to somehow make better business decisions or better decisions
+23:26in general. Tiki, you don't have to, you don't have to understand any focus definition.
+23:32In very simple terms, we are making use of the analytical thinking to come up with
+23:37data-driven decisions.
+23:41Is that clear?
+24:07Okay?
+24:18I have a sample data. Let me paste that over here.
+24:23So this is my sample data that I have created for you guys.
+24:27So this is a sample data.
+24:28Have a look at this.
+24:30Then I'll ask you a few questions in reference to this.
+24:37Thank you.
+25:07Okay.
+25:14I have two questions.
+25:31So is there any relationship.
+25:33So is there any relationship?
+25:36Or is there any relationship?
+25:37any correlation between the attendance and the marks or does attendance affect marks if I ask
+25:43you this question just from this data does attendance impact marks?
+25:48Does attendance impact marks?
+26:07Yes, more attendance, more marks, okay?
+26:28Very good.
+26:28Can you see that direct correlation here?
+26:30Okay, 95 is the highest attendance, 92 is the highest mark.
+26:3690 is the second highest attendance, 85 is the second highest marks, okay?
+26:4185 is the third highest attendance, 78 is the third highest marks.
+26:46Okay?
+26:46So we can just directly look at here, we can just directly look at it here, that marks and attendance are positively correlated.
+26:56We'll talk about this, okay?
+26:57So do you agree that this is because we have analysis.
+27:00analyze the data. We have tried to make use. We have tried to make use of this raw data
+27:07to come up with some valuable information. So next time, next time, if the, if a student comes
+27:13whose attendance is very high, they are more likely to score well as per than data, not as per
+27:19the intuition. If I ask you a second question, does students who study more, generally score?
+27:30more marks.
+27:37How would you, how would you analyze this?
+28:00Thank you.
+28:30Okay.
+28:45So which two columns simply consider?
+28:49We'll try to consider the study hours with the marks.
+28:52The study hours with the marks.
+28:56Okay.
+28:57So studying for six hours,
+28:59which is the highest?
+29:00is again linked to the highest marks, okay? The second highest five is again linked to the second highest marks, okay?
+29:08Four is again linked to the third highest marks. So again, we do see a direct correlation
+29:14between the ones who study more are more likely to score high marks. Are you observing these patterns, guys?
+29:26So the question is, do you see that this is a data science process?
+29:30If I, if I want to predict that given the, given the attendance and study hours of a student, how likely they are to pass or fail.
+29:40Do you agree that this can be a data science problem from this data?
+30:00But a very important thing, that guys, data science is not just about,
+30:08it's just not about analyzing the data.
+30:12It is not just about writing Python code.
+30:14Yeah, it has lots of different factors within it.
+30:19And one of those, one of those important factors is your maths and statistics.
+30:30Again, so I understand that you of you might have some fear of maths, some fear of statistics, but you need to write Pucka promise on the chat that you will take efforts and you will try to improvise yourself on these two topics. Because if you want to be, if you want to be in this domain, maths and statistics should be a friend. Is that pure? My dear, Dotho?
+31:00Maths and statistics should be your friends. You should not be scared of it.
+31:07Okay? Okay. So we'll start from...
+31:22So what is statistics? The most basic statistic that we'll need is, is, the most basic statistic that we'll need is combined
+31:30the data and coming up with aggregated information. Okay. So can you tell me some statistical measures?
+31:40Mean, median, bold, very good. Mean, medium, bold, probability. Probability. That's maths. Probability and statistics we say, right? The probability. Standard deviation, very good. Standard deviation.
+32:00Okay? Absolutely correct. Variant, standard navigation. Okay? So all these are very important statistical terms. Mean, median mode, standard deviation, probability, okay? Probability is a separate field altogether. Okay? Cool. Then, uh, in data science will mostly work with Python. Okay? Again, there are many programming languages, but our focus will be on Python.
+32:30One of the reasons being Python has the highest or I should say the richest set of libraries.
+32:37Okay, Python has the richest set of libraries.
+32:42Okay? On which you can perform data science set analytics.
+33:00Okay? Okay? Can you tell me? What is visualization? What do we understand by data visualization?
+33:30Thank you.
+34:00All.
+34:07Very.
+34:25Very.
+34:30is all about representing the data, okay, representing the data in a visually simplified format, okay, from which we can extract information. So it is a way, it is a way for us to perform data analytics. It is a part of the data analytics. Okay. And what is machine learning according to? Because these are some keywords that play an important role.
+34:58So what is machine learning in this whole segment of data science?
+35:28Thank you.
+35:58Thank you.
+36:28To learn some.
+36:58Okay? So can I say machine running is all about using historical data to make predictions or to make predictions or to identify?
+37:10or to identify the patterns, okay?
+37:17Identifying the patterns from the historical data, that is what machine is all about.
+37:23Okay? So that is that is the pattern from the core of machine learning is all about.
+37:38Okay. Now, what is, what is the, I would say, what is the framework or what is the pipeline that any data science problem goes to?
+37:53So you tell me, okay? What is the most, what is the most basic step of any data science problem?
+38:02Sometimes you call it machine learning pipeline.
+38:06Thank you.
+38:36Thank you.
+39:06The first important step, again, this is not, this is not the focus definition, okay?
+39:17So we are trying to just understand the, uh, understand the common sense, okay?
+39:23So first is to understand the problem statement, problem statement.
+39:29Again, once you have understood the problem statement, then only you can proceed ahead.
+39:36Problem statement is the most important and the starting point of any data science problem.
+39:41Understand the problem. What is the problem at hand? Problem statement? Again, once you have the problem statement, the next important step is to collect the relevant data because you, you would like to take data-driven decisions.
+40:06will be to collect the data so that we can take some data driven decisions, okay?
+40:14Collect data.
+40:19Okay?
+40:21Then the first step would be, so do you do you think that every time the data that we get is ready to be used further as soon as it is, as it is what we have got?
+40:36Good.
+40:50Good.
+40:51And organizing is.
+41:06required.
+41:08Cleaning and organizing is required. Okay?
+41:14Cleaning and organizing before we analyze. Okay. So cleaning and cleaning, data cleaning, I should say.
+41:23Data cleaning is the third process. Once you have the cleaned data. Now, what is this cleaned
+41:27data? In which all the unnecessary missing values have been filled, in which the data types have got fixed. Okay?
+41:36By mistake, someone has added some random information. So that is also fixed.
+41:42Okay? So that is what I will call as a clean data.
+41:48That is what I would refer to as a clean data.
+42:06Okay.
+42:09Once we have the cleaned data, we will analyze the data.
+42:16Okay?
+42:16We will do analysis over the cleaned data.
+42:21Yes, empty data will also get fixed. Yes. That's called missing value data.
+42:25Okay?
+42:26Handling missing values is something that we'll study ahead in the course.
+42:33Okay.
+42:34Okay?
+42:35So we will analyze the data. And once we have analyzed the data, okay? Once we have analyzed the data, okay? Once we have analyzed the data, we will have some, we'll find some patterns.
+43:05Thank you.
+43:35Okay? So we'll find the patterns and insights out of that data.
+44:05Visualizing data, that is part of analyzing the data.
+44:35Yeah, we'll make decisions or predictions.
+44:45Again, so make decisions or predictions.
+44:50So make decisions or predictions, make decisions or predictions.
+44:59Is this clear guys?
+45:02Is this overall making sense to you?
+45:03Again, there are so many small parts with this.
+45:05this, which I have not written. Okay, because this is just the basic intuition that I want to share with you.
+45:12Okay, this is just the basic intuition I would like to share with you. Okay. So let's go back to the
+45:19same. Let's go back to the same. Okay. The problem statement is, okay? We want to understand why the students
+45:30are performing coldly. That is the problem statement.
+45:35Because the students are performing totally, that is a problem statement.
+45:39So tell me some relevant data that you would like to collect with all this problem to identify
+45:44the gaps here.
+46:05Thank you.
+46:35Can I say this is one good example? The attendance, the study hours, the attendance, the study hours, and how they are linked to the marks. That's what you can analyze.
+46:47So let's say we have collected this data. Okay, I'm just taking the same example so that you can link to the data collection.
+46:54So let's say we have collected this. Let's say we have collected this data. Okay. Let's say we have collected this data. Okay. Let's say we have collected this data.
+47:05Now as we have collected this data, okay? What is the next step?
+47:11The next step is to perform data cleaning. Now, what all can happen here?
+47:17This is a very small data set. So data cleaning is not explicitly required. But what else can happen?
+47:35Thank you.
+48:05Anonymous of data. What is anonymous of data? What is anonymous? I'm hearing.
+48:35Okay.
+48:49So guys, it might happen, it might happen that some, some student has forgot to enter the number of
+49:05some missing information, that we need to some missing information. So do you agree
+49:13that we will have to fill that missing information so that we can actually give that input to
+49:19the machine learning model and pre-processing? Data cleaning and pre-processing. Data cleaning and pre-processing.
+49:35Okay? So we'll try to fill that missing value. How will we fill that missing value?
+49:40Okay? Wow. Okay. So there are lots of techniques actually. There are lots of techniques that we can use.
+50:02Okay. There are lots of techniques that we can use for this, okay? Which I will learn you. So there is, there are two ways you can deal with missing values. The first one is dropping and the second one is imputation. Have you heard of this before?
+50:24Dropping the missing data or imputing the missing data?
+50:31No. I'm assuming you.
+50:32you haven't okay okay so i'll i'll i'll come to that at the right time okay so we'll deal with
+50:40we'll deal with missing data
+50:47okay so here that analyze the data and find the patterns so do you agree that we're
+50:58the data and find the patterns. So do you agree that we were actually finding the patterns only in the beginning?
+51:28Okay? And then we'll make a decision. Keep the marks and study hours are higher. Okay, they are more likely to pass. So that is, that is the whole process. Okay? Is this making sense, you know? Is this making sense?
+51:58Because the problem that we have just solved is a very famous problem called classification problem.
+52:06Okay? It is called classification problem.
+52:11Okay? Okay. Classifying whether the student will pass or fail.
+52:15Specifically, it's called binary classification problem because there are only two possible classes pass or fail.
+52:28Okay? Yeah. Now let's take one more example. Can you tell me in in e-commerce business, how can data science help us?
+52:58Okay. Price modulation for sellers based on consumption patterns, creating inventory beforehand. Wow, that's a very beautiful answer. Okay. Yes, that's called inventory.
+53:28That's a very, very beautiful use case. Inventry management is a very beautiful use case. Okay.
+53:58delivery gets late usually the delivery gets late in us in a particular geography
+54:06okay again all such all such questions can be answered
+54:28So. Now, there are different types of data and we'll try to understand the concept of, we'll try to understand the concept of, we'll try to understand the concept of, we'll try to understand the concept of structure versus unstructured data.
+54:58Structured versus unstructured data.
+55:28Again.
+55:35Again, so have you all of SQL of SQL.
+55:58Structured query, we see this word, we see this word, Structured, we see this word structured.
+56:28There also we see this word structured.
+56:36Okay, there also we see this word structured.
+56:41Okay, there also we see this word structured.
+56:43Okay?
+56:45Structured query language.
+56:47Okay?
+56:51So what is this structured?
+56:53Anyone who knows what is a structured data?
+56:56Thank you.
+57:26Very. Structured data means stabular data.
+57:33Okay?
+57:34So like a data in the form of an Excel sheet. A data in the form of an Excel sheet is what we call
+57:44as a structured data, understood? Is that clear?
+57:55Okay?
+58:05So that is the type of data, which we also call it as a tabular data.
+58:11The structured data means tabular data.
+58:15Structured data means tabular data.
+58:19Structured data means tabular data.
+58:21A data which is having rows plus
+58:25columns, okay?
+58:30A data having rows and columns in it.
+58:35That is what we call it as a structured data.
+58:41So what are some examples of structured data?
+58:45What are some common examples of structured data?
+58:54Excel sheet?
+59:11No, no, no.
+59:13I'm talking about the formats.
+59:15So Excel sheet, Excel spreadsheet.
+59:19Excel spreadsheet is an example of structured data.
+59:23Structured data.
+59:24Okay?
+59:25Any SQL database is an example of a structured data.
+59:29CSV files are example of structured data.
+59:35So all these are examples of structured data.
+59:39All these are very standard examples of structured data.
+59:43So in short, when someone asks you what is a structured data, any data which is in the form of rows
+59:48and columns, any tabular data you can categorize as a structured data.
+59:52structured data.
+59:54Here are, friends.
+59:56Okay?
+59:57And structured query language, SQL, is specifically designed to fetch data from a structured database,
+1:00:06from a tabular database.
+1:00:09That's why we call it structured query language.
+1:00:13It is extracting data from a structured database.
+1:00:21Okay?
+1:00:22So what is the meaning of unstructured then?
+1:00:30If this is structured, what is unstructured?
+1:00:52Thank you.
+1:00:54Thank you.
+1:00:56Thank you.
+1:01:26no predefined format or better any data which is not structured is unstructured
+1:01:36any data which is not structured is unstructured any data any type of data apart
+1:01:40any type of data apart from tabular data is what we call as an unstructured data
+1:01:47Okay?
+1:01:48Okay?
+1:01:49Okay.
+1:01:50Okay?
+1:01:53So what are the examples of one structured?
+1:01:55What are the examples of unstructured data? Email is an example of an unstructured data.
+1:02:00Collecting reviews for a particular product.
+1:02:04That is an example of a structured data.
+1:02:08Okay?
+1:02:09Any sort of documents.
+1:02:11Documentation is a part of an unstructured data.
+1:02:14Okay?
+1:02:15The posts, the social media posts, images, videos, okay?
+1:02:20Those are part of the unstructured data.
+1:02:24Okay?
+1:02:25any image file, any type of image file, whether it is photo, whether it is satellite image, whether it is
+1:02:32LinkedIn post, YouTube post, everything is also a part of the unstructured data.
+1:02:38Okay, can you tell me some more?
+1:02:41Audio files?
+1:02:43Do you think audio files are also part of the unstructured data?
+1:02:51Audio files are also examples of unstructured data.
+1:02:54data.
+1:02:55Audio files are also example of unstructured data.
+1:03:23audio file, video file, everything.
+1:03:26Because as I said, the basic thumb, the basic rule of thumb, if something is not structured, you can
+1:03:33categorize it as unstructured data.
+1:03:36Okay?
+1:03:39Okay?
+1:03:40Okay?
+1:03:41So which is more organized?
+1:03:44Which is, which type of data is more organized?
+1:03:47structure to data.
+1:04:05So first important differences, okay?
+1:04:08This is highly organized because it is very well formatted in rows and columns, okay?
+1:04:15And here there is no fixed.
+1:04:16fixed no fixed structure okay that's why it's called unstructured as simple as that okay
+1:04:23here it is in the form of rows and columns okay here it is in the form of rows and columns okay
+1:04:32and here it is text image audio video text image audio video okay or such files will belong to the
+1:04:44unstructured data
+1:04:45okay so this is easily stored in table okay and so here the example can be an
+1:04:55Excel file take okay and here any any image gpd g g gpg kind of a file okay okay sure
+1:05:15I should write PNG, JPG, Mp4, etc, okay, cool.
+1:05:22So let's do one thing, let's have a quick break, but are you all on the same page so far, those four?
+1:05:28Are we on the same page?
+1:05:30Take it?
+1:05:31So please go through this and if you have any queries, please let us know in the comments in the Q&A part.
+1:05:38Okay?
+1:05:39Yeah, PDF is also an unstructured data.
+1:05:42Okay?
+1:05:43Because it is not necessary.
+1:05:44Okay.
+1:05:45mandatory that the data will be in the tabular format within it okay so friends please
+1:05:52come with a very very fresh mind we'll resume back at 315 shot okay please be back at 315 shot
+1:06:05go through this notebook if you have any queries you can let me know okay you can let us know in
+1:06:11the Q&A part okay cool but have you understood most of the content so far can I have
+1:06:15have a quick yes or no because I'll continue with the remaining parts after the lecture.
+1:06:19Okay.
+1:06:20See you there guys.
+1:06:22Thank you so much.
+1:06:23Please be back on time.
+1:06:25Okay.
+1:06:45Thank you.
+1:07:15Thank you.
+1:07:45Thank you.
+1:08:15Thank you
+1:08:45Thank you
+1:09:15Thank you
+1:09:45Thank you
+1:10:15Thank you
+1:10:45Thank you
+1:11:15Thank you
+1:11:45Thank you
+1:12:15Thank you
+1:12:45Thank you
+1:12:47Thank
+1:12:49Thank you.
+1:12:51Thank you.
+1:13:21Thank you.
+1:13:51Thank you.
+1:14:21Thank you.
+1:14:51Thank you.
+1:15:21Yes, sir,
+1:15:25Yes, sir, you
+1:15:30and you know,
+1:15:31and how can't how it can't
+1:15:35how it can't?
+1:15:50Okay.
+1:15:51Thank you, thank you.
+1:16:21Okay.
+1:16:26Okay.
+1:16:27Are you guys back?
+1:16:51Let's continue, guys.
+1:17:01Let's continue, guys.
+1:17:02So, we have all understood the concept of structured and unstructured.
+1:17:07And unstructured.
+1:17:21Let's continue.
+1:17:36Let's continue.
+1:17:38Let's continue.
+1:17:39See, one very miss.
+1:17:50One very big misconception is that people think unstructured means it is completely
+1:17:58un-understandable by the machine.
+1:18:01But is that the case?
+1:18:04That is not the case.
+1:18:06Structured is definitely easier for machine to understand.
+1:18:10Structured data is definitely easier, well-organized,
+1:18:14but that doesn't mean that unstructured is really complicated.
+1:18:17No, it is good enough.
+1:18:19Okay?
+1:18:20So, unstructured data is very much understood by the machine as well.
+1:18:28So that's why, as you see, most of the AI applications are obviously since years they have started
+1:18:34to move beyond text.
+1:18:36Remember, every AI model started with text, okay, GPD and everything.
+1:18:42But now they have moved far beyond text.
+1:18:45They are progressing very, very faster, very, very quickly with the rest.
+1:18:50to images with respect to videos.
+1:18:53Have you seen so many videos are getting generated using AI?
+1:18:57How many, so many, you know, so many what to call it?
+1:19:04Ads.
+1:19:06So many ads are getting generated using AI.
+1:19:09So many things are being moved on to AI.
+1:19:12Okay?
+1:19:13For you guys, today's lecture is a bit theoretical.
+1:19:15I hope you understand.
+1:19:16Okay?
+1:19:17Today we have kept it to be a bit theoretical.
+1:19:19it theoretical because today we are understanding this world of data science. Is that clear?
+1:19:24Otherwise, you'll think, sir, today we are not doing any code. Okay. It is meant to be like this only.
+1:19:28Okay? It is meant to be like this only. Although there is some statistical part which I would like to
+1:19:33introduce. Okay. Sure. So let's do certain things quickly. Okay. So I'm giving you a list of
+1:19:42numbers. You write a code yourself. Don't look at my code. You write a code to find the average.
+1:19:49for this.
+1:19:51Please write a code to find the avalanche.
+1:19:58Chalom. And share it with me on chat.
+1:20:19Write a code. Don't tell me the average. You have to write the code to find the average.
+1:20:34You have to write the code to find the average.
+1:20:49Thank you.
+1:21:19Thank you.
+1:21:49Very good. Okay.
+1:22:04So, so in the last question, I created a variable called someone. Okay. I wanted. I wanted to tell you one. Okay. I wanted to tell you on concept, but I thought I'll tell it to you later on.
+1:22:19So, sum is not a good variable, first of all. Can someone tell me why? I'm telling you a very, very counter
+1:22:26intuitive fact. Some is not the right variable. But why?
+1:22:49Thank you.
+1:23:19Very good. There is a function. There is a function in Python called some. Okay. There's a function in Python called sum. So that's a function in Python called sum. So that's why we don't, we don't prefer such variable names, which are already used keywords. Okay. So I will create another variable called SN. I will initialize it to zero. I'll say for every number in numbers, okay, for every number. For every number.
+1:23:49in numbers, sum plus equals to n. And finally, I'll divide SM by count, which is length of numbers.
+1:23:59Numbers, oh, sorry, I didn't try and this.
+1:24:04Okay?
+1:24:07Okay.
+1:24:08Can you manually check and confirm?
+1:24:10If the 30 is the correct average, if 30 is the correct average.
+1:24:15If 30 is the correct average.
+1:24:19Thank you.
+1:24:49confirm okay. Now there is a function called sum. So if I do some of numbers, okay? What did I get? What did I get? What did I get? What did I get? What did I get?
+1:25:19And this is the reason I told you that you should never create variables with the name of the functions.
+1:25:28Did you see that I got an error? Did you see that I am getting an error here?
+1:25:49Okay?
+1:25:50The reason is because I have modified this to be a variable to store integer, okay?
+1:25:57So if you go back in my notebook, some is a variable who is storing an integer, okay?
+1:26:01So actually, I should have called it SM, okay?
+1:26:06I should have used a different variable here.
+1:26:08I knew it that time itself, but I wanted to show you this problem, okay?
+1:26:12So now if I say run all, okay?
+1:26:15Actually, I'll have to restart this notebook.
+1:26:17But if you'll go and if you'll open a new notebook,
+1:26:19this function will run very, very properly.
+1:26:22Is that clear?
+1:26:23You can take it from me.
+1:26:25Go and create a new notebook and there you try to write some.
+1:26:28So it will give you the proper, it will give you the proper answer.
+1:26:32Okay?
+1:26:34The second function that I used was length.
+1:26:36What is length doing?
+1:26:38Lent is telling you the number of elements in an array.
+1:26:43Okay, length gives us the number of elements in an array.
+1:26:48Okay?
+1:26:49that is what length is doing okay the number of elements in a data type but we can do
+1:26:55this in a very easy way using num pi how many if you have used number before we'll try to use
+1:27:02num pi okay so what is numpy number so what is num pi is num pi stands for numerical python
+1:27:15what does numpy stands for numerical python
+1:27:19please write it on the chart num pi numerical python one it is a library provided to us by
+1:27:27python which is known to be efficiently working with numerical data not just numerical data you can work
+1:27:34with other types of data as well but it is very efficient for numerical computation that's what
+1:27:41it's called num pi numerical python okay okay
+1:27:49So all I have to do is I have to say import num pi as np import numpy as nb.
+1:27:59That is what we need to do.
+1:28:03Import numby as np.
+1:28:05Okay?
+1:28:06Then let's say you have this list.
+1:28:11You have this list, okay?
+1:28:13If you want to convert this into a numpy array, all you have to do is to do is you have to
+1:28:19write okay a equals to np dot array this is a function you need to use np dot array okay i'm just
+1:28:26teaching you a few new things okay we'll dive deep into depth in the upcoming sessions
+1:28:32and i will pass this over here how many if you notice what happened
+1:28:36please take some please take some time to understand what i've just written
+1:28:49Please take some time to understand what I have just written.
+1:29:19Thank you.
+1:29:49okay what i have done what i have done i have created a python list and i have done
+1:30:00a equal to np.rray np.rray is the name of the function and i have passed this list within it
+1:30:06okay so now if i check type of numbers what is it come on you know what you know what uh
+1:30:15you know what type function does
+1:30:19you know.
+1:30:21Thank you.
+1:30:51list, okay, data type of this is list.
+1:31:06But if I do type of, if I do type of A, it will be numpy.
+1:31:11D.D. Erring.
+1:31:13So, understood it, guys.
+1:31:21Thank you.
+1:31:51Okay?
+1:31:58So it is a numpy array.
+1:32:01Okay?
+1:32:04Now, why I am converting this to NumPy array?
+1:32:08Why I am converting this to NumPy array?
+1:32:11Because I want to tell you that NumPy provides you with way much more efficient way of performing the numerical computation.
+1:32:20numerical computation, which I just told you, right?
+1:32:23So in Numbai, all you have to do is you have to write np.mpea mean, and you have to provide the Numbai array into that.
+1:32:31Okay?
+1:32:31And when I run this, I've got NP. Dot 64, 30.0.
+1:32:37Okay, np.dot 464 is just telling you the data type.
+1:32:40But the, but did you see the answer is 30.0?
+1:32:4430 is the answer only?
+1:32:47Clear, are, Dostov?
+1:32:49We have got the same.
+1:32:50answer 30.
+1:33:15Okay. Okay. So, NPR 430. Okay. So that's, okay? So, okay? So, yeah. So, that's it.
+1:33:20how we can easily do the mean using Numbi.
+1:33:25The second important point is median.
+1:33:29The second important data point that we need to understand is median.
+1:33:33What according to you is median? Tell me.
+1:33:38What is median according to you is median?
+1:33:50midpoint of data organized in ascending or descending order. That's a beautiful answer. That's a beautiful answer.
+1:34:20answer.
+1:34:27Okay.
+1:34:27Yeah.
+1:34:28Median is not just simply the middle value of the data guys.
+1:34:33Median is not simply the middle value of the data.
+1:34:36That's a very, very big misconception people have.
+1:34:40It is the middle value of the sorted data.
+1:34:43Median is the middle value of the sorted data.
+1:34:48Okay.
+1:34:48So if I give you.
+1:34:5040, 10, 90, 30, 50. Can you tell me what is the median of this data?
+1:35:20Very good.
+1:35:27So for median, we'll first arrange them in order.
+1:35:50So, what is sorted order?
+1:35:52Okay?
+1:35:5310, 30, 40, 50 and then 90.
+1:35:59So this is my sorted order.
+1:36:01And then the middle value is 40.
+1:36:03So median is going to be 40.
+1:36:06Is that clear?
+1:36:09Is that clear?
+1:36:10Okay.
+1:36:11How can we find median using NUMPI?
+1:36:14So all we have to do is, okay, write a code.
+1:36:17Chalo, guess it.
+1:36:18Write a code to find the median using.
+1:36:20number. Whatever you, whatever you know, from whatever you know, from whatever you know, from whatever you know.
+1:36:50Thank you.
+1:37:20very good okay so first we'll try to convert this to a number array so we'll say
+1:37:25v equals to np dot array okay and just provide this list of numbers within that okay not
+1:37:32not necessarily in sorted order whatever order is given to you okay and you just do np dot median
+1:37:38again np dot median b okay and we are getting 40.0.
+1:37:44can i have a quick yes on the chat guys see i am teaching you some statistical terms along with that
+1:37:50that I'm teaching you how to compute them using NAMPi because NAMPai is the
+1:37:55library that we are focusing.
+1:38:00Okay. But now here comes a very important question.
+1:38:05Okay, here comes a very important question. Is it always possible?
+1:38:11So any doubts in median? So will this be always possible? Will this always be possible? Will this always be possible?
+1:38:20No. When will this not be possible?
+1:38:50Thank you.
+1:39:20Very good. No, guys, means you are you are deviating from the question.
+1:39:39My question is, will there always be a middle value in the given data?
+1:39:50In which type of data there will not be any middle value?
+1:40:04String how from guys? String? Come on, guys.
+1:40:08Medium is for numerical data.
+1:40:11Medium cannot be for a string, for text data. It doesn't make any sense, right?
+1:40:17Very good. When there are even number of data.
+1:40:20points. Do you agree? When there are even number of data points, there will be no concept
+1:40:26of middle value. The concept of middle value is only for all.
+1:40:29Okay? Okay. So the question comes, sir. So is it the case that we cannot find median for a
+1:40:47for a for an array having even number of elements we can okay we can okay so
+1:40:58suppose suppose suppose suppose if I add one more value here okay okay 80 okay and if I run this
+1:41:09so the median came up to be 45 okay so how it came how do we find the median of a all the number
+1:41:17of elements. So it is the average of the middle two values in the sorted sequence.
+1:41:23Average of the middle two values in the sorted sequence. So the sorted sequence will be what?
+1:41:32Come on guys. I'm manually telling you the sorted sequence will be 80 will come here.
+1:41:41Okay, 80 will come here. So the middle two values will be 40 and 50. So 40 plus 50. So 40 plus 50
+1:41:47divided by two. Can I have a quick yes? After this, you should never have any confusion
+1:41:55around a median because median is very, very frequently used metric. Okay? It's a very, very frequently
+1:42:03used metric. Or let me answer that why it's frequently used metric. Okay. I'll also answer that.
+1:42:10I will also answer that. But are you on the same pick so far? Then I will answer why it is a
+1:42:17preferred choice at times. Okay. So formula wise, have you all understood both median and me?
+1:42:29Float 64 is the data type for a decimal number in Numbi. Okay, that's why it is totally.
+1:42:3864 refers to the number of bits, but we don't, but if we don't want to get into depth of it, it's not needed. Okay.
+1:42:45It's a very famous intervie question. Are you ready for it? Median versus me?
+1:43:04Let's go. Okay. If I ask you, do, do you understand, first of all, how median and mean both are getting created?
+1:43:11Because the formula is important. Otherwise, you will not understand the difference.
+1:43:15Thank you.
+1:43:45Okay. Chalo, some of all the numbers divided by the number of the number of elements. Okay? Now listen to my question.
+1:44:15Okay. Listen this very careful.
+1:44:21Suppose I give you array equals to 10, uh, 80, comma, 50, 50, 10, 10, 40, 20. Okay. First of all, tell me the
+1:44:42First of all, tell me the mean and tell me the median. Come on, we'll go very, very, very, very systematically.
+1:45:12Thank you.
+1:45:42Okay. Okay.
+1:46:01Median and mean, so, 20 plus, 20 plus, 40 plus, 40 plus 40 plus 40 plus 20 plus 20 plus 20 plus 20 plus 20 plus
+1:46:1220 divided by 5. Okay. So 80 plus 100, 200, 200, 200 by 5, 40. And the middle
+1:46:26value is also 40. Oh, wow. What a beautiful example. Guys, I had no intention. I had no intention to
+1:46:33make both of them equal, but yeah, the data set I somehow chose like that. Okay. Both are 40. Now this is the best
+1:46:40example. Now this is the best example actually. Okay. Both are 40. Okay. Come on, come on. Everyone
+1:46:48participate. I'll tell you some magic now. I'll tell you some magic. It's a very famous interview question.
+1:46:55Okay. It's a very, very famous interview question.
+1:47:01Okay. Okay. Okay. Chalo. Now, to this, to this, to this, if I add one more data point.
+1:47:10which is 10,000. You tell me the value of median and mean both now.
+1:47:40Thank you.
+1:48:10So, median 45, mean, 1,700, okay. So, okay. So, so let me do.
+1:48:40Let's avoid unnecessary calculation.
+1:49:101,700 is the mean. And what is median?
+1:49:16You get, the sorted A? So I have sorted to the array. Okay? So the middle two elements are 40 and 50.
+1:49:23So the median is...
+1:49:31I'm just validating for you, for your own good, 45.
+1:49:36How many of you observe this? Come on, go on. Now I'm arriving to the...
+1:49:40most important conclusion between these two metrics. Are you on the same page? Okay?
+1:49:47Okay? So do you agree that this 10,000 is a very unusual data point as compared to the remaining
+1:49:56data points? This 10,000 is a very unusual data point for this particular data set.
+1:50:10for this particular data set. All right? So this is what we call as an outlier.
+1:50:18Write this on the chat. Outlier. Outlier means it is not in relevance to the pattern of the data.
+1:50:27Okay? Outlier. And we say that that person is an outlier. He's not, he's not like us. He's not like us. He's an outlier.
+1:50:36Okay? So this term is an outlier. So the most important interpretation,
+1:50:40question is that which among median and mean is sensitive to outliers? Sensitive means
+1:50:49it drastically changes because of outlier. And guys, just give this example in interview.
+1:50:57They will be shocked. They'll be really happy. They'll be really happy.
+1:51:10mean is very sensitive to outlier. Median is very robust to outliers. And that's what makes
+1:51:21median a good choice at times. Okay. So just because of an outlier, okay? Meet changed from,
+1:51:32mean changed from 40 to 1,700 guys, 1700. And median changed from 1,700. And median changed from 40 to 1,700.
+1:51:37and median changed from 40 to just 45.
+1:51:42Understood why I gave you this example.
+1:51:45Because both were 40. And same data set, one became 1,700 and 1 is 45.
+1:51:53So this makes median robust to outliers.
+1:51:57Okay.
+1:52:00Median is comparing heavily more robust.
+1:52:07to outliers as compared to me.
+1:52:12It get a very important distinction.
+1:52:14Now, you might as, sir, why?
+1:52:16Because when you want to, when you want to consider the salary of a company, what would be a better metric?
+1:52:23Salary.
+1:52:24Suppose you want to come up with a number, what should I expect from this company?
+1:52:30Will median be good or will mean be good?
+1:52:32Tell me hypothetically.
+1:52:34Because many people make mistake.
+1:52:36Many, many people.
+1:52:37make mistake. Median, not mean. We have this habit. We have this habit where we always try,
+1:53:07mean, but that is not the right median. Okay, why? Someone is asking why? Because do you agree that some person can get a very, very extremely high salary because of their credentials, because of something, because of the opening at that time?
+1:53:37So, because of that person, your salary expectations will skyrocket.
+1:53:43Let's say the CEO salary is also added on Glass Door.
+1:53:46Glass Door is a platform where you see salaries.
+1:53:48So because of the CEO salary, the average will be extremely high.
+1:53:53But that would have set wrong expectations.
+1:53:56So you should consider median when there is chances of outliers.
+1:54:00Can I have a quick yes?
+1:54:01Wherever there are chances of outliers, we will prefer median over me.
+1:54:06And 90% of the people make mistake, but you guys are smarter because you know this concept.
+1:54:12Okay. So with this, my dear, so, I would like to end today's discussion. I really hope that this added
+1:54:18value, because again, means I tried to make it as intuitive and as useful as possible for you guys.
+1:54:25Okay. Please share your honest feedback with us and see you all tomorrow.
+1:54:30Okay. In tomorrow's session, we'll continue from more amazing topic. So how was it experienced,
+1:54:35also please be very honest and let me know. As always, I really tried to make it intuitive
+1:54:41because these examples that I'm giving you are very much realistic. Okay. So I try to relate it to
+1:54:47relate it to the real world as much as possible. So thank you so much. And please keep practicing,
+1:54:53guys. See you all in tomorrow's session. Okay. See you all there. Once again, goodbye. Take care
+1:54:59and all the best. It was really an amazing experience for me. I hope you enjoyed and you learned as well.
+1:55:05Thank you so much.
+1:55:08Goodbye and take care.
+1:55:11All the best. Thank you so much, guys.
+1:55:14Yeah, I have already shared the link to the notebook.
+1:55:16Okay. I'm re-sharing it.
+1:55:20Again, already shared.
+1:55:22Thank you, guys. Thank you. Goodbye. Take care. All the best.
+1:55:27See you all tomorrow.
+1:55:29Thank you so much. Goodbye. Goodbye.
+1:55:35Take care, guys. Take care. Thank you so much. All the best. Excellent session.
+1:55:41Thank you so much. It means a lot. Thank you.
+1:56:05Thank you.

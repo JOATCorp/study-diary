@@ -1,0 +1,894 @@
+0:00A great, a good.
+0:07Awesome, awesome.
+0:19Let me share my screen, though.
+0:30Can you see my screen, friends?
+0:33Please confirm on the chat.
+0:46Awesome. So, first of all, guys, how was a weekend? I hope you all have enjoyed your Saturday so far, Saturday and Sunday so far.
+1:16Okay? Awesome, awesome. Oh, give me a second. Let me just switch on the lights.
+1:27Awesome. So let's get started, so.
+1:40So today is our lecture number three, I guess.
+1:46Uh, no, today is lecture number, uh, so yesterday there was no session, right?
+1:51Yeah.
+1:53So that session will be adjusted on Friday evening, okay?
+2:00I hope you all are informed about that.
+2:03Okay?
+2:04Yeah.
+2:05So this is 1.4.
+2:07Okay.
+2:08So how many of you are super-duper ready and excited guys?
+2:11Give me a quick, yes or no?
+2:13Happy teachers say.
+2:14Thank you.
+2:15Thank you so much.
+2:16means a lot. Wish you guys is the same. Nice, nice. Okay, great. So guys,
+2:32what was the topic that we have learned in the past session? Can someone confirm that?
+2:41Let's see how many if you remember that?
+2:46If else, right? Conditional statements, we have talked about that in very good depth, right?
+3:04Okay?
+3:08So let's have a quick recap, do so let's have a quick recap.
+3:12Okay?
+3:13So what have we studied is, so let me write there.
+3:15So let me write recap.
+3:26Yeah.
+3:27So what we have studied is if some condition, so if 4 is greater than 2, okay, print A, else, print B.
+3:40So this was the simplest condition statements that we started with simply if else.
+3:44else, okay? So there is only one condition. There is only one condition. If that condition is true,
+3:52the outcome will be true. The code will enter the if statement, otherwise it will enter the else statement.
+3:59As simple as that. Right? As simple as that.
+4:07Okay. So what will be the outcome in this particular case?
+4:13Okay, because 4 is greater than 2 is a true condition.
+4:38Okay?
+4:39On the other hand, if I just flipped this sign.
+4:42If I just flip this line, if I just flip this sign, what will be the outcome?
+4:50So 4 less than 2, 4 less than 2 is a false condition, right?
+5:024 less than 2 is a false condition. So it will enter the else block.
+5:11So when I run this, it will be B.
+5:18Okay?
+5:21Sure.
+5:22Then I introduce something called eliph.
+5:25Because when there are multiple conditions to be checked, we have something called eliph.
+5:29Okay?
+5:30So if 4 less than 2, print A, okay?
+5:36Elf, 4 is not equal to 2.
+5:40print b else print c what will be the outcome for this
+5:50c are you sure b c
+5:56now guys one answer only
+6:01b
+6:03b
+6:10B is the right answer.
+6:14B is the right answer, though. Why?
+6:18Because if 4 is not, 4 less than 2 is a false condition, okay?
+6:244 not equal to 2.
+6:274 not equal to 2 is a true condition.
+6:31So it will get stuck at this stage.
+6:34It will get stuck at this stage.
+6:37Okay?
+6:39Okay.
+6:40Is that clear, Dosto?
+6:47Okay.
+6:48Now let's talk about something called loops.
+6:52Okay?
+6:53I'll introduce you to the amazing concept of loops.
+7:00Okay?
+7:01First of all, can you share a code where you have to print high five times onto the screen?
+7:09You know,
+7:11you know,
+7:12and
+7:13you know,
+7:14Thank you.
+7:16Thank you
+7:18Thank you
+7:20Uh
+7:22You
+7:24From whatever I've taught you.
+7:39From whatever I've taught you.
+7:53So, very good.
+8:23know that I can just print something onto the screen like this. And if I want to do this five
+8:28times, so print high, I just want to do this five times three, four, five. Okay, I just want
+8:35to do this five times. So one, two, three, four, five. Is that what those two? I just want
+8:41to print high five times onto the screen. So one, two, three, four, five. One, two, three, four, five.
+8:48Clear had those two? Clear two. Okay.
+8:53Awesome. So this is quite easy, right? Because I can just copy paste. So not a big day. I can just copy paste, right?
+8:58But if I want to print, if I want to print one, two, three, four, five onto the screen.
+9:04Okay. So print all the numbers, all the numbers from one to five.
+9:14Each, each on a new line. Each on a new line.
+9:22Okay. Okay. Can you please?
+9:23please write code for this. Print all the numbers from one to five, each on a new line.
+9:53Thank you.
+10:23back slash n. Okay. Very good. So there are many ways. There are many ways. The first. The first way. The first way is, there are many ways. The first way is, there are many ways. The first way is,
+10:53I can say print one. Okay. I can copy this paste, paste, paste, paste, paste.
+10:59Take it? I can say two. I can say three. I can say four. I can say five. And this way, one, two, three, four,
+11:06five gets printed onto the screen. Take it. Second way, as you guys have written, one, then backslash
+11:13N. Take it. So actually, everything within the quotes. One, backslash, and two, backslash, backslash, and three, back slash and four.
+11:23back slash and five. Okay. Do you agree? These are the two ways from whatever we have learned
+11:29only that much, nothing new. From whatever we have learned, these are the two ways we can do that.
+11:37Right? But guys, my question is, is this feasible?
+11:53Not at all. Even if I want to print one, this is not a feasible thing to be done.
+12:23it is not something you can easily do, right? So whenever we want to repeat some task,
+12:30okay, here the task is printing the numbers, okay? So whenever we want to repeat the tasks,
+12:35what we do is we make use of something called loops. So are you ready to learn this amazing
+12:40technique called loops? It's really, really useful. Okay? So let's try to use the concept of
+12:48loops. Okay? So there are two types of loops that.
+12:53we have in our syllabus. The first one is for loot, okay? And the second one is
+13:00wild loop. So we are going to learn both of these types, one by one. Okay, we are going to learn
+13:07both of these one by one, okay? So first of all, whenever we have a loop, okay? Let's talk about
+13:16wild loop first. Okay, let's talk about wild loop first. Okay, let's talk about wild.
+13:23loop first. In my loop, there are three important things that we need to focus on. The first one
+13:29is the convenience. The first one is the initialization. The initialization. The second one is
+13:38condition. And the third one is updation. Understand. These are the three important points
+13:48that we need to understand. Initialization, condition,
+13:53and updation. Initialization, condition, updateion.
+13:56Okay? Initialization, condition, updation. So first of all, initialization means what do you want to the loop to start with?
+14:20okay some some number some word anything okay okay what is that initial value that you want the
+14:31loop to take okay so in our case what is the initial value in the previous in the previous
+14:37question this question in this question what is that initial value one okay so i equals to
+14:46one this is my initialization
+14:50i equals to one is my initialization okay the second step is condition condition
+14:57means what condition you need to check okay so in our case while i is less than or equal to
+15:09five so while i is less than or equal to five until and unless this gets false or i should say till
+15:18the time this is true the loop will keep running till the time this is true the
+15:24loop will keep running is that clear till the time it is true the keep the loop will keep running
+15:32okay okay now what is the task that we need to perform so within this the task comes
+15:48presentation.
+16:18We need to print.
+16:22So we will print.
+16:24So we will print I.
+16:26Okay?
+16:27What is I?
+16:28Is I a fixed value or a variable?
+16:48i is a variable okay so it will print whatever value i has taken again it will print whatever
+17:07value i has taken take it and then we'll do update i plus equals to one okay so i is starting from
+17:15one while i is less than or equals to five
+17:18print i and i plus equals to one so is this clear so this is your initialization okay this is your
+17:30initialization this is your condition and this is your updation okay so let me run this and isn't
+17:38this crazy guys isn't this crazy though isn't this crazy though isn't this crazy also
+17:48you know.
+17:50You know,
+17:52you know,
+17:54Okay.
+18:24I plus equals to 1 okay how many if you know what i plus equals to 1 means so do you
+18:30remember I told you the smart assignment operators how many if you have attended that lecture
+18:36yes or no okay I told you that i plus 1 is an alternative to i equals to i equals to i plus 1
+18:46so whenever there is whenever there is some same variable on the right and the left you can just do plus
+18:52plus equals to minus equal to like that
+18:54is that clear you can write iqosso i plus one as well that's also fun okay so it will take one then it will become two then it will become three then it will become four and so on
+19:24Okay.
+19:38Chal. Awesome. So are you on the same page? Is the basic clear? Is this basic clear?
+19:54Okay. Now if the basic is clear, do one thing. Do one thing.
+20:01Quickly write the code to print high five times onto the screen.
+20:24Thank you.
+20:54Please write the code, guys.
+21:24So my dear guys, gear, is there any, is there anything to do with the value of I? Do we care about the value of I?
+21:35Or do we care about the number of times it should print?
+21:54So we only care about the count, okay? So I'll say I equals to 1, while I is less than or equal to 5, okay? Is this sufficient? Is this sufficient also? Because, is what? Is this sufficient also? Because this is what many people do? Is this sufficient?
+22:24What is the problem here?
+22:54Very good. Very good. Okay? If I don't write I equals to I plus 5, if I don't write I equals to I plus 5, do you agree? Do you agree those though, that this will keep running? This will keep running? Because this condition will never get false.
+23:24This condition will never get false also.
+23:31Yes or no? So this is what we call as an infinite loop.
+23:39Okay? This is an infinite loop.
+23:54Okay? This is an infinite loop. Do you want me to run this? Let me run this. See, it will keep running. See, it will keep running. It keeps running, keeps running, keeps running, keeps running, keep running, keep running.
+24:06Hence fruit, okay? So I will just cut it down here.
+24:11Okay, so let me comment this out because you should not run this.
+24:14Okay? Sorry.
+24:16Sorry. I will just comment this out. Okay?
+24:22Okay? So this is an infinite loop. Okay, this is an infinite rule.
+24:28So what would be the correct variant of this code?
+24:52We just need to provide with an updation step to I plus equals to one.
+24:58Okay?
+24:59Now it will work absolutely fine.
+25:01So are we all on the same page, dostow?
+25:05Are we all on the same page, though?
+25:09And more importantly than that, as I told you, that the starting number doesn't matter.
+25:14Okay? So even if I started at 10, okay, what changes do I need to make here?
+25:19You still make it run?
+25:21still make it run?
+25:2215.
+25:36I just need to make it 15.
+25:39So it will run 10, 11, 12, 13, 13, 14, 15.
+25:44Actually, 6 times.
+25:45So I will have to make this 14.
+25:47Okay?
+25:48Or I'll have to make this strictly lesser like that.
+25:50Like that.
+25:51Okay?
+25:52Then it works fine.
+25:53Is that clear my idea, those two?
+25:54Is that clear, my dear, those two?
+25:57Is that clear my dear, friend?
+26:17Is that clear, my dear, friends?
+26:19So this is all about while loop.
+26:21There is nothing much to be worried in my loop.
+26:23Just take care of initialization, condition and updation and you'll be sorted.
+26:27But shall I give you one more question?
+26:29Are you ready for one more question?
+26:32Okay?
+26:35Write a code to print all the even numbers
+26:42between 1 to 10, both included,
+26:47I mean that one and 10 is part of the range.
+26:51So tell me, how will you do that?
+26:53Please write the code.
+26:54Directly write the code and share it.
+27:17You know,
+27:19You know,
+27:21you know,
+27:23You
+27:25You
+27:26You
+27:28Thank you.
+27:58Thank you.
+28:00Thank you.
+28:30Okay, very good.
+29:00So, very good.
+29:18So guys, how many figure it that there are multiple ways to write the same code?
+29:23There are many, many ways you can write this exact same code.
+29:30okay so i equals to one again while i is less than or equal to 10 take it print
+29:41i print i i plus equal to one the code that i have written what will this exactly do
+29:51just tell me that the code that i have written what will it do
+30:00it will print 1 to 10 okay this will print 1 to 10 1 to 10 this code will print 1 to 10
+30:13okay now if i make slight changes in this code okay because I want to print all the
+30:19even numbers enough so do you agree that I can increment each time by 2 do you think
+30:25that's a good option each time increased by 2
+30:30The problem is that you are starting with one.
+31:00and one is actually an odd number okay one is actually an odd number so it is one is actually an odd number
+31:05so it is one three five seven nine clear is though one three five seven nine why
+31:14what is the mistake here because plus two is a good is a good right thing to do so what is
+31:22is a mistake here plus two is the right thing to be done so what is a mistake
+31:25very good the first even number between one to 10 is what the first even number between one to 10 is two
+31:53okay so the first even number
+31:55first even number is two so i should start with two i should start from two okay and each time
+32:03plus equals to two so two four six eight ten is that clear my dear to so so so
+32:2524 six eight ten that's it two four six eight ten and can i say this is exactly what
+32:35we were looking about to do this is exactly what we wanted to do okay can i say this code you
+32:46have just written is for what can you tell the question for this can you tell the question for this can
+32:53you tell the question for this answer
+33:23very good this is to print all the all the numbers all the numbers
+33:39all numbers from one to ten okay included both okay so i'm so i hope you have understood this
+33:53is suppose i restrict you suppose i restrict you to do plus equals to one how can you do
+34:00that then suppose you have no option to do plus equals you you are not allowed to do that
+34:05that then how will you do it
+34:23loop over all the numbers from one to ten okay i can look over all the numbers from one to ten
+34:44and then i can filter it out using the mod operator does that make sense to you
+34:53Does that logic make sense to you? Okay. Okay. Okay, okay.
+35:23goes to one i will still start with one but before printing i will put a condition if i mod
+35:30two equal to equal to zero enough because i'm checking for an even number so if i mod two equal to equal
+35:36to zero then only i will print i onto the screen now this code makes sense of so does this code make sense to
+35:49so yes yes yes yes yes yes so two four six eight ten two four six eight ten
+36:12oh yeah hit this two okay is this making sense so there are many many ways to do
+36:19the same task to do the exact same task okay different logic applying if condition
+36:29yes so you have put a filtering criteria i will check all the possible numbers between
+36:34one to ten but i will only filter out to those numbers which are following this criteria which
+36:39is i mod 2 equal to equal to zero can i have a quick case so so
+36:49Yes?
+36:50is clear?
+36:59Awesome.
+37:00Awesome, awesome, awesome, awesome.
+37:02Very good, guys, well done.
+37:04Very good guys, well done.
+37:07Very good guys, well done.
+37:10So, so now we are all set to move on to the fore loop.
+37:29Now we are all set to move on to the for loop.
+37:35I hope you all are ready as well.
+37:37So, as I told you, that there are three major elements of writing any loop, okay, which
+37:42is initialization, condition, and updation.
+37:47Okay?
+37:48So now, in four loop, we write all the three in one single line.
+37:55Okay?
+37:55So for I in range, this is the syntax.
+38:00For I in range, start and start, start.
+38:07End and update.
+38:09I'll tell you one by one, start and and update.
+38:13Take a print I.
+38:14So what I'm trying to say is, I start with 1.
+38:20I end at 5 and I will do plus 1 each time since it has started.
+38:26So can you guess the outcome here?
+38:30Can you guess the outcome here?
+38:37Okay.
+39:07One to five, there are five numbers, right?
+39:19But here is the thing, guys.
+39:21Here is the thing.
+39:23Listen very carefully.
+39:25When you write using this syntax, this part is excluded.
+39:31Can you write yes on the chat?
+39:33This part is excluded.
+39:37This part 5 is not included. It is excluded.
+39:48Okay?
+39:49This is excluded.
+39:51So when I run it, as you can see, it is going from 1 to 4 only.
+39:595 is not part of the output.
+40:03Clear, heck it does 2.
+40:04Is that clear those 2?
+40:07Is that super-d-up-clear of this one?
+40:37Okay, so please once again. So what I'm playing is, guys, so imagine, so imagine this range is a new thing for you, right?
+40:54So whenever I use range function, the first parameter within the range is start, the second
+41:00parameter is end, and the third parameter is.
+41:07uh what to call it jump or start and step is that clear start and step
+41:21starting point ending point step size start and step
+41:29take it but this start is included but the end is exclusive exclusive exclusive means
+41:37This end number is not part of the loop.
+41:42Is that clear?
+41:48Is that clear?
+41:49This end part is not part of the loop.
+41:53It is one before that.
+41:56You will end one before that.
+41:59You will end one before that.
+42:03That's the syntax, Muhammad.
+42:06Because there's no reason to that.
+42:07that is the syntax.
+42:14So understood why we went only till four year?
+42:17Yes or no?
+42:19Why we went
+42:24until four year?
+42:27Oh, sorry, print high five times onto the screen.
+42:32Okay, print high five times onto the screen.
+42:35Please do that.
+42:36Please do that.
+42:37using using using the for loop. Please do that task using the follow.
+43:07Thank you.
+43:37Very good.
+43:381.6.
+43:39That's absolutely correct.
+43:41Okay.
+43:42So for I in range 1.6.1 because each time I want to increment by one, okay?
+43:53Print high.
+43:55Print high.
+43:56One, two, three, four, five.
+43:58Super duper clear, hey, dude, too,
+44:02super duper, clear.
+44:04Okay, just two.
+44:05Just do pretty clear.
+44:06Just two.
+44:07She printed to prickly or you just don't know.
+44:09Everyone super double clear.
+44:16Okay?
+44:20So you are printing high five times onto the screen.
+44:23Now, do I care about the numbers?
+44:25Do I care about the value of five?
+44:27No, I don't care.
+44:28Okay.
+44:29So even if I start with three and I can go till nine.
+44:33So three, four, five, six, seven.
+44:36So I can go till eight.
+44:38Okay?
+44:39And even this will do the same task for me.
+44:42It will print high five times onto the screen.
+44:45So can you confirm if I am making sense to you, Drozoo?
+44:50If I am making sense to you, though, yes or no?
+44:54Yes or no? Yes or no.
+44:57Okay?
+44:59Okay.
+45:04So, so write a code.
+45:05So write a code to print all the numbers from 2 to 10.
+45:10Using the follow.
+45:35Thank you.
+46:05very good to print 2.11.1 sorry for i in range 2.11.1
+46:19take it print print i
+46:22i okay so all the numbers from 2 to do 10
+46:27because i went till 11 and 11 is excluded
+46:31I have went till 11 and 11 is excluded
+46:34excluded. Is this making sense to you those though?
+46:38Come on guys, come on tell me, tell me.
+46:43Suppose I wanted to print them space separated.
+46:46Then what will I do?
+46:49Suppose I want to print these numbers space separate.
+47:04Print, okay, but do you write an outside print?
+47:32Is that the right syntax to do?
+47:36Do you write end outside the print statement?
+47:39No.
+47:40Okay?
+47:41So we have something called the end keyword.
+47:44Have I taught you about end keyword?
+47:46I think I have in the first lecture, right?
+47:48In the first lecture, I've taught you about the end keyword.
+47:51I have given you a hint, right?
+47:55Yeah, I have given you hint, but not the code.
+48:01So now we'll learn something called the end keyword.
+48:05So do you agree that when I print something, it is by default printing everything onto the new line?
+48:11And every print.
+48:12So when I say print, so when I say print 1 and when I say print 2,
+48:19so 1 and 2, each gets printed onto the new new line.
+48:31So what is happening here is, by default, okay, by default,
+49:00the end keyword is a new line. That means whenever this print statement ends, it will move
+49:07the cursor to the new line.
+49:09When this print statement end, it will move the cursor to the new line. Is that clear?
+49:16Every time it will move the cursor to the new line.
+49:21Every time it will move the cursor to the new line.
+49:32But it is not mandatory that every time we would like to have it on the new line.
+49:51Okay, okay?
+49:52Sometimes we want it to be printed space separated.
+49:55Okay, okay?
+49:56So what we'll do is we'll say print 1, okay?
+50:01And end equals to space and then I'll say print 2.
+50:06Okay?
+50:07Like this, suppose.
+50:09So this will be 1, space 2.
+50:12Understood, guys?
+50:14So what is happening here is whenever you specifically write something in the end,
+50:19whenever you specifically write something in the end, whatever, space, character, alphabet, new line, whatever.
+50:27Okay?
+50:28Whenever you print something, whenever you put something in the end, okay?
+50:33That print statement will end with that.
+50:36This print statement will end with that.
+50:39Okay, okay?
+50:44So if you have understood it, tell me,
+50:48Tell me, what will be the outcome for this?
+51:18one, two and three on the new line.
+51:38Are you sure?
+51:40Three should be on the new line?
+51:43Let's see?
+51:45Absolutely correct, just the right?
+51:47Absolutely correct.
+51:52I don't know.
+51:56Is that clear, do so?
+52:15Okay, okay.
+52:45The question was, what should you do it here now?
+52:48Now you have understood the concept of end.
+52:52So what is to be done here?
+52:54Here.
+53:15Thank you.
+53:45Okay.
+53:55I just need to spin and equals to space, okay.
+54:14So 2, 3, space, 4, phase 5, 6, and so on.
+54:19Okay?
+54:20And so on.
+54:22So are we all on the same page those two?
+54:44Are we all on the same page, so?
+54:51Are we all on the same page?
+54:54The other, oh, oh, oh, oh, oh, oh, oh, oh, oh, oh.
+55:00Okay?
+55:05Okay?
+55:07Chalo.
+55:08But now,
+55:10I want to teach you some special cases.
+55:13Are you ready for that?
+55:14that some special cases, okay?
+55:18Ready, ready, ready for some special cases?
+55:23Ready for some special cases, okay?
+55:28So if I do for I in range, 1.10 or 1.5, print I.
+55:40So how many parameters have a passed to range function?
+55:432.
+55:49And there should be 3.
+55:51And there should have been 3.
+55:53But I have only passed 2.
+56:13Yes.
+56:33So there are only two parameters, one and five.
+56:37There are only two parameters, one and five.
+56:41So by default,
+56:42the third parameter is the step size. What is it? Step size as 1. By default, the third
+56:49parameter is step size equals to 1. Take it? By default, the step size is 1. Okay? So
+56:59when I don't write anything, the increment's step is 1. The increment is by 1.
+57:07Okay? The increment is by 1. So it will 1, 2, 2, 3, 4.
+57:12automatically. The increment is by 1. Is this clear, those two? Is this clear or those 2?
+57:42Okay, okay?
+57:53Bindati is asking why 5 is not printed?
+57:57Oh, guys.
+57:58Go on, you know?
+58:00Why is 5 not printed?
+58:01Can someone answer that?
+58:04Why is 5 not printed?
+58:06Excluded?
+58:10The end is excluded.
+58:11excluded. Please remember that the end is excluded.
+58:39Okay?
+58:40Hmm.
+59:10Okay?
+59:11Let's go one more step ahead.
+59:14So if I only do this, if I only do this, if I only do this, so how many parameters have I passed?
+59:25So there should have been three, but I've only passed one.
+59:30So when I pass only one parameter, guys, when I pass only one parameter, the by default, the by default,
+59:40start is 0 and the by default step is 1. Is that clear? The by default start
+59:54is 0 and the by default step size is 1. Please remember that. The by default start is 0 and
+1:00:02the by default step is 1.
+1:00:10Okay.
+1:00:13Okay?
+1:00:14Okay.
+1:00:16So, so 1, 1, 2, 3, 4.
+1:00:19It will start from 0 because the default start is 0.
+1:00:25The default start is 0.
+1:00:29Okay?
+1:00:30The default start is 0.
+1:00:33The default start is 0.
+1:00:39Okay, okay, okay, okay, okay, head also, okay, okay, okay?
+1:01:091, okay? In fact, that's a very good question. So as I told you, and you can check it.
+1:01:15So you can just check it by writing 0, 5, 1, okay? It is same. Because as I told you, the by default
+1:01:23start is 0 and the by default step is 1. So both are, both are absolutely the same. Is that clear those
+1:01:31though? But are absolutely the same. Is that clear those two? Is that clear, those two? Is that okay, my
+1:01:38friends. So are you ready for one challenging question?
+1:01:44Okay. So here is the challenge question.
+1:02:02Print from 10 to 1.
+1:02:08each on new line, let's say, from 10 to 1.
+1:02:38Thank you.
+1:03:08Please write a code for this,
+1:03:38Thank you.
+1:04:08Very good.
+1:04:26So do you agree.
+1:04:28So do you agree the step size?
+1:04:32Print.
+1:04:34Print, print.
+1:04:37For I in range, 10, 0, 0, minus 1, okay, print I. 10, 0, minus 1, print, I. 10, 0, minus 1, print I. Okay? Okay. So it will start from 10, it will go till till 10. So it will start from 10, it will go till 1. Each time it will decrease by 1-1. Is that here those two.
+1:05:07Is that clear just to making sense, right?
+1:05:14Okay. Okay. Now, are you ready for one very important?
+1:05:34Okay?
+1:05:47So you have to do this?
+1:05:50Do this without using negative step size.
+1:05:58Let's see how we do it now?
+1:06:03Do this without using the negative step size.
+1:06:33Thank you.
+1:07:0310.0. How will this work? How will this work?
+1:07:20How will this work?
+1:07:2210.0?
+1:07:33That is a wrong answer.
+1:07:38Sir, no idea. Hint, please.
+1:07:40Count guys. You can do it.
+1:07:43You can do it.
+1:07:49Think about it.
+1:07:50You can use anything.
+1:07:52Okay.
+1:07:54Because when I will give you the answer,
+1:07:58when I will give you the answer, you will be shocked
+1:08:02how it can be so simple. That's why I'm not giving you direct answer.
+1:08:32Very good. D-Roges has given a very good answer and many of you have now given the correct answer.
+1:09:02So my dear though, so I have no option but to loop in the positive way, right?
+1:09:07So I can simply say for I in range, 1.10 comma, sorry, I need to print 10 to 1, huh.
+1:09:15So 0, 10, something, no, nothing, okay?
+1:09:22But what if I do 11, sorry, 10 minus I?
+1:09:26Won't that be really cool?
+1:09:29Weren't that be really cool?
+1:09:3110 minus?
+1:09:320, 10, 10, minus 1, 10, 2, 10, 10, minus 4, like that.
+1:09:36Won't that be really cool?
+1:09:37Just won't that be really cool?
+1:09:41Just a, don't that be really cool?
+1:09:48See, same thing, but just different perspective.
+1:09:53Same thing with different perspective, hey, guys.
+1:09:56I hope you understand that.
+1:10:00Same thing.
+1:10:02different perspective okay that's it so again 10 to 1 I have just printed 10 to 1
+1:10:09cool hey guys cool guys cool guys okay there's one before we move on to the next part
+1:10:16which is advanced okay let's have a short break okay and then I'll continue with the
+1:10:21remaining part fine ready for that cool so let's have a break okay and please take
+1:10:32some tea coffee or just relax okay and please come with a very very fresh mind okay
+1:10:37yeah I'll share the notebook link you can revise it till then so back at 317 sharp okay
+1:10:47everyone please be back at 317 sharp okay if you have any doubts you can let me know in the
+1:10:52meanwhile if you have any doubts you can let me know in the meanwhile and others please take a break
+1:11:02guys please go through this notebook okay please have some walk and all because you are
+1:11:11sitting for a very long time that creates a problem okay so yeah 11 minus i even that's fine
+1:11:17one to 11 11 minus i is also fine okay yes that also works as i told you there are many ways to do
+1:11:24the same thing okay cool so guys uh you can also revise this and if you have any doubts please post that
+1:11:31in the Q&A section so that team can help you out so please be back on time we'll start
+1:11:35at sharp 370 okay see you there
+1:12:01you know.
+1:12:31You know,
+1:13:01You know
+1:13:31I'm
+1:14:01I'm
+1:14:31I'm
+1:15:01I'm
+1:15:31I'm
+1:16:01I'm
+1:16:31I'm
+1:16:33I'm
+1:16:35I'm
+1:16:37Thank you.
+1:16:39Thank you.
+1:17:09Thank you.
+1:17:39Thank you.
+1:18:09Thank you.
+1:18:39Thank you.
+1:19:09Thank you.
+1:19:39Okay.
+1:19:46Okay.
+1:19:47Are you back?
+1:20:04Okay, guys. Are you back?
+1:20:09Okay, sure.
+1:20:18So now let's solve some questions because now I've taught you so many concepts around
+1:20:22fault loop.
+1:20:23So how many of you are now comfortable with the fold loop and volume both?
+1:20:26Like syntax wise and all.
+1:20:28Okay?
+1:20:29Okay.
+1:20:39So, same question. Print all the even numbers between 1 to 10 using for loop.
+1:20:50Please write the code for this. Specifically, you have to use for loop only.
+1:21:09Thank you.
+1:21:11Thank you.
+1:21:41Thank you.
+1:22:11Thank you.
+1:22:41So, very.
+1:22:48So for I in range, 1.
+1:23:04So for I in range, 1.10, comma, print,
+1:23:10Print I. What will this do? If I'm starting with 1, what will happen?
+1:23:181.10, 2?
+1:23:26It will give odds.
+1:23:34It will give odds.
+1:23:36So 1.357.9.
+1:23:38One, three, five, seven, nine.
+1:23:45One, three, five, seven, nine.
+1:23:51Okay, okay?
+1:23:54Okay, so.
+1:23:57Okay, those for?
+1:24:01One, three, five, seven, nine.
+1:24:03Okay?
+1:24:06So this is actually printing all three, five, seven, nine.
+1:24:07Okay?
+1:24:08the order numbers. Okay? So I can make this print all the order numbers. Okay? So if I want to make a code about printing all the even numbers, what would I change it? What would I change it? I would change it? I would change the starting position from two. Okay? But the point is, if both are inclusive, if both are inclusive, do you agree that I should make it 11 year? It will not impact the code, but I should make it 11 year.
+1:24:38And I should make it 11 year as well.
+1:24:40So 2.11.2 print I.
+1:24:47Okay.
+1:24:48So now I am starting from 2.
+1:24:51I am going all the way till 10 because 11 is excluded.
+1:24:55So it will be 246, 8, 10.
+1:24:58Are we all on the same page?
+1:25:00Those two?
+1:25:01Are we all on the same date those two?
+1:25:31Okay?
+1:25:35Now, suppose I say that step size has to be 1.
+1:25:39So how will you change the year, write the code using the 4 loop?
+1:25:43The step size has to be 1.
+1:25:45The step size has to be 1.
+1:26:01Thank you.
+1:26:31Thank you.
+1:27:01Very good.
+1:27:16Very good.
+1:27:20So I will start from 11 step 1, step size by 1.
+1:27:30by 1. And again, if I mod 2 equal to equal to 0, then only I will print I.
+1:27:38So printing only the even numbers. So 2, 4, 6, 8, 10.
+1:27:42Clear are, friends? Can I have a quick yes onto the chat?
+1:27:47Can I have a quick yes onto the chat?
+1:27:51And not just this, though, not just this.
+1:27:54You can actually iterate over a string as well.
+1:27:58You can actually iterate.
+1:27:59can actually iterate over a string as well. Okay? What I mean by that? So if I say for I in range, for I in range, one comma, let's say, one, sorry, sorry, sorry, sorry, sorry. For I in, if I say, for I in, if I say Adityo, print I, okay.
+1:28:29This will actually print all the characters in the string as well. Isn't that cool, guys?
+1:28:36Isn't that really cool, does that?
+1:28:40A-D-T-Y-A.
+1:28:42Ad-I-T-Y-E.
+1:28:44Okay?
+1:28:45It is actually iterating over each of the character.
+1:28:53Cool, guys.
+1:28:54Super cool.
+1:28:56Super cool.
+1:28:58Super-tie- Cool.
+1:28:59It is actually looping over each of the characters.
+1:29:08Okay?
+1:29:09Okay.
+1:29:10Okay.
+1:29:25So, suppose I want, so I have got a question.
+1:29:28Okay?
+1:29:29So, can you write the code for this?
+1:29:33Wait.
+1:29:34Write a code for this?
+1:29:36Write a code for this.
+1:29:59Thank you.
+1:30:01Thank you.
+1:30:03Thank you.
+1:30:33Thank you.
+1:31:03Thank you
+1:31:33Thank you
+1:32:03Very good
+1:32:11very good
+1:32:12very good
+1:32:13very good very good
+1:32:33Okay.
+1:32:40So for I in Adity,
+1:32:44we will print
+1:32:49I separated by a
+1:32:52sorry
+1:32:54end with hyphen
+1:32:56Do you
+1:32:59do you agree with
+1:33:02as simple as simple as that as that
+1:33:03Okay, obviously this last one will have to handle separately, but that is something
+1:33:07that we'll talk about in the upcoming content.
+1:33:11Like with practice, you will automatically understand this.
+1:33:16So is everything clear so far, Dosto?
+1:33:22Is everything clear so far, just so?
+1:33:33Thank you.
+1:33:35Thank you.
+1:33:37Thank you.
+1:34:07Thank you
+1:34:09Thank you
+1:34:11Thank
+1:34:13You
+1:34:14Thank
+1:34:16You
+1:34:18Thank
+1:34:20You
+1:34:22and
+1:34:24you
+1:34:29and
+1:34:31to
+1:34:32to
+1:34:36you have to
+1:34:37you have to end
+1:34:51every character with a hyphen, right?
+1:34:54you have to end every character with a hyphen
+1:34:56with a hyphen.
+1:34:57Understood? You have to end
+1:35:00every character with a hyphen
+1:35:01right?
+1:35:05Okay.
+1:35:10Sure.
+1:35:15So here is an
+1:35:16here is an important question for you?
+1:35:21Please all this.
+1:35:51Thank you.
+1:36:21Thank you.
+1:36:51Very good.
+1:36:56So for I in range, 2 comma 8, because
+1:37:01because 2 and 7 both are inclusive.
+1:37:05For I in range 2.7 both are inclusive.
+1:37:09For I in range 2.8, print I into I into I.
+1:37:14Both 2 and 8 are inclusive.
+1:37:18So print I
+1:37:20I.
+1:37:21Does that make sense, Dosto?
+1:37:24Does that make sense?
+1:37:25So you might hear, Dosto?
+1:37:31We have to print the squares of all the numbers from 2 to 7, both inclusive.
+1:37:37Okay?
+1:37:37So 7 should also be inclusive.
+1:37:39So that's why I went till 8.
+1:37:41Okay?
+1:37:41So this is one way you can do it.
+1:37:43There are many ways.
+1:37:44There is one more way we can do it.
+1:37:45Yes, obviously.
+1:37:46So 2 square, 3 square, 4 square, 5 square, 6 square, 7 squared.
+1:37:50Okay.
+1:37:51What's the other way?
+1:37:53The other way is I can just simply do I to the power 2 like this.
+1:37:58So are we all on the same page, do,
+1:38:00so?
+1:38:21Thank you.
+1:38:51Okay.
+1:39:08Sure, very good.
+1:39:13So this can also be done.
+1:39:16Let's have another question, guys.
+1:39:19Let's have another question.
+1:39:21Here's the question.
+1:39:24So print, the multiplication table of 5 for its first 10 multiples.
+1:39:29First 5 multiples means 5 into 1, 5 into 2, 5 into 2, 5 into 3, 5 into 4, like that.
+1:39:35Okay?
+1:39:36So please do that also.
+1:39:51Thank you.
+1:40:21Thank you.
+1:40:51Thank you.
+1:41:21Thank you.
+1:41:51Thank you.
+1:42:21So, very.
+1:42:35So, print the multiplication table of 5 for 5 for its first 10 multiples.
+1:42:41So for I in range, 1.
+1:42:441.11, 1 or 1.
+1:42:48There's no point.
+1:42:49one separately, right?
+1:42:51I just need to print 5 times I, like 5, 1, 5, 2, 5, 3, 5, 5, 5, 5, 5, 5, 5, and so on.
+1:43:00Do you agree with that, do you?
+1:43:025 times I every time?
+1:43:07Okay, these are the first 10 multiples of 5 till 50.
+1:43:14These are the first 10 multiples of 5 till 50.
+1:43:17Super-to-clear, friends.
+1:43:18Super-duper clear, friends.
+1:43:19See, but deep, clear, he can you do.
+1:43:23Thank you.
+1:43:25Thank you.
+1:43:27Thank you.
+1:43:575.51 why
+1:44:12No, 5.
+1:44:13No, no,
+1:44:15I want to print in the form of table, nah?
+1:44:175.
+1:44:18551, sub size 5 is also correct.
+1:44:20But I want to print in the form of table, no?
+1:44:26that, okay? So can I say for I in range 10, for I in range 1.11, for I in range 1.11, taken, print, I cross, give me a second, I cross, give me a second.
+1:44:56cross 5 cross i 5 cross i
+1:45:08equals to 5 5 into 5 into i
+1:45:13does this make sense also
+1:45:26really cool also. Doesn't it look like something which which is really fascinating?
+1:45:38Amazing, right?
+1:45:56All right, nice, nice, nice.
+1:46:05Okay?
+1:46:06And yeah, obviously, if you don't want to do any such thing, okay, you can also do, for IM range, go till till 51, okay?
+1:46:17If I am mod 2, sorry, if I am mod 5, equal to 0, if I am mod 5 equal to 0, if I am mod 5 equal to 0, if I am mod 5 equal to 0,
+1:46:26print I. So this is another way to print all the five multiples. Take it, start with 1 if you want.
+1:46:33So 5, 10, 15, 20, 25, 30, 35, 40, 40, 45 50, like that.
+1:46:39Okay, so there are many, many ways for doing the same thing.
+1:46:43Clear is, so?
+1:46:56Clear here, those though?
+1:47:11Okay, okay? Very good, very good, very good.
+1:47:21So, nice.
+1:47:23So now, so now I'll make it one level out.
+1:47:25up. Take it. I'll make it one level up. Ready for that?
+1:47:32Ready for that? Ready, ready, ready, ready, ready, ready, super ready. Okay? So take a number as input from the user.
+1:47:54and print its first 10 multiples each separated by space.
+1:48:11Please do that.
+1:48:17Take a number as input from the user and print its first 10 multiples each separated by space.
+1:48:23Please.
+1:48:53Thank you.
+1:48:55Thank you.
+1:49:25Thank you.
+1:49:55Thank you.
+1:50:25Okay.
+1:50:32Okay.
+1:50:33Okay.
+1:50:34Okay.
+1:50:37So you are not going.
+1:50:40Okay.
+1:50:41Okay.
+1:50:42Yes.
+1:50:43Okay.
+1:50:54Yes.
+1:50:55I got your point. So n equals to int input. Do you agree that I will have to put this int in front?
+1:51:04Do you agree that I will have to put int in front? Do you agree that I will have to put
+1:51:12int in front? Okay. N equals to int input. Okay. So for I in range, were I in range, okay?
+1:51:241 to 10, take a print n into I. Again, this is how you have written. So let's say if I put 4. So first 10 multiples of 4. So 4, 8, 12, 16, 20, 21, so on.
+1:51:43Okay. So about 10 should be included, inclusive. So like this. So 4 to 14. Clear how those two?
+1:51:54Okay.
+1:51:55You have right.
+1:52:03Just to.
+1:52:04Okay.
+1:52:08Okay.
+1:52:09Okay.
+1:52:10Okay.
+1:52:12No, you don't have to use float because, uh, okay, number.
+1:52:22Okay.
+1:52:23number as integer only, but yeah, you can say int as input from the user, okay?
+1:52:28So if they have specified int, so you will take int, okay?
+1:52:32Now, if I want to print this in a very systematic format, okay, as I've done it earlier.
+1:52:39So can I do n comma, n comma, cross, comma, i, equal to, to, comma,
+1:52:53Do you agree? This is how I can do it. This is how I can do it.
+1:53:23Okay.
+1:53:27Okay.
+1:53:32Okay.
+1:53:53Okay?
+1:53:54So this is cool.
+1:53:55So 4 cross 1, 4 cross 2, 4 cross 3, 4 4 4 4 4 5, 4 5, 4 6, 4 6, 4 cross 7, 4 cross 8, 4 cross 9, 4 cross 10.
+1:54:03Okay?
+1:54:04Okay?
+1:54:05Okay?
+1:54:07Here are, do, do you?
+1:54:10So this we are printing in the form of a table.
+1:54:13So are we are on the same page with this?
+1:54:16Do you have any confusion, do you?
+1:54:19Are you on the same page with this?
+1:54:22Okay.
+1:54:29Yes.
+1:54:30Okay.
+1:54:32Okay.
+1:54:50Okay, okay.
+1:54:52Cool.
+1:54:53So guys, I have one last homework for you.
+1:54:58Okay?
+1:54:59Last homework for you.
+1:55:02You have to write a code, write a code to print all the divisors of the given number
+1:55:14number of the integer.
+1:55:19print all the, I should say print all the divisors or the another word for devices is factors, okay?
+1:55:32So write a code to print all the devices or the factors for the given positive integer.
+1:55:39Okay?
+1:55:41Devices range, obviously you, that's part of the maths.
+1:55:46Okay, you understand what is the range, okay, automatically.
+1:55:48Okay, automatically.
+1:55:49Are you talking about the number?
+1:55:52Are you talking about the positive integer that will be as input?
+1:55:55So that integer will be obviously less than 10,000.
+1:55:59Okay?
+1:56:00That n, that number n, can be around 10,000.
+1:56:04Is that clear, though so?
+1:56:17Okay.
+1:56:47Okay, please give your honest feedback about how you have found this session.
+1:56:53And please write Paka promise on the chat that you will practice each and everything as many times as possible
+1:57:00because these things are completely practiced driven.
+1:57:03These things are completely practiced driven.
+1:57:07Okay?
+1:57:08If you don't practice, you will not gain confidence over these topics.
+1:57:12Although I'm trying to make it as simple as possible, but there's a limit.
+1:57:16I can simplify this.
+1:57:17things. Now it's all about your practice, your efforts. Okay. So I hope that you will do it.
+1:57:22You will try your best. Okay. So thank you so much. Wish you a great Sunday ahead. Enjoy time with your
+1:57:28family and friends. Also practice the pending concepts, the past backlog. Okay. And yeah, don't worry.
+1:57:35The session that which that we canceled on Saturday will be covered on Friday. So you don't have to
+1:57:40worry. Friday 8 to 10 p.m. That's the fixed time. Okay. Cool.
+1:57:47you so much guys goodbye take care all the best wish you a happy sunday and a great time ahead
+1:57:53keep practicing keep rocking i hope this added value to you
+1:57:58sir you are really a master of python thank you guys this is nothing okay we are not even
+1:58:03getting started guys there are so many amazing concepts that we're going to learn okay thank you all the
+1:58:08best goodbye thank you thank you thank you happy teachers day to you all as well okay thank you so much
+1:58:17Goodbye and take care. Thank you.

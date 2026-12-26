@@ -1,0 +1,772 @@
+0:00Hello, hello everyone, good evening. We'll get started since everyone has joined.
+0:16Very warm welcome to everyone. My name is Akshay Bhapat. I am a part of the Maasai school team
+0:22and I'm truly honored to welcome you all today. A very warm welcome to all our dear students, parents, distinguished speakers who are gracing this occasion.
+0:30We are gathered here for a very special event, the virtual inaugural ceremony of the Artificial Intelligence and Machine Learning with Autonomous Vehicle Technology Program, launched in collaboration with the Applied Robotics Lab.
+0:42This program marks a significant step forward in fostering innovation, skills and leadership in the fast-evolving fields of AI NML.
+0:51Together, we aim to empower learners with the technical expertise and problem-solving mindset needed to thrive in the AI-driven future.
+0:59Welcome, welcome.
+1:01Firstly, of course, congratulations to all the dear students.
+1:06Congratulations on making it to this program.
+1:09As it's mentioned here as well, you're ready to step into the future, your dream career awaits you.
+1:13So welcome and congratulations everyone.
+1:16I'll quickly walk you through the agenda for today's event.
+1:21So we have currently started off with the welcome note.
+1:24We will then have the speaker addresses by our distinguished guests.
+1:28Venu Gopal will then take you through the program overview and the evaluation structure.
+1:33I will then take you through the class schedule for the next two weeks, the lectures planned and so on.
+1:38I'll take you through the program highlights.
+1:41And towards the end, I will introduce you to your program coordinator who will be with you for the entire duration of this program.
+1:47I'll also let you know on the support structure and towards the end, we'll open it up for Q&A, for whatever doubts that you have.
+1:54So that is the agenda for today.
+1:58Okay, we will first, like I mentioned, we'll start off with the addresses from our speakers.
+2:04First, I would like to invite Dr. Santosh Eddy Sir.
+2:08We are very honored to welcome him here.
+2:11He is a part, he's a CEO of Robotics-Lab, which is India's first technology innovation hub dedicated to autonomous navigation
+2:18under the Department of Science and Technology, Government of India.
+2:22He leads initiatives at the intersection of AI, robotics, autonomous systems and deep tech
+2:28innovation, driving impactful collaborations between academia, industry, start-ups and government.
+2:34With extensive experience in AI autonomous mobility and intelligent systems, Dr. Reddy is passionate
+2:39about translating cutting-edge research into real-world solutions. His leadership has been instrumental
+2:45in advancing innovation, entrepreneurship and next-generation mobility technologies in India.
+2:51We are delighted to have him with us today and look forward to learning from his insights.
+2:55Welcome, Dr. Santosh Reddy, sir.
+2:57We would love to hear from him.
+2:58you. Thank you, Akshay. Thank you for, it's not a brief, everything you explain what exactly I'm looking or what is happening around me.
+3:08Thank you so much for overview and complete brief introduction.
+3:13And I would also like to thank all other panel members in this call, Yogeshbert, Wenigopal, and Aditya Jain.
+3:22Happy to connect you with you all once again. So I'll just brief what we've done.
+3:28previously with Maasai we had very good program previously with Maasai where I felt like
+3:34there was an immersion program for two days it was not a immersion program we should call it's
+3:39like one-to-one interaction what is happening with the Robotics-Lab towards the technology and we had very
+3:47good immersion program and thank you for this kind of immersion program for the coordinators
+3:53from Study Program we got a very huge response once after
+3:58the immersion program from the participants by seeing their LinkedIn post, all these things.
+4:05I was feeling so much happy that the way what we teached them by the Maasai school theoretically
+4:12and with a lot of assignments tasks, how the skill set was improved to see the real world application
+4:21on the drones.
+4:22And what they learned and what we teach, it was very, very impactful for their career and
+4:28we got some two three responses also. They were looking for some startups, all these things.
+4:33Today also I'm in discussion with one of Maasai alumni of building a startup for railway
+4:40inspection. I forgot he's from each place, but he calls me continuously. I will give the inputs
+4:47like how this computer vision is going to helpful for railway inspection, how this LIDAR is
+4:52going to helpful for railway inspection. So he's also working on railway inspection as well
+4:58as asset verification for the right way infrastructure wise. So thank you for that.
+5:02And coming to this cohort, like I would like to invite all the members for this cohort and I also express
+5:11everybody to take off immersion program as well as follow the curriculum. Don't delay in doing the
+5:17assignments or the tasks. Try to complete on time because even I felt like if we'll do like, okay,
+5:25I will do it later or something.
+5:28activity and we cannot understand for moving further. So I request all the members also to take this way.
+5:35Coming to Robotics-Lab, Robotics-Lab stands for Technology Innovation Hub on Autonomous Navigation.
+5:39This is funded by Department of Science and Technology under National Mission Interdisciplinary Cyberphysical Systems.
+5:47So along this technology innovation hub on autonomous navigation, there are other hubs which are
+5:53working globally on different aspects. So I would like to request to kindly to
+5:58explore to NMICPS website. So if somebody is interested, they can explore what is happening
+6:03across NMICPS community in India. And since we are working in autonomous navigation, we choose
+6:10in two verticals, where is autonomous ground vehicles and autonomous aerial vehicles. So I will
+6:18talk, I will brief about autonomous ground vehicles and what we are doing in TIA and autonomous aerial
+6:24vehicles along with me, Dr. Sham is also in this call.
+6:28CTO of Tehan. He will brief about drones, what we are doing. So coming to autonomous
+6:34ground vehicles, before that, like we have 10 acres of facility inside Research Institute, we are a section 8 company
+6:41which is non-profitable. Our major focus area is research and development towards autonomous
+6:47navigation. And what the POCs we are building, we are now successfully doing the transfer of technology
+6:53to the industry partners to make it scalable.
+6:58commercial product. So we successfully done three TOTs and we are working joint development
+7:04with the defense industry, automobile industries, not only in India, globally also we are representing
+7:12and we are working. We partnered with globally. And in this 10 acres of lab facility, we have road
+7:19geometry around 2 kilometers. We have a test track facility for 2 kilometers range. And we have
+7:24lot of testing facilities like wind shaper lap, propulsion lab, rainfall simulator, fog
+7:30simulator, vertipodes, motion capture camera systems. Coming to the ground vehicle systems, like we have
+7:35certified Euro encap, certified soft targets like pedestrian, bicyclist, motorcyclist. All these are
+7:42certified and validated with global standards. Now we are setting up the systems for Indian Barath
+7:48NCAP standards in all aspects. And in this regard, we built an autonomous campus
+7:54Around three end of years back, we converted to drive-by-wire. Completely, we took the commercial market of the shelf.
+8:01We converted into drive-by-wire and we deployed in our campus from main gate to hostel circuits.
+8:07Those who are stepping in IIT, Hyderabad, they can get an experience of autonomous campus shut-in.
+8:13And this is first of its kind in India, where we took the innovation towards creating a test bed as well as creating autonomous navigation for the
+8:24controlled environments which is going to solve 24 by 7 mobility access to a lot of the
+8:31industry as well as to the communities or like institutes like iITs so in this regard like we were
+8:40experienced around the three end of years we driven more than 40,000 plus kilometers in our campus
+8:46and more than 35 000 people also got experienced in the vehicle we got a huge feedback and there was
+8:53one small thing like it is a slow moving so people got experienced with 15
+8:59kilometers per hour speed autonomous driving experience now our students are asking can we
+9:04make it towards higher speed so our campus shuttle is having maximum limit up to 23 kilometers
+9:16per hour but we are working on that and since we are also working with industry partners
+9:23like Suzuki Motor Corporation, Melco from Japan again and in India we are working
+9:32with the Tata Motors and other automobile industry partners and we are also working with Tier 1, Tier 2
+9:39companies who are the suppliers to the automobile companies. They were using our test track to test
+9:44and validate their stack. So that way we also opened our test-bid facility to the startup,
+9:50industry partners and academic research centers.
+9:53So we are getting a huge responses from them.
+9:56Like last from two weeks, our facility is occupied with industry for testing and validation.
+10:02And in this regard, we are also open to the recruitment, the people who are performing good or
+10:10who are having experience in the domain of autonomous navigation, who already experienced
+10:15with by taking some courses which is offered with us or offered globally on autonomous navigation.
+10:22We are giving a preference to them so that our task will be done easily.
+10:27We can start directly executing into the project.
+10:30So that way we are offering internship position to the existing academic students, one-year internship.
+10:38And on top of those who have graduated, for them we are offering JRAF for the graduate and
+10:45postgraduate we are offering SRF positions based on their experience, expertise and the skill set
+10:50what they build. And we are also doing this. And the people who are worked here
+10:58also got very good positions across globe in academia as well as in industry. And yeah, this is brief
+11:07about Robotics-Lab. And I would like to request all the members to follow Robotics-Lab website and social media
+11:12where you can get in touch with what is happening with Robotics-Lab, what we are doing on day-to-day activities.
+11:18And one more thing, like we are also supporting the entrepreneurship and innovations also.
+11:23So somebody, if we're looking towards that aspect, they can go to our website.
+11:28We have a call for proposals for those things also, where we offer up to 25 lakhs.
+11:33Like from 3 lakhs to 25 lakhs we offered to the, let's I said.
+11:43And yeah, sorry. We are also offered like three, we are also offered like three,
+11:473 to 25 lakhs to the start-ups on their selection of the innovation. And we are also
+11:55supporting entrepreneurship in residence, which is like they can do it from their post place, up to
+12:01three-lacks. Like from one-lack to three-lacks, we are supporting the grants. So this is a brief about
+12:06Tehan. I'm looking forward to build some autonomous navigation specific to India. So if we are
+12:13building specific to India, it can work globally anywhere in the world. Because those kind of
+12:17challenges we have towards the infrastructure or towards the facility what we have. So if
+12:23some like portal speed bump detections all or the infrastructure wise. So looking forward to
+12:31meet you all in again in the immersion program or in the master class. Thank you everyone. All the
+12:39the best for your course cohort to complete successfully with merit list of a list of people. Thank you
+12:47Bye. Thank you. Thank you so much, Santosh for telling us about Robotics-Lab and also
+12:55inviting everyone to the immersion. So I had an opportunity to visit the February
+13:00immersion for the previous batch and I really had a great experience. Like looking at those drones and
+13:05looking at all the technology that you're developing, it's quite impressive. So I'm sure all our
+13:09students will also be excited for the same. Thank you. Thank you. Thank you so much, Sancho, sir.
+13:13Thank you. Moving over to our next speaker, we are delighted to welcome Mr.
+13:17Yokesh Bhatt, the co-founder of Study Program. He's a passionate leader in the ed tech ecosystem.
+13:23With over 30 years of experience across education, sales, consulting and leadership,
+13:28he has played a pivotal role in building Maasai school into one of India's leading outcome-driven
+13:32learning platforms. An alumnus of IAM Bangalore, Yogesh has been instrumental in driving
+13:37Study's mission of bridging the skills gap through innovative learning models, industry partnerships
+13:43and career-focused programs. He is passionate about empowering learners, mentoring, mentoring,
+13:47professionals and creating meaningful career opportunities through education. We are honored
+13:52to have him with us today. Welcome, Mr. Yokesh. We would love to hear a few words from you.
+13:59Thank you. Thank you, Akshai. Good evening, everyone. Respected faculty members from Robotics-Lab,
+14:04IAT, Hyderabad, distinguished guest, industry expert, dear learners, ladies and gentlemen, good evening all.
+14:11First of all, heartiest congratulations to each one of you for taking this important steps in your
+14:17learning. A lot of people keep thinking, I want to do this, I want to do that, but they don't take
+14:23action. You have taken the first step in enrolling into this prestigious program, but my humble
+14:29request to all of you is intention doesn't produce results, action produces results. You have taken action.
+14:37Similarly, you need to take action in order to get the desired results. On behalf of everyone at Study,
+14:43I extend a warm welcome to all of you. We are honored to partner with,
+14:47the Applied Robotics Lab. We have had an amazing experience when we ran the first cohort of
+14:53artificial intelligence and machine learning in drone technology, and now we are bringing autonomous
+14:58vehicle for you all. I have been fortunate to visit Robotics-Lab facility on two occasions, and let me tell you,
+15:06it is the state-of-the-art facility that exists inside the IIT-Hydrabad campus, that you will all
+15:13be amazed when you go during the campus immersion program.
+15:17And of course the hospitality, the depth of understanding of that subject is unparalleled today in India,
+15:26what Applied Robotics Track offers you.
+15:29So, what I request is all of you, I have a simple AAA formula which I keep sharing with all the
+15:36students when they embark on this journey to learn on their own. But before that, I want you to
+15:42go to the chat box and can you all please type, currently you are from which city or district.
+15:47Can you go to the chat box and type currently you are joining from which city or district?
+15:54Okay, so we have Ludiana, Pune, Hyderabad, Hyderabad, Hyderabad, Weizak, New Delhi, Gurdgaon, Hissar, Surat, Gujarat, Gujarat, Hymnaghan, Hyderabad, New Delhi, Narotham, Hyderabad,
+16:08Pune, Bengalore, New Delhi, Gujarat, Noida, Bengaluru, Hyderabad, Norway, Norway. Okay, somebody is coming from the Nordic country.
+16:17Hyderabad, Bihar, Pune, Haldwani, Ahila Nagar, Hyderabad, I am from Patan, Gujarat, Jodhutpur, Maisur, Naqpur,
+16:27Vellor, Burdwan, Nizamabad, Hyderabad, Hyderabad, Hyderabad, Hyderabad, Hyderabad, Hyderabad, Vyjavad, Vyjavada, Hyderabad,
+16:35a lot of people from Hyderabad, Yes, Andhra Pradesh, Uttrapradish, Hyderabad, Pune, I'm from Jupiter or Jodhupur.
+16:43If it is Jupiter, if it is a place, I'm not aware of it.
+16:46If it is a Jodepur, I tell.
+16:47take it. Okay, so I think that's the advantages of online learning, right? Look at it. We have
+16:54had virtually representation of Pan India. We had somebody from Jodhpur. We had a lot of people
+17:00from the north. We had people from the south and also east, and we had someone from Norway. Brilliant.
+17:06Imagine that this event was happening in Robotics-Lab, IIT, Adrabah, not sure how many would have made it.
+17:12Maybe a handful of you would have made it, but the rest it would have been a distant dream.
+17:17So today, online learning unlocks the potential and opportunity for all of you, and that's
+17:25what Study believes in. Talent is everywhere. Opportunities are not. And a platform like
+17:32Study, along with Robotics-Lab, we are able to bring you the best of the faculty, best of the knowledge
+17:39that is available in the world of AIML and autonomous vehicle to all of you. As I started with
+17:45saying that enrollment is one part, but what do you do the next six months can can really
+17:51decide how much you want to take from this program. Dr. Santos also told us that there is one
+17:57student, he's working on a computer vision for railways, inspection, and also on asset verification.
+18:06Now look at this. This is really the outcome of this program, isn't it? If he had not enrolled into
+18:13this program if the support was not given by Robotics-Lab. I don't think so. Any other institute
+18:19in the country can watch for computer vision because I have seen the facility there. And all those
+18:26what was listed by Dr. Santosh is you can see yourself when you are going there for the campus
+18:32immersion. So why I'm highlighting this is there is one thing called passive learning. The other
+18:37element is active learning. Passive learning, you enroll into the program, you selectively attend some
+18:42courses. You watch the recording. If you give some assessment, you still get a certificate.
+18:50You can go ahead and put it in your LinkedIn. But that's not going to unlock the opportunities for you.
+18:57Remember, the moment you put in the Applied Robotics Lab, touch your heart and ask yourself,
+19:02are you going to get more questions or less questions? You're going to get more questions. So you've got to
+19:09to ensure the triple A formula. The first A is attendance.
+19:12Ensure that you block your calendar, attend every session life, non-negotiable.
+19:19Tell your family members, tell your colleagues, if you're working, tell yourself, I am not available
+19:25for anything else other than attending this session life. The second A is the assignment.
+19:31If the professors are giving you assignments, ensure that you do it in all seriousness.
+19:36If they don't give, there's nothing wrong in picking up some assignments, right?
+19:40Going to the gym, if you don't do the exercise, you're not going to be.
+19:42build the body. I have done many times enrolling into the gym. I never went there or never
+19:47not put the right kind of repetition. The third is your assessment because this is a skill building
+19:54course. This is not a theory close. In a skill building course, you need to be periodically assessed
+20:00where you are and how I can move forward. Okay. So, attendance, assignment and assessment.
+20:07And to conclude, make sure that you're curious, ask questions, be consistent.
+20:12and don't build, don't just learn.
+20:16While Dr. Santosh, sir, talk about one outcome from the previous program,
+20:22maybe a few more, but I want many more from this cohort.
+20:26And we will be happy that we are contributing in a big way to the country's need,
+20:31especially in the areas of autonomous vehicle.
+20:34So once again, congratulations on becoming a part of this prestigious program.
+20:37I wish each one of you a wonderful learning journey ahead and looking forward to
+20:42celebrate your success at the graduation day. Thank you so much for inviting me,
+20:47Aksh, and over to you. Thank you. Thank you. Thank you so much, Yogesh, for your time. And for the
+20:52interesting AAA formula, I'm sure our students are going to remember that and apply that to
+20:56this program. Thank you. Thank you so much, Yokesh. Guys, students in general, I think many
+21:03queries came in regarding the chat. The chat has been enabled, as you may have discovered when
+21:06Yokesh asked the question. You can put in your questions and so on in the chat. We will take up all the
+21:11questions in the end.
+21:12Moving over to our next speaker, our next speaker is Mr. Aditya Jain.
+21:17Aditya Jain is an accomplished AI and data science professional, currently serving as the founder
+21:22and CEO of Next Big Tech. An IAT Bombay graduate, he brings strong industry experience
+21:27with leading organizations such as Amazon, Dream 11 and Scalar, along with the deep expertise
+21:33in machine learning and data-driven systems. With over eight years of experience, Aditya has built a strong
+21:38reputation as both a practitioner and educator, having mentored.
+21:42thousands of learners and professionals in the fields of AI and data science. His work focuses
+21:48on simplifying complex concepts and enabling individuals to build practical real-world skills. Combining
+21:55entrepreneurial vision with technical depth, Aditya is passionate about bridging the gap between
+21:59industry requirements and education, helping learners successfully transition into high-impact tech careers.
+22:06Welcome, Aditya, and our audience would love to hear from you.
+22:10Thank you. Thank you so much, Akshay.
+22:12you so much everyone. Really happy to be here. A great talk by the esteemed guests and Mr.
+22:21Yokesh. So, guys, I totally agree with what the esteemed guests have mentioned and I'll just add
+22:27a more bit to it. So as I be the instructor for most of the part that will go along with,
+22:34so I guarantee you that this is going to be the one of the most value addition course that
+22:39you would have ever taken, okay? Because I understand that whenever you
+22:42you're the word course, you go back to your school, your college, and you get that bad
+22:49feeling, right? That what you studied did work out well or wasn't used, right? But that's my
+22:54responsibility because I have been on all the possible sites of data science. Like I've been a student
+23:02from B-tech from a normal tier 3 college. Then I have been a student at I.T. Bombay. I have been
+23:08a practitioner. Like I have worked as a data scientist on cutting-edge technologies.
+23:12I have been the instructor for over eight years now in the field of data science and AI.
+23:18And I can see data science and AI from all perspectives, whether it's student perspective, whether it is
+23:24industry or whether it is teaching. And that's the best thing because I'll be combining all
+23:28these three perspectives to help you out understand this technology at the very best. Okay.
+23:34So only one prerequisite I have from you is that you should be passionate about learning and
+23:39attending each and every session because I have taken lots of batches and
+23:42And trust me, I have seen students going from zero.
+23:45Like literally, they don't know what Python is.
+23:48And I guess that many of us might also be in the same page.
+23:51But from that, they have been using AI on day-to-day basis.
+23:54Okay. So that's the level people get to if they attend each and every lecture in the best possible manner.
+24:00So yeah, looking forward to it, just keep attending each and every lecture.
+24:04I'll be really happy to teach each one of you.
+24:08I'll be like, I'll just, I'll just, I'll
+24:12just tell you to be, if there's just one thing that you need to follow is to attend live
+24:17lectures on regular basis, I'll make sure that it is the most interactive session that you
+24:22have ever been a part of, okay? And I'll put my best efforts in making this as simple as possible
+24:30for you guys, because that's what I've been doing for over a decade now. So thank you so much,
+24:34guys. Looking forward to have you on day-to-day basis during our lectures. All the very best
+24:40and see you there.
+24:42Thank you. Thank you so much, Aditya. I think students, one factor that all three dignitaries
+24:47have mentioned so far is consistency and attending the lectures live. I think that is how you can
+24:52really take the maximum potential from this program. So let's hope we all do that. Before I introduce
+24:58our next guest, I'll just quickly share my screen again. Students, if you can just confirm
+25:06quickly in the chat that you can see my screen clearly. That would be helpful.
+25:12Great, thank you, thank you guys for confirming.
+25:15Our next speaker is Mr. Venu Gopal.
+25:19Mr. Venu Gopal is a senior curriculum engineer at Study Program.
+25:23He is currently playing a key role in building impactful learning experiences
+25:28and supporting thousands of learners in their career journeys.
+25:31We are delighted to have him with us today to share his insights and inspire us as we begin this exciting program.
+25:36Please join me in extending a warm welcome to Mr. Venu Gopal.
+25:42Thank you. Thank you, Akshay. Welcome, welcome everyone for this virtual inaugural.
+25:47I will be briefly explaining you the program structure, evaluation criteria and other things.
+25:52All right. So before starting this program structure, I want to ask a quick example of what exactly is the AI.
+26:01Can you give a practical example of artificial intelligence which you are using in your daily life?
+26:12Google Map, YouTube, Gemini, Cloud.
+26:19Great, auto correct.
+26:24Yes.
+26:28Have we observed face recognition system in your smartphone?
+26:35How many of you are using that face recognition system in your smartphone?
+26:41as a lock.
+26:43What do you think?
+26:46It's one of the best example of AI, right?
+26:49Let's say if you are a twin, have you seen?
+26:55It will never ever open, the lock will never ever open to your twin or similar faces of a siblings.
+27:02Have you observed that? What an accuracy?
+27:05Yes, all the beautyness of the
+27:11AI, right? Yes, that first you need to learn, then we'll proceed, right?
+27:19So the program structure is the duration of the courses of six months, right?
+27:24So it is divided into five models.
+27:27Yes, module one deals with the data science foundations and Python for AIML.
+27:33So in the module one, you will be learning the basics of the Python data science.
+27:38By the end of the module one, you will be learning.
+27:40one, you will be proficient to use Python to work, clean, analyze, and visualize the real world
+27:46data sets.
+27:47Right.
+27:48So what is the AI, basically a data set, right?
+27:52So we need to, we should be able to clean, we should be able to analyze and you should, we
+27:56should be able to get the predictions and output, right?
+28:00All those are the basics of the AI that you will be learning in the module one.
+28:04Right.
+28:05Once you get a proficiency in the core fundamentals, then you will be moving to the module two, that is
+28:10core machine learning, right, machine learning and predictive modeling.
+28:15Right.
+28:16At the end of the model 2, you will be building and evaluating machine learning models.
+28:21Right.
+28:22That will be used for prediction, classification and pattern discovery.
+28:26Right.
+28:27Can someone give an example of a prediction?
+28:29If you take an example of an autonomous vehicle, what do you think?
+28:33So on the road, we should be predicting, no, the system should be predicting what is a pole?
+28:39predicting what is the pole there? What is the animal coming, right? If a human is going on the road, that prediction, yes, yes, we need to generate a model, right? That will be happening in the module 2, right? predicting the obstructions, all those things.
+28:58Coming to module 3, yes, we need to enhance the prediction. We need to apply that prediction, right? That application will happen in Model 3. That is deep learning.
+29:09computer vision and perception right by the end of the module 3 you will be proficient in using deep learning and computer vision technologies that build the system that can intercept and classify the visual information right module 2 helps in the predicting module 3 helps you in classifying and acting on the prediction right once you get the proficiency in those things will be moving to module 4 where we will be learning machine learning best
+29:39practices, right? Yes, we need to deploy the systems, right? Just learning the system and applying in a practice mode, that is not the aim of the course, right? Yes, we need to use in a best practical possible cases and we need to deploy it. Once we deploy, yes, we need to even improve the models. All those things we will be learning in the model 4. At the end of the model 4, it will be proficient in improving, deploying and monitoring the machine,
+30:09models, machine learning models for the real life world applications.
+30:13Coming to Model 5, you will be learning emerging AI applications, right?
+30:19So Model 1, 2, 3, 4 are the core foundations of AI ML and deep learning and machine vision.
+30:24Right. Apart from that, yes, let us use the Gen.
+30:27Let us use AI agents to enhance the existing system.
+30:32Yes, that can be done by Model 5.
+30:36At the end of the module 5, it will be proficient.
+30:38It will be proficient in using LLMs, generate AI to build a practical AI applications, and an agent-based workflows, so that your AIML deep learning model will be a complete journey.
+30:54Once we finish all five models, yes, we'll be moving to a capstone project where we'll be creating a real-life project and you will be deploying it.
+31:03That capstone project will add you a good bitage in your resume and it will announce.
+31:08your career pathway.
+31:10Hope the program structure is clear.
+31:12If you have any doubt you can ask me or else we can move to the next slide.
+31:16Right. Coming to the evaluation guidelines,
+31:22learning is one thing and learning check is another important aspect in any course.
+31:28Right? Yes.
+31:30For the learning check, we have evaluations.
+31:34So we have three online evaluations.
+31:37one offline evaluation.
+31:40What are those three online evaluations?
+31:42At the end of the module 2, we'll have one online evaluation.
+31:45At the end of module 4, you will be having another online evaluation.
+31:49At the end of Model 5, you will be having a third online evaluation.
+31:52The weightage for all those evaluations, for first two evaluations, you have a 25%.
+31:58For third online evaluation that happens after Model 5, that is 10%.
+32:04Once the entire course finishes, yes, you will be able to do.
+32:06Yes, we will be having an offline evaluation whose weightage is 30% in your entire course there.
+32:13Right. Anyway, we will be working on the capstone project. Right. That capstone project has a weightage of 10%.
+32:20So this is overall is a grading policy and the criteria. So please take all the evaluation seriously. Don't miss any evaluations and don't ignore it.
+32:31Right. The seriousness and the weightage itself shows how important.
+32:35important is each and every evaluation right so online evaluations you will be giving in your home only there is no any interesting offline evaluation that you need to give in an evaluation centers right coming to the eligibility criteria once you score some percentage and once you have some good attendance what incentive will be get you will be getting right so if the overall score right is 40% and above and if the attendance is 60% and above and if the attendance is 16
+33:05percent and above.
+33:06So attendance means either you watch live or record it, but I strongly suggest to join all the sessions live only.
+33:14Interact with your mentor live, ask your doubts lively and get it clarified.
+33:18Right.
+33:19So if the score is more than 40% that is 4GGPA and attendance is more than 65% you get a course completion certificate from the prestigious
+33:28institution that is IIT, Hyderabad, Robotics-Lab Academy.
+33:31Right.
+33:32If you score more than 70,
+33:35or else you can say if you score more than 7 CGPA, attendance criteria remains same, that is 65% and above, then apart from the prestigious certificate, even Study will open the gate for the placement assistant.
+33:49So we'll get a placement assistance and course completion certificate.
+33:53If you still work hard and if you score more than 90% in overall, that is nothing but a 9CGPA, and if your attendance is again 65% and above,
+34:04above yes Robotics-Lab will provide you an internship opportunities right what a great
+34:11incentives you are getting here right so don't miss anything don't miss this incentive
+34:17opportunities because of some any small reasons take care of this right if you have any
+34:26doubt you can ask me I can see some questions here like is 9 CGPS difficult obviously it is not
+34:33difficult and not too easy
+34:34depends upon how hard work you are doing right all it depends upon our hard work discipline and the struggle for the course right and coming to another important policy from the Study that is plagiarism so there is no scope for the plagiarism in the Study please remember it so Study has a strict
+34:56tolerance on the plagiarism we have a zero tolerance what do you mean by plagiarism in terms of simplest way
+35:03copying from any source right especially in the evaluations no googling no using gpte
+35:10jemini nothing doing you need to submit your own original work you need to demonstrate your own original work
+35:14you need to demonstrate your real knowledge right no referring no copying from any sources right so
+35:22massa has a zero tolerance on that and please don't go in that way and don't spoil your future
+35:30getting if you still have any doubt on the program structure evaluation
+35:33Please ask me.
+35:35Or else over to you, actually.
+35:37Sure, thank you.
+35:38Thank you.
+35:39Thank you so much, Venu Gopal, for your time.
+35:53I'm sure questions could keep coming in.
+35:56So maybe I would request you to stay back for some time and then we can take up questions in
+35:59in the end.
+36:00Moving on to the next slides.
+36:02Okay, so coming to the attendance, so like Venu Gopal mentioned as well, to get your completion certificate or any of the other placement or internship opportunities as well,
+36:15there is a 65% attendance live or recorded that is required.
+36:20So I'm going to share the attendance guidelines next one, how you can achieve that 65%.
+36:25So like Venu Gopal mentioned as well, a student can be mark present by either attending the live session or watching the entire record.
+36:31the entire recording of the session.
+36:33So there's live plus recorded.
+36:35Either of these two cases will help you get your attendance.
+36:38But like all the dignitaries have mentioned so far,
+36:40we would request you to try and attend the lectures live
+36:43because that is when you can interact with the mentors,
+36:45get your doubts cleared and so on.
+36:47So do try and attend the live sessions itself.
+36:49Coming to the live sessions,
+36:51so firstly you'll need to log into Zoom using the registered email ID
+36:55via which you have accepted the Zoom Nolan authentication invite.
+36:59So you would have received this invite via email
+37:01the same email ID that was used to accept that invite,
+37:04you should join all these sessions via the same email idea
+37:07and you should log into Zoom as well through the same.
+37:10You should attend the entire session.
+37:12So it can't happen that say you start the session,
+37:14you drop out for some time and then you come back
+37:16and you'll still get attendance.
+37:17So you need to watch the entire session to get the attendance.
+37:20You should join on time.
+37:22Like I mentioned, you can't join later and then attend till the end.
+37:25You need to join the end.
+37:27You need to be present for the entire duration.
+37:29So like it's mentioned in the next point,
+37:31learners who join late or do not attend the full session will be marked absent.
+37:35And attendance will be updated within 24 hours of the session.
+37:38So say if you have a session today evening at 7 p.m.
+37:41By next day by 7pm, the attendance will be updated in your LMS.
+37:46So that is all with regards to live sessions.
+37:48Coming to recordings.
+37:50So again, similar to live, the recordings also you have to watch the complete recording.
+37:54You can't skip or fast forward and so on.
+37:57Because in those cases your attendance won't be mark.
+37:59You need to watch the complete recording from.
+38:00complete recording from start to finish.
+38:02You can watch it in multiple settings though.
+38:04So we do understand that you are all busy.
+38:06There are working professionals, students, all in this program.
+38:10So we can understand that it could be difficult for you to even
+38:13watch a complete, say, two-hour recording in one short.
+38:15So you can watch an hour if you have time and then come back to it later.
+38:20So that can be done and you can still get your attendance.
+38:23If the learner does not watch the entire recording, they will not be marked for present.
+38:27So similar to live sessions, if you don't watch the entire session.
+38:29the entire session live or you don't watch the entire recording either.
+38:33You won't be getting attendance.
+38:35And again, attendance will be updated 24 hours after completion.
+38:38So once you have watched the recording, 24 hours later, your attendance will reflect in the system.
+38:43Lastly, like it's mentioned at the bottom, if any of these requirements are not met for a lecture,
+38:48the learner will be marked absent for a particular lecture.
+38:51So guys, I hope there are no issues, I mean no doubts regarding these instructions.
+38:55They are quite clear with regards to live and recording.
+38:58I'll move up.
+38:59ahead for the next steps.
+39:01Okay, coming to the infrastructure requirement.
+39:05So yes, so while the basic requirements are mentioned with regards to a PC or laptop,
+39:11I'll quickly come over to the recommended requirements or specifications.
+39:14So you should have a PC or laptop with a 2 gigahertz processor,
+39:198GB of RAM and 256 g-gb hard drive, so preferably solid states.
+39:23So these are the recommended requirements.
+39:25Basic requirements are mentioned above like a 1.6 gigahertz
+39:29processor, 4GB to 8GB RAM, a 120 gb hard drive.
+39:33You definitely need to have a webcam and microphone because you will need that for evaluations.
+39:38So please ensure your PC or laptop has a working webcam and a working microphone before your evaluations so that you are all set.
+39:46With regards to internet specifications, you can use Wi-Fi broadband, but you need to have a stable connection.
+39:52The data usage could be anywhere between 2GB to 6GB per day.
+39:56Download speed, 20 mbp is recommended.
+39:58recommended at least 10 MAPS minimum should be required.
+40:01And lastly, please prefer attending the live sessions using the PC or laptop instead of mobile phone for better learning experience because there could be coding and so on.
+40:10So it will be better visibility via a laptop or a PC.
+40:14So we would request you to attend all the live sessions through a PC or laptop.
+40:20Okay, coming to your weekly class schedule.
+40:24So basically you will have sessions on Friday, Saturday and Sunday.
+40:27Saturday and Sunday.
+40:29Friday will basically be a tutorial session.
+40:31It will be from 8 to 9 p.m. the evening.
+40:33Saturdays and Sundays will be your academic sessions.
+40:36So Saturdays session is from 12 p.m. to 2 p.m. in the afternoon.
+40:39Sundays is from 11.30 a.m. to 130 p.m.
+40:43It's incorrectly mentioned PM, but it's 1130 a.m.
+40:46So Saturdays and Sundays will be your academic sessions
+40:49and Fridays will be your tutorial sessions.
+40:51So tutorial session is an optional session.
+40:53So in case you attend the academic sessions on Saturday, Sunday, Sunday,
+40:57but later you have some doubt, some clarification regarding some of the topics that were covered.
+41:02You can join the tutorial session on the following Friday and get all those cleared.
+41:06Similarly, say, if you couldn't attend the live session, you watch the recording, say on a Monday or Tuesday for the Saturday, Sunday session,
+41:12then you have some doubts, some topic you didn't understand, you need more clarification.
+41:16You can again join the tutorial session and get those cleared.
+41:20So tutorial session is an optional session.
+41:22The academic sessions are mandatory and will contribute to your attendance.
+41:27Like it's mentioned, the time commitment will be roughly six to eight hours per week.
+41:31There will be four hours of academic sessions, the ones on Saturday and Sunday.
+41:36There's one-hour tutorial session, which is an optional doubt clearing session by teaching assistants.
+41:40And the additional time will be your assignments and self-homework and so on.
+41:45So that is why the time commitment mentioned is roughly six to eight hours per week.
+41:49Schedule may change based on instructor availability.
+41:52So sometimes it could happen that an instructor is unavailable because of, say, any kind of issues.
+41:57So on those instances, we will definitely inform you in advance.
+42:01But a few sessions here and there could be rescheduled.
+42:05Ideally, nothing should get reshuggled, but it could happen once in a while.
+42:08So yes, that is regarding your class schedule.
+42:11Coming to your next two weeks schedule.
+42:14So yeah, this is the schedule for the first week.
+42:17So currently we are here on Saturday, 1st August, where we are here in the virtual inaugural session.
+42:24Tomorrow you will have your first academic session.
+42:26So like I mentioned earlier as well,
+42:27well. Saturdays and Sundays will be your academic session. Today we didn't have an
+42:31academic session since you had your virtual inaugural session. But tomorrow will be your first
+42:35academic session, which is titled Your AI Daily Audit. So that's from 12 p.m. to 2 p.m.
+42:40tomorrow. Meanwhile, coming to the next week schedule. So next week, you will have all three,
+42:48like I mentioned, you'll have the tutorial session on Friday, 8 to 9 p.m. on 7th August.
+42:538th August, you will have your first academic session. Again, I think it's incorrectly mentioned.
+42:57here 5 p.m. to 2 p.m., but it's actually 12 to 2 p.m. So you'll have your academic
+43:02session too, which is spot the AI, real or fake. And finally, on 9th August, you will have
+43:07your next third academic session from 11.30 a.m. to 130 p.m., which is talking to AI like a human.
+43:15So those are your academic sessions for the first and the next week. So the timings, guys,
+43:21are slightly incorrect here, but basically on Saturdays, your sessions are from 12 to 2 p.m.
+43:25And Sundays, they are from 11.30 a.m.
+43:27to 1.30 p.m. So 2 hour sessions on Saturday and Sunday.
+43:36Okay, now coming to how Study will help you. So there are three things here. The LMS,
+43:41live support sessions and Study Learn app. So firstly, LMS. So by now, you would have definitely
+43:47got access to your LMS, which is basically our learning management system. So it's the one-stop
+43:52portal where you will have all, whatever is going on in your program, everything will be there on this
+43:56LMS. So write from your lectures, your lecture notes, recordings, all your assignments,
+44:02evaluations, your capstone project, everything will be hosted on LMS. So you can visit
+44:07LMS and you'll get all the information with regards to your program. So like as mentioned here as well,
+44:13your centralized learning hub that provides access to live classes, recording lectures, assignments,
+44:18quizzes, online evaluations, and also a support ticket system for non-curriculum queries. So say you have
+44:23any kind of queries during the duration of this program, be.
+44:26say, simple things like, say, your attendance didn't get marked, or you're unable to access
+44:31a particular notes or a recording, or you just want to know the timelines for the next
+44:34evaluations. You can definitely raise a ticket on LMS and our team will respond to you within
+44:3924 hours. So definitely utilize that for any kind of queries that you have. Next, we have life
+44:46support sessions. So sometimes we understand that you may not always want to raise a ticket and
+44:51wait for like a 24 hours to get the response. Sometimes there are some urgent queries. So every
+44:56day we have a help desk or a live support session. It's from 4 p.m. to 7 p.m. Monday to
+45:00Saturday. So the link will be shared with you again via LMS. Say if you need any kind of real-time
+45:06support, you can join that session, 4 to 7 p.m. 3 hours every evening, Monday to Saturday. And
+45:12one of our team members will be always on the call to help you out. So in case you need any kind of immediate
+45:18help, you can join that session. You'll directly connect with our student support team and you will get
+45:24your issues resort.
+45:26Lastly, coming to the Study Learn app. So that is the app that you can download on your phones.
+45:32By that, again, you can watch your lectures, watch your recordings and so on, catch up on notes.
+45:37You can prepare as well. So the links, the QR codes are here. You can definitely download the app.
+45:43It's there on the Play Store and the App Store. You'll also get your reminders, notifications of all lectures and announcements.
+45:49So before any lecture, you'll get notifications, reminders and so on. So that will also help you keep updated,
+45:54keep on track. So do download the app as well. So these are the three things via which
+45:59Study Learn can help you. The LMS, live support sessions and the Study Learn app.
+46:07Okay. Lastly, coming to the program highlights, which have been covered through the session as well,
+46:13but I'll just quickly summarize them once again here. So firstly, you will get a certification by the
+46:18the Applied Robotics Lab, which is very prestigious. You will earn this certification from their
+46:24team. Next is the expert faculty and industry insights. You learn from IT faculty,
+46:30industry experts, Robotics-Lab scientists, so which will bring real world insights into your learning journey.
+46:36So which is why I think all the dignitaries have been mentioning again and again that you should
+46:40attend live sessions, because these are some really prestigious teachers and professors that
+46:45will be teaching with you, interacting with you. So do attend the live sessions.
+46:50Third is the campus immersion. So like Santosur mentioned as well, you will have a two days.
+46:54on-campus immersion. It is optional for students who are interested. So it's a completely
+47:00optional thing. But I would definitely urge you guys to go and attend. The Robotics-Lab facility, like I said,
+47:07I've been there and it is quite impressive on what all they are doing on drones and autonomous
+47:11vehicles. I saw the demos as well. It's quite impressive stuff. So you can explore the labs. You can
+47:17explore the Robotics-Lab. You can talk to the instructors there, talk to the people working there.
+47:24So it is quite helpful. So there is this two-day campus immersion. And lastly, with
+47:28regards to placement opportunities. So like Venu Gopal mentioned as well, if you get seven
+47:32CGPA and 65% attendance, you will be eligible for placement support from Study Program.
+47:39And placement support will include right from resume reviews, career coaching and of course
+47:44placement opportunities and interviews. So that is there. Apart from this, of course, 9 CGPA and 65%
+47:50attendance also gets you internship opportunities with Robotics-Lab. So you can
+47:54explore that as well. So those are definitely the program highlights.
+48:02Coming to your program coordinator. So your program coordinator is Himanshu Sagar. I've
+48:06mentioned his email ID as well here. So he will be with you for the entire duration of this program.
+48:12So like it's a six-month program. He will be there with you from day one. So any kind of
+48:18issues, queries and so on, Himan Shu will help and get those results. Any kind of updates,
+48:24information, any communication that has to come from Robotics-Lab's end or from Maasai's end will again be
+48:29shared by Himanshu. So he will be your program coordinator for this particular program.
+48:35With regards to the support structure, so like I mentioned, the level one is Himanshu, which is
+48:40your program coordinator. You can raise a ticket on LMS and he will respond to the same. And like I mentioned,
+48:47you should get a response within 24 hours. Say for whatever reasons, Himanshu is unable to respond.
+48:54And you don't get a response within 24 hours, you can reach out to Aroshi.
+48:57So she is at the level two.
+48:59She is our program manager.
+49:01But like it's mentioned, you can email her if level one remains unresolved after one working day.
+49:05So if you don't get a resolution in one working day, you can reach out to Arushi.
+49:10And then lastly, say, if you don't get a response from Arushi as well, which will be very rare.
+49:14Between Himanshu and Aroshi, I'm sure all your issues will be resolved.
+49:19But say worst case, you don't get a response from either of them.
+49:22You can then reach out to Prasham.
+49:24He is the senior program manager and you will then get an update from him.
+49:29But like it's mentioned, only email if level one and level two remain unresored after two working days.
+49:33So within 48 hours, if you still don't get an answer to your query, you can then reach out to Prashant.
+49:39All their email IDs are mentioned here and will be shared with you as well.
+49:48Okay, guys, we are at the end of the presentation.
+49:51Thank you.
+49:52Thank you once again to all.
+49:54the speakers. Thank you to all the students for joining in, for parents as well who have
+49:58joined in. Thank you, everyone. And like I mentioned at the start, congratulations to all the
+50:02students. I hope all of you do well in this course. This looks like a very interesting
+50:06course, and I'm sure you are going to gain a lot of interesting knowledge. So I hope you guys all
+50:12do well. The floor is open for any questions. I'm sure my team has been responding to questions as
+50:18well. But if you have any questions, you can please put them in the chat or the QNA section.
+50:24Gopal will take all those up. So yes, guys, you can just start putting in your questions.
+50:36Saturday timing again, please. So Saturday, it's from 12 to 2 p.m. And Sunday, it's from 11.30 a.m. to
+50:42So both days, it's two hours sessions in the morning or early noon. So Saturday, like I mentioned, 12 to 2. Sunday is 1130 to 130. So those are
+50:54your academic sessions and your tutorial session is from 7 to 8 p.m. on Friday.
+50:59So I hope I think many people have asked about the session timings.
+51:03Are the session timings fixed for the entire course? Yes. So Schmidt has asked this question.
+51:07The session timings will be fixed. Like I mentioned, in case there are any issues with regards to
+51:11faculty, availability and so on. There could be certain changes, but we will let you know in advance
+51:16so that you can plan as well.
+51:24Okay, guys, I think I can see questions coming in the Q&A section.
+51:30I'll just put them in.
+51:32Where is the offline exam held?
+51:34So Garima has asked this.
+51:35So Garima, we have tied up with various evaluation partners who conduct all the national level exams like CAT and GMAT and Gate and so on.
+51:44So they have the centers, Pan India.
+51:46So the offline exam will be held in all major tier 1, tier 2, tier 3 cities.
+51:50So you don't need to travel to Hyderabad and so on.
+51:54Ideally, there should be a center in your same city as well.
+51:57So like I said, all major tier one, tier two cities are covered.
+52:01So it will be examined, held it there.
+52:08Arushi has asked, wanted to ask, what we should keep ready before sessions.
+52:12We have scored Google Club, etc.
+52:14So Arushi, if any such instructions are there, any pre-reads or notes or any instructions, they will
+52:20be communicated to you beforehand.
+52:22So you don't need to you.
+52:24to worry with regards to every session. If there are any certain instructions that
+52:28are need to be, I mean, need to be communicated, you will get the information. So you don't
+52:33need to worry about that.
+52:36Next question, Sayyad has asked, what can we expect in the exams? So Sayyad basically, like
+52:42Venu Gopal mentioned as well, I think the first evaluation is after module one and module two.
+52:46So whatever topics are covered in the lectures in your module one and module two, your evaluation
+52:52will be based on that.
+52:54It could have, say, objective questions, subjective questions, and so on.
+52:57We will definitely share some mock exams as well in assignments, practice assignments,
+53:01to help you prepare.
+53:02But the content will largely be from exactly your lectures.
+53:06Like whatever has been covered in your lectures, the evaluations will be based on that.
+53:18Okay, guys, I'm coming back to the chat section.
+53:24But Narutum, I can see your messages. I would request you to put your questions over here itself.
+53:30Okay, you have doubts regarding projects and so on.
+53:33So Narutum, we'll definitely, you can definitely raise a ticket on MS if you need some additional
+53:37support regarding some projects that you're working on and so on.
+53:40We will check what can be done.
+53:47Riyaz has asked classes starting from tomorrow. Yes, Riyaz.
+53:50So like I mentioned in the slide as well, your first session is tomorrow.
+53:54morning. And then you have two further academic sessions next weekend.
+53:59I'm sure you'll get invites as well for the same and you'll also be able to see them on your LMS.
+54:04So yes, your classes are starting from tomorrow.
+54:09Narutam, if you have a specific doubt regarding the capstone projects or mini projects,
+54:14you can just put it in the chat. I'm sure Venu Gopal will be able to answer the same.
+54:19So that will be yes.
+54:24Okay, guys, I think most have been answered.
+54:54questions. So yes. Yokeshwar has asked is an offline exam center available in Pune. Yes.
+55:00So Yogishua, like I mentioned, all major tier one, tier two cities are covered. So guys, you don't
+55:05need to worry. You don't need to travel far for this offline exam. It is, firstly, it's only one
+55:10exam in your complete program. And it will be happening in your city as well, mostly. Like all
+55:18tier one, tier two cities are covered. So you can give the exam there.
+55:24Guys, we've also released a feedback poll.
+55:26So we will be releasing these polls throughout the program as well.
+55:30Your feedback is very important to us.
+55:32We will keep figuring out how to improve, how to make this program better,
+55:36how to make it more engaging and relevant.
+55:39So please do share your feedback.
+55:41We will definitely keep working on whatever feedback you share.
+55:54In the Python recording course, do we get any support for one-on-one interaction with the trainer?
+55:58So Chandrakant, if you need any such kind of support, like say one-on-one support and so on, you can
+56:02definitely raise a ticket. You can reach out to your program coordinator. We will definitely check what can be figured out.
+56:08However, I would always suggest that there are tutorial sessions as well, right?
+56:12So you can always join the tutorial sessions and you can get your doubts cleared there as well.
+56:17Because that will also benefit all your fellow learners as well.
+56:20So firstly, I would definitely request you to explore the tutorial session.
+56:23to explore the tutorial sessions. Otherwise, you can, of course, check for one-on-one support as well with your program coordinator.
+56:33Naruttham has asked, when would we visiting the campus?
+56:36Narutum, the timelines for the immersion and so on will be shared with you.
+56:40So it will most likely happen towards the later half of your program so that you have also kind of developed your basics and so on.
+56:46But as soon as the dates are confirmed by the institute, we'll definitely let you know.
+56:51We'll definitely know well and let you know.
+56:52that you know well in advance as well so that you can plan your travel and so on.
+56:56So you don't need to worry about that.
+56:57It won't be a last minute that we suddenly invite you to at Hezrabal.
+57:00You will get it in advance.
+57:14Okay guys, I think most of the questions have been answered.
+57:18I can see all the Q&As have definitely been answered.
+57:21If you have any other questions, please put them in the Q&A and then we'll just wrap up the session in other few minutes.
+57:32Also, guys, if you haven't filled the feedback poll, please do fill it.
+57:36Like I mentioned, we are regularly working on your feedback and it will keep helping us to improve your program experience as well.
+57:51If you can just check Narottham's question in the chat box regarding projects and maybe you can address it with regards to capstone and so on.
+58:10Maybe some more details on the same will be helpful.
+58:12So if you can just help him understand on those lines.
+58:16Harshit has asked if study material will be provided.
+58:20will be provided.
+58:21Harshid, yes, of course.
+58:22So you will get notes, you will get all material that you will need for your evaluation,
+58:27preparation and so on.
+58:28So all that will be shared with you.
+58:29You don't need to worry about that.
+58:31Yes, Venu Gopal.
+58:32You can just answer maybe regard.
+58:33You can just give some details regarding the capstone and other mini projects.
+58:36Yes, so caption will be happening after end of the course.
+58:41So a real world project will be rolled out and will be giving a sufficient time.
+58:46And you are open to use anything to create a best of the best project.
+58:49best of the best project and you need to submit all the submissions asked in a specific format so coming to this one mini project in the course
+59:01there is no such mini project added that adds you as a weight age in your entire course as of now
+59:07like capstone is having a some weight age right that is not the case of mini project
+59:12will be like on your own wish and will so that you can have a good grip over the knowledge
+59:19whatever you have learned in the course.
+59:21But capstone is mandatory as per the course that you cannot skip.
+59:26Or else it will affect your overall course progression and you may not be eligible for the incentives, right?
+59:34That may be a certification or a placement or the intership provided by the Robotics-Lab.
+59:40And during Capstone also will provide good support to help you whenever you are getting struck, right?
+59:47So Maasai will help you to help you to create.
+59:49clear those doubts making you to work efficiently and creating best of the best project.
+59:55Whatever support you need that will be given by the Maasai during Capstone phase also.
+1:00:01Great.
+1:00:02Thank you. Thank you, Venu Gopal.
+1:00:03A few other questions that have come up now.
+1:00:05Garima, I can see your question.
+1:00:06What types of questions will come in an online exam?
+1:00:08So Garima, the questions will be objective and subjective.
+1:00:11So there will be MCQs, there will be MSQs where more than one option is correct.
+1:00:16There could be some coding questions, some other kind of subjective questions.
+1:00:18of subjective questions. So all of these types of questions will be there.
+1:00:21The details will be shared with you as well, like what kind of questions can come.
+1:00:25But yeah, objective plus subjective.
+1:00:27Okay, guys, I think we'll just wait for another minute if you have any other questions.
+1:00:39And in case, say, some of our questions do stay unanswered.
+1:00:43You can always raise a ticket on LMS as well. Our team will respond.
+1:00:47respond and clear all your doubts.
+1:00:50So you don't need to worry about that.
+1:00:52So Manajip is asking, can we take the help of AI while building captain projects?
+1:01:02Yes, you can take help of AI, but make sure that is not just a copy pasting project.
+1:01:08Because the project will be added in your resume that adds a weight age.
+1:01:11Whenever you go for any real interview, you should be able to answer all the questions asked by the interest.
+1:01:16by the interviewer on that project.
+1:01:19Right.
+1:01:20So take the assistance from the AI.
+1:01:22It should not be any copy page project or else it will affect your future career that you need to take care.
+1:01:28And what are the LLMs and languages we are learning?
+1:01:31Yes, language is a core Python that you will be learning.
+1:01:34LLMs and all will come to know as and when course progresses.
+1:01:37Again the same thing. Don't miss any session and try to attend session live.
+1:01:45Ask all the double.
+1:01:46and get it clarified and there will be many optional sessions happening.
+1:01:50Right.
+1:01:51So even don't miss those optional sessions as well.
+1:01:54So that the whatever knowledge given by us, that should not be missed to you.
+1:02:00Great.
+1:02:01One more question I think Priyanka has us.
+1:02:03What will be the rough duration for each module?
+1:02:06Module duration depends upon the number of sessions we have.
+1:02:10Like we don't have any fixed set of sessions.
+1:02:13Model 1 is having
+1:02:16some 10 to 12 sessions coming to module 2, it's having a different number of sessions.
+1:02:20But overall course duration is 6 months.
+1:02:22The entire, all the module will be completing within the 6 months.
+1:02:26That is assured.
+1:02:27Great, great.
+1:02:29Module is just a bifurcation of a good thing.
+1:02:31Like Python basics is one module.
+1:02:34Machine learning is another module, right?
+1:02:36Number of sessions and duration is not that level restricted.
+1:02:43Great.
+1:02:44Okay, guys, how frequently we would be talking to professors one-on-one for class doubts?
+1:02:55So Narutam, you can definitely during, like all dignitaries I mentioned as well, during your main sessions, you can ask your doubts and they will be cleared.
+1:03:03Simultaneously, you can also join the tutorial sessions as well.
+1:03:06And you can also, so during classes itself, you can get your support whatever you need.
+1:03:11I hope I have answered your question.
+1:03:14Great.
+1:03:15Okay, guys, I think we have run beyond time, so we are at 7-7.
+1:03:21And I think all the questions have been answered.
+1:03:24Congratulations once again and welcome to this program.
+1:03:27I'm sure your guys are all going to do well.
+1:03:30And guys, in case you have any other questions, you can raise a ticket on LMS.
+1:03:35And we will simultaneously also be sending you an FAQ document.
+1:03:38So all the key questions, if any questions were missed,
+1:03:41because we could see a lot of questions coming in the chat.
+1:03:43So if there were any unanswered questions, we will definitely send you an FAQ document after this session.
+1:03:48And that will have a summary of all the key questions that were asked and the answers as well.
+1:03:54So any kind of doubts you have, don't worry.
+1:03:56That document will have it.
+1:03:58And congratulations once again.
+1:04:01And thank you, thank you so much for your time, everyone.
+1:04:03Thank you, Vedo Gopal, for patiently answering all the questions.
+1:04:06Thank you, speakers.
+1:04:07Thank you, students.
+1:04:08Thank you for your time.
+1:04:09Okay, guys.
+1:04:10Thank you.
+1:04:11All the best.
+1:04:12Bye.

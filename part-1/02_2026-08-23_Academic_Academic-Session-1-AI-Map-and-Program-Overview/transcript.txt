@@ -1,0 +1,1071 @@
+0:00all great good afternoon good afternoon very very welcome very welcome
+0:11very welcome guys doing great awesome awesome awesome
+0:30shut up uh so guys first of all how many few are meeting me for the very first time
+0:40can i have a quick yes or no i've been meeting for the very first time i think we have met before right
+0:46most of us have met before
+1:00interacting first time okay okay okay okay okay okay cool chicken awesome okay so guys uh give me a second
+1:30yes sir we can wait for another two more minutes as few people were joining but before
+1:36that i want to give a small announcement actually uh can i take a minute sir sure yeah
+1:42so guys this is debia i'll be the tea of the class i just want to inform from the d1 itself
+1:48whatever if you have to reply to sir then you can use the chat box if you have any queries
+1:54that you have to discuss or if you want any other example or you didn't understand any point
+1:59then feel free to discuss with me in the q and a reply is has to be there in the chat
+2:04box because sir will see the chat box q and days to connect with me you can put it in the
+2:08q and day q and a session you can find so what there i'll be replying thank you sir
+2:16cool okay uh so guys i hope that you have uh listened to the instructions okay
+2:23sure of nice nice nice okay so first of all guys as this is the first session okay uh let me have
+2:29quick idea about the entire patch so guys on very quickly on the chat uh please mention
+2:35which uh which background you have like in terms of other whether you are an engineering student
+2:42or a working professional whatever so please describe yourself in one line
+2:47please describe yourself in one line friends as this is the very first session so let's
+2:52have a quick intro okay IT professionals
+2:59okay wow we have a huge variety guys sales executive done masters in finance
+3:08working at tcs cpwd college final year ptec student first year ptec mechanical okay nice
+3:20we have a huge huge variety okay
+3:25c mca final year okay masters in pharmacy okay okay
+3:29nice engineering background 12th pass in 2026 oh so we have 12 students as well nice
+3:4112 pass okay awesome awesome awesome awesome check it so guys the reason i asked you was just to tell you
+3:50that we have a very huge variety of students in our lectures okay again means there are hundreds
+3:56of messages that i'm receiving but i'm able to speak very few
+3:59very few okay diploma in cc b tech okay
+4:05so what i'm trying what i'm here to tell you is that we will have to go by the pace
+4:10for which majority of the students are compatible with okay and so how many if you have a prior
+4:18machine learning and a ii background in terms of work experience can you have yes or no no yes no no no
+4:27no no no zero no no no no no no no no no yes no no no no right
+4:36experience zero experience no no no okay got it so guys from the majority is if it is it is it is very
+4:42clear that almost everyone is learning machine learning for the very first time machine learning and
+4:46AI for the very first time okay so what i'll do is i will go from the very very very scratch
+4:53take it i will go from very very scratch the way i will go from very scratch the way i
+4:57do it for almost every batch now here's the one disclaimer that i would like to give you
+5:02that the ones who are done with python or done with machine learning a bit they might find
+5:08it a bit easy at the beginning but don't conclude that you don't have to attend the lectures
+5:14because you will learn something out of every lecture even if you have studied this topic earlier
+5:20okay but as you can see the majority is having zero experience in machine learning and AI
+5:27so that's why we will have to respect that and we will have to go with the pace of the majority
+5:32so is this disclaimer pretty clear guys i'm doing this in the very first lecture so that in
+5:37every lecture you don't have that uh you don't have that confusion here why we are going uh
+5:43from the basics okay perfectly clear okay awesome awesome awesome awesome
+5:49okay and guys what if i say that uh having knowledge about python sql data analytics
+5:57is a prerequisite will that be fine and will they will that be fine
+6:03no okay okay so i'm just i'm just i'm just joking guys okay so the only prerequisite
+6:10that i'm expecting you is that you need to attend each and every lecture life is that a fair enough
+6:17prerequisite also that is the only prerequisite that you have that you should be very much
+6:23sincere when it comes to attending the lectures you need to be very very sincere when it comes to
+6:29practicing the questions you need to be very sincere with the interaction during the class
+6:34can we have a quick yes on that so that we all are on the same page come on
+6:40awesome very good so with that basics in place let's get started my dear
+6:48so okay so friends my name is adity jane uh i have done my master's in data science and ai from
+6:54iat bombay i have sent god all indian 60 in gate computer science and i have been in the industry for
+7:00over a decade now i have been as a worker like i have been as a data scientist i have been a tutor of data
+7:08science as well so i know data science from multiple angles and that's why i will try to make it as
+7:13easy and as simple as possible for you guys as well okay so all you have to do is you have to completely
+7:19rely on me you have to have complete attention during the lectures and rest everything you can
+7:24leave upon me fair enough okay so there will be lots of things that you will have doubts in the beginning
+7:31but just trust the process okay just trust the process
+7:38let me quickly share my screen let me quickly share my screen let me quickly share my
+7:44screen first of all can you all see my screen though and i hope that only the coding
+7:50screen is visible no chat screen nothing can you please confirm only the coding
+7:56screen is visible take it sure first of all what interface is this okay because this
+8:05it is the first lecture so i will go from the very basics
+8:08So we will be doing our lectures on something called Google Collab notebook.
+8:14Okay, it is a completely free available tool for us and that's why I will be using this
+8:20so that we are not restricted by unnecessary subscriptions, we are not restricted by the platform, okay?
+8:27So all you have to do is you have to go on Google and you have to type Google CoLab.
+8:32Okay, you have to type Google Collap and the first link Google Collap will open. You just have to click here.
+8:38And see, here it is showing me so many notebooks because this is something which I have been taking, okay?
+8:44Like I've been teaching machine learning to one of the batches.
+8:47But for you guys, it will be completely blank.
+8:51Can you say yes?
+8:52So don't get scared.
+8:54Okay?
+8:54For you, it will be completely blank if you are not, if you are not worked with machine learning and AI before.
+9:00For me, there are so many workbooks, so many notebooks.
+9:03Okay?
+9:04All you have to do is you have to click on new nodebooks.
+9:08Do you see this? You just have to click on this new notebook and it will create this notebook for you.
+9:16That's it. This is the only process that you need to do. There is no separate installation.
+9:22You don't have to download any software. Okay? Someone is asking, can we use VS4? Absolutely, yes.
+9:28You can. But I am making it very clear that during the lectures, I will be making of, I will be making use of Google Blam notebook.
+9:38Is that clear also? The reason is that it is independent of the system that you're using.
+9:43Here, we are not restricted by what RAM you have, what memory you have, what processor you have. We don't have to worry about that.
+9:51Okay. Okay. So I'll close this and I'll close this and here I have the notebook that I have opened for you.
+9:59Now, here I have renamed it. So here you can rename it. So I've written IATH 1.1 because today is the first lecture of the first module.
+10:06Are you all on the same page so far? The process is pretty clear. Because this is something which I expect from you guys moving forward.
+10:15This will be expected from you guys moving forward.
+10:22Is that clear, do so?
+10:36Okay? Okay. Sure. Now let's get started with the content. Let's get started with the content.
+10:45So any idea, what is the agenda for today? How many of you have gone through the agenda for today?
+10:50What is the agenda? Okay. Someone is asking, sir, do we have to do code parallelly? The answer is no, guys. Okay?
+10:58Please don't do code in parallel because if you try to do it in parallel, you might miss on what I am teaching you. Okay?
+11:05Once you are done with certain modules, then you can try doing in parallel because still then you'll be very comfortable with all of this.
+11:13Is that? So for now, please don't do anything in parallel.
+11:18Talking about notes, whatever I am writing in this notebook will be shared with you.
+11:24Okay? Whatever I am writing in class, I will be writing everything live. I will not be copy-pasting anything.
+11:32Everything will be pasted, done live unless I'm until it is required to.
+11:35to be pasted. And I will be sharing this notebook with you as well. Okay. Now coming to whether
+11:42you should make notes or not, that is completely your call, but it is not mandatory to make notes.
+11:48If you want, you can still make it. If it helps you, but it is not mandatory. Okay. Is that clear?
+11:54Because I will not be repeating these things for every lecture. Today being the first lecture,
+11:59we are discussing all of this. So every lecture material that I am using will be.
+12:05be shared with you after the lecture.
+12:10Okay, clear, friends.
+12:11Can I have a quick yes?
+12:14Can I have a quick yes?
+12:15Come on.
+12:16Let's keep it very, very interactive.
+12:19Let's keep it very, very interactive, does too.
+12:25Okay.
+12:34Okay.
+12:35Let's have a quick intro about this platform. Okay, first of all, do you see something called
+12:40Connect here? Okay, if I click on this Connect, okay, let's wait for it to get connected.
+12:49If I click on the Connect here, let's see what happens. So it is getting connected to
+12:59Google Server. Okay, and for all the resources, T.T.T.E.T.T.E.T.T. Okay. Okay.
+13:05See. If I click on this, do you see, it is having certain system RAM, certain system disk?
+13:12So this is the resources that is provided to us by Google itself. Okay? That's why we
+13:19will be using Google Collab Notebook, because it is completely for free and the resources are provided to
+13:24us by Google. So we are all on the same page. It's not that someone's system is old, someone's system
+13:31is new. If you want, you can use DS studio code, sublime text, editing.
+13:35anything, but in lectures, I will be using Google Collab notebook. Is that clear? It's an online
+13:42IDE. It's an online, I should say, interpreter over which you can write Python code. Take a
+13:51shout out. Now, how many of you have gone through the agenda for today? Can you tell me? How many
+13:58if you have gone through the agenda for today, those, what is today's agenda? What is today's agenda? What is today's agenda?
+14:05Okay. Program overview and Python basics.
+14:22Okay. Okay. Now. So today we'll start with the basics of Python. How many of your super-duper ready and excited for
+14:34that? Can I have a quick? Yes or no? Are you really, really excited for that,
+14:38just so? Are you really, really excited for that, does? Are you really, really excited for that,
+14:44those two?
+14:49Okay? Okay. By the way, guys, are you also compatible with my speaking
+14:56teaching style? Are you able to understand whatever I'm saying?
+15:02Okay? Okay? Awesome.
+15:03Okay, very nice. So, first of all, I'll start with some important terminologies,
+15:09okay? Because these are the terminologies that we'll be using almost in every lecture.
+15:15Okay, okay? Let's start with some important terminologies.
+15:19Important terminologies. Let me zoom in. Terminologies. Okay, okay. Where have I written
+15:28this important terminology in the text part? So whenever you go here, you have to, you have to
+15:33two options, either to add a code or to add a text. Do you see this? Today, first lecture,
+15:40so I'm teaching you all the basic things. You can either create a new code or you can either
+15:47create a new text. So this is something which is text. So I will click on text, okay, and I will add
+15:54hashtag, whatever you want. Okay, so basics of Python. This we will cover later. Okay, okay?
+16:01Okay? Chalo. Now let's say within this I need to write certain code. So I flip on code and it will create a coding cell for me. What is this called?
+16:11Where the cursor is sticking. What is this called?
+16:17Cell. This is called a cell.
+16:22Okay. The first important terminology is algorithm.
+16:27Take it. How many if you know what algorithm is in very, very simple term. I don't know.
+16:31don't want any bookage definition. In one line, what is an algorithm?
+16:41In one line, what is an algorithm?
+17:01Okay, very good. An algorithm is step-by-step instructions to solve any problem.
+17:17Step-by-step instructions to solve any problem. By-you-guise, guys, I'm not giving you any
+17:24bookish definition. Okay, I'm giving you simple, easy-to-understand definitions. Okay, okay?
+17:29to step by step instructions to solve any problem okay now if this is an algorithm
+17:37what is a program or what is programming because there is a very important difference
+17:45okay between algorithms and program so what is a program how is it different from algorithms?
+17:59Executable, okay?
+18:05Okay?
+18:07Very good.
+18:11So these instructions is a logic, okay?
+18:15Algorithm is a logic.
+18:17Okay?
+18:18Algorithm is not dependent on any language.
+18:21Have you heard of something called pseudocode?
+18:24If you not have heard, so we also call it pseudocode.
+18:28Pseudo-code.
+18:29it is not dependent on any language. It is, it can be like Hindi, English, Marathi, anything. Okay, any language, it's fine. But programming is a way, okay? Programming is a way of writing these instructions, algorithm, okay? In a language, in a language that the computer, that
+18:59the computer understands. Is that clear? So programming is like an implementation of an algorithm.
+19:09When you want to run algorithm on a machine, that is what we call a program.
+19:29Okay. Now, what are these, what are these languages? So we have something called programming, language. Okay. By the way, guys, let me clarify one more thing. So many of you are writing doubts. See, either I can look at a doubts or I can write or I can focus on the screen and teaching. So whatever doubts you have, I completely respect that. And we have a dedicated TA to help you with those doubts. So can you write the doubts in the QNA part? So that,
+19:59the TA can help you over there. Because if you write down in the chat, there are hundreds of messages
+20:05that are getting, that are getting written. Okay. So we will use chat for interaction. For doubts,
+20:12you need to use Q&A part. Okay. Can I have a QKS on that? For replying to me, please use the chat. For the
+20:22doubts part, use the Q&A part so that we don't miss your doubts. Okay, there is a dedicated team who will
+20:27help you with the doubts. Okay. Obviously, I will also help you with the doubts wherever
+20:31needed. Okay. So this is the process that we will follow. Okay. This is the process that we will follow.
+20:40Okay. Okay. So what are programming languages? So have you heard of C, C++, Java, Python? Have you heard of these terms? Java, Python, okay? And so many other. So these are programming language.
+20:57Like we are communicating in which language in English?
+21:01We are communicating with each other in English.
+21:04So what is a programming language?
+21:07It is a language using which you can communicate with the machine.
+21:11That is what we call as a programming language.
+21:14So C, C++, Java, Python, all these are different, different programming languages.
+21:19Okay?
+21:20Now the question comes,
+21:22Okay, sir, when there are so many languages?
+21:25Then sir, why Python?
+21:27why Python, sir? Would someone like to answer that from your, from your understanding?
+21:33When we have so many different languages, then why Python?
+21:37When we have so many different languages, then why Python?
+21:55Very good.
+22:13Very good.
+22:14Very good.
+22:19So many good answers, guys.
+22:22So many good answers.
+22:24Okay, so there are many reasons, but I'll talk about the most common ones.
+22:37Okay, first and the most important, it is the easiest programming language, okay?
+22:44It is easy to understand.
+22:47In fact, those who have some idea about Python, it is very, very programmer friendly.
+22:53I hope you are aware of that.
+22:54Again, it is very, very programmer friendly.
+22:59Okay, programmer friendly in the sense, the way the syntax of Python is very similar to the way we interact on day-to-day basis.
+23:09It is like you are writing your own language, English language, in terms of code.
+23:14Again, so it is having one of the easiest syntax.
+23:17And the second and the most important reason is that it has rich set of libraries.
+23:23So whenever you have to perform AI, okay, ML related tasks.
+23:34Okay?
+23:35Suppose you have to perform web development related tasks.
+23:38Suppose you have to perform automation related tasks.
+23:41So it has a huge set of libraries.
+23:44Can someone tell me the most common libraries that you're aware of which are based on Python?
+23:49NumPi, very good.
+23:52Very good.
+23:53Nampai is one library, very good.
+23:56Pandas, very good.
+23:57We are going to learn these libraries.
+23:59Are you aware of Madplotlib?
+24:02Mattplot lib?
+24:05Matplot lib is one library.
+24:08Seabon, yes, is one library for data visualization.
+24:12Again, SK Learn is a very famous machine learning library.
+24:17Pi Torch, Keras, again, tensor flow.
+24:22Okay, tensor flow.
+24:24But again, these are very advanced.
+24:26So we'll talk about that at the right at the time.
+24:29Django framework, etc.
+24:32So there are many things which are Python based.
+24:36So Python provides us with a very, very huge set of library support.
+24:41And that is one of the reasons to use Python.
+24:43So is the motivation clear?
+24:46Because we need to know why we are learning before we learn anything.
+24:50Like I am from engineering very much.
+24:51I'm from engineering background.
+24:53So before I learn anything, I need to be very clear why I'm learning that.
+24:57Otherwise, otherwise there is no motivation to learn.
+25:00Yeah.
+25:02Otherwise, there is no motivation to learn.
+25:05Correct?
+25:07So we should be very clear about what we are learning and why we are learning it.
+25:21Okay?
+25:37We will talk about that.
+25:40What are libraries and all?
+25:42We'll talk about that at the right time.
+25:44We'll talk about that at the right time.
+25:46Take it.
+25:47And when we will need that information.
+25:50Okay.
+25:51Okay.
+25:52Okay.
+25:53Now, so one thing is clear that why we need to learn.
+25:58Why do we need to learn Python?
+26:01Okay.
+26:02Now, how do you have learned any other programming language?
+26:07Like C++?
+26:08Anyone who had learned C++?
+26:11Or C.
+26:16Okay?
+26:17Okay.
+26:18So what is that program that everyone starts their career with whenever they are learning any programming language?
+26:26There's a standard that we follow.
+26:31Which program do we write before we learn any programming language?
+26:37The first statement, Hello World.
+26:40Okay?
+26:41We talk about the Hello World program.
+26:43Okay?
+26:44So suppose I need to write Hello World using C++.
+26:47C++, okay?
+26:50So hello world program using C++.
+26:55So first of all, I'll have to import certain libraries.
+26:58So I'll have to include hashtag Iostream.
+27:02Dot H, okay?
+27:05I stream.
+27:06Take it?
+27:07Then I'll have to write using name space STD.
+27:11Okay?
+27:12You don't have to know all this, but I'm just telling you.
+27:14and then you have to define in main function,
+27:17check, and then you'll have to write brackets
+27:22and then you will have to write C out hello world.
+27:26Those who know C++, do you agree?
+27:29This is how we write hold in C++.
+27:32Again, C++ is not part of the discussion, but just no other.
+27:39Okay?
+27:41So this is how we write.
+27:43This is how we write.
+27:44code using C++, okay?
+27:47But do you want to know how to write the same code in Python?
+27:51In Python, all we have to do is, so let we create a new cell.
+27:56So click on code and all we have to do it, we have to write print and hello world.
+28:04That's it.
+28:06Isn't that crazy guys?
+28:08Hence proved that Python is simpler than the rest.
+28:13than the rest. We have just proved that Python is simpler than the rest. Okay? No other.
+28:27Check it is so clear. Checking so, okay? So Python is very, very simple programming languages. So I say that Python has the simplest syntax.
+28:43Now you might ask you, sir, what is the meaning of this syntax?
+28:46You are using this term syntax.
+28:48So syntax is like the grammatical rules.
+28:52Okay? So for example, if I write
+28:55Apple, Jen, eating, Aditya,
+29:13is. Okay? How if you understood the meaning of this statement, like Apple, Jain, eating, and Adintya is? Is this sentence making any sense to you?
+29:27If I, if I write it like this, does this make any sense to you, do this sentence make any sense to you? Does this sentence make any sense to you?
+29:43No. Okay, why no? What is the reason? Why? No? What is the reason?
+30:13Grammar, very good. Can I mean, can I say that this is not,
+30:42the grammatical rules, though? This is not following the grammatical rules.
+30:49On the other hand, if I write, Aditya Jain is eating an apple. Now can I say it is making
+30:57complete sense to you all? Now this statement is making complete sense to you all. If I write, Aditya Jain is eating an apple, then this
+31:09makes complete sense to all of us. Take it? Then this makes complete sense to all of us.
+31:18Then this makes complete sense to all of us. Adi Phajan is eating an apple.
+31:24Take in? So the thing is, this is called syntax. What is syntax? What is syntax?
+31:38What is syntax? Syntax? Syntax is the grammatical rules. Again, for the programming language. Syntax is the grammatical rules followed by the programming language.
+32:00Okay? So do you agree? Every language has its own syntax, like Hindi has its own syntax, Tamil has its own syntax,
+32:07Tamil has its own syntax, English has its own syntax, okay? Similarly, every programming language has its own syntax.
+32:14And why Python is a preferred language? Because the syntax of Python is the simplest among all the other programming languages.
+32:24That's why most of the students have now started learning Python as their first programming language.
+32:29So are we all clear on that? Are we all on the same page with that?
+32:35Are we all on the same page with that those though? Are we all on the same page with that those time?
+32:49Okay, pukkah, let's start with the basics of Python.
+32:54Okay? Now we are clear why we are learning Python. So let's start with the basics. Now one more thing.
+33:00There is something called comment then. Again, what is comment? We will talk about that. Comment means when you want to
+33:05to skip some code by the compiler. So I'll select Control A and I'll keep on
+33:13control slash, control slash. Do you see what happened? Automatically this hashtag got
+33:20written in front of every line and this is how we comment a particular goal in Python. I'll
+33:26talk about that as we proceed. Okay? So basics of Python. First of all, this is how you write
+33:35Hello World. And this is the most commonly used function, which is a print function.
+33:43Take it? Which is a print function. So whenever you want to print anything onto the screen,
+33:49you will make use of the print function. Whatever you write within the course, that gets printed onto the screen.
+33:57Okay, okay? So let's say, suppose you have to print, welcome to Python under the screen. How will you do that?
+34:04Can you please write that code?
+34:12The task is to print welcome to Python on to the screen. How will you do that?
+34:34Print. Welcome to Python. Okay. That's how we'll do it.
+35:04Print, welcome to Python.
+35:19Correct.
+35:24Okay.
+35:27So print and write within quotes.
+35:33Python. Welcome to Python. Okay. So we have written this onto the screen.
+35:45So whatever we need to print onto the screen. We will write it within the print statement. You'll write it within the print statement. Okay.
+35:53Suppose I write it like this. You welcome. Will this code work? What is the problem? What is something that is missing in?
+36:03quotes, okay? So whenever you write certain text, you have to write it within the quotes, okay? That is the syntax that we need to follow.
+36:17So if I run this, I'll get something called an error. What is this error? We don't have to worry about it.
+36:23But this is something what we call as error. What is this? This is error. Error means something which is not correct as for the Python.
+36:33which is not correct code. It is like improper grammar. There are multiple errors.
+36:41Syntax error, logical error, name error, like that.
+36:45Okay. Okay? Okay, shall, we'll talk about all this.
+36:50Now, suppose I want to print A and then B and C. I want to print A, B, C on different, different lines.
+36:56Can you write code for that? Come on, from whatever you have done so far.
+37:00How can I print A, B, C on to this?
+37:03the screen. Now to print A, B, and C onto the screen.
+37:07How can I do that?
+37:33Thank you.
+38:03Okay.
+38:16So there are multiple ways we can do this.
+38:20And I need complete attention onto the screen.
+38:21And I need complete attention onto the screen.
+38:23So here's the thing that when I print something,
+38:29Take a, print bracket, and I write A.
+38:34And if I go on new line and if I do print B,
+38:38and if I go on new line and if I do print C,
+38:41and if I run this, isn't this exactly what I asked you to do,
+38:45tell me?
+38:47This is exactly what I asked you to do.
+38:54Come on, come, come, come, come, come.
+38:56Just see, I don't know, guys.
+38:57Nothing rocket signs, yeah.
+38:59Nothing wrong at science.
+39:00Very basic.
+39:01Nothing rocket science.
+39:03Okay?
+39:04So, do you observe that automatically everything is getting printed onto a new line?
+39:10A, then B, then C, everything is one by one getting printed onto the new line.
+39:16A, then B, then C.
+39:21Okay?
+39:22So here is a very important concept.
+39:25Here is a very important concept.
+39:27That by default, by default, by default, end equals to new line.
+39:35What is this new line?
+39:36I'll talk about that in some time.
+39:38But for now, just remember that by default, end is a new line character.
+39:43What is a new line character?
+39:45Backslash n.
+39:46In other programming languages, we have backslash n again.
+39:50So when I say print A back slash n b, when I print A back slash n b, it will print A, back slash n b, it will print A, enter B.
+40:01So back slash n is like an enter.
+40:04Make sense?
+40:06Backslash n is an alternative to enter.
+40:11So indirectly it is hitting enter onto the screen.
+40:14So automatically A and then,
+40:16B. Can I have a yes or no? Come on guys. The only prerequisite it has is you need to be
+40:22interactive. You need to keep telling me yes or no. That's the only request I have. Remaining
+40:28everything, you can rely on me.
+40:31Okay? You don't have to worry about anything else. Just keep saying yes or no. So that I know
+40:37whether you are with me or lagging behind. Okay? That's it.
+40:46Okay. Okay. Okay. Okay. Okay. Okay. Okay. Okay. Okay. Okay. Okay. Okay. Okay. Okay. Now, now, now, now, there is another way you can write something on to the screen. So, so can you, can you write this using
+41:16one print statement. Let's see if you are, if your knowledge so far is clear. So I have to do A, B, C, but with only
+41:23one print statement. How can I do that? You cannot use multiple prints. You can use print only one time.
+41:46Okay. Very good. Very good. Very good, very good, very good. Okay. Print A back slash N B, backslash N C.
+42:16a new line character. Everyone clear? Common sense, make sense, common sense, make sense,
+42:21common sense, make sense, common sense, make sense. Second? Chalo. There is another way you can use
+42:28print statement. So if you provide, if you provide comma separated values to print,
+42:35by default, by default, it prints them separated by space. So what will be the output? If you give
+42:45multiple values separated by comma, it will print all of them separated by a space.
+42:51So what will be the outcome? What will be the outcome of this?
+43:15Okay. Okay. A space B space C. Very good. A space B space C.
+43:23Okay. Okay. Not just that, you can print numbers and mathematical computation onto the screen. So if I print 100, will you give me error? Because there are no quotes. What do you think?
+43:36No, because it is a number. So for numbers, it is not mandatory for you to write quotes.
+43:42Okay. Okay. So if I wrote, if I run this, if you don't.
+43:45print 100 onto the screen. Okay. Now the beauty is that if I do print two plus four or two plus three,
+43:53what is two plus three? Five. Okay. I want to see the magic. Want to see magic? So when I run this,
+44:04here is the magic. Here is the magic guys. Can you see this magic? So Python is also performing
+44:13mathematical computation for you guys. It is also performing two plus three, five.
+44:20All you have to do is you have to just do the mathematical computation. Okay. So what is four plus four?
+44:28Eight, right? So what will be the output four plus four? What should be the output four plus four?
+44:434 plus 4 is 8, right?
+44:46Hmm. So 8 or what? What should be the output? What would be the output?
+44:584 plus boom. Okay. That's absolutely correct. Any reason why? Any reason why? Any reason why? Can someone explain me why?
+45:13Thank you.
+45:43Very good. So guys, whenever you write anything within quotes, again, I'm repeating. Whenever you write anything within course. Again, I'm repeating. Whenever you write anything within the course, it gets printed as it is.
+46:00Anything that is written within the course gets printed as it is onto the screen.
+46:07anything that gets written within the ports gets printed as it is onto the screen.
+46:15So when you write 4 plus 4 within the course, it gets automatically printed onto the screen as 4 plus 4.
+46:25Okay, whereas, if I would have written 4 plus 4 like this, then would have been in the book, what would have been in the output?
+46:378. And now you are correct. And now you are super-dipar correct.
+46:50So are we all on the same page? Are we all on the same page so bad? So you guys, I'll stop here for a minute.
+46:58And can you tell me your experience so far? Be very honest. Because that will give me an idea about whether you are enjoying or not.
+47:06Great, great, great, great, very good, infinitely good.
+47:09Great, great, great. Excellent teaching, sir. Very good. Cool. It's great. Nice. Great, very, very, very good.
+47:16Good, cool. Yes, great. Interesting. Maza a lot. Very clear and fantastic. Fabulous. Excellent teaching style.
+47:26Okay. Easy and interesting. Okay. Thank you.
+47:30Great. Great. Not getting bold. Okay. Badia. Amazing.
+47:36All right. Great. Perfect pace. Everything is understandable. Awesome.
+47:42Take it. Thank you so much, guys. It really means a lot. I'm really happy. I'm really, really happy that this is making sense to you. Okay.
+47:50So now let's let's let's let's let's let's let's let's go to bit advanced concepts.
+47:56Let's go to bit advanced concepts. So quickly tell me what is four into two.
+48:01Chaldi said tell me what is four into two.
+48:04Eight. Very good.
+48:06is four minus three. What is four minus three? One, okay? So it is performing all the
+48:15computation. It can perform mathematical computation as well. It can perform mathematical computation as well.
+48:23Okay. Okay. But one important thing. If I do print 4 divided by 2, what is 4 divided by 2?
+48:36It is two, right?
+48:40Okay, sir, you are asking fifth class question, sir.
+48:45You know? 4 divided by 2 is 2.
+48:48But the thing is also, 4 divided by 2 by Python will be 2.0.
+48:55Okay? Do you see that? It is giving you 2.0.
+48:59Now, this is something called as a floating point number.
+49:02But how many of you have this drought, sir?
+49:04Why decimal?
+49:04So here it was not decimal. Here it was not decimal. Here it was not decimal. Then why decimal? How many of you have that doubt? How many of you have that doubt?
+49:21How many of you have a doubt?
+49:34Again, shut up. Can someone tell me any possible reason for that?
+49:53What can be a possible reason for that?
+50:04Thank you.
+50:34So I'll ask you a very simple question. And when you answer that, your doubt would be automatically clear.
+50:46Again, when you divide two integers, can the answer be ever decimal?
+51:04No, I'm saying when you add two integers, can the answer ever be decimal?
+51:34two integers? Can the answer be ever a decimal?
+51:42Integers? I'm saying integers? No. When you multiply two integers, can the answer be ever decimal?
+51:54Again, no. So when I talk about these three, the answer cannot be ever decimal?
+52:04Okay? When I specifically talk about these three, the answer cannot be decimal.
+52:09But when you divide into integers, can the answer ever be a decimal?
+52:19Yes, there is a possibility of decimal. For example, 4 divided by 2 is 2 is 2. But what is 5 divided by 2?
+52:34is 5 divided by 2.5. Okay? So when you divide two integers, the answer can be a floating
+52:43point number. Okay? That is called float. Decimal means float. So what Python does is,
+52:50Python says, whenever I will do division, I will always provide answer in decimal, okay? And that's
+52:56why it provides you in decimal. Is that true? No one will tell you this reason, but I'm telling
+53:00you that reason. Okay? So when I will print
+53:045 by 2, it will give you 2.5. And even when you do 4 by 2, it will give you 2.0.
+53:12It will not give you integer. It will give you floating point. Can I have a quick yes?
+53:18Come on guys. I am teaching you as many things as possible without skipping anything.
+53:26Okay? Clear head, clear, clear head.
+53:32Okay. Foof. Chello, nice. Nice, nice, nice, nice.
+53:34Nice, nice, science.
+53:35Okay?
+53:36Okay?
+53:37Okay?
+53:38Okay?
+53:39Sure.
+53:41Now, let's talk about something called data types.
+53:48Take it?
+53:50Let's talk about something called data types.
+53:53Data types.
+53:55What are data types?
+53:56Data types means what are the different types of data that we have?
+53:59The first data type is integer.
+54:01So three, five, nine,
+54:039, 2, minus 1, minus 5, 0.
+54:08So again, anything which is not having any decimal,
+54:12an integer, will be called the integrated type.
+54:16Again, second half, float.
+54:18What is float?
+54:20Chairman?
+54:21From what you have learned, so far?
+54:27What is the flow?
+54:30Decimal.
+54:33So anything which is having a decimal point within it, like 2.5, okay?
+54:399.0, 4.7, okay?
+54:42minus 5.2, etc.
+54:46All these are floating points, which are having decimal within them.
+54:51The third is string.
+54:53What is a string?
+54:54Anything, any text written within quotes.
+54:58Okay, and even this is a string because it is written within ports.
+55:02within ports. So anything which you write in double quotes, single quotes,
+55:06we will call it as string.
+55:12Then we have Boolean. What is Bullion?
+55:15So Bullion only has true and false.
+55:18True and false.
+55:20Okay, either true or false.
+55:22Bullion only takes two possible values.
+55:25True or false.
+55:30Bullion only takes two possible values.
+55:31Bullion only takes two possible values through or false.
+55:38In, flow, string, Boolean.
+55:43Okay? Okay? Okay?
+55:47Hmm. Shut.
+55:49Now, but sir, how do we know?
+55:52How do we know these data types, okay?
+55:54So then is a function which Python has.
+55:58Do you want to learn about that?
+56:00It's a very cool function.
+56:01It's a very, very cool function.
+56:03It actually tells you the data type of a particular value.
+56:07Do you want to learn that?
+56:09I use that a lot.
+56:11I personally use that a lot.
+56:25So if I do print, sorry, if I do, there is a function,
+56:30there is a function called time.
+56:32So if I do type of three, what is type of three?
+56:35Type of three means, what is the data type of three?
+56:37So what is data type of three?
+56:41So what is data type of three?
+56:44I want into you.
+57:00So we will get ink.
+57:21The data type of three is in.
+57:26So type of three is in, okay?
+57:28What is type of three is in?
+57:29of minus seven and I guess again an integer okay so type of minus seven is also an integer
+57:40okay what is type what is type of take it two point four flow okay what is type of
+57:59again float
+58:03okay what is type of a j
+58:09so students call me a j sir aditya j j
+58:13okay
+58:15string
+58:17what is type of two plus four
+58:22What about,
+58:24guys, carefully.
+58:26String, short?
+58:28Short, short, short, short, short,
+58:31yes.
+58:32Because it is written within poems, it is string.
+58:35But what is type of
+58:38four plus
+58:40two, like this,
+58:43without codes.
+58:46So without quotes,
+58:49it will give you six.
+58:51And the type of things
+58:52is
+58:54okay?
+58:58So how many of
+59:00you are understanding these small, small concepts?
+59:02How many up you
+59:06are understanding their smart
+59:09concepts?
+59:11Paka, okay?
+59:12I'm understanding.
+59:14Understand, great, sir. Okay, awesome.
+59:16So similarly, you can say
+59:18type of two. What is type of truth?
+59:21Bullion, bull.
+59:26Okay?
+59:27What is type of false?
+59:29Gulm?
+59:31Ha ha ha ha ha ha ha ha.
+59:36So guys, I keep checking your presence of mind.
+59:42Okay?
+59:47I keep checking your presence of mind.
+59:50post up I keep checking your presence of mind.
+59:54Okay?
+59:55Okay?
+59:56Type of false is
+59:59type of false is
+1:00:01error.
+1:00:03Why errors?
+1:00:04Can someone tell me?
+1:00:05Why error?
+1:00:06Chalo, I'm telling you it is error.
+1:00:08Why error?
+1:00:12Why error?
+1:00:13Very good.
+1:00:17Because for Bullion, the data type
+1:00:20has to be capital.
+1:00:22Okay?
+1:00:24Clear is so it is saying name false is not defined.
+1:00:28Okay?
+1:00:29So I can do type of, I can do type of capital F false.
+1:00:36Okay?
+1:00:37So this will give me a clear.
+1:00:39So can I have a quick yes or no?
+1:00:42Very important.
+1:00:43Many people make this mistake.
+1:00:46They forget about capital later.
+1:00:49Okay?
+1:00:51Sure, awesome.
+1:00:52So guys, what a great timing.
+1:00:54It's three.
+1:00:55So what we'll do is in every session we'll have a short break in between so that you can go through
+1:00:59the content so far before consuming new content.
+1:01:02Make sense?
+1:01:03Because I believe that I should not forcefully give you more more content.
+1:01:07You should first be able to grasp it, okay?
+1:01:10So we'll have around 5 to 7 minutes break, okay?
+1:01:14So let me share this notebook with you.
+1:01:16If you want, you can revise this.
+1:01:18Otherwise, I would search.
+1:01:19you to please have some tea coffee, okay?
+1:01:21Just close your eyes, relax, okay?
+1:01:24And then be back.
+1:01:26So in every lecture, we'll do this.
+1:01:29So if you want, take some tea coffee, come with a very, very fresh mind,
+1:01:33okay? That's more important.
+1:01:35Diviastri, can you please give me access to share with everyone?
+1:01:41I'll answer.
+1:01:43Yeah, I'll answer some queries and all as well.
+1:01:46So please don't stop the recording in between ever.
+1:01:48in between ever.
+1:01:51So guys, everyone please be back at 3-7.
+1:01:56Okay?
+1:01:57Back, okay, back at 3-8 sharp.
+1:02:01But if you have some queries, please let me know.
+1:02:03In the meanwhile, others, please take break.
+1:02:06But if anyone is having queries, please let me know.
+1:02:13Anything which was not clear.
+1:02:17Okay.
+1:02:24Okay.
+1:02:25So what are the jobs that will get after finishing this course?
+1:02:41You will get any data science related role, A.I.I.
+1:02:46Again, if you cover the entire boards very properly.
+1:02:50But if you want to go module by module, so first you can grab the data analytics related goals, okay?
+1:02:55That's something you can target at the very first with the initial knowledge.
+1:03:16Okay, guys, please be back on time.
+1:03:28Daxhita, as I said, as I said, it is independent of the branch.
+1:03:45But if you are from CSE background, so you will have some advantage.
+1:03:50But again, it is independent of the branch.
+1:03:54Okay? It is independent of the branch.
+1:03:59Difference between type and print.
+1:04:06Okay. You tell me, what is your understanding?
+1:04:09What is the difference between type and print according to you?
+1:04:12What is your understanding?
+1:04:14What is your understanding?
+1:04:15You tell me, what is the difference between type and print up according to you?
+1:04:45Okay.
+1:05:00Pretty good.
+1:05:01Print is to show output onto the screen.
+1:05:03Type is to tell the data time.
+1:05:05Okay?
+1:05:06Okay?
+1:05:07Good.
+1:05:09So, guys.
+1:05:11Let's have a break.
+1:05:12Please be back on time.
+1:05:14Okay.
+1:05:15have some water and all.
+1:05:17Please is back on time everyone.
+1:05:19Yeah, correct.
+1:05:20Print prints onto the stream, whereas type is to tell the data right. Yes, you're correct.
+1:05:35Yeah.
+1:05:36Backstation is a new line character.
+1:05:38Take it to move on to the new line.
+1:05:45Thank you.
+1:06:15Thank you.
+1:06:45Thank you.
+1:07:15Thank you.
+1:07:45Thank you.
+1:08:15Okay, guys, I hope you're back.
+1:08:19So we have understood a very interesting concept of the data types.
+1:08:25We have understood a very interesting concept of the data types, okay?
+1:08:29We have understood a very interesting concept of data types.
+1:08:34Now we'll move on to something called variables.
+1:08:38Okay.
+1:08:39Let's talk about something called variables.
+1:08:44Okay.
+1:08:45Now, how many of you, how many of you visit the kitchen of your house, like at least once?
+1:08:52Like, again, many of you, you know?
+1:08:56So in kitchen, are you aware that we keep every ingredient in a separate container?
+1:09:03Right?
+1:09:05Salt in one container, sugar in one container, you know?
+1:09:08So exactly the same way, we can keep data in a certain container
+1:09:14a certain container called a variable.
+1:09:18Okay?
+1:09:19So variable is like something that stores some data for you.
+1:09:23It's like a placeholder for the data.
+1:09:26Okay, okay?
+1:09:28So all you have to do is you have to follow syntax.
+1:09:32Variable name equals to the value you want to store.
+1:09:37This is the syntax.
+1:09:39You use something called equal to operator, which is like the assignment operator.
+1:09:43assignment operator.
+1:09:45It is like you are saying,
+1:09:47you store this value inside this variable.
+1:09:50Understood? How to visualize it?
+1:09:53It's like you are saying.
+1:10:04Store this value inside this variable.
+1:10:08Store this value inside this variable like that.
+1:10:12So this value inside this variable.
+1:10:19Okay?
+1:10:20Okay? Okay?
+1:10:25Okay?
+1:10:26Okay.
+1:10:27Now, there are certain variable naming rules that we need to follow before we use any variable.
+1:10:35Okay?
+1:10:40So we need to follow the simple variable.
+1:10:41simple variable naming rules.
+1:10:43What are the variable naming rules?
+1:10:46It's very simple.
+1:10:48Variable naming rules.
+1:10:51The first rule is that
+1:10:54the first rule is that a variable can start
+1:10:59only within alphabet or an underscore.
+1:11:04Everyone knows what underscore is.
+1:11:07Enough?
+1:11:08You know what underscore is?
+1:11:10If you do control minus, you'll get underscore.
+1:11:15So that is what the variable can start with, either an alphabet or an underscore.
+1:11:30What alphabets?
+1:11:31What are alphabets?
+1:11:33I did not tell you what are alphabets, tell me, what are alphabets?
+1:11:39Very good.
+1:11:44A to Z either in capital or in small.
+1:12:04Again, capital, a small.
+1:12:06Okay, capital A to Z or small A2 Z.
+1:12:10Okay, so these are allowed.
+1:12:13These are the variable names that are allowed.
+1:12:36So it can start with the variable names.
+1:12:43A variable name can start with the alphabets.
+1:12:46Take in?
+1:12:48Shut up.
+1:12:49Now this is the rule for the starting.
+1:12:52This is the rule for the starting.
+1:12:55Now and or in between,
+1:12:58in between or end, it can either have alphabets.
+1:13:03Okay, and.
+1:13:05It can also have numbers or it can also have underscore.
+1:13:10So digits.
+1:13:11Instead of numbers, I should say digits.
+1:13:14So digits are also allowed.
+1:13:17And I'll give you some examples.
+1:13:19Okay?
+1:13:20So what I'll do is I'll give you some variable names and you have to tell me whether it is a valid variable name or not.
+1:13:25Let's do that exercise.
+1:13:27Let's do that exercise.
+1:13:30Let's do that exercise.
+1:13:32Let's do that exercise.
+1:13:34Okay?
+1:13:44So if I do name equals to AJ, is this a valid a piece of code?
+1:13:51Valid.
+1:13:55Because it is starting with an alphabet, okay?
+1:13:59If I do name 2 equals to MJ,
+1:14:03M.G. Is this where piece of code?
+1:14:07Yes or no? Yes and no? Yes and no.
+1:14:13Valid. Very good. Very good. Very good.
+1:14:18This is starting with a very good with the alphabet.
+1:14:21If I do, age equals to 10. Is this valid?
+1:14:26Yes. Y, yes. Y, Y, yes.
+1:14:33Y is because A is capital and capital letters are also fine.
+1:14:39Take it?
+1:14:40Any letter is fine, whether capital or small.
+1:14:44So this is also fine, okay?
+1:14:47If I do underscore city equals to Mumbai, Mumbai, Mumbai.
+1:14:55What about dish, what about dish, what about this, what about dish, what about dish, what about dish?
+1:15:00valid?
+1:15:01valid?
+1:15:02Yes, valid.
+1:15:03But if I do, one city equals to Hyderabad.
+1:15:05No valid. Why is no valid? Why is it? Why is it not valid?
+1:15:26Why is it not valid?
+1:15:29Because it is starting with a digit.
+1:15:33It is starting with a digit.
+1:15:36So if I run this, I'll get an error.
+1:15:39Syntax error.
+1:15:42So are you getting now, see guys, that's why I don't believe in teaching theory,
+1:15:47because practical is the only way to learn coding.
+1:15:50So you have automatically understood?
+1:15:52Take it? You have automatically understood?
+1:15:55Take it?
+1:15:58You have automatically understood?
+1:15:59understrip?
+1:16:01Answer, you can do both.
+1:16:03Answer, both are fine.
+1:16:05Okay?
+1:16:06Okay, okay, okay, okay, okay, okay, okay.
+1:16:11Okay, okay, okay.
+1:16:14Chicken?
+1:16:16Sure, if I do, state, hyphen name equals to
+1:16:21Uh, equals to Maharashtra.
+1:16:27What about this?
+1:16:28I don't.
+1:16:29No, why no?
+1:16:42No, why, no, why, no, why, no, why, no, why, why, no.
+1:16:47I do, why, one, why, one, why no,
+1:16:54dash.
+1:16:57Okay, hyphen is not allowed.
+1:17:12Okay?
+1:17:13Okay?
+1:17:17Underscone is allowed, but hyphen is not allowed.
+1:17:22Okay?
+1:17:23Okay?
+1:17:24Okay?
+1:17:25Ah, so when I run this, I'll get an error.
+1:17:29Okay, syntax error.
+1:17:32Are you understanding?
+1:17:34Are you understanding everything that we have learned?
+1:17:36Okay?
+1:17:37What about this?
+1:17:38State name equals to Maha?
+1:17:42What about this?
+1:17:44Is this valid?
+1:17:45Yes.
+1:17:46Take it?
+1:17:47If I do state and as for name equals to Maha, is this violent?
+1:17:58Yes, okay?
+1:17:59So this brings me to a very important point that variable naming is very important when
+1:18:08when you work in industry.
+1:18:10So I, when I was at I.D. Bombay, my first interview, any guess, which it was with which company?
+1:18:18The dream company of almost every software developer?
+1:18:28Google, right? So my very first interview, my very first interview was with Google.
+1:18:34I should remember it was on 1st December 2021.
+1:18:39Sorry.
+1:18:40December 2020, 7 a.m. in the morning. Okay? It was 7 a.m. in the morning.
+1:18:46Okay. And Google was the only company. Google was the only company who took around, who took a, who took a meeting to tell us the parameters that they will be judging us on.
+1:19:02And one of the most important parameter was variable naming. So do you understand how important that is?
+1:19:08is their judgment criteria had how good variable names do you assign? They were judging us on the basis of that as well. Because do you agree, like if I say A equals to Maharashtra? Okay? And suppose later on in my code, I'm using A somewhere. Will someone who is reading my code understand what I have written? Will they be able to understand what I have written?
+1:19:38No, they will not be able to understand what I have to tell.
+1:19:58Okay? So you need to go, you need to give very valid variable names.
+1:20:08Okay, you need to give very, very valid variable names. Please keep that in mind.
+1:20:12Variable naming is very, very important. Okay, again? Variable naming is very very important.
+1:20:21Okay, okay? Now, why I told you these two was, because these two are the most widely used variable
+1:20:26names nomenclature. First one is that when you have, when you have multiple words in a variable, okay?
+1:20:34You, can you write like this? State name equals to Maharashtra. Is it allowed? No. You cannot have
+1:20:42space in between. Having a space in between is not allowed, you know? Having a space in between is not allowed.
+1:20:51So these are the two moment features that we follow in industry. Either we give underscore in between you, you know?
+1:20:59Either we give an underscore or we start the next name, next bird.
+1:21:04with a capital letter. Can I say it makes it way much more readable guys? You are
+1:21:10automatically able to understand state name. Take it? So every company has their own syntax.
+1:21:17Like when I was working at Amazon, Amazon used to follow this syntax. When I was working at Dream 11,
+1:21:24Dream 11 used to follow this syntax. So every company has its own way. Nothing is right or wrong.
+1:21:31So whichever nomenclature among the two, your company is following, you should follow the same.
+1:21:38Can I have a quick? Yes. I'm teaching you the coding standards used by the big companies.
+1:21:44Because I believe that you will go to amazing companies, right?
+1:21:49So I'm teaching you the coding standards used over there.
+1:21:54Used by them.
+1:22:01Thank you.
+1:22:31Everything here's over.
+1:22:35Maybe you think the players show out.
+1:23:05Okay.
+1:23:20Okay.
+1:23:21Okay.
+1:23:24Let's go ahead.
+1:23:28Sir, can you please?
+1:23:34What?
+1:23:35Can you tell me specifically? Specifically, which part is not clear, guys? Because I can't explain you the entire concept one more time. Can you tell me specifically what is not clear?
+1:24:05So we will use to store the data, okay? And the variable name-wing rules
+1:24:26you have to follow is just these two. That's it. Okay? And when you have to get variable names
+1:24:32which are having two words, two or more words, you will either
+1:24:35underscore in between or you will start every word with a capital letter because you
+1:24:40cannot give space in between. Okay? These are the only things that you should know about.
+1:24:45Okay? Okay? Sure. Now, the beauty is that when I now say that when I now say print age. So whatever,
+1:24:57sorry, it was capital A. So print age. Whatever I have stored in that variable, remember I have stored 10,
+1:25:04enough? So whatever I've stored in that variable, that would be the value it will print. Is that clear? So I can use that variable name as a value. Okay? I can use that as a value. Second thing. If I make it 15 and if I print age, any idea what will you do? What will happen?
+1:25:3415, very sorry, sorry, A capital A. 15, right? So variable always stores the latest value.
+1:25:47Variable always stores the latest value you provide to it. It always stores the latest value that you provide to it. Okay? So here it will have the latest value which is 15.
+1:26:02It will always store the latest value.
+1:26:32What will happen?
+1:26:3815, okay. 15. Error, error, error, error, error, error, error. Wow, error.
+1:26:45error? Why error? Error is the right answer?
+1:27:15Very good. Because there is no variable will, there is no variable with a small a.
+1:27:27Understood? So programming languages are case sensitive. Case sensitive means small and capital letters are treated. Case sensitive means small and capital letters are treated differently. So age with capital A is different. Can I have a quick yes?
+1:27:45Age with capital A is different from age with small A.
+1:27:53Okay, both are different. But are different.
+1:28:15Okay. So this will give an error stating that name age is not defined. Okay?
+1:28:23Okay. Wow. How many of you have enjoyed every single concept that I've thought so far? Be very honest.
+1:28:31Was it really fun? Because now I teach some more interesting concepts.
+1:28:38Take it? Shall we're ready for it. Ready for it? Ready for it? Ready for it.
+1:28:45So A equals to 5, B equals to 10, print A plus B. What's the output?
+1:29:15A plus B.
+1:29:45Okay. Many of you are seeing 15. So I will keep checking your presence of mind, guys. Okay? I will keep checking your presence of mind, guys. Okay? I will keep checking your presence of mind.
+1:30:07Okay. So please be very careful. I will keep checking your presence of mind.
+1:30:15Thank you.
+1:30:45Okay.
+1:30:55Hmm.
+1:30:59Suppose I do. There is a third syntax. You want to learn third? There's one more. There's one more pattern here. Do you want to learn that?
+1:31:08which is different from these two. Okay? It's a new thing. It's a new thing. Okay.
+1:31:16How do I tell you? How do I tell you? Okay. So if I do, if I do print A plus print B, sorry, print A plus B like this.
+1:31:29First you tell me what is the difference between all these three? First, right, what is the difference that you can observe in all the three?
+1:31:35First, tell me that, before you write anything, what difference can you observe in all the three?
+1:32:05Very good.
+1:32:22Some of you are using very good terminologies, very good.
+1:32:35Thank you.
+1:33:05Very good.
+1:33:24Third is specific.
+1:33:26Okay.
+1:33:31Am I making use of variables? In third, do we have variables? Are those variables?
+1:33:43Because this is where we can make mistakes? Are those variables?
+1:34:01No, those are not variable styles. Those are strings attached to each other.
+1:34:11And that's what we call as string concatenation again. So here is the speciality about the plus operator that when you provide it with two integers, it adds two integers.
+1:34:24Okay, okay? But when you provide it with two strings, it concateness, okay? But when you provide it with two strings, it
+1:34:31concatenates two strings. What is concatenate? Concatinate means attaches.
+1:34:40Again, concatenates means attaches. So this is called, this is called string concatenation. It is not
+1:34:50variable. Very important. Variable name will never be in quotes. Can I have a quick case? You will
+1:34:57You will never write variables in quotes. You will never write variables in quotes.
+1:35:27So again, huh? So this will do any.
+1:35:47Concatification means attach. Can you all type yes? Very important. Many people confuse this, but you guys. You guys should not
+1:35:57use it. Okay? It's simply attached. It is simply attached. Okay. So
+1:36:04understood the difference written in the three. These are variables. This is text. This is text,
+1:36:09but plus is separate. Yeah, plus is also part of the text. The three variants are clear. Yes or
+1:36:15no? Very, very minor difference. But you are lucky that you are able to learn all this.
+1:36:22Very few people learn all this.
+1:36:27Very, very few people learn always.
+1:36:30Okay? Okay? Shut up. Ready to learn one last concept of the day?
+1:36:34One last concept of the day if you are ready. One last concept of the day.
+1:36:40Let's go. Let's go. Let's go. Let's go. Let's go. Okay.
+1:36:46So whenever you log into a website, do you see that it asks you for your credentials?
+1:36:51Like please provide your username and password like that?
+1:36:55Okay? So far, whatever code we have written, have you noticed that there I was providing the input myself. Like, I was giving the input myself beforehand. We are not taking it as input from the user.
+1:37:18We were not taking it as input from the user, right?
+1:37:48can be use cases where we need to take them as user from the inputs.
+1:37:55That we need to take us as input from the user.
+1:38:00There will be use cases where we need to take the input from the user.
+1:38:06Again.
+1:38:11So do you want to learn that?
+1:38:13The last concept of the day, how to take input as, how to take input as, how to take input?
+1:38:18from the user again?
+1:38:21So this is the last concept of the day.
+1:38:25Taking input from the user.
+1:38:29Taking input from the user.
+1:38:33You know why guys? Why I'm writing like this?
+1:38:36Because there is something really crazy happening behind the scenes.
+1:38:39Do you want to see that?
+1:38:40So when I go to this icon, do you see this table of contents?
+1:38:45When I click on this, so Python notebook is something.
+1:38:47Python notebook is automatically creating indexing for you.
+1:38:51Isn't that crazy?
+1:38:54Isn't that crazy, though?
+1:38:56So it is automatically creating the indexing for you.
+1:39:03Isn't that crazy?
+1:39:06Super crazy, right?
+1:39:09Super crazy.
+1:39:12Super crazy.
+1:39:13Super crazy.
+1:39:17Swing the jailper crazy.
+1:39:24Okay?
+1:39:25Okay?
+1:39:26So it is automatically creating that indexing volume.
+1:39:32Okay?
+1:39:33Okay?
+1:39:34Now, if you want to learn important term logies, you just click on that, it will redirect you to that segment.
+1:39:40If you want to learn variables, click on that, it will take you to the variables.
+1:39:44If you want to learn basics of Python, click on that.
+1:39:46on that. If you want to look at the input on the user, you got it. Super crazy, right?
+1:39:53super crazy. Super crazy. Nice. Okay. I know so many crazy things in just one session, right?
+1:40:03Totally worth it. I hope it's totally worth it. Okay.
+1:40:07So whenever you open Swiggy Zomato, okay? Do you see that? There is hello, Adityo, hello,
+1:40:15Hello, Garima, Hello Habib.
+1:40:17So whatever the name of the user is, automatically that comes.
+1:40:20So now can you relate?
+1:40:22So are they writing like Hello Aditya?
+1:40:24Are they writing code like this? Hello Adithi?
+1:40:28No. What is the problem with this code?
+1:40:33Suppose they are hard coding Hello Aditya.
+1:40:35What will be the problem with this code? What will happen?
+1:40:45Everyone's name will be Aditya. Very good.
+1:41:03Okay?
+1:41:05So, this would be hard-coded for everyone.
+1:41:14Okay?
+1:41:20So which concept will help you?
+1:41:22Which concept will help your?
+1:41:25Which concept will help your, those though?
+1:41:29Which concept that you have learned will help you?
+1:41:31Thank you.
+1:42:01variable name. The concept of variable name will come here.
+1:42:23So what I can do is, I can do is I can say name equals to Adityat.
+1:42:30Okay, I can say name equals to Aditya, sorry.
+1:42:35I can say name equals to Aditya and then I can say print, hello, comma, name.
+1:42:44Do you get this, okay?
+1:42:47So if the name is Aditya, it will day hello, Aditya.
+1:42:50Tomorrow, tomorrow, if the name is Riya, it will do hello Riyya.
+1:42:57if it is, hello, Raj, if it will be Raj. So this is where the companies are making use of the variable names. Can you type yes on the chat?
+1:43:09This is the use case of variable names, though.
+1:43:27Okay, okay, this is the real use case of variable name.
+1:43:57input from the user. So you can say name equals to there is a function called input.
+1:44:03So name equals to input. If I run this, do you use something new? What is that something new?
+1:44:10What is that something new?
+1:44:27Thank you.
+1:44:57Very.
+1:45:10It is asking for an input.
+1:45:26It is waiting for my input booster. It is waiting for my input. Now if I provide it with some input Aritya, it will store and it will store and it will store that.
+1:45:37So now when I print name, it is storing Arithya. Isn't this something that we were wanting to do?
+1:45:43Whatever the user gives as input, that will be getting stored in the variable.
+1:45:49And this is the use case of the input method.
+1:45:52Okay?
+1:45:53Okay?
+1:45:54So you have to write a code. Now listen very carefully. But write a form that takes name of the user as input, okay? And prints, welcome that name, whatever name is on the screen. Shut up. Please write the code and share it with me on chat. Everyone has to share that to me on the chat. Please do that.
+1:46:24Please do that,
+1:46:54Please do that just hello.
+1:47:24have to take the name as input from the user. Many of you are skipping that part to some.
+1:47:30Many of you are skipping that part. Please don't skip that part.
+1:47:54Very good. And do we don't, we don't write and here. We don't write and.
+1:48:01And. Very good. So first part is take the input. So name equals to input.
+1:48:10Okay? So run it. You can provide Adiqjar. And then just take that variable and to print hello, comma, that variable.
+1:48:23name. Isn't that crazy guys? And companies like Swiki, Zomato, or anything,
+1:48:29which you are using, Facebook, Instagram, every company is doing the same thing.
+1:48:35If I give Ria, it will be hello Ria.
+1:48:40If I gave Raja, it will be hello Raja.
+1:48:44So one same piece of code can use infinite number of times depending on what is the
+1:48:53the input pro I need to end. Are you all on the same page, do you? Can I have a
+1:48:59pick yes or no? Tell this, tell me, can I have a quick yes or no?
+1:49:06Do you? Can I have a quick yes or no, so? Can I have a pick yes or no, just so?
+1:49:23Okay, okay for some questions.
+1:49:38Okay, okay?
+1:49:44Sure.
+1:49:45Very good, very good.
+1:49:48Ready for some quiz?
+1:49:49Before we wrap up the session, ready for some quiz questions?
+1:49:52Come on guys, ready for some quiz questions?
+1:49:59Sure. Let's have some quiz.
+1:50:02Okay, let's see who gets all the questions correctly.
+1:50:16So, suppose I do print a
+1:50:19backslash B sorry back slash n b c what will be the output for this code?
+1:50:33What will be the output to this code?
+1:50:49Very good.
+1:51:19Okay, many of you got it wrong, but it's fine. It is your first lecture.
+1:51:23But is this clear?
+1:51:24Because new line will take the cursor to the new line.
+1:51:27So A will be printed first, then you go to the new line, and then Bc will be getting printed.
+1:51:32How many of you have written correct answer?
+1:51:34That's also correct.
+1:51:36But is this clear, guys, those who got it wrong?
+1:51:39Those who got it wrong, is this clear?
+1:51:49You have to give me exact answer. What is 10 by 2? What is the exact answer? 5.0? Wow. Nice guys, nice. Is 5 a correct answer?
+1:52:19Okay, yes. So it is 5.0 is the only correct answer.
+1:52:44again if i do print a plus 4 a plus 4
+1:52:56very good exactly a plus 4 but if i say a equals to 10 and then print a plus 4 then
+1:53:0614, short, short, short, short, short, very good, very good, very good, good, very good, good.
+1:53:23What is type of a plus 10, end, string, end, 20, 10, 10, and string, 20, 10, 10.
+1:53:3620, 14, 10, I read tie with string, guys, because everything I have written within the codes, okay, everything I have written within the codes. Okay, everything I have written within the codes. Okay, okay? Suppose I do underscore name equals to AJ, will this be a correct code?
+1:54:02Yes. If I say four name equals to AJ,
+1:54:06I cannot start with a number. If I say first four name equals to AJ.
+1:54:36Correct? Allow? Yes, very good. And if I say first, hyphen, name equals to
+1:54:43AJ. Wow. Guys, so many correct answers. Very good. Very good, very good, very good. So, so many correct answers.
+1:54:56Okay. Awesome. So that's pretty much about it, guys.
+1:55:02Okay, how many of you have got all the answers correct? Tell me honestly.
+1:55:05Honestly. Like so many of you, right? So many of you have got all the answers correctly. One wrong. Okay. Cholo. That's very honesty. I respect the honesty. One wrong. Okay. Very good. Too wrong. Okay. All right. All correct. Awesome. Chalo guys. So thank you so much, guys. Please share our honest feedback with us. And please honestly tell me how was your experience before you leave the session. And let me share the notebook with you.
+1:55:35But please share your honest feedback with me, whatever it was, however it was, so that I can also understand your experience with the session.
+1:55:44And please write P.P on the chat.
+1:55:46P.P stands for Paka promise that you will practice this before coming for the next lecture.
+1:55:52Can you write PPP on the chat? Paka promise.
+1:55:57You will practice this concept before coming to the next lecture.
+1:56:02Pee. Okay. Nice.
+1:56:05So thank you so much guys. Wish you a great time ahead. Thank you so much. All the best. Goodbye. Take care. Thank you. Thank you for your time, sir. And I request everyone to please share your feedback. You can see the feedback poll. And please give your feedback over there.
+1:56:29Thank you so much guys. Goodbye. Take care. All the best.
+1:56:35Goodbye. Thank you so much, guys. It was great experience. See you all in the next session.
+1:56:45Okay. See you all in the next session also. Thank you.
+1:56:51Goodbye. Thank you so much. Take care.
+1:57:05Can you please check if that link is working, guys?
+1:57:18See you, sir, great teacher. Okay. Thank you so much. Is it working? Are you able to access the link?
+1:57:27Sure. Thank you so much, guys. Goodbye. Take care. All the best.
+1:57:31see you in the next lecture. And I hope that this person is full again. Keep practicing.
+1:58:01Thank you so much guys. Goodbye. Take care. All the best.

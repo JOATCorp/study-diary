@@ -1,0 +1,456 @@
+0:00well good evening everyone i hope i'm audible kindly please confirm in the chat box am i audible to everyone
+0:30we will be starting the session the tutorial session in next few minutes so kindly please wait
+0:35in the meeting and we'll be continuing in next four minutes by eight five will be starting
+0:41meanwhile i would request everyone to please revise the concepts which are covered on sunday
+0:48because today we'll be covering once again the revision part and also one interesting quiz so please
+0:54wait we'll be starting the session in next few minutes thank you
+1:00all right everyone i hope i'm audible kindly please confirm me in the chat
+1:08box yes please am i audible to everyone you can use the group chat you can see all right
+1:21thank you thank you for confirming everyone so a very very good evening and how are you guys doing
+1:30this is your second session and first tutorial so how are you guys doing and how is your day
+1:36going great good what about others very good evening bilal it's good what about others
+1:48kindly everyone please respond in the chat box okay there is an option to
+1:55everyone you can message over there rather than messaging me individually
+2:00i can see everyone's chat in the group so please do it over there all right so once again
+2:07too energetic today that's great akshai doing great that's again very good so yes in today's
+2:15we will be just revising the concepts everything what we have covered in the session by mr aditya
+2:21so we'll be just revising all the topics and we'll be learning something new even today and
+2:27and you'll be having a very very interesting quiz so are you all ready are you all ready
+2:37all right first let me introduce a bit about me so my name is devius sriroy and i have also
+2:46completed my graduation in data science A&ML and I've been teaching from since very long and I'm a part
+2:55of some research programs on AI and yes so i'm very interested to start out the new people a new
+3:04batch and looking forward with everyone and all your messages and yeah let's start and just in my
+3:12session i have only two requests guys one thing whatever doubts you're having please be very
+3:19comfortable you can ask n number of times i'm very comfortable to repeat i'll try the new ways to
+3:25explain the concepts so yeah please feel free to ask any sort of doubts all doubts are
+3:31welcomed and there is no small or big every single doubt can be asked and the second thing would be
+3:37i would really ask everyone to please be active in the chat box because as this is a live session
+3:44so the interaction matters a lot so i would request every single person in the meeting please be
+3:51active in the chat box okay akash is asking
+3:55is dsa needed for this program not really we have a a and ml that would be great ds is
+4:01your additional skill if you are interested or if you want to focus on that set then definitely
+4:06it's really a useful skill again akash all right let's understand so we started with python
+4:15right so how is it going how is python going is it interesting yes is it interesting how is it interesting
+4:23how is python going fun great fun that's great good all right so as we have
+4:35discussed many things in your previous class again by the previous professor so just i wanted
+4:41to let you know about the tutorials why we are having tutorials initially rather than starting python
+4:47so why tutorials on every tuesday because you'll be learning a lot
+4:53many things on your weekends saturday and sunday right so but whatever you are you know
+4:59discussing it over there once again a quick revision and few more quizzes or assignment discussion
+5:05everything will be happening in the tutorial it's basically revising all the concepts which is
+5:10covered in the actual classes which is on saturday and sunday so you can ask the doubts i'll be
+5:16taking your doubts we'll be having some activities some quizzes and it would really go really great
+5:23so please do not miss your tutorials if you have any any any any doubt you can always ask me
+5:30right so are you all with me just give a good fire emoji in the chat box on a good start with our
+5:36tutorials yes that's that's great that's great print great that's great that's great all right guys
+5:51so now let's understand about python so yeah tell me just give me one word what do you
+5:58think what python is what do you think what python is anything anything that you know what is
+6:05what is python what is python a programming language absolutely correct a name of a snake
+6:14absolutely correct again bishnu a language programming language interpreted language
+6:21user friendly okay we all know basically it is a programming language so what is a programming
+6:29language it's basically like now we were discussing in a english right so usually if we want to communicate to
+6:36a system to a computer then we have to communicate in a language which is called programming language
+6:43it is basically some set of instructions that we are passing from human to the system so that it can work
+6:51according to our way am i right so there are so many programming languages and among them one of
+6:57the finest and really great language is python do anyone know who invented python as you
+7:04have completed already the first class of python anyone who know who invented python yes i mean this
+7:14this may not be asked in interview but it's it's our history right so i felt why not if we are all
+7:21morning python today then someone at some point they might have invented this any idea
+7:25who invented python if you're saying no no problem please drop a message and oh no i'll
+7:32help you out with that very good so the greatest inventor of this python is gudo van rossum
+7:43so he's the one who invented our python and it is almost a 19
+7:5190s and this is one of his greatest invention and when i asked do you know what python
+7:57when someone told me it's a sneak you know how this word python came from basically he is attending
+8:03one comedy show he is attending one comedy show so that the comedy show name is python
+8:10monte flying circus so why are that that time the language is also ready so he thought i have to select
+8:18the name that is creepy that is suspicious that is short then he invented this he
+8:26have taken this word from the circus that is python and he put the name for the language
+8:33so that's so crazy right he invented a greatest language and he have given the name of python
+8:40okay saipaun is saying glad he was not at jurassic park movie then he would have named it as
+8:46Jurassic great so jokes apart yes python is one of the very good language and
+8:54currently do you know why we are learning python you must have all enrolled to learn artificial
+9:00intelligence and machine learning so then why are we learning this python okay it's a simple
+9:07language so that's why are we learning any other answers why are we learning python actually
+9:14extensive library is very good
+9:16language of AI suited or AIML easy to read and write easily understood
+9:23very friendly user friendly very easy to understand okay great it is user friendly it is easy
+9:32to understand absolutely correct but there are other languages also why Python even if you
+9:38remember our language also supported by machine learning but the syntax the user way how we have to
+9:46you know write the code is very tough but python on the other hand it has really good
+9:52libraries like num pi pandas machine learning libraries which are embedded in it so we can use whenever we
+9:59want and that supports really well and python is one of the best user-friendly language which we can
+10:05actually go with and it supports multiple multiple multiple machine learning programs
+10:12algorithms AI LLMs transformers what not it has
+10:16really really huge amount of libraries and the way it is written is easy so if we have
+10:22some way which is very easy to go with then why not why not python so that's why we are learning
+10:28python earlier days we used to have a good demand on java or c or c plus plus c is already
+10:36dead c plus people used to study java full stack everything but right now everyone is running
+10:42after python because python created such boom and
+10:46python is actually there in multiple multiple real life examples as well can anyone tell
+10:52do you know any real life applications where python is being used anyone any idea
+11:00where in real life python is being used yes that's that's a great answer akshay
+11:09chat gpti okay good uh okay comment in the chat box what's your favorite game what's your
+11:16in the chat box please what's your favorite game what's your favorite game
+11:26yes everyone free fire okay clash of clans problocks gta gta what about others
+11:37test automation and test framework Minecraft ludo ETS okay maybe you might have heard
+11:46this pabgy maybe if you might have played or not but we all know this game pbj right
+11:52people used to be mad after this and free fire cody even i have not played but i've just
+11:59heard about those names even all these names framework we do have a great library in python
+12:06which is called pi game it's a very good library and there are other frameworks which is supported by
+12:14Python and actually used in today games so we are actually playing games but
+12:20somewhere in that game also python is having some hands in it right so it is actually
+12:27really good and okay that's great good to know Vijay and even talking about
+12:35recommendations do you know recommendations do you watch Netflix yes do you watch
+12:41Netflix guys how many Netflix
+12:44or prime Sony live g5 do you watch netflix shows and all all right great so in the shows
+12:55let's say if i'm watching imagine bahubali a pan-india movie if we are watching
+13:01bahubali movie we do get some recommendations at the down maybe you like these movies as well
+13:07maybe bahubali too or something relevant to king and kingdom movies you'll be getting am i right
+13:14so how this recommendation is working if you are liking this movie how would they know that
+13:21there would be some other chance also you know the recommendation can works even in the recommendations part
+13:27python is taking its place so we do see many things in netflix that this is good option
+13:33for you if you are liking some movie this could be also great fit for you all these things right so
+13:39in this part of recommendations also python is taking a good place in it even for the weather
+13:44data let's say um if i'm searching weather let's say weather at pangload
+13:55automatically it does give us the weather right maybe at your place whatever weather it is
+14:00even to hit the API calls to get the back information even we have python in it so there are
+14:07n number of applications where python is actually useful it's not only for because it is easy or anything
+14:14it is actually widely used language in our real life as well so do you know the
+14:21properties of python anyone do you know the properties of python what are the
+14:27the properties of python yes what are the properties of python any idea it's okay
+14:37just give the random guess properties of python okay oops
+14:44good dynamic again good robust okay i can say it is user friendly
+15:00friendly this is also one of the you know property and it is also having simple syntax
+15:14very good it is open source what is open source means any idea to use python you don't
+15:22have to pay it is free to use basically and cross platform again there is no platforms
+15:31specific in python you can use it in windows you can use it in linux you can use it in mac you
+15:37can use it in any platform irrespective of what it is right and what else it is it is it is
+15:44having the large libraries also how many of you know what is interpreter means how many of
+15:52you know what is interpreter means if yes click give and click yes if no just give a no in the
+15:59chat box how many of you know what interpreter means okay who is giving yes can you define it on
+16:08your own words i don't really want any google definitions up to what's your understanding i just
+16:13wanted to know meanwhile let me open google collab i hope all of you guys know google
+16:19collab it's basically a platform where we code and there is no installation required it is simply
+16:26like a website you open you use you save it it's very easy basically so let me open google collab
+16:43okay it got loaded we can rename the file here i guess you will be used to the
+16:54the google collapse soon let's say python first my bad first tutorial you can even give the date
+17:06which is 258 okay and here let's say for example for example
+17:13everyone know what is print yes everyone of you know what is print print
+17:18print basically does whatever inside the print it will print am i right like a xerox copy
+17:25let's say print hello guys
+17:32nice to meet you so imagine i have written this nice to meet you okay so imagine i have written this
+17:39nice to meet you okay so i'm just
+17:43copying the same thing and giving it in five ways so what this should print what
+17:52this will print any idea what this will print will print will the message will print five
+17:59times or only one time will it print for five times or only one time five times are you
+18:06sure okay let me print because for the first line of
+18:13it will just take one moment of time because it has to connect to the back end so only
+18:19for the first code to run it will take a 30 seconds of time hardly let it run it is given five
+18:28times am i right so after every particular line you are getting one particular statement which is
+18:34good now what now what will be the output now what will be the output tell me everyone
+18:43be the output give your guess okay error two times error error error error
+18:49so will it directly give error or any output okay okay okay error
+18:59two times only four okay let me run let's run this so it is printing two times and
+19:10after that it is giving error can you see this
+19:13clearly yes yes or no two times it got printed that means after first line print hello guys
+19:22nice to meet you is this line correct then it will start printing then it will check the second
+19:28line second line is this correct then it will start printing third line is it correct no it is not
+19:35correct then it will start giving the error so how python works is the back end of python engine
+19:42is basically an interpreter interpreter is something what exactly that is the responsibility
+19:48of interpreter is it will check line to line each and every line it will check if there are any errors
+19:55it will stop executing otherwise it will check each and every line and it will give the output
+20:03understood by point yes so it will always go line to line so this is done by interpreter
+20:09python is an interpreted language it is also a property of python but if you see c language i
+20:18don't know how many of you know about c language how c language will work i'll tell you last two lines it will
+20:24not work of wankatramkrishna why because let's say for example if there is an error here okay you can see
+20:30there is an error here automatically it will stop executing you have to correct this error then only
+20:38it will move to the next line otherwise these two lines would never never never run
+20:43okay wherever it sees some error there itself it will stop the execution it will not move to the
+20:49next line but if you see let's say if you know c language let's say if i'm writing the same thing
+20:56in c language okay imagine five lines i have written imagine there is a error in the fourth line okay okay
+21:06i'm writing here there is a error in the fourth line okay i'm writing here there is a error
+21:08so what c language will do is it will run completely even there is an error it will not stop
+21:16it will run completely and it will give then the error okay line four is having some error
+21:23so python works in a different way c language the back end of c language engine is compiler so two
+21:31are two opposite things interpreter goes in one way compiler goes in one way whereas python follows interpreter
+21:37interpreter means going line by line and whenever they find an error it will stop
+21:43execute compiler on the other hand it will run completely only then it will show the error
+21:49each of them has its own benefits compiler is fast but interpreter is more accurate
+21:55because wherever the error is it will stop execution you have to correct that error to move
+22:00forward understood the point yes kindly give a yes in the chat box is this is this
+22:07point here everyone is this point clear and this is a very important point guys
+22:16clear great and i just wanted to confirm once is my speed good or if you feel like i'm very
+22:26fast or even slow please do mention in the chat box yes everyone because this is our very first interaction
+22:34right so maybe my speed could be fast or
+22:37or slow to you so please give the feedback accordingly i'll continue with my pace
+22:44thank you thank you guys and anyone please be comfortable great these are some of the
+22:52important properties how do we convert will not convert will not convert guys uh durgara
+23:00maybe if i'm misunderstanding your question please do write once again okay so these are
+23:07some important things and now i hope everyone of you know about what is a variable
+23:14what is a variable guys tell me what is a variable what is a variable what is a variable okay that's
+23:22great storage like uh if you guys go to d mart or wishal mart or relent smart any of this
+23:30you'll be carrying something called carts am i right kind of cart
+23:37cart shopping or shopping cart or anything something like these things you will carry you
+23:43will carry those things to put the storage in right so similarly in python if you want to carry
+23:50the data so you need a container okay this container is called variable so you can store data
+24:00inside the variable am i right yes or no you might have already heard about this right
+24:10thank you cypavan and i hope this point is clear to you but to write this variables we have
+24:16certain rules so what are the rules that we have to follow guys rules of variables just a quick
+24:24revision of what you have learned in your sunday's class tell me everyone what are the rules of
+24:29variables, rules of naming the variables, naming the variables. Tell me everyone.
+24:39It always have to start with either uppercase or lowercase, basically capital letters or
+24:47small letters or underscore. Only this is the chance. It has to start to always start with always start with only these things.
+24:59these things right and talking about the second time it it never never ever you should
+25:05start with never ever you should start can we start with a number number am i right you should never
+25:21start with a number next what are the other rules guys what are other rules guys what are other rules
+25:29what are other rules anything that you remember we should never give space we should never give space can you give space in between the variable tell me guys can you give a space between variables let's say for example p space a equals to imagine anything one print p space a if i write this it will give me address
+25:59see invalid syntax we should never give space so without space this is valid if you see it will run and if you start with number as we have already discussed see if i'm giving some number any number it will not run it will again give invalid decimal literal so we should never start with number we should only start with these three things and we should never give space and no special characters anywhere not only
+26:29between anywhere there should be no special characters like at the rate has dollar percentage addition
+26:36subtraction all these things are strictly prohibited in a variable because they are involved in operators we should not use the
+26:43same characters in both variables and also operators okay you'll be learning operators in your coming
+26:49classes so do not worry next what are other things and guys tell me this thing can i put number in between or at the
+26:59end is it okay if i if i'm putting the number in between or at the end is it okay are you sure very good it is completely okay only only the rule is you should never start with a number you can put the number in the second place third place fourth place last place anywhere anywhere it is completely fine okay but special characters you should not even start you should not even put middle you should not even give end special characters are
+27:29strictly prohibited okay and coming to the next point what else we have keywords keywords we should never use keywords we should never use so let's say for example i have a phone guys okay imagine can i name someone phone can i name someone phone tell me can i name someone phone no i shouldn't why because
+27:59phone is already reserved for some particular thing am i right yes or no so for the same phone i should not give
+28:06one more name i should not address someone as a phone simple thing similarly keywords in python already
+28:14have some specific meaning let's say if if has a specific meaning in python else have a specific meaning in python similarly phone
+28:22has a specific meaning in our daily life so we should not use those names for our variables
+28:29they are reserved keywords okay so you'll be learning what are all the reserved
+28:35keywords soon so do not take stress over that all right let me comment all of them
+28:42great so basically let me give you this trick also if you have to comment multiple lines
+28:49you have to basically use this control plus forward slash if you select multiple lines and give this
+28:59if you use this then multiple lines will comment okay for multi-line commenting okay hope this works
+29:12you can use it whenever you want okay great and yeah last topic data types so what all the
+29:22data types we are having in python tell me everyone what all the data types we are having in python
+29:29yes very good integer float string and bullion
+29:42these are basically the shortcuts let's name it integer means basically it's a whole number
+29:50whole numbers any number without a decimal point is an integer
+29:57irrespective of it can be a positive it can be a negative as well am i right if you
+30:02see any point point in a number that means it is a float all decimal numbers so you tell me guys
+30:12now 0.0 is what kind of number 0.0 is what kind of number is it an integer or is it a float
+30:27it's okay if it is correct or wrong irrespective of that please give your answer
+30:32good that you're giving float it is correct answer but it's okay a few people confused
+30:39irrespective of whether it is zero or negative value see if i'm putting zero here these many
+30:46zeros also still it's a float value because there is one dot here every single decimal number
+30:53is a float clear yes
+30:57Considering string, string is basically whatever you put under quotes, it could be single
+31:05quotes or it could be double quotes.
+31:08So can you tell me the difference between single coat and double coat? Yes. Can you tell
+31:13me the difference between single coat and double quote? Yes everyone. Can you tell me
+31:20the difference between single coat and double quote? Any difference?
+31:27Okay, so single code can't I use it for strings in that case?
+31:33It's okay, give whatever you feel.
+31:37Character and string. Do we have a separate character data type in Python?
+31:42Do we have a separate character data type in Python?
+31:46As per Python, you can use either single quote or double code. Both can be used.
+31:52There is no difference in terms of strings. You can use anything. Either single quote or
+31:57either double quote in python you don't have any difference these are
+32:00few things which people will ask you to create confusion so it's okay just learn
+32:05the concept it would be very easy in usually in other languages for single
+32:10quote and double quote there are differences but in python there is no
+32:13difference see let's say for example a equals to what is the data type of this guys
+32:22what is the data type of this it's a string if i write
+32:27any text that is a string to the same thing i can write in double quotes single
+32:32quote or double quote doesn't matter both comes under strings when you talk about
+32:37python okay what about bullion what about bullion
+32:44bullion has only two things guys either it should be true or it should be false
+32:52so is this bullion is this bullion is this bullion
+32:57tell me guys is this bullion okay why not very good always when you're stating
+33:05bullion t has to be capital in false f has to be capital only in that case you can say
+33:12it's a bullion value otherwise you cannot say it's a bullion okay and if you want to find
+33:19the data type of any particular variable what is the command you'll be using very good
+33:26uh sikindr you have already typed the answer before asking question that's good
+33:32surbi sada ankush very good anita good so simply i can write print type of a
+33:44c class bull bull means bullion clear hope this point is clear right right so we already we also
+33:54discussed about the input function
+33:56right so input function is also very easy if you want to take input from the user let's say
+34:02if i'm logging in instagram login if i'm just logging in instagram login so already your
+34:12user ID and password will be there or user have to give the user ID and password tell me yes
+34:19you have to give it right am i right yes or no you have to give it right you have to give it right
+34:26so it is taking the input from the user the same thing if you want to implement in your code
+34:34you should also use this input function so that it allows the user to give the input let's say
+34:40a equals to input just simply if i'm using this let me run it will automatically create this input so
+34:49you have to give the input over there input function allows a user to give the input input
+34:56okay i interrupted here otherwise it will keep on running understood yes so these are
+35:05few things which you have learned in last sunday's class so now tell me how many of you are
+35:11ready for the quiz yes how many of you are ready for the quiz ready are you sure are you ready
+35:26no intention who came first who came last nothing like that it's basically a fun
+35:31way of testing ourselves whether are we ready for this or maybe we need one more revision
+35:36or maybe we have to even work more hard only that thing okay so on that note let's start the
+35:43quiz i hope everyone of you have mobiles because this requires mobile even though
+35:50if you have joined via laptop also i want you to open your mobile
+35:56and please scan the one which i'm giving you will be entering into this quiz let me share my
+36:05screen it will be fun guys trust me i don't know whether you have done this thing beforehand or not
+36:12i have prepared this for you so that we can enjoy some time via this quiz it's okay if you
+36:24joined by the mobile if you have chrome just add a symbol over there and just scan this
+36:29you'll be entering into this just scan this scan the QR code which you can see it's basically
+36:37the way how you can enter into the quiz i want everyone to join and please respond
+36:54okay doing well great good wonderful okay
+37:04great others also i request everyone to please join
+37:10i'm waiting for everyone to join just one more minute
+37:17Hello world that's that's really great. Yes, I request everyone to please join.
+37:47who couldn't able to join you can respond the same in the chat box as well okay all right
+37:57okay let's start let's start okay well okay what is the first word that comes to your mind when you hear
+38:09python what is the first word that comes to your mind when you hear python okay well data
+38:17programming language coding a iML snake okay programming language data
+38:26a name of a sneak variable's user friendly print simple an aquanda okay okay
+38:47okay divya that's good i don't know who i've given that answer glad use of friendly and
+38:54simple zenzie okay great that's nice good answers
+39:05okay let's let's let's move forward i i'm seeing in the chat box also guys people who
+39:10couldn't able to join please respond in the chat box i would love to see your answers as well
+39:17that's great anchush okay how is python going so far we didn't
+39:27entered into the quiz yet so we will be moving how is python going so far
+39:33great initiative getting better i mean more practice okay a little confusing can be there at the start
+39:47amazing great great great great i'm checking in the chat box as well good
+39:58okay are you ready for the quiz now we are starting the quiz are you ready yes you have to basically
+40:04move the bar are you ready everyone are you ready okay
+40:17if you can see it or not this is the question what will this print print inside that
+40:27there is scores four by two what will that print please give your answers this quiz
+40:34requires instant time also and also correct answer time and also correct answers both matters
+40:47the correct answer is tell me guys what's the correct answer of this whenever it is
+40:54print inside quotes it is four by two if it is inside quotes it's not a number then what will
+41:01it consider tell me what will it consider it will consider as a string so if it is string
+41:10it will print as it is not two people who have given four by two absolutely correct but
+41:17people who have given one or two so sorry but yeah good try no issue
+41:28next one okay what will this print print print four by two now
+41:36print four by two now again i have to check this carefully guys print four by two now you have
+41:45learned this in sunday's class
+41:47Good, Suribi and Grima, good.
+41:51Okay, I want everyone to please answer.
+41:56Whenever there is a division, always and always Python will give in float value 2.0.
+42:03If you want only the integer value, then there is an option called floor division also,
+42:10which you'll be learning in Ardematic operators.
+42:12But by default, the division will always give you the float value, which again
+42:17has been discussed in the class. I hope you have remembered. It's okay if you have given
+42:23wrong. Please learn. Next, what will be the output? I don't know why this is given very small,
+42:32but let me zoom it. A equals to 5, B equals to 5. Again, there is a string, print A plus B.
+42:40What will be the answer? Print A plus B.
+42:47everyone please give your answers what is the answer okay if you are giving 10 if you are
+42:55giving 55 okay 10 in strings error okay let me show the correct answer the correct answer
+43:05is 55 because here addition will not happen because it's not a number right if it's not a
+43:11number ultimately the addition will not happen if the addition is not happening then what is the
+43:16case it will just print side by side which is 55 right hope this point is clear it's okay it will
+43:24basically concat exactly mohammed no problem charit please just note the point next time you'll not do the
+43:30mistake good next question which one is a valid python variable name this thing you can answer
+43:41which one is a valid python variable name
+43:46okay this time we got a unanimous answer let's also find out why others are wrong
+43:54this is wrong because it is starting with a number why this is wrong because this
+44:02hyphen is considered as a special symbol underscore is okay but not the hyphen see underscore is correct
+44:10why this is wrong because there is a space because of that it is wrong am i right
+44:16so again very good but this time i got a unanimous answer which is absolutely
+44:22correct good good work guys and can we move to next question how is it is it exciting
+44:30is it exciting okay let's move to the next question then
+44:37okay age equals to 20 print age what it will print
+44:45what it will print check carefully the question itself is saying be careful
+44:51please check check what could be the answer
+44:58what could be the answer
+45:01okay we have few options who are saying a and fewer
+45:07saying c which is correct no problem few are mistaken but yeah the correct answer
+45:17is see why because if you see here age here also age but here a is written in small
+45:25letters where here is written capital letters python is case sensitive that is also
+45:32one of the important property of python it is case sensitive here
+45:37and this a is not matching ultimately it is leading to an error it's okay who have given
+45:45option so please check this things carefully it has to exactly map otherwise it will give it as
+45:51error it's okay charit not a problem next what will be the final value of score
+46:01check if i'm printing score here what will be the final value of score
+46:07if i'm printing the score here what will be the final value of score okay may i know the
+46:16reason may i know the reason because python is an interpreted language again here also it
+46:25states the same reason why because here score equals to 20 but here score equals to 35 until
+46:32this point python remembered score as 20 but when it came to this point it forget it
+46:37it forgets this why because it's basically updated and as python is interpreted so the correct
+46:44answer would be again 35 right good moving to next question which statement is true which statement is true
+47:07which statement is true okay people are confusing a bit i got all four answers
+47:16check carefully which is correct good people who are giving in the chat box very good
+47:24which is correct answer here okay let's evaluate one by one here if you see five plus five gives
+47:33ten so here also it is five inside quotes
+47:37here also it's five inside codes will it give 10 tell me will it give 10
+47:42no this is clearly a wrong option right second one five plus five gives 10 is this
+47:51correct is this correct yes it is level plus up gives level up so this is basically string
+48:01concatenation so is this correct is this correct yes it is
+48:07yes concatenation so is this correct okay people are confusing for space but usually
+48:17there is a space and here the point is we couldn't able to judge directly because
+48:23the option is not clearly visible but yes if the the space is not clear then yeah the option
+48:30is both b and c but good that you have raised this point the space thing but again here it is a bit
+48:36confusing but the correct option is both b and c are correct okay next which data
+48:45type does python used for true and false true and false we just have discussed about it
+48:54again a unanimous answer true and false means it's a bullion right both true and false goes for
+49:01bullion absolutely correct very good work guys again a unanimous
+49:06answer good what does input mainly do what exactly input mainly do what exactly input
+49:15mainly do will it display the information or will it take the user input input or will it
+49:21check a variable type or will it create a python file what exactly does this is the
+49:26third almost a unanimous answer which i got in today's quiz very good basically input function does
+49:35takes the input from the user right am i right again correct answer guys very good
+49:46with statement about python variable name is correct is correct python variable rule has to be
+49:54correct which among them are correct spaces are allowed or names can start with a number or names are
+50:01case sensitive or hyphons are recommended
+50:05okay few people are confused in this the correct answer is names are case sensitive just now
+50:14we have seen one example let's say for example let me write here age equals to okay here i'm
+50:22giving 10 if i'm printing print inside that if i'm taking capital a here instead of small a it will
+50:32give me error because this a and this a is not mapping which is case sensitive property
+50:39so names also you have to check very carefully when you're writing if it is a small letter you have
+50:45to maintain the same if it is a capital letter you have to maintain the same so the correct answer
+50:50is names are case sensitive hyphen is not allowed because it is also a special symbol in python
+50:57right so yes c is the correct answer
+51:02A student writes print name. They expect the value stored in name. What happens?
+51:10A student rights print name they expected the value stored in name. What happens?
+51:16Yes. What exactly it happens? What it will print.
+51:22It prints the value inside the name or it prints the word name?
+51:27Check carefully. We have just written print name. What it will give?
+51:31it will give the word or the value word or the value quickly word or the value
+51:41okay here also we have few people who are confusing but yes let me give it gives the word have you
+51:50taken any input here if you are not taking the input how would someone knows your name let's say
+51:56print name is there let's say my name is divya how would i know how would my python code know that my name
+52:01the way that is not valid right so by default it print the word name instead of taking
+52:08the value okay it's okay i guess few people are confused but good again what is the main difference
+52:17between algorithm and a program tell me everyone what is the main difference between an algorithm and the
+52:24program an algorithm uses only python a program implements an algorithm and an algorithm uses only python a program implements an algorithm
+52:30an algorithm always runs on a computer there is no difference what is the correct answer here
+52:38tell me everyone i guess this would be the fourth unanimous answer maybe okay let me check
+52:49okay we do got one more answer an algorithm always runs on a computer okay a program implements an algorithm
+52:58and algorithm see algorithm is a step of instructions it doesn't always have to be on the
+53:05computer it can be any way but a program implements an algorithm it's a way how you can implement a
+53:12specific algorithm so yes that shows the difference the correct answer is option b okay which
+53:20output is correct check and tell me which output is correct here
+53:28here you have done a very similar question which output is correct which
+53:37output is correct very good just now we have discussed guys always and always
+53:45and always a division will give you a float value it never gives you a integer value
+53:52always by default in python in terms of division always it results in
+53:58float value so the correct answer is b right very good which option
+54:07correctly matches the value with its data type tell me everyone tell me everyone is 25 a string no it is an
+54:21integer value is 3.14 is an integer tell me is 3.14 is an integer tell me is 3.14 is an integer no
+54:28it's a float whereas under the codes can i consider it a string yes it is yes it is
+54:38so the correct answer is see right how are the questions are the questions easy are the questions
+54:47easy okay so let's see and that's all i guess everyone of you has really really really
+54:58given good and how is the quiz i felt rather than a normal google form this would make
+55:04it even more interesting and engaging to answer so how is it how is the quiz is it fun so if you like
+55:13the way of quiz then definitely i'll try to implement this in every tutorial guys how is it did you enjoy
+55:20doing fun and tricky nice fun and learning i always believe we should always check
+55:28a fun way to learn then only we can remember the things it should not be tough to learn right
+55:36that's great schismith all right how was the tutorial or give me your genuine opinion in your
+55:44chat box because if you feel like there should be any improvement in the class then definitely i would
+55:50love to do it in the next class and is the pays and all everything suits
+55:58okay that's great thank you and meanwhile let me launch the feedback poll as well
+56:08yes i will take the tutorial classes from now guys it would be on every tuesday i hope if you
+56:17like the classes then definitely i'll be the one who will be continuing this yeah do let me know
+56:22your genuine opinion on the chat box and also you can give the feedback in the poll as well
+56:28let's thank you sadda thank you everyone thank you sushmit
+56:34ankush thank you thank you everyone definitely will be trying to take more quizzes moving
+56:41forward or you can see a feedback poll the nashri over there itself you can give the
+56:47feedback and trust me python is really useful and interesting in moving ahead
+56:56more classes will come and on every saturday and sunday try to learn more and try to maintain
+57:02some running notes as i always suggest to students so because irrespective of how many materials you are
+57:09getting from the team your notes will always help you at the time of interviews or at the time of
+57:14exams so try to maintain the classes class notes running notes whatever you understand you can
+57:20write it over there all right and yeah that's all from my end
+57:26i hope all of you have enjoyed the classes thank you for all your warm comments i hope
+57:32our first interaction went really great and definitely we'll continue more and more tutorial classes
+57:39we'll revise so many things and yeah please attend the tutorial classes regularly and we'll meet
+57:45more often we'll discuss so many things if we miss a live session then later on
+57:52attendance recall would your attendance be marked so that
+57:56thing you have to talk to the support team samira basically up to my knowledge if you are
+58:01checking the recording session maybe there is a way to mark it present but to get a detailed
+58:06information i would request you to please talk to support team because if you have any
+58:10technical queries i would love to take but regarding the normal queries even i don't have
+58:15complete clarity on it before passing any specific statement so please connect the support team
+58:26for joining the session and i hope you enjoyed thank you thank you once again
+58:32have a great day guys thank you you can leave the meetings thank you

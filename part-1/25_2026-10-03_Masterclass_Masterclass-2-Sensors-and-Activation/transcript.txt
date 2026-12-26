@@ -1,0 +1,1009 @@
+0:00Thank you.
+0:30Thank you.
+1:00Thank you.
+1:30Thank you.
+2:00Thank you.
+2:30Thank you.
+3:00Thank you very good afternoon everyone. I hope I'm audible.
+3:05Can you please confirm me in the chat box? Am I audible really?
+3:09Yes, everyone. All right, great.
+3:15Thank you for confirming. And before starting with the session, it's my pleasure to introduce Dr. Shiveranjani, C.K. from the Applied Robotics Lab. She is currently working as an SRAF at Tehan and has a
+3:30has completed her PhD in Electronics and Communication Engineering. Her research
+3:35interest including computer vision, artificial intelligence, deep learning, autonomous systems,
+3:40sensor fusion and video stabilization. She is currently involved in R&D activities at Tihar,
+3:47working on autonomous systems and intelligent perception. We are delighted to have her with us today.
+3:53Please join me in welcoming Dr. Shivaranjini over to you, ma'am.
+3:57Thank you for joining us.
+4:00Thank you, Divishtri.
+4:05I hope this session will give a very clear idea about the sensors and census fusion.
+4:11Let us start.
+4:13I hope students, you will the screen.
+4:27My screen is visible and my screen is visible and my
+4:29My audio is audible.
+4:33A very warm welcome and good afternoon to everyone for the day two of census and activation.
+4:45Don't worry if these words are sound tactical at the by end of the session.
+4:50Each of them will feel with familiar.
+4:54Today we're going to cover the topics of census data, how it's pre-proliferation.
+4:58how it's pre-processing and activations functions in our AI system.
+5:05The learning outcome is first we explore our applications, real-world uses of sensors in data and smart devices and healthcare and autonomous vehicles
+5:18and how we have to pre-process this data.
+5:21So we have to clean and pre-per the sensors data by using Python and how we visualize the data by using Python and how we visualize the data by
+5:28plotting the census data and then compare activation functions and then how we have to
+5:36select these activation functions and choose the right function of each ANML task and finally we have
+5:42to integrate how sensors activation function works together in an intelligence system.
+5:54The overview of the presentation is sensors data and application.
+5:57data and applications, pre-processing Python, visualization, activation
+6:02activation and selection and integration.
+6:06The sensors data and application means what is the fundamental of what are the data's,
+6:11what are the sensors we are used in autonomous vehicle systems,
+6:15how we have to pre-processing in Python like missing values or filtering
+6:20or outlayers and scaling and windowing and features.
+6:25In visualization means,
+6:27such as how to be the plot will be, whether the slub plots or we have to use map plot for the line plot and panda's plotting and correlation heat maps.
+6:37And then finally we have some activation functions in AAML, so there are Sigma, TanH, Relu family and Softmax.
+6:46And also the selection and integration of these sensors and activations together.
+6:57Next, we go to the thing.
+7:04What is sensor data and real world AI applications?
+7:10When now begin with part one, in this part, we have two questions.
+7:15What exactly is sensor data and where it is used in AI system?
+7:20So, from physical signal to an intelligent decision.
+7:26So first we use, we use.
+7:27some applications like smart devices, healthcare, autonomous vehicle, and IOT.
+7:33These are the real world applications of A applications when we are using with the sensor data from physical signal into intelligent applications.
+7:44So we will get into the water sensor.
+7:49A sensor, with a plain definition, a sensor is a device. We all know.
+7:57the sensor is a device that something that note something in a physical world such as a heat or light and motion or a pressure and converts it into an electrical signal at that a computer can use our own eyes your skins are the sensors
+8:15the electronic sensors do the same as same as job for machine also so how we are able to hear we are able to feel and we are able to see like that the
+8:27sensors also notice something in a physical world.
+8:30Like I already mentioned that, like heat, motion or pressure, and it's converts into electrical signals that computer can use.
+8:38So it's detect a physical, chemical or a biological quantity and converted it into a signals.
+8:47See like sensing elements that convert on energy from another.
+8:51For example, from a heat to voltage from pressure to resistance.
+8:57Some signal conditioning will be used for the sensors, like we need to be amplification and we need to be filtering and we need to be lift shooting and make the raw signal usable.
+9:07When we are using ADC, which means analog to digital converters, the voltage into numbers, then only we have to, the computer will able to get the binary values, what is happening in that machine.
+9:23Here, the active sensors like we are using is a radar.
+9:27LIDAR, ultrasonic, which emit energy and measure the echo.
+9:31And passive sensors, like only they receive energy, like camera and microphone, this only receives energy.
+9:38But active sensors like radar and LIDAR and ultrasonic, which we emit energy and measures the echo,
+9:46and that value will be used for the Atterdamas systems.
+9:52When we walk into the chain of a figure, the physical quantity says,
+9:57a temperature, it's detected by a sensing element called transducer, which changes from one form
+10:03of energy into other. For example, the thermoster changes into electrical resistance. When it's
+10:09hotter, this tiny voltage is usually weak and noisy. So the signal conditioning, like amplifying
+10:17or filtering, which improves it. So, the computer understand the numbers, not a smooth voltage.
+10:24So the ADC, as I told that, I told before, it turns the voltage into a digital number.
+10:31If we are getting a 12-bit ADC gives a number from 0 to 40995.
+10:37And also we use some microcontrollers, for example, for Audino or ESP 32, which is these reads the numbers and send them into a model.
+10:54Here, there is a difference between sensors and transducers.
+10:58The transducer is a part of, part that converts one energy from into another.
+11:09A sensor is a complete device which usually contains a,
+11:24the output. In every day, the two words are we often used interchangeably, how the
+11:31sensors, what is the transducer. In every day, we're using the sensors. In every day, we are
+11:35using a transducers. So, the physical quantity, like heat, motion, and pressure will be given to the
+11:48sensors at transducers, which converts energy. And then we've given to the signal conditioning, which
+11:53will be amplifying or filtering that and we convert and be given to ADC, which will
+12:00the voltage convert into the digital numbers and we send it to the microcontroller to read
+12:04and the packet data.
+12:06Then we are given to AIA model which is used for analysis and discussion.
+12:15Then we go to SENSAS data pipeline AIA applications.
+12:21This slide is a master.
+12:23it's a whole picture, every AI system that use following sensors roughly with these
+12:33six steps. First is acquisition. It accusation means it's a read the sensors at a
+12:40fixed through rate. For example, 50 times per seconds and attach a time stamps to every reading.
+12:47Like if you are telling acquisition means if a camera is a sensor, the camera sensor, the camera sensor
+12:52have camera has some data these to be acquistated and with a fixed sampling rates and
+13:00with timestamps like time stamps in the sense we're getting a cow we are running a video for
+13:07running a video we will get some 24 to 30 fps this is a fixed sampling rate for getting the
+13:14data and then we go for pre-processing it's pre-processing is a clean the data by removing a noise or
+13:22filling the gaps and scaling the values.
+13:26Next is the feature extraction.
+13:29It's a statistical or frequency features or a feature learned by a network.
+13:35These are the features which can be long stream numbers into a meaningful summaries such as average or the peak or the dominant frequency.
+13:44The deep learning model also learns such features by themselves only.
+13:48So next one is a model interference.
+13:51Which means the train.
+13:52model gives us an output for instance the person is a walking and that is like the person
+13:58is walking the model will predicts and detects the anomalizer for decision and action this
+14:07system does something with the output which sends an alert or adjust a motor or updates
+14:13a display and finally we give a feedback use us to a new data to improve the model over a time
+14:20and we will finally with edge computing the process happens on the device itself which
+14:27means a fast and keeps data private if in a cloud computing the data sent to the remote server
+14:33which has far more computing power so many real system can use both so first we are sensors
+14:42with the physical signals and we have a data accusation which is we will get the data with when we get the
+14:49data we have to data should be a sampling at with the same time stamps like if i told
+14:55that sensors like a camera lider or radar each sensors operating at a different frequencies like a camera
+15:04operating in two 10 to 30 fps if lighter operating only on a 10 hertz if these two
+15:13data's are we are getting from we are getting means we have to be
+15:19check the time stamps with why because these both data working on a same environment
+15:26these time stamps should be the same so the synchronization is very very important while we are
+15:32getting the data when it comes to an real world applications and then we pre-processing
+15:38the after getting a data we have to clean the data wherever the noise is there we have to remove
+15:42and we have to filter that and what scaling at what level we want the data that would be scaling these
+15:49pre-processing should be done after that we have to extract the features like what are
+15:54that exact feature which depends upon the applications we have to extract the features
+15:59and then we give on to a model which is whether it can be class way or it can be predicted
+16:05or it can be detected and finally the decision and action will be conducted
+16:19sensor types and what they measure like motion and position the accelerometer means how fast
+16:28how fast speed changes and gyroscope it's for rotation and magnometer it's like a compass thing
+16:35and GPS is for location then environmental which means a temperature humidity pressure
+16:44gas and air quality or rain then optical and imaging imaging which means
+16:49means camera or LIDAR and infrared and light sensors.
+16:53Biomedically we use ECG, EEG, EMG, some blood pressure or glucose monitor.
+17:00Then proximity and range means ultrasonics and radar and at the time of flight.
+17:07And acoustic and force we can use microphones, vibration sensors and strain garch and also some touch sensors.
+17:19the characteristics of sensors data you can before cleaning the data we must
+17:32understand how it misbehaves so uh we see the graph the dark smooth line is a true
+17:40temperature and the gray line is what temperature actually reported so so
+17:49here the noise is a small random wiggle around the true value and the drift is a slow shift of the baseline
+17:57for example when the sensor swamps up the red arrow shows a outlayer or a spike a sudden wrong reading
+18:04cast by a loose wire or some interference then we have to have a value we have to know four
+18:11terms which means a sampling rate it's how many readings per second in hertz and resolution is the
+18:18smallest change that sensors can detect an accuracy is how close the reading to be true value
+18:25and precision means how repeatable it is at last we have the sensor data is a time series so the time the
+18:40order manner should be the neighboring samples are related this is why we use a windows or rolling operations and
+18:47why we are shuffling the rows and randomly would destroy these informations and one thing
+18:55we have to know that accuracy is not equal to the precision why just precision and we have to know the
+19:05noise and drift outless these are the main data problems as a noise i told there's a random fluctuations
+19:11from electronic environment drift is a slow shift of the baseline over the temperature
+19:17and outlet or spike is shudden fault reading whether it causes off some physical
+19:25interference and why why not just trust the sensors means no real sensor is perfect like
+19:39temperature electronic and these and all these are environmental disturb the readings so a
+19:47must expect and correct the imperfect data next one is sampling and quantization
+20:00you can see this a smooth analog curve with the orange stems showing a sampled and quantized
+20:08point of 0.5 5 5 in real world it's a content in real world it's a content in real world it's a content in real world
+20:16is a continuous so but we computers chose only a separate number in real world it will be
+20:22the unlocks signal will be a continuous thing but computer shows only a separate number so converting
+20:28one from to another we need two two steps with both both uh visible on the graph the step on as a
+20:36sampling we measure the signal one later regular instance the time between the sample is t is equal
+20:42to one by fs which is given by nico's
+20:46here frequency sampling is greater than equal to two of frequency max otherwise the
+20:54allising deserts the signal so we need two steps on a sampling and second is a quantization
+21:01in quantization each method values rounded to the nearest allowed level you can see the
+21:08total horizontal lines are those levels and n bit to if i consider n bit a ddc has a
+21:16two levels the step sizes delta we have to find that v max minus b minimum divided by
+21:242 this is a step size we have to find that and also uh if we give a if i give a 10 bit ADC
+21:34measuring of 0 2 or 3.3 old has a level of thousand 24 levels so each step is 3.3 divided by
+21:44thousand and 24 so it is approximately give 3.2 only old so the rounding error is almost
+21:52a half of the step so the important rule we have to understand that as Nyko's theorem
+21:58a sample at least twice as fast as the highest frequency the signal so if we sample too slowly
+22:07the fast signal appears as false slow signal so it causes aliasing so like a just
+22:14like the wheels of the car in a film sometimes appears to be rotated backward here we can
+22:23why why not always sample as fast as possible because the fastest sampling produces more data
+22:30uses more power and need more memory and computing so we need choosing a rate that is high
+22:37enough for signals and also no higher levels to be used so the two things are here it important is sampling
+22:44and quantization as a sampling means i ordered the signal only at a regular instance
+22:51and quantization means the measured value is rounded to the nearest allowed level
+22:59so these two things are very important for the data then we go with some applications like a smart devices
+23:14many sensors you already we know that an active recognition will be the accelerator or a
+23:24gyroscope is classified as a like when a smart device is walking or running or sitting this is how fitness
+23:31app counts the step and voice assistant the microphone listens continuously for a wake word then a
+23:38speech recognition converts a speech to the text if we are using a face and lock the camera or
+23:44are a depth sensor capture the face and the model compass it to be stored faces and some wearables we are using here as a smart
+23:53watches uses a green LED or light sensors to measure the heart rate um the accelerometer to detect the fall
+24:03and some context awareness sensors we are using for the light sensor which changes the screen brightness
+24:08and the proximity sensors say uh turns the screen off when the phone is
+24:14held to the year so these are the applications which are used
+24:20uh used then application of smart home and iot devices we already know that uh iot which means
+24:38internet of things uh means everyday object with sensors and internet connections so we add a a
+24:44and they become a smart at home as smart thermostat we will use to learn and the
+24:50people are present and save energy and p ir motion sensors and camera detect the intruders uh the smoke
+24:59and the gas sensors give early warning in the power system also we use uh the smart meter speeds
+25:06the model and forecast the electricity demand in the industry we're using some predictive maintenance like
+25:12uses of vibration and current sensors on the machine the model noticed the abnormal
+25:17pattern and wants of a failure before machine breaks and it will saves the cast and avoid accidents
+25:23in agriculture we use some oil soil moisture and weather data decides when to irrigate so the benefit will be
+25:32there it is automation and comfort and lower energy use and the cast
+25:42then we go for health care sensors like e g which is heart electrical activity we can
+25:52deduct from a can redact whether this artemia or whether the heart rate is very slow or very fast
+25:59and if you are using uh like e c sorry like eec g which is electrocardiacrum the electrical
+26:09signals of the heart we can for one heart bit produce
+26:12the three features of waves like we all know that p wave the small p wave and the tall sharp
+26:20is a complex and a t wave the distance between the two peaks uh two tall peaks is called as r to r
+26:29or interval if it is a 0.8 second the heart rate is 16 it's divided by 0.8 so the sound
+26:36b is per minute so a i model study this timing and shape to detect a
+26:42irregular rhythm such whether it is a some heart issues are not whether it is a
+26:48athemia or whether it is athemia uh some other sensors like ppg in smart watches or it's for pulse
+26:57and oxygen and EEG for the brain signals whether we have for seizure deductions and EMG is for
+27:05muscle signal and continuous glucose monitor for diabetus and image some medical imaging
+27:12likes MRI and ct these also analyzed by deep neural networks here why pre-processing
+27:20is matter means the EEG is disturbed by a baseline band-up the moddy movement and uh or 50 to 60
+27:28hertz maintain some interference without cleansing this model would lean to the noise
+27:33instead of a heart value so we need to be pre-processing uh pre-processing on uh uh uh
+27:42these or all the parameters because it will affect that a model and we cannot uh we cannot get an accurate
+27:50accurate detection or classification or prediction
+27:55or prediction
+28:02here you can see there some a healthcare air remote monitoring workflow
+28:08as already told wearable uh which captures a patch of
+28:12watch streams vitals continuously and here edge processing like filtering and simple
+28:18alerts on the devices or a phone and cloud analytics means a ML model which detects
+28:24the trends and some anomalies um some use cases like remote patients monitoring like they will fault
+28:31detection can be done and we can find that early uh uh prediction prediction with models so these are
+28:42all these advantages are for benefits of yearly diagnosis and yearly prevention care
+28:55so the benefit is early diagnosis of so few are hospital visits and care for the people into some
+29:01remote areas these are the advantages and these are the concerns in the real world applications
+29:08then we go for autonomous sensors vehicle suit i already got the camera which has the camera
+29:18will have a color and textures which reads the signs uh signs and lanes and affected by a light
+29:23and weather if camera in autonomous vehicle must we have us we have to understand
+29:31it's surrounding its all times like uh we have used some long-range radar or camera or ultra
+29:38introsonics and the lightar the camera we can seize the color and texture and reach the
+29:45traffic light signs and lane marking but struggles in a dark glare and fog so that's why we are
+29:51going for the lighter thing so if we are lidar means they'll fire it fires the laser pulses and
+29:57build a 3d map of a point at very accurate in distance but it will be expensive expensive when a radar
+30:04is using radio waves which measures the distance and speed of the vehicle
+30:08even if in a rain or a fog or whether a fog or low light conditions like night
+30:14but also give less detail when you are using ultrasonics it's used for a short range used for parking
+30:22and also we can use GPU and iMU which is used for the position and orientation
+30:29and we also use a wheel encoders for measuring the distance travel so why many sensors each sensors having
+30:38some weakness and some strength so when we are for a very good autonomous vehicle
+30:45sensor should we need all the sensors with the sensors because we're having a difference in us
+30:52like low lightning fog or a glare like these uh problems will acquire in an autonomous vehicle
+31:03sensor suit so we need all the sensors which have to be integrated
+31:08for a better autonomous vehicle the most important thing as i mentioned that all the sensors are needed
+31:24because the sensor uh we have to fuse the sensor in autonomous vehicles so here sensor fusion
+31:32means is accompanying a sensors from a different sensor to obtain a sensor to obtain estimate
+31:38that is more accurate and more reliable than any other single sensor gives we are combining
+31:44a sensor gives more accurate and will be real real level then if you are using in a very camera means
+31:49we can see the object alone by visually when we are in a night or low light conditions the
+31:58LIDAR users LIDAR can detect the upshackles in a very low light environment or if in a foggy
+32:05environment or in a low light condition so all these
+32:08sensors are needed for an autonomous vehicle so uh ray if a sensor fusions between camera
+32:17lider and radar or gns or iMU following the diagram uh these camera lider and data which
+32:27enter into the fusion block this fused result go to the perception which means what is around me
+32:33whether it is a car or pedestrians or lands and then we have to
+32:38planning then what path should i take then to control whether steer or accelerate or a
+32:44brake and here we are using a culment filter which means it's predict the it's a classical method
+32:51which predicts the where vehicle should be and compares with a noisy measurement for example GPS
+32:57and corrects the estimated path in model system we also use some deep neural networks including
+33:03transformers that combine a camera lighter and radar data and fusion also happens at
+33:08some three levels, raw data, feature level data and decision level.
+33:14In ral level data, the data, the data, the data, just from the camera, LIDAR and radar, we can get
+33:22the values and we will use for a fusion.
+33:25If a future level means we, from the camera data, we're getting a, we're getting some PNG value.
+33:32For LIDAR data, we will get a point close and from the radar, we also get some.
+33:38millions of point close value will be there.
+33:42So these features are taken for the fusion and the final thing is a decision level.
+33:49In decision level means we can from three sensors, we easily get that in camera, what is that object.
+33:57In a LIDAR, it will be, it's like a point cloud of representation will be there in the LIDA.
+34:04So we can get the segmentation parts.
+34:07So, from these three radars, we can easily get the features and make them to classify the object for the Atonomous vehicle.
+34:25So, Fusion combines the sensor for better accuracy and reliability and the perception and planning is and control.
+34:34These are needed.
+34:36The perception means how can you?
+34:37camera light or radar or press in an environment of autonomous way in the environment of
+34:43scenarios like low light or whether it is a foggy environment in a autonomous scenarios and we
+34:52have to plan according to that okay if it is a vehicle is in a moving direction whether we
+35:00have to keep the line or not or we have whether we have to put emergency braking or not or we
+35:06have to follow the cruise control or not these things are comes under the reception planning and
+35:12control in an autonomous vehicle system and one important thing i have to share you whether uh all the
+35:21sensors are having some calibration methods we are used we have to use so if a camera and lida are
+35:28fusion means we have to calibrate the value there uh in camera we have to find that incentric parameters and
+35:35intrinsic parameters like focal length distortion ratio from the lidar we found the eccentric
+35:43parameters like rotation matrix and scaling matrix these are the calibration we need to be
+35:49find out from the find out for better fusion after finding this calibration for sensor fusion we need
+35:56on more step it's a synchronization so i mentioned that the camera working on different operating frequencies
+36:03and the lidar will be working on different operatic frequencies so these
+36:07these two are working in the same conditions uh with the different same environment so if the time
+36:15stamps should be same then only the sensors the camera frame and the sensor frame which are
+36:22projected to the camera and the sensor will be fused fused we will get fused like means the camera
+36:29which will be projected on the lidar so we will easily will easily
+36:33find the object, whether it is a pedestrian or whether it is a vehicle.
+36:40We have to find these classes for a better autonomous week.
+36:44We have to find these classes for a better autonomous week.
+36:48In more real world application of census data, agriculture, we are, as already
+37:03I mentioned, some soil moisture, temperature drone cameras can be used for AAS scheduling and crop
+37:10decision detection.
+37:11The industries we are using current temperature and vibration.
+37:14So the A task will be used as a predictive maintenance or
+37:18the quality inspection like if in industry for example if you are using a thermal
+37:24power plant or they're having some boiler if a boiler having any rust issues will be there now
+37:32we will send the autonomous vehicle into that boiler and we'll find that autonomous vehicle in the
+37:38sense as a drone will be sent to the boiler we will manually we can't go that so if the drone and
+37:45find the inspection and it will be
+37:48given to a model whether it's a any rust is there whether the boiler in this in good
+37:53condition or not so these tasks are performed using with the help of AI with the industries
+37:59and smart cities like like like traffic cameras and air quality so traffic prediction is very very
+38:08important and pollution alerts like autonomous vehicles we using some some weather if we are
+38:15if we have to keep uh if we have to keep uh if we have
+38:18have the vehicles are in a different different lane whether we have to assist them to
+38:23uh correct lane to be the vehicle should be travel in a correct lane so lane assisting assistance
+38:31will be very useful and we also for drones and some uav we have using some sensors like i am u gps
+38:38camera lida these are all for all the navigation and obstacle avoidance and we have to collect
+38:43the mapping things also done done with uh in a task
+38:48some energy means smart meter voltage current sensor these are for the fault detection
+38:53and for the uh load forecasting in logistics we're using gps r f r fide temperature logers
+39:01which will be a assets tracking or cold chain monitoring so same idea everywhere here the
+39:07how sensors how data how a model train or what will be the applications
+39:16same pipeline with different domains
+39:18some challenges of sensor data is in air first we have to look each uh first we have to see the
+39:32noise and drift it's a filtering and periodic recalibration have to be done uh as i mentioned that
+39:40the recalibration means if i if i if i tell that uh for autonomous vehicle system if we have a camera and
+39:47lida or fixed in on the vehicle if the position of the camera and lidar will be changed
+39:53so we have to be recalibrated value then when it will be synchronized uh and will give you a better
+40:00sensor fusion values for a better uh uh better autonomous autonomous uh thing so depends upon the
+40:09noise and drift we have to be we use a refiltering technique and we have to be we use a refiltering technique and we have to be
+40:17periodically recalibrate the value this is one of the challenge in sensor data in sensor data
+40:24and next thing is missing of data any uh any missing data some interpolation or uh some
+40:31faults or some some interpolation will be happen or if any missing data will be there the sensor's
+40:39a value will be missed in some other application it's really a challenging thing to find that dose data
+40:46but those data to get a uh setting those data and the third thing is fault and outlayers
+40:54the faults and outlayers means we have to find the outlayer detection and and and the redundant uh sensor
+41:02and have a huge data or the large volume of data means we have to be edge uh if large volume of
+41:08data can be fixed by using edge processing compression array or any down sampling method
+41:16so the process at the edge uh will edge and compress which reduce the sampling rate
+41:23and then we go with privacy and security the encryption and anomalous data uh is the only thing
+41:30have we have to fix and then as power and latency uh we can fix with very tiny ML models or
+41:39lightweight models on the device so every problem has some standard
+41:46remedy like if noise and rift we have to recalibrate for missing data we will fix with
+41:52interpolation methods for fault and outlayers we have to detect the fault uh or sorry outlayer
+41:58detection and sensor redundancy if data is large we have to compress the data if privacy and
+42:03security means we have to encrypt the data and secure the filmware if power and latency now we
+42:09have to use very tiny models and right-wired models on the devices
+42:16then we go with the pre-processing and visualization in Python the RAS
+42:26sensors read into a clean model ready data so the four things are very important for the pre-processing
+42:32and visualization in data first one is cleaning filter and a clean filter scaling scaling and
+42:43visualize these four things are important
+42:46for a better pre-processing and visualization of the data.
+42:54We can make a RA, messy, sensor readings and make them to ready for a model.
+43:00So, the cleaning is very, very important.
+43:04And then filter and then we have to scaling finally the visualization to confirm the result.
+43:11These are the Python tool kit for a sensor data. We are using NAMPai which for the fast arrays and math and pandas, which is a data frames and times. Here I first
+43:31I will introduce all the five libraries as a toolbox. We know that library is a ready made collection of code. So we do not have anything to write
+43:41everything from a scratch.
+43:43The here is five things is Numpai, Pandas, MAD plot lip,
+43:49SciPy and Size Kit Learn.
+43:52So NAMPai, which has a fast array and mathematics,
+43:56Pandas, which organize the data in a tables called data frames
+44:00and it's excellent for a time series.
+44:03And MAD plot lip, which is given a, we will draw a graphs.
+44:07And sci5 means provide a signal processing tool such as a
+44:11filters and FFT.
+44:14Size Kit Learn is often scaling tool and for the and also for the machine learning models.
+44:19So some import lines will be import numpi as MP means load a numpi and let me call it for NP for a shot.
+44:34Then same short names for PD and PLT which means plot is a
+44:41we are as we are using and we have to installing that we will use the term
+44:48command called pip install we and it's recommended for a Google collab
+44:55where the libraries are already installed and nothing needs to be set up so
+44:59NAMPi for arrays and PANAs for tables and Matt plot lip for plotting and scipy
+45:06for signals and skit learned for ML models so the standard sort
+45:11names are ND PD and PLT.
+45:18We can use this in Jupiter Notework or in Google Collap.
+45:41Sorry.
+45:48Then with loading a census data with Pandas.
+45:53Here the code will be reads with the CSV file or simulates data
+46:02here with the explanation of read CSP most let us tell you the most census data is arise with the CSP file only
+46:17as a text file which each line in which each line is one reading and the one reading and values are separated by
+46:25commas as a prepro pandas the data frame is just like a table thing so
+46:32So, each row is a time instance or a sample and each column is a census.
+46:38Walking through the code, the read CSV loads the file and a press data's and index calls
+46:46tells the PANAS that the timestamp column contains times and should be used as a row label.
+46:54This unlocks powerful a time series features such as resampling later.
+47:00So, DF head print, the first five rows and DF shape prints rows and columns as quickly for the sanity check.
+47:10If no file is available, the second part of the code stimulates 500 samples at 10 hertz.
+47:19One, 10 hertz means one every 100 millisecond with the temperature that fluctuates around 25 degrees Celsius.
+47:27A sine wave accelerometer will be.
+47:30given. This is useful for practicing and testing. So, this data also comes from
+47:37Excel or JSON or a serial port connected to the ordino or a streaming protocol or any streaming
+47:43protocol we can use. So here the important point to stress is the data frame is a table,
+47:50rows equal to samples and columns equal to the sensors. So we're using some data time
+47:56index for the time series of data and always we have.
+48:00to run the head and the shape first.
+48:04The READ CSP, press data plus index column, heads and shapes for the rows or size, first rows and size.
+48:14If they generate the data when no file is available, and then for other readers also we can use like read Excel or read JSON or some serial ports from the adeno, we can.
+48:30and use. What if the CSP has no times column, if you think of a, if CFC has a no times column means we have to create one with a PD data range using as a known sampling rate as a simulation example and set it is such a index thing.
+48:52Then we then we go to exploring the data.
+49:00how the SAMP, illustrative output of described, they have described at the right, a table on the right, and an interrupt for an interference will be sending bullet points you can see.
+49:15So before cleaning, we have to look the data.
+49:20The five commands given as a, as a health set of DF of DF of DF.DF.
+49:30columns, the data types, how many values are present.
+49:35And DF describes, gives them count and mean standard deviation and minimum and maximum.
+49:43And they have dot INSA or a sum, which is a missing values per column.
+49:52And they have duplicates dot sum, which counts repeat the row, and they have a COR, which counts repeat the row.
+50:00means shows how strongly sensors are moved together.
+50:07CORR means it's highly correlated sensors may be a redundant.
+50:14So if we interpret as sorry interference with some table, note these numbers are like a some illustrative thing.
+50:22Count for light of 480 while the others are 500, the 20 light's values are missing.
+50:30So the temperature.
+50:30ranges from some 23.6 to 26.4, which is sensible.
+50:40We also have a minimum of minus 19, minus 999.
+50:46That would be an underlieval and error code.
+50:48So this must be removed.
+50:50So very large standard deviation is suggested as a noise or spike.
+50:55So highly correlated sensors correlation here plus R plus 1 or minus 1.
+51:00one which carries a similar information.
+51:03So one of them may be redundant.
+51:07So here we have to think, here we have to stress some key points like explore first and clean second.
+51:15And the count should be greater than number of rows and missing values.
+51:19And minimum and maximum reveals some impossible values.
+51:30Next thing is handling the missing values.
+51:37So missing values occurs because of the packet loss in a wireless links and power cuts or a sensor failure.
+51:49In this graph, the dark dots are the samples that actually arrived.
+51:55The gaps are the last.
+51:57So the gray thick line is the true.
+52:00signal that we are trying to recover.
+52:04So the gray signal will be the true signals we are trying to recover.
+52:13And the dark dots represents a samples and the gaps are the lost of data.
+52:23So, here the dropping rows.
+52:30which is a fine only a few dropping means only few data are missing
+52:38then forward fill which repeats the data it's a last known which gives the
+52:45green stress you can see it gives the greensters if it is acceptable for slowly
+52:53changing their signals and then interpolation so interpolation here draws a stress
+53:00weight line between the neighbor, which is the orange dashed, and follow the signal
+53:07much better for the tablet features, imputation is used which for the mean and median on for
+53:13and also for cane and for the tablet features.
+53:16So, so add a caution like never fill a long gaps blindly and flag them.
+53:25Because these field values are guesses and not a measurements.
+53:28So marks such as a period.
+53:30So the model, model or any analyst can know.
+53:34So we have never fill very long gap blindly.
+53:37So because these fills are values, we can't fill these values by some guesses or not measurements.
+53:44So mark these periods, mark such periods.
+53:49So the model can easily identify that.
+53:53So here we keep important key point, we have to get a reduction, reduction.
+53:58and we have to how to fix with a drop and how to fix with the forward fill and
+54:08interpolate and impede and and one more thing do not invent a long stretches of data
+54:19then the thing's next slide is a noise and smoothing filters
+54:28moving average the noise makes a signal jagged so the smoothing filters
+54:40average is out is out of the random variation the gray line is the raw signal with noise
+54:47under three big spikes so moving average is a blue color one so it replaced the
+54:55each value with the average of neighbors or the window of one five window of 15 so it's
+55:02simple but the spikes pull it down up and down and introduce some lag so the median filter is
+55:09orange which uses a middle value of the window it ignores the spikes completely and keep the sharp
+55:15edges and use the median when the spikes are the problem and the average when the noise is
+55:22gentle so also mentioned that the exponential moving
+55:25average the reason values count more and the low pass butterworth filters from a
+55:32a sci pi which removes everything from a close and frequency and the culment filters also we use in
+55:39every cases we have to remember that the trade off this is a bigger window gives a smoother result
+55:44but reacts more slowly so cutoff must always stay away from the uh useful of signal frequency
+55:52so we think we have to think is moving average
+55:55moving average which means rolling and smooth the noises but the lag will be
+56:03happened for mean filter it remove the spikes but it will keep the edges for exponential uh the weights
+56:10of the recent samples gets more when we're using low pass filter it will removes a higher frequency
+56:18noises when we are using for a culpment filter uh it will be estimated for some dynamics uh
+56:25the optimal estimate thing will be noted for there some dynamic system and the trade of
+56:31because the bicker window will be equal to the smoother but the response will be very slow so there is a rule
+56:43it's a cutoff must the thing we have to remember is the cutoff must always to stay above the useful some signal frequency
+56:51the here some point key points to have to be get in mind is moving average is equal to the good for random noise median is for good for spikes if a larger window is smoother but slower why which filter is best we can ask which filter is best so there is a no universal best it will be choose according to the problem the median for spikes average or low pass filter for general noise and calman for
+57:21any moving systems with the model.
+57:27Then outline a deduction and treatment.
+57:32On the slide you can some scatter plot of with the sensor values with the dash lines of plus R minus
+57:39uh 3 omega and 3 red outlayer points. Here the outlayer is a reading that is very different from others.
+57:49because the most blue points stay between the two dash lines the three red points fall apart side so the falling apart side point point is the outlayer point the within this range the blue color will be the uh the needed data if we have for the outlay
+58:12deduction and the treatment we need a something is a score method which means is that is equal to x minus
+58:19mu or any standard division this is tells how many standard deviation values
+58:25it's from the average so values of such uh huts values of values of is that is greater than
+58:34a three or rare in a rare in normal data and our flag then iq are value here iqr rule
+58:43flags which outsides the q1 with 1.5 into iqR
+58:49and Q3 is equal to plus 1.5 iQR value.
+59:00And another approach compares with each point is a rolling median.
+59:05And simple domain limits which is also a powerful and it is for room, it's reject the impossible values like, for example, for example, minus 50 degree in dose.
+59:17And the roading median means which compare each.
+59:19each point with its local medium for the treatment we can remove the point clip so it's
+59:26to limit or replace by some interpolation methods not every out and one more thing i
+59:35already mentioned that not every it's out the red dot is a outlayers the thing have to remember
+59:42that uh not every outlayer is an error some abnormal ECG B3.
+59:49in outlayer but it exactly what we want to detect also we have to some unusual value is a fault or uh we ask why for the unusual values is a fault or any even can be acquired uh if so if patient suddenly the heart rate comes from 180 if it is outlier or delete no it's maybe the most important reading when we are in that uh particular scenario so we can
+1:00:19can't easily come to the point which is outlayer means we have to be reject or omit.
+1:00:30So here the thing we have to get key point will be the set score is greater than three.
+1:00:38It's important and IQR frag rule is outlayer and we have to treat by removing clipping and interpreting.
+1:00:49an outlayer may be change depends upon the real events so i like real events means
+1:01:01athemia may it look like an outlayer as i already mentioned if patients have a sudden heart
+1:01:06it jumps to 180 means we can't deduct its outlayer we will fix some this amount of uh heart rate
+1:01:14will be uh is a safe or we can detect a
+1:01:19some beyond that value we can take this out there sometimes it will be outlayer also
+1:01:25will be useful for the data then we go with the normalization and scaling uh the three histograms
+1:01:35are are shown one is a rad zero to thousand another is min min max scale data which is zero or one and then
+1:01:45is a z score scaled value which means a mean
+1:01:49zero and standard deviation one uh why the different sensors produce numbers of very
+1:01:59different sizes uh like temperatures around 25 light around 500 or any pressure around some
+1:02:08values so the models especially the neural networks can be dominate by the large numbers so scaling
+1:02:16puts a future on a common scale
+1:02:19So features on a different scales with the bias gradient and distance-based models also we have used.
+1:02:26The first figure shows that the shape of the data does not change only numbers and the axis changes.
+1:02:34In mid-max scaling, it will be skews as a value into zeros and ones.
+1:02:39We are using a x-dash-equal to x minus minimum or max-max or max-max or minus.
+1:02:49minimum thing and is that score which means a standardization gives a zero or gives a mean zero and standard deviation one and also we use for robot scaling which uses for the median and IQR which is less affected by the outlayers in a crucial value it will be fit scale around some training data only then we apply the same scalers to the disk data otherwise the information from the test sets which leaks into training which gives
+1:03:19Faultly good result, like a, the data will be leakages.
+1:03:28And the scaled inputs also should some activation functions like sigmoid, tan,
+1:03:36which is responded mostly to the values nearer to zero.
+1:03:41This activation functions I will be later laterally I will be discussed.
+1:03:47So the key point, how to be.
+1:03:49stressed with normalization and scaling.
+1:03:51So normalization in the sense, mean max with zeros or one and the Z score will be mean zero and standard one.
+1:03:59And fit scalar on a training data only.
+1:04:02And the scaling helps to neural network train faster.
+1:04:05So when we are in a normalization and scaling, we have to think, keep the three points,
+1:04:11mean max, whether it is a zero or one, and a result score with a mean zero under standard deviation one.
+1:04:18the fits scalar on a training data only and the scaling helps the neural networks train faster.
+1:04:30Then resampling synchronization, some windowing.
+1:04:38Here, a signal at the top with the five overlapping overlapping colored bar of W12,
+1:04:48W5 below each two second is long shifted with one seconds why windows the model needs
+1:04:57to fix the length input from a continuous streams so the the model input of fixed
+1:05:04sets but the sensors produce never-ending streams so the solution is windowing so you have to
+1:05:10cut the streams into some shorter segments because every sensors will gather will produce a never-ending
+1:05:18streams of data.
+1:05:19So we have to cut the streams into some shorter segments.
+1:05:24In each figure, we saw the windows of two seconds long and 50 samples per second, that is, and as
+1:05:31samples.
+1:05:32So the windows will be overlap by 50 percentage.
+1:05:35So W1 covers 0 to 2 seconds.
+1:05:39W2 covers 1 to 3 seconds and so on.
+1:05:43this overlap ensures that then even fall in.
+1:05:48at the edge of one window which is fully inside another.
+1:05:51So exact window receives only one label which is which has a majority vote of the sampling insights.
+1:06:00So the final data shape will be number of windows, windows length, a number of sensor channels.
+1:06:09For example, it's 100, 500, 100 at 3 for 3 axis accelerometer.
+1:06:16So after a second.
+1:06:18So windowing, we have to resampling.
+1:06:23Resampling means it's aligns, whether it's mean, which aligns a different sampling rates.
+1:06:30And we also need some time synchronization, which joins the reading from several sensors that
+1:06:35we are recorded at a slightly with different time stamps.
+1:06:39And then we have to find the labels.
+1:06:42One label per window, it's a majority of type.
+1:06:46We have to take that.
+1:06:48So, each window receives some one, receives one label, which is usually by majority vote of the sampling inside.
+1:06:57The points to be noted is windows gives a fixed length input from streams and overlap should be avoided, losing a event at edges.
+1:07:07Here we are the shapes of windows, length and channels.
+1:07:13The output shapes will be the windows, length, length and.
+1:07:18channels.
+1:07:19Then we go with the feature extraction from sensor windows.
+1:07:27A short, a Python function with this computing mean, mean standard deviation, RMS range,
+1:07:40and dominant frequency, a plot of signal in a time and frequency signal.
+1:07:47You can see this.
+1:07:48Python computing for mean and standard deviation, some RMS value, and dominant frequency,
+1:07:58which is plot side as a time and frequency domain thing.
+1:08:04Here, the features are numbers as summarizes a window.
+1:08:08They make a classical model like some SVM or a random forest which works with.
+1:08:14So the time domain features such as mean and standard.
+1:08:18deviation and RMS means overall energy range and the zero crossing and frequency
+1:08:26domain features such as F of T which is a fast Fourier transform which converts the signals from
+1:08:32a time to frequency in a lower graph the signal continues two waves us of FFT shows a clear
+1:08:42peak at clear picket five high high five five
+1:08:48hertz under 20 hits. So the dominant frequency is easy to read. So,
+1:08:54we're walking through the, walking through the code, sub-brack the mean and compute FFT magnitude
+1:09:03and find the frequency which is the largest magnet and return all the numbers in the dictionary.
+1:09:12Why frequency here matter is, walking, if you are walking, has a rhythm roughly of two,
+1:09:18steps per seconds where this running is faster though fault so faulty motor
+1:09:23vibrates as a particular frequency so finally the deep neutral networks like some CNN or LSTM can
+1:09:30land the features from a raw window but handmade features are la raw window so some
+1:09:37handmade features are seeper and easier to is easier
+1:09:48So the key points to remember is features summarizes the window with a few numbers and FFT
+1:09:55reveals the frequency at present and deep learning can learn features automatically.
+1:10:01This is the visualization with matplop lip with the line plots.
+1:10:10This is a matclap code for the plot of three accelerometer axis and trusting line sorts with
+1:10:18some legends you can see acceleration of x y and z this is a for the
+1:10:25accelerometer data yeah matloplyplyp is the foundation of plotting the library in the
+1:10:33python so uh the first line plot supports creates a figure uh with the pages and axes
+1:10:43and axis the graph area the axe plot
+1:10:48is the draw the line and the label is used to by the legend of set x label set x label and set y label is the name the axis for x axis and the y axis and always include units such as time
+1:11:06sorry time yes and acceleration for a g um and the legend grid makes the chart easier to
+1:11:18to read. So plot slow and display it and save the figure saves its certain image of some
+1:11:25you know DPI of 300 for the if you want any reports like that. So point to the three axelometer
+1:11:34axis are moving rhythmically we can notice that some periodic waves with the different
+1:11:41size of different axis are here. The good plot should be
+1:11:48without interpret with any of the axis so the key key point is you have to do with subplot
+1:12:01plot and then label and then legend and then show so for visualization with three things are
+1:12:09important we have to subplot the thing we have to plot and we have to label and we have to give the legends
+1:12:16and we have to show subplot means creates a figure and axis plot which whether it's x
+1:12:25axis or y axis and label axis with their units and the legend and grid which is readable for
+1:12:33it's for readability thing and finally we have to show and we have to all there save the figure and we
+1:12:40can export and matlap clip for the slap plot and
+1:12:46plot types here the four small uh charts of two into two cross two grid it's a line
+1:12:55one is line one is a scatter and one is a histogram one is a box plot what to say means here
+1:13:04if a grid uh if a grid of subplots let us compare them with together the line plot shows how value
+1:13:12changes with the time line plot shows how value changes with the time line plot shows how value changes with
+1:13:16the slatter plot relationship between two sensors here the humidity falls on the temperatures rises
+1:13:23the histogram is the distribution of values which shows the noise level and the typical range the box plot
+1:13:30shows a median spread and the median spread an outlayer at a glance and if a heat map i will show
+1:13:41the heat map on the next slide first we have to explain the code of
+1:13:46subplot it will creates the four panels address as a rows and columns and
+1:13:55columns and and the layout which stops uh laps and the plot tight layout stops the level overlapping
+1:14:10so the key point how to you have to think is choose the plot to match the question like line
+1:14:16or line which means a trend or scatter means relation histogram means a distribution box
+1:14:23means spread the thing we have to think we have to remember in subplot or plot type lion means it's
+1:14:30like a trend thing scatter which is a relation between that and histogram is a distribution and box
+1:14:37to be spread line it's over uh scatter the relation between the two sensor histogram distribution and the noise level
+1:14:46the box plot is spread and out layers and line trends over the them and the heat map is a correlation matrix
+1:14:57this is a heat map with some correlation matrixes here
+1:15:01the here i'm using a pandas for plotting a one liner one liner under correlation heat map with the values of
+1:15:130 to plus plus 1 to minus 1 here pondas can plot uh straight from a data from
+1:15:23with a dot plot which uses a mat plot lip behind the scenes uh because this index exists at a time
+1:15:30the x is automatically a proper time axis so the some useful uh variations like subplots
+1:15:39equal to true draws on one panel per sensor
+1:15:42and uh rolling is for 20 it shows smoothed signals and resampled for one minute
+1:15:55and a mean plot aggregate before plotting which is the helpful for strong ready now the heat
+1:16:03here each square shows the correlation between the two sensors the number from minus 1 to plus 1 if plus 1 means
+1:16:12they have rise together the minus one means one rises and other faults the zero means
+1:16:17there is no linear relation in this uh thicker temperature and humidity have a strong negative
+1:16:24correlation of about 0.8 have a about 0.8 which is a realistic so the sensors with very high
+1:16:33correlations are is partially uh redundant thing here we are uh for pandas we are using
+1:16:42a dot plot which is a thin wrapper over mat plot lip and the data time index which
+1:16:47gives a proper time access automatically and subplot it is two means one panel per sensors
+1:16:53and the rolling and re samples which is smoother and aggregate before plotting
+1:16:57and correlations for the heat map reveals whether the redundant uh the sensor will be a redundant
+1:17:03of note heat map uh the thing have to remember that heat map reveals the redundant sensors
+1:17:11and pre-processing pipeline. Here we have to
+1:17:27we just read the functions first was interpolate
+1:17:35with missing values and apply to the rolling,
+1:17:41median which removes the spikes and noise and then we have to form then standardize the column
+1:17:48with the z scores standardize the column with the exit scores and finally cut in these two results
+1:17:56into two seconds with the 50 overlaps so here the order matters so fill the gaps before filtering
+1:18:05the filter before scaling and the scale before windowing the thing we have to
+1:18:11the order should be we have to fill the gaps before filtering filter before scaling
+1:18:16and scale before windowing doing it uh in another order can also give some wrong result for example
+1:18:24a filtering data that still contains a gaps fits up problem so the three thing we have to be
+1:18:33noted is we have to load the data and clean and filter and scale and window and finally
+1:18:41feature model as i already mentioned these are the things we are the complete pre-processing
+1:18:47pipeline clean filters scale and window if the key if we are a raw data is untouched it works
+1:18:56on the copies it wrap the steps into functions like we have to use the wrap the steps for
+1:19:02the for the reuse application reuse function also the plot before and after also verifying each steps
+1:19:11here no never overwrite a raw data we the thing you have to remember
+1:19:16is we have we will never overwrite any raw data so the same pipeline for the
+1:19:22training and also for the deployment so the three things we have to keep it in
+1:19:33mind is keep the rad data untouched works on a copies and wrap these the steps in one function
+1:19:41or a skit or a skit kit learn or a skitkit learn whether on the pipeline show exactly
+1:19:48the same steps run for the training and for live users also and plat before and after of each step
+1:19:55to confirm it behaves as expected then we are going to the activation function the
+1:20:07the four activations are important for the non-lineity so the network can learn a real
+1:20:14well pattern if we are linear in the sense means we for real it's it will be a
+1:20:19a classifying thing only it will happen for non-linearity means we can for the real world
+1:20:28thing we can easily predict the thing we can detect the thing so for non-linearity of network
+1:20:37the network for real world pertains we need four activation function is sigmoid tan
+1:20:44dilu and soft max so for here we have some for these every uh activation functions have some
+1:20:59uh uh activation functions have some mathematical functions that sits on every neuron of a neural network so it
+1:21:06which gives a power to learn a complicated pattern.
+1:21:14So why do we need activation functions?
+1:21:20This is a neural, a single neuron diagram with inputs of three inputs and weights with a weighted sum and assumption
+1:21:32and assumption node with the bias of B and then activation.
+1:21:36activation block of f of z and y here the neuron receives several inputs of x1 x2 and x3
+1:21:46for example temperature humidity or vibration each input is multiplied by some weights so that
+1:21:53that's say how important it is the result will be added together which is a bias which gives
+1:22:00z is equal to w1 x1 plus w to x2 and so on so this is to be the weight at some then this comes they have a step the z which passes through an activation function to produce the output of f of z z then only it produce it produced the output
+1:22:30put why so the activation function decides this activation function decides how strongly the neuron fires
+1:22:37so why is needed mean without activation functions every neuron just does not multiplication or addition
+1:22:44which is a linear operation so stacking a many linear layer which gives only one linear operations
+1:22:51like a straight line a single straight line so no matter how many layers we use so the real sensor relationships means
+1:22:59the temperature versus comfort or vibration versus failure these are the curved and complicated so the actuation function at this non-linearity so the deep learning network can land them so the neuron which is a weighted sum weighted sum with activation of f f fz and if no activation means the whole network will collapse into one linear
+1:23:29model so activation adds for a non-linearity non-linearity so the network can learn the
+1:23:37here curves we can ask do input and output layers also uses activations um here the answer will be the hidden layers
+1:23:48almost always true the output layers uses one the matches the task for example if a soft mass of classes
+1:23:55classes with no activation means it's for regression
+1:23:59So we will cover in the upcoming slides.
+1:24:05So for we need some neurons, some weighted inputs and activation function for the non-linear applications operated with Z.
+1:24:16Without this activation, the layer will be collapsed into a single linear model.
+1:24:22With it, we will get some, the network model will learn some curves and complex boundaries.
+1:24:27So the activation have needs and it decides how strongly the neuron fires.
+1:24:36If you are using for sensors, the activation means the real sensor relationships are nonlinear because each sensors at different operating frequencies and different uses.
+1:24:52So this real sensor relationships are nonlinear.
+1:24:56So for non-linearity, we need activation functions.
+1:24:59For activation functions, we need to wait at the sum and we needed the activation function which is applied and we will get the output.
+1:25:12For a proper good activation function, here on the slide, you can see a plot of curved target
+1:25:26versus a straight line fitter and piecewise of a relive fitter.
+1:25:32You can look at the graph first, the black wave is a pattern we want to learn.
+1:25:37The black wave is a pattern we want to learn.
+1:25:39A network with one linear layer can draw just as one straight line.
+1:25:45This is a linear line.
+1:25:47It's a one linear line means this is a straight line.
+1:25:54It is red dashed.
+1:25:56and the missing pattern.
+1:25:59The network with non-linear yellow unit is a green can follow the curve by joining, meaning small straight pieces.
+1:26:10So we will go with the good properties of our activation function.
+1:26:15It must be a non-linear.
+1:26:17For good activation function, it must be a non-linear which enables a learning of a complex pattern.
+1:26:25and differentiable having a slope because the training uses some gradient descent and back propagation,
+1:26:33which follows the slope to reduce zero and zero centered, which output gives the balance update
+1:26:39and the also faster line.
+1:26:41It should be achieved to the, it's cheap to compute, which matters on a small edge devices.
+1:26:50So it's avoid that vanishing gradient to show the deep networks, uh,
+1:26:55deep networks will keep learning.
+1:27:00So the thing have to remember is the non-linearity and it has to be differentiable,
+1:27:06which is cheap and there is no vanishing guardian.
+1:27:12For good activation function, the non-linearity is very, very important to learn the complex pattern.
+1:27:25Then we go with the some, with this activation term, the sigmoid activation function.
+1:27:32The two plots like sigmoid curve, the s-shaped is the S-shaped as a, a sigmoid curve above and double-shaped with their derivatives.
+1:27:48F of X and their derivative will be seen for the sigmoid curve.
+1:27:55So, it is, generally the sigmoid is a yes-shape curve.
+1:28:01So with this formula, sigma x equal to 1 by 1 plus, it to the power of minus x.
+1:28:09This is a sigmoid formula, it's a sigmoid activation formula.
+1:28:13The output will be in zero, whenever the numbers goes in, the output lies between zeros and once.
+1:28:21The large positive input gives the value nearer to 1.
+1:28:24and the large negative value gives a value nearer to zero.
+1:28:30Here, the advantage is a smooth and easy to understand.
+1:28:34The output can be read as a probability.
+1:28:39Here, the limitations look at a lower graph, the derivative, the maximum slopes,
+1:28:45the maximum slope only at 0.25.25.
+1:28:48The flat tails slope almost to the 0.0.0.
+1:28:54So, during training, the gradients of multiple layers, uh, multiplied the layers
+1:29:03after the layer.
+1:29:04So they have a string rapidly.
+1:29:06So this is the vanishing gear, this is a vanishing gradient problem.
+1:29:10So, also the output always be a positive, it's a non-zero centered and the exponentially
+1:29:16is slow to compute.
+1:29:17So where we have to use means, the output layer for any binary classifications, like a SR no, the
+1:29:23sigmoid function which we have to be used in in a binary classification thing like
+1:29:29whether it is yes or no under in the gates of LSTM networks sensor for if I give a sensor
+1:29:41exam it's like the probability that vibration pattern decides a wearing fault of
+1:29:480.92 meaning that 92 percentage sure this avoids the hidden layer of the
+1:29:53deep neural networks.
+1:29:57So thing, here we have avoid deep hidden layers and the thing we have to remember that it will be
+1:30:08sigma activation functions uses one on an output layer for a binary classification, whether
+1:30:15this is zero or one.
+1:30:16Otherwise, we have to use for LSTM gates.
+1:30:21So here the limitation, advantage will be a smooth and output reads probability, but
+1:30:28that the limitation will be the varnishing gradient, which is give you a maximum slope of 0.2
+1:30:35and non-0 centered.
+1:30:37So it's exponentially costly.
+1:30:42So we have to keep it in mind is output is 0 or 1 is a probability and maximum slope of 0.2, so it's a
+1:30:51vanishing guardian thing will be happened and uses for binary output and for
+1:30:56sigmoid activation there is no need of deep hidden layers then as a hyperbolic tan
+1:31:07here you can saw the two plots the S shape return curve between minus 1 to plus
+1:31:161 and the derivative with the peak of 1 the tan h looks like a
+1:31:21sigmoid but it's just it will be stretched so that the output lies between minus one and
+1:31:28plus 1 it passes through 0 here uh you can see in the sigmoid is also a s shape it does not
+1:31:38passes with 0 here the hyperbolic so hyperbolic tazarditude it passes with zero it's a
+1:31:46stretched thing from minus 1 to 1 here we can see
+1:31:51see the formula the output will be the minus 1 and 1 here for sigmoid the output will be the
+1:31:580 and 1 here the advantage is zero centered there it's not a zero centered the main thing it's
+1:32:07goes to the up to the derivative function will be go to 0.25 here the thing will be it's a
+1:32:17non-zeroed thing and have a stronger gradient than signal
+1:32:21but here also some still saturation some vanishing gradient also present
+1:32:31so the positive and negative signal for if it's a zero centered so the positive negative signals
+1:32:38are balanced so the maximum slope is one it's four times stronger than a sigmide but i told
+1:32:46that some limitation it still saturates it's at a both the end so van
+1:32:51grating gradient problem remains for very remains for the deep networks so it needs
+1:32:58some exponential in in this case we can use a hidden state for rnnnnnnstm hidden states we can use
+1:33:05the output must be lies between minus 1 to plus 1 if for if for example of some steering commands
+1:33:14for example if imu signals have be normalized around 0 it's fixed naturally the key point here
+1:33:21we have to think it's the output is from minus 1 to plus 1 it's zero centered it's better than
+1:33:27sigmoid uh and it have some inside hidden layers it also used in rnnnnnnnn s tn here it's for 0 comma 1 the
+1:33:37output will be 0 comma 1 here there is no hidden layer it's a non zero centered but here it's
+1:33:47output from minus 1 to 1 it's a 0 centered and it uses some hidden layers then we go
+1:33:58move on to the next uh activation function is a relu it's a rectified linear unit in two plots are there
+1:34:07relu which is a flat of 0 for a negative x and the straight for 0 of positive x and it's
+1:34:14zero it a step from 0 to 1 here l is a most popular activation function its rules
+1:34:23f of x is equal to maximum of 0 comma x if the input is negative the output is 0 if the
+1:34:33if it positive the output equals to the n in the lower graph the slope is 0 for negative x
+1:34:41and 1 for the positive x
+1:34:44so advantages uh it is extremely cheap is the and it very fast there is no saturation
+1:34:53for the positive value so the gradient flows well so many neuron outputs become zero so that
+1:34:58will be sparse activations to save some computational thing so it is a default choice for hidden
+1:35:04layers in cnn and multi-layer preceptron so it's a default thing in uh cn and multi-layer perceptron thing
+1:35:12so here the hidden layers for most of the deep network networks the limitation is
+1:35:19the dying of a relu network only it's stuck at zero and non-centered which is unbounded
+1:35:29for unbounded thing it will be if the neuron input becomes negative for all the data the output
+1:35:36and the gradient are zero forever it's stop learning so relu is a non-centreder non-central
+1:35:42centered not zero centered it's unbounded so remedies of this all smaller learning rate
+1:35:48we have to use some uh hachi inchi installation and a smaller learning
+1:35:58hachi installation or some variants such as we can also use some leaky relu on uh we can use
+1:36:06use some riki lulu for the reducing of dead neuron so for if i use sensor it uh
+1:36:12the hidden layers of a model recognizing some human activity from accelerometer window we can use this
+1:36:18the key point we have to stress is here the f of x is zero or x the thing is very fast and sparse
+1:36:25and it have a default hidden layers if uh relu uh dying rlew will be is a main weakness so we can add some
+1:36:35are leaky relu next we with uh one slide of riki lelu p relu and a l u which means
+1:36:49they have a single plot comparing with relu and riki relu and elu and erie relu and elu curves
+1:36:56rome c these are the improved versions of relu so the avoid that here here we have we have we give
+1:37:05we will get off dead neurons for avoiding the dead neurons these uh activation functions
+1:37:11are the uh improved versions of raloo by allowing a small signal for a negative input input inputs
+1:37:17so um on the graph they are all coincide coincide uh sorry coin
+1:37:24coin coin coin coin coin coincide for the positive of x but differ on the negative sides
+1:37:31it's differ on the negative sides but it differ on the negative sides but it
+1:37:35the positive sides it will be coincides so the leaky relive gives a f of x x for the positive of x and alpha x uh for negative x where alpha is a small number such as a 0.01 to 0.01 this leak speaks a very small gradient alive and p relu is the same as alpha is learned during training and el u is a smooth and el u is for this
+1:38:05a smooth experimental curve of alpha e to the power of minus one for negative of x so the average output is closer to the zero but the exponential cost it's extra computation
+1:38:19so here the thing we use for the deep networks the relu neuron dies and for the noisy sensor inputs we can use we will go to the leaky relive
+1:38:35the three points we have to stress to be in mind all three allows a negative output but they fix the dying relive problem and slightly more casp but for the tuning planning of relive
+1:38:49then is a soft max activation this is a two you can see the two bar charts rask goes of walking sitting and running and the soft max probability that sum to one
+1:39:05here here you can see the soft max is used when the network must choose one class among many softmax is used only one class among many so it's formula you can see the formula of the formula of the soft max.
+1:39:30in other word we can raise the e to the power of each score then
+1:39:35we divided by the total so that the everything will be sums to be one so the problem so the output will be the probability that sums to be one on the left the row scores all log its for a activity again i say like walking uh sitting and running these are not easy to interrupt after soft max at right uh
+1:40:05they become probably so walking of 0.66 sitting for 0.24 and running of 0.1 they will add up with one so we can 66 percentage sure that the persons are walking
+1:40:19the advantage is easy to interrupt uh the output is easily to interrupt and it works with the cross entropy laws functions so the limitation will be uh only suitable when the classes are mutually exclusive if we
+1:40:35if a input uh can be belong to some several classes at once or multi label we can use for sigmoid for each output instead so the library compute numerically stable version to avoid overflow here the output layer of multi-class classification can we can use so that we have to think that turns the scores into probability that sums to one is very very important the output probability that sounds to be one here we can use multi-class output layer
+1:41:05And for multi-label, if you're using for multi-label, we can use sigmoid as per the output.
+1:41:15Some modern activation functions are there.
+1:41:19Here you can see some the, you can see the plot which are a smooth to, sorry, it is smooth curve with a small dips below the zero.
+1:41:31The researchers are designed some smooth alternative to reloose.
+1:41:35So in that product, you can look like a relu for a large positive x, but have a soft curve near zero and a small negative tip.
+1:41:44The Swiss is a sigma x is used in efficient net.
+1:41:54And a GEL, GEL is a Gaussian error linear unit.
+1:41:59It is a standard in a transformer for transformer net, we are used this activation function for switchion function for Swiss.
+1:42:05We are using an inefficient function.
+1:42:07If we use a miss is a tan thing only, which is a smooth and strong, performs well in some vision, some vision model networks.
+1:42:20And hard Swiss, which is a cheaper approximation, is used for mobile networks such as mobile net V3.
+1:42:27Here, the advantages is a smooth gradient and often, it's often slightly better accuracy in some,
+1:42:34deep planning models. So the limitation is more competition because competition
+1:42:38than RELU. Here, the small drain for a shallow network and heavy and for heavy tiny micropantilus.
+1:42:48So we start with RELU and we are building some large modern.
+1:42:54Now we now we have started with some RELUs and consider these when building a large modern models
+1:43:01or a transformers.
+1:43:03So, this is a smoother, all these are the smoother versions of RELU and YALU for the
+1:43:10transformers, which is for the efficient.
+1:43:14It's, it's, this, this RELU activation function gives more accurate, but it's, it's, it's cost,
+1:43:19costlier.
+1:43:22You can see this comparison.
+1:43:28The sigmoid, which is the range of zero to.
+1:43:31one and advantages smooth and probability output and here the limitation is a vanishing
+1:43:38the gradient and non-zero centered the output will be the binary output zero and one and it's for
+1:43:46the great and the function with the tan with the output range is minus one or one it's
+1:43:52a non-zero centered under it's a strong gradient it's a limitation will be saturated it's a
+1:44:00limitation will be saturated and the cost is high.
+1:44:03Here, where we are using R&N or LSTN or if any output is bounded.
+1:44:09Relu is for 0 to infinity.
+1:44:12The advantage is fast and sparse and no saturation.
+1:44:16Here the limitation is only when the relu activation will be dying.
+1:44:21It's unwanted.
+1:44:21So then the users will be, they will use a hidden, default hidden layers.
+1:44:29the RELU, leaky relo, it's avoid the dead neurons and we need alpha tuning.
+1:44:35So it will be used for deep CNN and for the noise environment.
+1:44:39And ELU is for smooth, mean, near to zero.
+1:44:42It's lower exponential.
+1:44:45It is used for the deep nets and for the fastest converge of training and training the data.
+1:44:50Sorry, testing and training the data.
+1:44:52And soft max is for class probabilities, whether it is B0 or a 1.
+1:44:59we have multi-class output.
+1:45:01For Swiss, we can use that for higher accuracy, it's costier than Rulu.
+1:45:07For the modern CNN networks like transformers and vision-based models, we can use Swiss or Yellow.
+1:45:23Next, you can see that left derivative of sigmaids tan and Relu.
+1:45:29and write with the log scale of plot of best case gradient after n layers of sigmoid,
+1:45:35which is falling and Rilu will be fighter.
+1:45:38Ralu will be the flatter.
+1:45:39The training and network uses a back propagation.
+1:45:43The error signal travels backward through the layer.
+1:45:46And each layer, it is multiple of its slope, which means a derivative at that activation function.
+1:45:53Look at the left plot, the sigmoid slope never exceeds 0.25.
+1:45:59It's multiplying 0.25 10 times to give the given above that.
+1:46:05So it's falling of blue lights on the right, blue light which light on the blue light on the right shows.
+1:46:14So the early layer receives almost no learning signal.
+1:46:18So they barely learn banishing Aryan problems.
+1:46:21So the relo slope is exactly one for a positive input.
+1:46:25So the signal stays strong on the flat orange line.
+1:46:29Now, that opposite issue is the exploding gradient, which is the factors above one will multiply into huge numbers.
+1:46:38The gradient will be clipping in some usual curves.
+1:46:41For remedies of these vanishing guardians, we use a relu type activation and also for batch normalization
+1:46:47and residual connection, which means we have to skip the connection.
+1:46:53And we also give the good weights.
+1:46:56From this, see, we have to keep.
+1:46:59it in mind was gradients are multiplied by layers to layers.
+1:47:02And the sigmoid maximum slope of 0.25, so the signal vanishes the deep networks.
+1:47:08And the relu keeps the slopes for one for a positive input.
+1:47:18Selecting activation function for AAML task is.
+1:47:22For the task like census example, for binary classification like fault or no fault,
+1:47:29we will go to the hidden layer of Relu and the output layer will be the sigmoid layer.
+1:47:35So the output is why the reason is the output is a probability thing.
+1:47:39When we go with the multi-class like any activity recognition, we have a activity recognition,
+1:47:44we have some more classes will be there.
+1:47:46So we all use ReLU function as a hidden layer function, the output will be the soft number, which
+1:47:54is probability to sum to one only.
+1:47:57Then is multi-label.
+1:47:58Multi-label with some several diseases will be like different diseases.
+1:48:06We will label that of jaunders, typhide, malaria, like different diseases, we have to have a multiple
+1:48:16label in that.
+1:48:16So we use a kitten layer as a value.
+1:48:20Here we will get a sigmoid per output.
+1:48:24So it's independent of probabilities.
+1:48:26Then it's a regression.
+1:48:27So regression.
+1:48:28will be the temperature forecast.
+1:48:29For Relu, it will be a reen, it is unbounded real values.
+1:48:32Yeah, definitely the temperature forecast, it would be a, if not be a unbounded with some real values.
+1:48:40Then bounded regression, it's for steering from minus one to one.
+1:48:45So we can either use hidden rays of Relu or tan h.
+1:48:51The output layer will be a tan hudge.
+1:48:52So the reason will be the output ranges, ranges with matches.
+1:48:58And then time series, we can use us or an LSTM.
+1:49:03So we can use a hidden layer as sigmoid gates.
+1:49:07Also, we can use an tan h.
+1:49:09The output layers will be a task dependent, whether the gate needs zeros or ones or the states
+1:49:14of minus 1 to plus 1.
+1:49:16For deep CNN on a camera, radar, we can use a relu or leaky relu.
+1:49:21For the soft max output, we make it as a output layer as a soft max layer.
+1:49:26It's for fast and stable.
+1:49:28In transformer, we can use Gellu or Swiss.
+1:49:31The output layer must be a soft max, which is for smoother and higher.
+1:49:58practical of any task is this rule is simple with the hidden layers uses multiple
+1:50:04relu by a default output layer is chosen by a task so what will be the hidden layers we
+1:50:12have to use what will be the output layer we have to use what will be the reason
+1:50:15for that is it depends upon the real-time AML tasks so think we have to use so
+1:50:27thing
+1:50:28hidden is relieved by some default the output would be the sigmoid for binary soft
+1:50:34match for multi-class linear for regression tan h for bounded so we have to ask what
+1:50:41kind of answer do we actually need depends upon that we have to select the activation
+1:50:46functions or a and ML test the thing is way may we are getting into the thing
+1:50:58which is more important. How the sensors and activation functions are together,
+1:51:05you can see the six box flows of sensors, pre-processing and the input layers, hidden layer,
+1:51:13output layer and decision. So sensors which caps the real world signals like ECGR camera and pre-processing.
+1:51:21As already we discussed with how we have to clean and scale, we have to windowing and we have to
+1:51:27to give that value as an input value as a vector value of x.
+1:51:33So hidden value layer will be weighted the sum and whether it is, it will learn a nonlinear
+1:51:41pattern.
+1:51:46The hidden layer, neuron computes the weighted sum and apply a relu to learn the pattern if such
+1:51:52as irregular beat spacing, the output layer uses a sigmoid to give the probability.
+1:51:57For if any, for example, ECG means if the output lays will give the probability for any arrhythmia or any irregular hotbed will be there.
+1:52:08The decision is to be to alert the doctor if probability is above the threshold.
+1:52:14Like we just consider foreign any medical thing, medical application like if EEG is a sensor data, we have to pre-process that
+1:52:24eG data, we have to pre-process with some noising or scaling the values or cut
+1:52:33of the windowing values.
+1:52:36These windows will be, becomes an input vector which is a feature.
+1:52:42Then we will compute a weighted sum and apply to the relive to for learn the patterns.
+1:52:49So output layer of sigma will give the probability, will give the probability, whether it
+1:52:54will be a healthy or unhealthy so the decision will be taken to alert to the doctor
+1:53:00if the probability is above the threshold level so the thing we have to discuss with
+1:53:11we have a good data the thing we need is we have a very good proper data and have some right
+1:53:19activation functions which will really which is use a real able to use the real
+1:53:24system.
+1:53:25So the scaled input sales activation works properly and the light white activation suits
+1:53:32for the some edge devices.
+1:53:38Some, these are the key points, sensors which converts physical quantities and how the RRA data,
+1:53:48how we will use RAS, sorry, Pandas, MAP plot, lip before modeling, what is the
+1:53:54activation and non-linear TV will use for the model.
+1:54:00What are the activation like a sigmoid, softmax and linear, and how could sensor data with right,
+1:54:08activation will give some reliable intelligent systems?
+1:54:24I hope you people will understand.
+1:54:46I will share your PPPETI.
+1:54:54Some person asking about unable to grasp the concept of sampling and quantization.
+1:55:24Here, the sampling and quantization is the two fundamental step to convert the continuous real world data into a digital format.
+1:55:42So, sampling in the sense, it discrete the spatial and temporal domain, the exacts by measuring the continuous
+1:55:49signals at a regular interval.
+1:55:51So, if we are in any vision task.
+1:55:54It is determined the pixel grid and spatial resolution.
+1:55:58So in audio or a time series, it sets some recording frequencies.
+1:56:05And if you are using with a quantization, it discrates the amplitude or intensity domain.
+1:56:12Sampling support the x-axis thing and quantization about the y-axis by mapping the continuous value.
+1:56:19Look at the finite of discrete numbers.
+1:56:24If you want any simpler task, simple meaning of sampling and quantization role in AIML means,
+1:56:34the sampling, it's purpose input data resolutions like images, audio and sensors.
+1:56:41While with the quantization means, it quantizes the neural network memory and execution speed.
+1:56:48When we will go through the, when we will, in the part of AIML,
+1:56:52When we are in terms, other terms of the target domain, we can say the sampling means spatial and temporal coordinates.
+1:57:02And quantization means, like if you are in image processing, we can quantify, we can use an amplitude or color, intensity, or weight position, we are taking us a y-axis.
+1:57:14This is the difference between sampling and quantization.
+1:57:19Whether it's x-axis at that quantization will be the y-axis.
+1:57:22It's a spatial thing and temporal thing. For quantization, it's an amplitude.
+1:57:28In the, if in AML, it will be a input data resolutions like images or audio sensors.
+1:57:36Quantization, the means of optimize the neural network memory and execution thing.
+1:57:52Daniel.
+1:58:22I'm just reading your queries.
+1:58:52You are asking, if we use Ralu or Mish or Mish, but in seasonal process, have multiple parameters, how to deploy in real time, like any chip like Raspberry Pi, you're asking.
+1:59:15The thing is to deploy or interfa any real time, uh, time on edge device, you should adapt, you should adapt the
+1:59:22optimization workflow structure.
+1:59:24So across model comparison or optimization frameworks or specialized hardware acceleration,
+1:59:30we should adapt some optimization or flow.
+1:59:33So if you're deploying CNR ReLU or misactivation through a massive parameter found on a low resources of software,
+1:59:41it's a low edge software resource like Raspberry Pi.
+1:59:44So it requires bridging the gap between heavy computational requirements for a strict hardware constraints.
+1:59:51So we have to optimize.
+1:59:52the neural network architecture and we have to quantization station will be there and we have to weight pruning will know and we also know some knowledge distillation.
+2:00:04After that, we have to export on a edge optimized interference framework like ONXX, which means open neural network exchange, which is used for a tensorRT thing, we can export into our edge optimized into some
+2:00:22interference framework and then we have to handle that activation carefully.
+2:00:27And also the hardware selection and acceleration alternates will be there.
+2:00:35For depending on a specific Raspberry 5 variant, your implementation path will be different.
+2:00:39If you are using Raspberry 4 or 5, it will be users with the deployment of ONXS runtime, but it's suitable for a good for a medium size
+2:00:52optimized network. If you are using any A accelerator crow processor means,
+2:00:56you will be the accelerator like you have used to be Google Corral HDPU that will be useful and
+2:01:06it's for a strict real-time processing with massive parameter. If it is, if it will be used
+2:01:10for microcontroller any by chip like processor, you can use micro-transer, only it's suitable
+2:01:16for a tiny network.
+2:01:22Apart from any questions?
+2:01:52Thank you.
+2:02:22I hope you will, people all will get some clear ideas.
+2:02:33I will definitely send my PPPT and I will attach some hands-on experience thing, and I will attach some hands-on experience for you with how sensors and activations, both are together in a very intelligent system.
+2:02:47And if you have any doubt, you just, uh,
+2:02:52ping me with my personal my lady c k sivaradni at gmail.com.
+2:03:02I will maximize, I will clarify any any of your doubts.
+2:03:14How you all are working in the sense, it's only for the object-detection thing.
+2:03:22Use YOLO with the, here the YOLO means here you can use the sensors called sensors, the camera, lighter or these are the two sensors will be used for the YOLO detection model.
+2:03:37This all YOLO should be for object detection purposes, which will be deploying cloud or better GPUs that have for YOLOPA processing.
+2:03:49Not at all, not at all, we need any cloud or anything.
+2:03:52depends upon the data itself if the sensor if a camera means it's the data will be okay with uh with
+2:04:01we'll deploy with some GPU processor if the LIDAR if you are taking a sensor as a LIDAR it's a
+2:04:08millions of point loads are just there so single image will take some more than a 3.5 mp or
+2:04:173.5 gp of data will be there so it's quite difficult to
+2:04:22the data so we will need some cloud or server data for that.
+2:04:52Thank you.
+2:05:22you can see these are some some some some demos actually
+2:05:34some demos actually the time is shared with the link this uh this
+2:05:47hands on the link you can't try it will be shared with the link you can try it with
+2:05:52Google Collap, how the sensors data and simulation for pre-processing, how the
+2:05:58sensor data will be visibleization, and what are the activation functions systems used in AI
+2:06:06system and live working applications like some smart activity tracker and some
+2:06:22also I will be attached. So these links will be shared to you for getting a hands-on experience.
+2:06:38Hope you all get a better clarity about the sensors and activation. Thank you. Thank you, thank you, Maasai, for this opportunity. Thank you all.
+2:06:52Thank you.

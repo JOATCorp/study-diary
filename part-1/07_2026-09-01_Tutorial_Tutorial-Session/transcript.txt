@@ -1,0 +1,457 @@
+0:00yes am i audible clearly great thank you for confirming and how are you guys doing how's your weekend
+0:15great but about others and please put your chat in everyone guys if you are messaging
+0:23personally i might miss few messages please put it on everyone so that
+0:30i can see your messages more better all right and how is python going on how is python
+0:38going on easy tough good what about others easy nice well and more interesting good but need practice
+0:53all right got it still at the topic last you explained no problem we got one we got one we got one
+1:00one more class to discuss a lot of other topics as well and now tell me guys in the last topic
+1:07what and all we have discussed not in the tutorial in the theory class which is done by
+1:13mr aditya jane so what all the topics has been covered operators has covered and conditional
+1:19statements also we have started am i right typecasting we have already discussed very
+1:25detailed in the previous class if i'm not wrong yes
+1:30so how about operators are you confident in operators yes are you confident in operators
+1:41okay please be genuine and please give your opinion do not feel like okay others are
+1:51saying yes let's also give yes no really think about yourself and if you are very much comfortable and
+1:57confident great i can cover it fast but if you feel like any particular operators
+2:04are not very comfortable for you then i'm happy to explain once again for you okay
+2:12more practice is fine because practice and all completely depends upon us but topic
+2:18understanding is something where i can help you so topic understanding is it clear yes everyone
+2:27understanding if else and all i'll explain dear okay first let's quickly go with
+2:35operators because there are few operators which are very important in terms of interviews as well
+2:42okay i got one request regarding logical operators why not so first tell me what and all
+2:49operators are covered in the class what and all operators are covered in the class
+2:56Arthematic operators, yes, logical operators, okay, comparison operators, where double equals to, greater than equals to, will be there. Comparation is also covered, right? Comparison, okay, and assignment operators, good.
+3:26and membership operator can i consider membership operator also where in norton is also covered right so as per my idea all these things has been covered in your previous class let's just quickly cover all these things once
+3:44and then we'll move to conditional statements okay hope that is comfortable to everyone can i proceed yes please give me a
+3:56good yes quick yes in the chat box all right great so coming to
+4:04add thematic operators what all the operators we have covered that is edition subtraction
+4:11multiplication multiplication division division also has been covered right is division covered
+4:20yes everyone so how we'll be pointing out the division
+4:26i'll be telling you why double equals to and all please allow me a moment one by one i'll be
+4:31discussing all this is floor division this is exponential am i right i guess addition subtraction
+4:38multiplication division all the things might be very clear to you the main and also modulus the main point
+4:46where many people will go wrong with is flow division exponential modulus so let's can we quickly do those things
+4:54I'll tell you the mystery. Can we quickly do those things? Yes, are you ready?
+5:02All right. Just give me a moment. Let me open Google Collab.
+5:24okay all right these things we have discussed last time all right now let's proceed with this thing
+5:37so first of all i'm taking a as fine so here what is a what is a what is a tell me everyone
+5:46what is a it's a it's a very good absolutely correct let me give b as 10 okay this
+5:54this works right a as 5 b as 10 now i can do print a plus b print a plus b can i do this
+6:08and similarly i want to do a plus b is basically 10 plus 5 15 we already knew this
+6:17and whereas a minus 5 also we knew which is again minus 5
+6:24sorry a into b which is 5 into 1050 again a divided by b now what it is 0.5 consider
+6:38imagine you consider a as 50 here okay the values will still get changed even though both of them
+6:48are integers if you see the output here is is it an integer or a float i hope right
+6:54now you have a clear idea what is an integer and what is a float right so here if you
+7:00observe always and always a python division will give you an integer value or a float value by
+7:06default tell me everyone is it giving an integer value or a float value so by default you are
+7:14getting a float value so imagine if you want only integers in such cases we have a command called floor
+7:23division if you see it here i'm simply giving a division symbol and let me run so if you can see
+7:32clearly see right now is it an integer or a float value it is an integer right so irrespective of
+7:40how big a number is consider a as some 345 b as some bigger number let me take if you give it with
+7:51division okay if you do the same with division see division will give you this big
+7:59value whereas flow division will give you very small value after the integers whatever the
+8:05values are it doesn't care normal division will give you values after the point also
+8:10whereas flow division will give you only the whole number this is the major difference between
+8:16division and flow division if someone is asking why this flow division is required
+8:21then you can clearly say them because python by default will give you a float value when you divide in such cases when you need integers you have to go for float division is it clear easy and clear yes everyone easy and clear great now coming about let's say exponential i'm taking two b equals to take three
+8:51print a exponential b let's say if we are giving this what is this exponential means
+8:59see two to the power of whatever value you are giving two cube is eight two to the power of four is 16
+9:08two to the power of five is 32 so it can be anything gowrup definitely we can do int of 10 by two
+9:15but the point is it is typecasting if you don't want to do typecasting but still the value
+9:21has to be integer then you proceed with this flow division okay i mean automatically
+9:30when we are running we'll move to the next line dear otherwise you can just click shift plus
+9:35enter i hope this point is clear yes see just let's say i hope this point is clear
+9:48here any doubt in any ardematic operator modulus any doubt modulus any doubt to anyone
+9:54negative division also it works take any number let's say if you're taking number as minus
+10:02345 so it does work all right hope this point is clear multiplicate this is exponential here
+10:13multiplication is simple a into b what we do but
+10:18let me just tell you one very very very important thing here which is comparison operators
+10:26exponential is you can take any number dear let's say two five two to the power of five is 32 any
+10:33number if you want to give the power also simply take it two is repeating five times two into two into two
+10:40two into two that gives you 32 hope you got my point so now talking about the important question
+10:48in terms of even interviews also this is very very very important question that is
+10:55comparison operators simply comparing things the initial question if someone can ask you
+11:03in terms of interview is this what is the difference between equal to and double equals to
+11:10tell me how many people are very clear with the answer yes how many of your
+11:18are very clear with the answer very good seconder mohmat very good but naik what about
+11:27others see simply we are using equal to in multiple ways am i right let's say i'm using two here
+11:35i'm using two here i'm using equal to here as well here as well multiple ways we are using equal to
+11:40what are we doing we are basically taking a variable it could be a or anything and we are assigning a value
+11:48you five to it am i right so here what exactly are we doing we are basically assigning
+11:54things so equal to is basically helpful when you are just assigning things it's an assignment
+12:02operator but when coming to double equals to double equals to purpose is very different
+12:07which is actually useful for comparison purpose let's say a equals to 10 okay b equals to 5 now i'm giving
+12:18print a double equals to b what does this mean you tell me guys is 10
+12:25equals to 5 is 10 and 5 both are equal just check if you have remember your mathematics in your very
+12:33primary stages there used to be something called LHS and RHS is LHS equal to RHS whatever
+12:41is there in my right hand is it the same on my left hand as well now 10 is equals to 5 no they are not so
+12:48it will give you false let's let me just run this quickly see it is giving you false and here
+12:56one more question which you have to take is always when you're using comparison operators you'll
+13:02always get a value which is bullion always it will give you either true or false whatever operators
+13:09you are using in comparison operators is that clear can you tell me what other operators are we having
+13:17in comparison operators double equals to not equals to we do have less than we do
+13:25have greater than less than less than equals to greater than equals to all these things we are having
+13:30right yes or no all of them comes under this comparison operators so you tell me if you feel
+13:39like anything in this is confusion to you then i would love to explain it because as we have to
+13:45cover the conditional statements also is there any doubt in this or can i move to logical
+13:50operators is there any doubt in this okay danishri is saying not equals to let me check
+14:00not equals to you tell me i'm giving a statement 10 is not equals to 5 is my statement correct
+14:09is my statement correct 10 is not equals to 5 absolutely correct then it will give you the answer as
+14:15it true it will just check whether the statement is correct or not that's how it gives
+14:21hope you got my point yes dear i'll explain once again about equal to and double equal to
+14:28we use it for assigning purpose for example here we are assigning to a it is a part of assignment
+14:35operator we are assigning a value to a but here when you are checking about double equals to we are
+14:42actually comparing two things is a equal
+14:45to b a and b both are equal or not we are actually comparing so double
+14:51equals to is used for comparing single equals to is used for assigning purpose this clarity we should
+14:57have hope you got the point yes kindly please confirm in the chat books did you got the point
+15:07great so now can i move to logical operators yes can i move to logical operators yes can i move to logical operators
+15:15everyone everyone are we good to go yes are we good to go great all right do let me know what
+15:30was the last movie you have watched recently what was the last movie you have watched recently
+15:45everyone what was the last movie that you have watched any language is fine
+15:52okay you have watched the series nice not any recently you guys are busy okay spider-man
+16:00irumudi okay let me tell you again gosha double equals to sorry double slash is
+16:10nothing but flow division if i'm giving a equals to five and b equals
+16:15to 99 something when i divide a by b you can see a value 0.005 after point is
+16:25there a value over there yes after point is there a value there are many but when you're using
+16:32double slash after the point whatever value it is there it will simply ignore it see this see you take
+16:42whatever value check this see see
+16:45whatever the point after values it will ignore that is the difference between single division
+16:50and flow division okay few of us watched wish van sons even i watched it's a good movie
+16:58even i enjoyed it okay we usually go movies with our friends family right or maybe alone that is
+17:07also possible sometimes we want to watch a movie sometimes maybe our friend may not may not be
+17:13interested in watching that movie this things happens one of us will force our friend
+17:19to go to movie these things will happen right imagine there are three scenarios okay
+17:25we have two friends imagine this is you and this is your friend okay
+17:37imagine this is you and this is your friend so now let's understand the scenario
+17:43Apologies for my drawing. It isn't that great but please adjust.
+17:52All right. Imagine let's say first person wants, what are the scenarios if both of them wants to go to movies, okay? This is friend one. This is friend two. Okay? Let's understand. Let's understand.
+18:13maybe friend one wants to go to movie that is true friend two also wants to go to movie good maybe friend one wants to go to movie friend two don't wants to go maybe friend one don't wants to go to movie or maybe there can be a case where they both don't want to go to a movie
+18:35yes these are the situations right am i right yes or no
+18:43Yes or no. Okay. Now we have two type of scenarios which is and the second case is or the second case is or and is something. If both friend one and friend two wants to go only then they will go.
+19:02Only when maybe a movie where both of them like maybe imagine Spider-Man movie majority of them were like.
+19:09So whenever a movie came they will check.
+19:13friend one and friend two both are loving the movie only in that case they will go to movie else they will not go to movie and is very particular and gate is something both of them actually wants to go to movie otherwise they'll not go but our gate is very friendly imagine maybe i wants to go to movie then we'll go maybe my friend wants to go to movie then also will go either one of them if we wants to go to movie then we will go so tell me that
+19:43situation both of us wants to go very good here also one of them wants to go yes or no then also we will go here also one of us wants to go then also we'll go here no one wants to go that's why we will not go
+19:59simple understanding here you have to take is and gate and or gate how they works and gate will work only both the conditions are true then only it will give you the result true
+20:13But Orgate is very chill and cool even though one of them wants to go to movie, then they should still go to the movie.
+20:22Okay, understood the point. Yes, I've tried with random example, I hope you understood it but anyone if you couldn't able to figure out what it is then I would love to explain it once again.
+20:35Understood my point exactly and gate means both of them wants to go.
+20:41Orgate means?
+20:43Anyone is fine, then they'll be going.
+20:46Whenever the both conditions are true, only in that cases, and gate will allow you to give true.
+20:53But when coming to the or gate, at least one of them, either it could be true or false or false or true.
+21:01Any one of them is true, then Orgate will give you the answer as true.
+21:06Understood? Yes.
+21:09Logical operators, we are having three kind of operators.
+21:13And gate, or gate and not gate and and or and not.
+21:21And gate means even you'll be having, if you remember, if you have studied anything called logic gates in your physics concepts,
+21:28it is absolutely same here as well. The conditions are seen.
+21:34So now, do you want to get some good material on where you have to figure out more about this apparatus?
+21:42Yes.
+21:43Do you want, if you would like to figure out by your own also on practicing few, I can give Python operators geeks for geeks.
+21:59I mean, this material have a lot, many things.
+22:02You can actually go with this for your revision purpose and things are very detailed here.
+22:09See, are thematic.
+22:10I mean, there are few operators.
+22:13Relational means nothing but comparison operators, logical operators.
+22:16There are so many operators where you can actually check and practice also.
+22:21See?
+22:22Hope you can see these things, right?
+22:25Yes, everyone.
+22:27And you have likewise so many things here where you can actually go through it.
+22:33See, and or not.
+22:34How exactly and will work.
+22:36How exactly not will work.
+22:38All the things will be there here.
+22:41So please go through this.
+22:43If you would like to explore this thing, let me share you the link as well.
+22:47I mean, this is a good source if you want to go through it.
+22:51Otherwise, at any point, if you face any difficulties, you can even ask me also directly.
+22:59Hope you understood?
+23:01Yes.
+23:05All right. Great.
+23:08I'm sharing the link. Just allow me a moment, guys.
+23:13Please give me a moment.
+23:23Okay.
+23:31Let me share my screen back.
+23:43Now I guess I can share you.
+23:49Please take, did you receive the link, everyone?
+23:53Did you receive the link?
+23:56No problem.
+23:57Please practice.
+23:58If you have any difficulties in understanding any concept,
+24:02please come back and ask in the tutorials.
+24:04I can explain until you understand the concept.
+24:08Okay?
+24:09So can we move enough to conditional statement?
+24:13If you are comfortable in operators or any concept, if you are facing issues in operators, then I can explain once again.
+24:23Okay, in case of or how it will be decided which condition to act.
+24:28It could be true or false, right?
+24:30So it could be.
+24:31For example, let me tell you a scenario, guys.
+24:35Okay.
+24:36A is 5.
+24:38B is 10.
+24:40Okay.
+24:41I am giving
+24:42print A is greater than B and A is less than B. Now you tell me A is greater than B. Is my statement correct? A is greater than B. Is my statement correct? Yes. Is my statement correct according to this? Everyone, please respond. It is false. Five is never.
+25:12greater than 10.
+25:14So can I say this is false?
+25:17Okay.
+25:19How about A is less than B?
+25:22How about A is less than B?
+25:25Then what it is? It is true.
+25:29You tell me, whenever we are using and gate,
+25:33if you are having one false and one true, what will be the output?
+25:38What will be the output?
+25:40It is a clear false.
+25:42because according to and gate both has to satisfy see I'm getting a clear false
+25:49now let me use or let me use or as for the or gate what is the situation now
+25:57either any one of the condition has to satisfy now you tell me again a is greater than b is false
+26:05but a is less than b is true so whenever you are having one false or true if you are even having
+26:12one true, the output would be true, which you can see again clearly. Am I right? Yes.
+26:19Please acknowledge in the chat box. Hope this point is clear to you. Yes, I will share
+26:26you the notebook link, guys. Just allow me a moment. And let me erase it meanwhile. I hope this point
+26:37to you, right?
+26:42All right, great. Now, I'll be giving you one example. Can you tell me whether it is true or false? Yes. Can you tell me whether it is true or false? Okay. A equals to, this time I'm giving 10. B equals to, I'm giving again 10. I'm giving print. A equals to B.
+27:12and A is greater than or equals to B. Now you tell me what is the answer here.
+27:21Please take a moment and give the answer. Meanwhile let me plug in my charger.
+27:42Thank you.
+28:12All right. You have why you have you given the answer as true. Yes.
+28:42A is equals to B1, it is correct. 10 is equals to 10.
+28:46So the statement is correct. And A is greater than or equals to be. This condition is also correct.
+28:54Am I right? Am I right?
+28:5710 is greater than or equals to 10. That is why it is correct. Now tell me. Now tell me what could be the answer?
+29:07Now tell me what is the answer?
+29:10Yes. Now tell me what is the answer?
+29:12the answer? Everyone. It is false because 10 is not greater than 10. 10 is
+29:21equals to 10. That's why we got false. Now did you understood where exactly we'll be using
+29:26this logical operators? Understood right? Great. Whenever you understand the actual applications,
+29:35then only you'll understand the concept guys. I hope you understood right now.
+29:39So can we move to conditional statements?
+29:42Now? Can we move to conditional statements now? Yes. Can we move to conditional statements now?
+29:48Yes. Can we move to conditional statements now? All right. Great. So now talking about
+29:56the conditional statements, knot operator is very simple, guys. For example, not is basically
+30:04opposite. Let's say A, I have given true. Consider print, not A. I have given, I. I have given, I
+30:12have given naught A. Not means opposite. What is the opposite to true? What is the opposite to true?
+30:20See, let me run. It will give you false. So when you want the contrast, when you want completely,
+30:26the opposite has to be the output, then knot will work. Understood? Not is simply. It will give you the
+30:33opposite. Hope you understood right now. Now talking about very, very important concept. So,
+30:42Can we move to conditional statements? Everyone? Can we move to conditional statements right now?
+30:48Yes. All right. Great. Let's move to conditional statements. Talking about the conditional statements here, what all the conditional statements we have in Python? Tell me. What all the conditional statements we have in Python?
+31:07Okay, if. Just now I have explained, right?
+31:12but let me repeat it, Angush.
+31:14Nort operator is nothing but, it will give you the opposite.
+31:18Let's say I have given A equals to true.
+31:20Now, if you print not A, it will give you the opposite operator, which is false.
+31:25If I'm taking similarly, A as false, it will give you true.
+31:30When you want to take the output as exactly what opposite you want, then you can go with the not operator.
+31:38Hope you understood, Angush, if you face any difficulty in this,
+31:42Please feel free to do let me know. Then I can repeat once again if needed.
+31:47Okay. Very good. If else elif. These three things are there. So but tell me is it like in every
+31:57particular code, whatever we are trying to do, is it like all three things we have to use? Tell me
+32:03everyone. Is it like all three things we have to use? Very good. Absolutely not. So whenever the situation is
+32:11then only then we'll be using as per our question, as per our conditional requirements.
+32:16Accordingly, we will be using this.
+32:18Clear, right?
+32:20Imagine, let's say, if I am giving a equal, let's say, let's create one objective.
+32:26Now our objective is to understand whether a number is positive or negative.
+32:41Tell me, when can you say a number is positive? When can you say a number is positive? Everyone. When can you say a number is positive? Everyone. When can you say a number is positive? Simple. When it is greater than zero. So first of all, let's say imagine if I'm having only one condition. I'm giving. First, let's give a number. Okay. Let's give this number at the end.
+33:08Imagine if this number A is greater than zero, can I consider whenever you're writing a if statement, always there has to be a colon at the end. This is mandatory.
+33:23Wherever whatever if statement you are giving, you have to definitely keep the column.
+33:28Then only it is considered as a conditional statement.
+33:32Otherwise, you will be getting a syntax error. So this column is must and should.
+33:37Now, always you have to click enter because after if you cannot directly give a statement here, this is a very, very, very big mistake.
+33:47Always what you have to do, you have to give that space, which is called indentation.
+33:53Click on enter, you will redirect to this particular space. I'm giving print, A is a positive number.
+34:03Okay, let me give 10. Now 10 is a positive number.
+34:07number, right? It is giving absolutely correct. Yes or no? 10 is a positive number and it is correct. Right? Yes. Great. Now let me take minus 10. Okay, we have taken minus 10. Can I run this? What will be the output? Can anyone tell me? What will be the output?
+34:33Okay, if you are giving error.
+34:37There is a positive number, no output. Let me share the collab link.
+34:52I've shared the collab link, please check, guys.
+34:55So if I give here minus 10 and if I run, you can see that there is no output here. But is this a valid answer?
+35:05Is this a valid answer, guys?
+35:07Can I say that this is a valid answer?
+35:12Absolutely no. It is not at all a valid answer.
+35:15So we need one more condition to give all the negative numbers.
+35:19So what I'm giving else?
+35:21If a number is not positive, then simply I'm giving print.
+35:27Print.
+35:28Print. Sorry, A is a negative number.
+35:31I can do this right?
+35:33I can do this right?
+35:35Yes or no?
+35:37Yes or no?
+35:43So now what I have given? If a number is greater than 0, then it is a positive number.
+35:49Else, if it is not a positive number, it will give as a negative number.
+35:53This is also sorted, right? Now let me run.
+35:57It is giving clearly A is a negative number.
+36:00Am I right?
+36:02So imagine minus thousand I'm giving.
+36:04Still it will give a A is a negative number.
+36:07number. Now let me give 10,000. It will give a positive number. Is this working good?
+36:14Is this working good? Yes. It is working good, right? So now the same scenario I want to
+36:23try with zero. Let me run. So what do you think? What will be the output? What do you think?
+36:31What will be the output? Okay, you're saying no output.
+36:37May I know the reason why you are giving it as no output?
+36:41Anyone, even though if you're interested, you can raise your hand. I can give you the mic axis also.
+36:46What do you understand about it? Why are you saying A is a negative number here?
+36:53Yes. Why do you consider A is a negative number here?
+36:58See, simple, very simple case here. Let me explain you. If A is zero, okay?
+37:04What is the Python is which kind of language? We clearly know that Python is a interpreted language which we have already discussed. Am I right? Yes or no?
+37:16Python is an interpreted language, right? So what does that mean? It will go line by line. This is what we have discussed in the previous tutorial as well. Am I right? So let's check in the same way here. Now see. Let me take the annotation. Okay.
+37:34A is zero. What is this first condition? If A is greater than zero, then it will give you a positive number.
+37:42But is this greater than zero? Is zero greater than zero? Tell me? Is zero greater than zero?
+37:50The statement is clear false. Then this entire condition will skip. It will go to the next condition, which is clearly else.
+38:00You are getting my point? Whenever one condition is being failed,
+38:04then automatically it will redirect to the next condition, which is else.
+38:08In else we don't have any condition. Whenever this condition is failing, we want this to get printed.
+38:15Am I right? So here the output will still get print and the output would be A is a negative number.
+38:23Let's check. Let's run this. Let's run this. Are you getting A is a negative number here?
+38:30Clearly you're getting A is a negative number, right?
+38:34Yes or no? But tell me, is zero a negative number?
+38:39Is zero a negative number?
+38:42By any chance, is zero a negative number?
+38:46No, it is not.
+38:47So then this output itself is wrong.
+38:51So maybe there are situations where we need more than two conditions also.
+38:57Maybe sometimes we need only one condition, sometimes we need two conditions.
+39:00Sometimes maybe we need more than two conditions. In that case, we can use something called a live, which you have learned. Now here I'm giving one more clear condition that if A is zero, then print. Just a moment. Then print, I can give A is zero. Am I right? Now I have a clear condition. Whenever a number is positive, I'll get it as a positive number.
+39:28Whenever a number is zero, it will give you as zero.
+39:32Whenever a number is negative, it will give you as a negative number.
+39:36Let's check. Let me run this.
+39:38Now is this output good?
+39:40Tell me guys, now is this output good?
+39:44Yes. Now let me give 10. Let me run this.
+39:48It is giving good again, positive number.
+39:51Let me give negative minus maybe 110 or any random number which is negative.
+39:56It is giving a negative number.
+39:58Understood my point? Yes or no? So based upon our requirement, we have to bring the conditions. It could be one condition, it could be two, it could be more than two. So you may get a doubt that is it like always max will get three conditions only? Absolutely not. We may have any number of conditions. It is completely possible. There is no limit to the conditions. It is completely subjective to problem statement and the requirement.
+40:28Hope you understand about this? Yes.
+40:32Is this point clear, guys? Everyone?
+40:36Is this point clear?
+40:37Everyone? Everyone.
+40:41Okay, now let me ask a question in that. Definitely, I'll be explaining, Gautam.
+40:46First, let me ask a question in this and let me know how good you understood this concept.
+40:52Can I write here else?
+40:55And can I write here elif?
+40:58Yes, tell me.
+41:01Can I write here else and can I write here? Elif?
+41:06Okay. If you are giving yes, majority of you are giving no.
+41:10If you are giving no, please state the reason. What is the reason why you are giving it as no?
+41:17Yes. What is the reason why you are giving it as no?
+41:22Order really matters? Yes. Consider just understand one thing, guys. Else is all.
+41:28put at the end of the condition because else is something whenever no condition is met,
+41:36else is something the savior. For example, there are three groups, guys, A group B group C group,
+41:43okay? And we do have a D group. Whenever you belongs to this group, very good. If you belongs to
+41:49this, again good. If you belongs to this good. Whenever all three conditions are not meeting,
+41:55then the final one is D. If you're not belonging to you. If you're not belonging to this.
+41:58to anything, then you'll by default comes to this particular class, which is else.
+42:03That's why else always put at the end. And if you see, beside else, we will never put a condition.
+42:11Never ever will put a condition beside else. After LF will give, after if we'll give, but not after
+42:18else. So these are few things which you have to understand. Even there could be multiple conditions more than
+42:263 also, we will just increase the count of elif.
+42:30So now did you understand the basic concept exactly what this goes and how this actually works
+42:36everyone? Did you understood this concept? Yes. Clearly. Is it clear? Did this example
+42:47helped you to understand the concepts in much better way? Yes. Are you sure about it?
+42:56And conditions are not over guys. Definitely I will be okay Gautam if possible. I mean if you're comfortable, can you please come on to the mic and exactly just try to ask me what doubt you're having. Everyone, this option is for everyone. If you would like to have any doubts regarding this, I'm open to doubts. Please do let me know.
+43:19Actually, I have planned a quiz also, but due to the timeline currently we may not complete our quiz, but I have
+43:26something else also to show. A quick quiz, we can postpone it to the next tutorial.
+43:31But my main concept is that you have to understand the concept well. And Gautam, which point
+43:38did you feel that you didn't understood? Please do let me know. I would explain once again.
+43:44Not only Gautam, for everyone I'm telling you. At any point till now, whatever we have discussed,
+43:51any doubts? Any doubts? Any doubts?
+43:56Okay, because of a Wi-Fi issue you have. Let me tell you, Gautam, basically, whenever you are having only one condition, you can use if.
+44:06Imagine you are having two conditions. Let's say a number can be a positive also, negative also.
+44:12Then you will be using else. Imagine maybe there are more conditions than if and else. Maybe there are conditions more than two. Then you will go for elif.
+44:25We have done a problem.
+44:26based upon whether a number is positive or negative. That's what we have discussed.
+44:31And in this, if you have any doubts, please do let me know.
+44:37Yes, everyone, any other doubts regarding today's session. Please confirm in the chat.
+44:56Thank you.
+45:26All right, guys, sorry for that. I hope I'm clear. And if you guys have any doubts, please raise your hand.
+45:45Everyone, if you have any doubts, please raise your hand.
+45:56And guys also, okay, not able to unmute. Please raise your hand. If you are raising your hand, I will be giving you the option to enable your mic.
+46:18Yes, please. Please raise your hand. You have a clear option to raise your hand. So please raise your hand. Then I can give you have a clear option to raise your hand. So please raise your hand. Then I can give you.
+46:26you the mic access. Okay.
+46:31Angush. Yes, please come on to the mic, Angush.
+46:56I've given you, dear, please, check.
+46:59Hi. So my question is, it is very simple already. You have explained it twice, but still I want to understand a bit more.
+47:05No, no problem. So in the last cell you have mentioned in LF condition, A double equal to zero.
+47:13Yes. Why can't we put single equal to zero?
+47:16Okay. If A equals to zero, what is this mean? We are assigning it. We are not making A equals to zero. We are just checking whatever the number. We are just
+47:26here is it equals to zero or not? What is our condition here? Whatever the number we have given at this point? Just give me over at this point. Is it a positive number or is it a zero or is it a negative number? That is our question, right? I guess you have muted. So we will be just taking. Yeah, we will be just taking whether this number is equals to zero or not. We are we are not changing it to zero. If you want to change it to zero, then you say.
+47:56single equal to. If you are comparing, then use double equals to. That's the difference.
+48:01Got it. Thank you.
+48:03Great. Yeah. Actually, you guys can raise your hand in the reaction. Then I'll be even getting
+48:10exactly who have raised your hand. Okay. And also, now did you got a bit more understanding
+48:21about the operators and conditional statements? Can I consider it as yes?
+48:26Everyone, can I consider it as yes?
+48:31My main motto and objective is whatever the tutorials which we are conducting should be definitely helpful and whatever it's been discussed in the class that has to be revised for you and also get a bit more understanding about it.
+48:50Okay. And I also got a request that many of you want materials.
+48:56I mean in the last class also that maybe PC connect majority of you have asked about the
+49:03book recommendations. Am I right? Do you want some of the good book recommendations? Everyone?
+49:12If you really are interested into book recommendations, I actually have created a
+49:19PDF for you, especially to share it today. So this is basically a file where all the book recommendations. So this is
+49:23basically a file where all the book recommendations we are having and I'll be sharing
+49:29this with you right away. See, book recommendations for AI and data science. So mainly if you are
+49:36starting Python crash course, even I have given Amazon links also, you can even find the ebook
+49:42links if you don't have to purchase. You can even study online. But these are some of the good books
+49:47and have given the authors also. So few books are like they will assume that this person is having
+49:53completely zero knowledge and few books are if you want to go to very depth once
+49:59if you're comfortable with all the basics then there are this especially this book is like
+50:04master of all if you really want to master all the machine learning and AI this book is really
+50:11an amazing book i have referred it multiple times this book personally i prefer a lot
+50:17hands on machine learning with skiketlen kairas and tensor flow and regarding deep learning also
+50:23regarding many more topics if you don't want to buy ebook and free options also we'll be
+50:29having so i even have given batlings also i hope this material may be helpful for you is it
+50:40let me share this material guys just allow me a moment can you please check in the chat books
+50:47i have shared you the book can you download it if possible
+50:53i mean last time your program coordinator also mentioned that few people have asked so i have
+51:00taken some 20 30 minutes time out today before the class and i've created this for you so that
+51:06it would be easy for you if you are really into books then you can definitely go through this
+51:15can you just check whether it is downloadable for you okay so these books are really the best
+51:23books and if you don't want to purchase then just go for ebooks ebooks are also good you may
+51:30get the free books many where and in good sites just go through it and you can actually learn many
+51:36things books are always good so please go through these things i hope you got it
+51:44any other things and sorry meanwhile i forgot to raise a feedback poll but before raising a poll
+51:51can you just confirm is today's class helpful i wanted to know not because of the
+51:57feedback i wanted to know is today's class helpful for you all either it could be regarding this
+52:03book suggestion pdf or regarding the content what we have discussed operators and conditional
+52:08statements great i have launched the poll please give your feedback over there also and if you
+52:20want me to suggest any one book then my always go to recommendation is this this
+52:26is an amazing book according to me let me just open this as well for you this book is really
+52:32really good guys this is one of the amazing book so first try to get the basics done and then
+52:42go for the advanced concepts first try to focus on any these three books i've also given the
+52:48objective if your point is to start with complete initial stage of programming first book would
+52:54be really good by eric so it depends on where exactly you are in so accordingly please select the book
+53:01and get it done and regarding careers also i hope this doubt also many of you are having am i right i mean
+53:09after this course what roles we can apply i'm coming to that question akash so let me answer you that question also
+53:17it depends completely upon your interest and but let me tell you few options what exactly
+53:23we are having so it could be related to data analyst data scientist if you are very good with
+53:30mL ML engineers also not only about this what all the roles you're having in data science career i'm
+53:39talking about not only even data engineer pipeline manager there are like n number of rules but as
+53:47the time is up even i want to discuss more about this okay so what we can do regarding
+53:53this career's question once again we'll be discussing in the coming class as well if if
+53:59possible can anyone please remind me the same question in the next tutorial as well i'll be telling
+54:05you what exactly skills you have to focus on if you are aiming for data analyst or if you are
+54:11aiming for data scientists what exactly the skills are you looking for i'll be even helping
+54:17you out with those things as well if possible if you are interested then definitely
+54:21i'll be going that's great good to know yes and yeah we'll get to know more in every tuesdays
+54:29so good to see all you all of you and yeah thank you once again and yeah that's all
+54:38all yes yes mohammad absolutely there are options for freshes also but we should have that good
+54:46ultimate knowledge if we have that practical experience practical knowledge then definitely
+54:52there are roles outside which are waiting for us it's all about our consistency and practice experience
+54:58also matters at some point but it's not only only experience which i believe so let's give our best
+55:05and yes let's try our hard to upskill and let's give our best our gautum regarding this fees or
+55:16or any non-technical things then you should ask the support team dear as i'm a part of
+55:21the teaching site if you have any technical queries or anything related to career if i may
+55:27suggest as for my experience then definitely i would but regarding few support queries try to please
+55:33raise a ticket so that's all from my end thank you thank you once again have a great
+55:39great day and we'll meet in the next class guys thank you thank you
+55:46and i'll be definitely taking more questions in the coming classes thank you you
+55:51can leave the meeting thank you everyone that's great kalyan you will be getting that
+56:01initial fundamentals about python here thank you once again have a great day good night
+56:07guys take a thank you

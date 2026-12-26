@@ -1,0 +1,1104 @@
+0:00Yeah, thank you madam. Thanks for your introduction. Now let's start the session.
+0:30so can you just close that a zoom small window floating window so that your
+0:44screen should be can be visible fully no fine sir uh yeah much better yeah fine thank you so
+0:54once again good afternoon to all of you myself for dr raljshakar samkari
+1:00and today I'm going to take introduction to autonomous vehicles so here we are going
+1:06to cover from how the sensor is going to activated how the detection is going to be
+1:17happen and after that how the breaks are going to be applied those things each
+1:22and every thing we will cover in a basic manner so but
+1:30here some basic questions so why should be able to explain so how we have to define the problem
+1:36the flow of the data how we can evaluate the system connected to a to driving think
+1:44line and engineer so first of all everybody know that autonomous vehicles but
+1:54background how what is the need of this one and how the things are going to be happening
+2:00and what is a step-by-step procedure to get the
+2:05the indication of object is a vehicle or lane detection object is a vehicle or
+2:17lane detection or some speedbacker those things how we can identify using a
+2:24after that how an engineer can connect the A detection object can connect the A detection object
+2:30to the mechanical integration so this is the central question over here so
+2:38vehicle can move without a human touching the controls but what must it understand
+2:46before allow it to decide so if you see the image over here so there are so many
+2:52many vehicles before the vehicle but in the dashboard of the vehicle so see here how much
+3:00we are going and at what distance the vehicle is there and is there any near
+3:08to this vehicle if near to the vehicle then instead of this green color we can get
+3:14it as the red color okay so those things we have to show to the driver so that you can
+3:22be safely sit in the car and autonomously the weighty will go so that's why
+3:29first we have to check if you want to run a vehicle without human means these are the
+3:36questions we have to overcome first one is what is the around the vehicle what is around the
+3:42vehicle where is the vehicle what might other road users do next which action is safe
+3:49how does the vehicle know if action work so first among all this one uh first we have to check
+3:59any uh um vehicles or any objects are near to our vehicle some surroundings so we'll call
+4:10there some blind spot a few things we'll cover in the question sorry for the interruption
+4:18actually your voice is not weirdly audible many learners are putting the same message kindly can you
+4:24please check once the mic
+4:29one minute madam now is it fine madam
+4:39yes sir much better fine thank so those things we have to uh see around the vehicle
+4:51what are the vehicles are there any precautions are there with respect to the traffic sign signals
+4:57and any speedbackers are there so
+4:59So we have to consider all the surroundings with respect to 360 degrees of the vehicle.
+5:06So these are the autonomous vehicle processor.
+5:11So at the right side we can see four things, pursue, understand, decide and act.
+5:17So first among all this one, so here you see at the top of the vehicle we can have one sensor.
+5:23We'll see this is a ladder sensor.
+5:26So this will send
+5:28the signal through around the vehicle and it will try to catch the signals.
+5:35Is there any object or is there any traffic sign signal?
+5:38Those things it will be detect and using the optimal, using the A and ML techniques, we will
+5:45try to identify what is that one.
+5:47Visually we will understand what is that one.
+5:51And after that, based around the some cautions with respect to traffic, with respect to lane, with respect to
+5:58perestine. So there we will decide what we have to do. We have to apply the break.
+6:04We have to increase the brake. Sorry, axiolator decrease in the axiolitor. Those things
+6:10can be decided. After that, the action is going to be activated. So that's why here the working
+6:16definition of autonomous vehicle is an autonomous vehicle is a cyber system that senses its
+6:22environment estimates its own state, reasons and possible actions.
+6:28and commands the vehicle without requiring continuous human control.
+6:32So everything is going to be done over here first.
+6:36First is aneuron. Next, possible actions.
+6:41Next, how the, that understanding can be turned into decision making and next action with respect to decision.
+6:50So that's why the essential loop is going to be sensor's estimation, decision, action.
+6:57and again vote the environment is going to be cleansed.
+7:01So these are a few things. So adorce and autonomous driving are not the same.
+7:07So driver assistance and automated driving. So when we have a system supports and
+7:13supports a human who remains responsible for the driving tasks, including
+7:18lane, adaptive, control and emergency waiting, these are going to be some assistance with
+7:23expect to the sudden changes in the environment.
+7:27For example, in so many videos you may have a look over where a child is crossing the road, the driver is driving the vehicle.
+7:38But this AEB and this ACC will help without a human directly, it will assist the driver to stop the vehicle immediately.
+7:51So that is the driver assistance. While driving the driver is driving the vehicle,
+7:57even though this adage will help us to drive in a safe manner and automated driving.
+8:05So here based on the conditions based on the task we have provided by seeing the environment,
+8:12those things are going to be separate one.
+8:15So these are the some levels with respect to SAE automation from L0 to L5.
+8:24So, these are the levels, L01 is the no automation, only driver will drive and the driver will monitor the same.
+8:32And L1, so driver assistance, so here again driver will drive the vehicle.
+8:38But we will see some of the AEB things will be activated, will be assist to the driver.
+8:47Next L2 level, it is a partial automation system steering plus speed.
+8:53Again, the driver is going to be the monitor one.
+8:57And L3 is the conditional automation.
+8:59So here, it is going to be, the system is going to be driving the vehicle, but upon the request by the driver.
+9:08And next L4 and L5 is going to be the high-end automation techniques.
+9:13This everything is going to be built by system.
+9:16So these are the things are now we are seeing in Tesla.
+9:20And at the end of the class.
+9:23We will see in India which type of levels are activated and in which car, which level is there, those things.
+9:31We'll see after knowing what is the partial automation, what is fully automation.
+9:39So after covering each and every like ACC, AEB, detection of the lane detection of this traffic signal.
+9:46So after covering all the things at the end which company is having which object detection,
+9:53which level we'll see.
+9:57So here, where does human fit?
+10:00For example, in the last slide, up to L4 driver is important after that system is going to be,
+10:07take the full consideration.
+10:09So, L0 to L2, the human remains the active, supervisor of driving.
+10:15But only applying the shudden brakes like A, B, A, C, things will
+10:23will be in active mode even though driver is going to be drive the vehicle.
+10:30So when compared to L0 to L2 and L3 is a partial 1, L4 and L3 is a partial one, L4 and L5 is going to be,
+10:38we don't require human over there.
+10:43So why autonomous driving is difficult?
+10:47So can anybody tell like what are the challenges?
+10:53we can mingling this autonomous driving so those things can anybody share any
+11:00views like in chart box even very short answer why autonomous driving is difficult
+11:10can anybody share your views with respect to this one?
+11:16So most of the cases that driving is difficult.
+11:22The driving is difficult because we have to be very clear that what is the object.
+11:30What is the behavior of the object?
+11:33And which type of occlusion it is, which type of weather condition it is.
+11:37In weather condition, weather condition, visibility and normal condition visibility both are
+11:45different.
+11:46Even though the weather condition is diverse, they have a very, very,
+11:52vast diversity, we have to identify the object in a very clear that manner.
+11:57Then only we can take the decisions wisely and act accordingly.
+12:02So that's why the changing weather and illumination is very important.
+12:08Imperfect road and markings and maps.
+12:11So especially in Indian roads, some of the roads may have a marking,
+12:16some of the roads may not have a marking.
+12:19So there are one more challenge.
+12:22is going to be based to implement this type of autonomous driving.
+12:26And the construction and temporary traffic control, some of the places, traffic controllers
+12:32signals won't be there, but traffic police will give the signal.
+12:38So that is one of the major challenge in autonomous driving.
+12:43And rare events that are poorly represented in training data.
+12:47So I will tell you one, one, uh, uh, uh, uh, one, uh, uh, uh, uh, uh, uh, uh, uh, uh, uh,
+12:52training, uh, training a particular image.
+12:56How we will train the image, how the features will get and how the object
+13:02direction is going to be done, everything we are going to see in one collab, like practical
+13:07way we'll see, uh, when we are talking about computer vision concepts, uh, that is the one.
+13:14These are the challenges in autonomous driving.
+13:17So the main consideration part over here is sufficiently reliable.
+13:22estimate on the world choose a safe action when measurements, predictions, and models are uncertain.
+13:30So we have to consider all the uncertain case rather than certain case also.
+13:36So in real time, how we are performing this action is the very, very important.
+13:41So everybody will prepare well for the exams, for a unit exam, semester exam.
+13:47But in the exam, how we are writing the end exam is the final point.
+13:51point. So in real time, we perform in a very good manner rather than a practical scenario.
+13:58So this is the complete autonomous driving stack. As I mentioned earlier, perception, sensor fusion, like visualization, there I mentioned, and the decision and next act means actuation is going to be done.
+14:13So for example, you see the perception means I mentioned about sensors and raw data.
+14:18So what are the sensors are going to be?
+14:21there in any car. So see here, these are some sensors, some camera, radar, radar,
+14:30GMSS, IMU, ultrasonic, and so many other sensors also there. But these are the major sensors
+14:40if you want to work on the ados. So among all this one, I cannot say this is important, this
+14:48is important, but radar and camera combination of these two, we can see the wonders
+14:55with respect to the object detection with respect to the applying and giving the cautions.
+15:02Those things, we can have a very good picture with respect.
+15:06Sorry to interrupt, sir.
+15:08Actually, your voice is not bit clear, sir.
+15:11We are getting this in the chat from the students.
+15:14So I request you, sir, can check your mic once again.
+15:17second. Extremely sorry to disturb you in between, sir.
+15:21Yeah, one minute, sir.
+15:23Yeah, kindly check sir. And if possible, sir, can you please put on your camera?
+15:27If possible, sir.
+15:33Also, sir, if said the window which you're using currently, right?
+15:38So can you put it on both screen?
+15:41Because the diagrams and that will be, will be visible more.
+15:46will be visible more to the students.
+15:48Yeah, only.
+15:50Yes, yeah.
+16:16Now is my voice clear, sir?
+16:20It's very low, sir.
+16:21It's very low, sir.
+16:25Sir, if you're
+16:30Sir, if you're wearing any headphones, sir, so I request you can please
+16:47keep it more closer to you so that hand voice.
+16:50Yeah, yeah.
+16:51I mean, I know this time I'm using headset only, sir, very close to my mouth only.
+16:55So now, now I am a clear, sir.
+17:00Yes, sir, Mo, Devia, is it fine?
+17:07Hello, Madam, am I clear now?
+17:09Yes, sir, now it's better.
+17:12Can you please check if it can be improved, actually?
+17:15I mean, a bit background noise is there in between the session.
+17:22Maybe now I'm using mic, madam.
+17:24Maybe it may not be there.
+17:26Yes, sir, right now at the point, it is much more better.
+17:28Sir, if there is anything, I'll let you.
+17:30Yeah, fine, fine.
+17:32Also, sir, if you can put your screen on full, full spin mode.
+18:00Thank you.
+18:30Yes, much more visibility is now with the whole, uh, much more visibility is now with the full screen.
+19:00I'll show.
+19:30Hello, sir. If you are speaking kindly, please take your mic. I guess it's on mute.
+19:39So, camera, I guess it's on mute.
+19:41So, camera and radar is going to be the radar are important.
+19:56So, uh, maximum, maximum this letter is going to be important.
+19:59be there at the top of the car and this cameras will be there at left and right side
+20:06of the vehicle like a front and back also and this sensor fusion so whatever the sensor
+20:13fusion so whatever the sensor fusion this camera or radar all are going to be fusion at a time
+20:19but this one in few of the cases will use the Ross OS a robotic operating system so
+20:27So there using that ROS will fuse all these sensors so that we can get a information
+20:35on one time standpoint of view.
+20:38So after integrating all sensors, the calibration after the steps of cable, after the steps
+20:47of calibration and synchronization and the Arctic detection and tracking is going to be happening
+20:57to the system so that it can take the decisions like add-offs like AAB can be applied
+21:04or we can apply for ACC so lane keeping assistance all are going to be take that
+21:11are going to be activated based on this sensor information after that the vehicle is
+21:19going to be controlled so this is the main complete autonomous driving stand so now
+21:25now we will see each and
+21:27component so here I mentioned about four like components point of view so
+21:34perception what are the different types of sensors we have and how the object
+21:40detection and tracking is going to be done after that AEB and ACCC how those are
+21:46going to be applied and attend how the vehicle is going to be controlled so this is
+21:51the four concept we are going to cover in the coming session
+21:55So these are the sensors I mentioned.
+22:01Among all the sensors, first two are the top priority is for the camera and the ladder.
+22:07So that's why here you see the ladder, this one.
+22:10Maxim, when compared to all the sensors we have seen in the engineering or intermediate,
+22:19we will restrict ourselves to some ultrasonic sensor.
+22:25some IR Sensor, those things only.
+22:28But we won't see the shape of sensor, a radar sensor.
+22:31And the camera, everybody are familiar with this camera.
+22:33And this is the radar one with respect to identifying the velocities and distance height of the object.
+22:42And IAMU, this is the combination with the GNSS will come into the picture.
+22:47So here we will get the motion information and this is the ultrasonic, very short range obstacle
+22:54distance is going to be identified by using the ultrasonic sensor.
+23:00So again I am repeating, so these are the majority of the sensors we will use in the autonomous
+23:06vehicle. So camera, radar, radar, GNS or GNS plus IMU and ultrasonic sensor.
+23:16So now you see what sensors actually tells the vehicle. So here this is the vehicle. So
+23:23So here we can see the surrounding view and some print view and back view.
+23:32So here all these sensors are represented in different different colors.
+23:38So now if I'm talking about the ultrasound sensor, so with respect to park assistance, we will use this ultrasound sensor very frequently.
+23:49So this is going to be with respect to the distance point of view.
+23:52So that's why it is going to be there in the front and backside only.
+24:02The ladder one, so this is the major one will be there throughout the car like in 360 degrees.
+24:11In the 360 degrees it is going to be there.
+24:15So 360 degrees and next the camera sensor.
+24:20So here it will detect.
+24:21It will detect the objects. So it is a traffic sign recognition, lane departure, warning, park assistance, and the surrounded view.
+24:30So this is the camera point of view.
+24:33And next short and medium range radar.
+24:40So these are going to be help us to find the traffic signals.
+24:45Is it a red color, it is a green color or any 40?
+24:5040 km per hour, like how much distance we have to move.
+24:55So those are going to be recognized by using this data,
+25:01like long range radar or short range radar.
+25:04So these are the major sensors will help us to do the particular activity.
+25:12And as I mentioned, after the perception point of you,
+25:17after we are discussing about the all sensors, we will go with the
+25:20to the sensor fusion.
+25:22In the sensor fusion, this calibration and synchronization
+25:27are going to be play a crucial role.
+25:31So that's why after getting the all sensor information,
+25:35we have to calibrate the information so that it will be in a clear-cut manner.
+25:41Otherwise, if any mismatch or if any time gap between each and every sensors,
+25:49then applying the brake or detection the object are going to be delayed.
+25:55If it is delayed, then we have to see the most major accident in the eddust.
+26:03So that's why here one of the calibration method we'll use as checkerboard.
+26:10So this is the checkerboard we used to use for calibration point of view.
+26:16So detected inner corners on a calibrations.
+26:18calibration checker board so here inner corners are there we will try to identify the corners
+26:25with the distance to the ladder and with the few fast distance we'll move the checker board
+26:34like clockwise anti-clockwise like chessboard it will be their big chess board so we will move
+26:41that one to left side and right side so that the calibration of the radar is going to be perfect
+26:47Unless these are the some lens distortion, this is the raw image and this is the after-end correction.
+26:58So whenever we got the raw image, it is going to be represented.
+27:02After this image also, we can see it is a lane detection, it is a 40 number speed, that number.
+27:10But how the system is going to be identified, how the system will understand it is a name-paid or
+27:17not so that we will see in the coming session so you remember this this is the
+27:23after intrinsic correction the image is going to be represented like this yeah so
+27:32now after getting the census information we have to get the future so whatever the
+27:40image we are going to get over here whatever the image we are going to get from the
+27:45sensors how we have to understand the
+27:47image after that how we have to do the detection part okay so here I'm
+27:57I'm going to play a one video so in this video you just to see here I will
+28:05try it I will play it for three seconds three times I will play so first you see
+28:09the first the top row video next second next to turn so please try to understand I
+28:16will play it for three to four times you see one by one so you see first the top
+28:24one so it is it gone to the near to the object and it is applied the break in the
+28:34second video it is near to the object but it is didn't apply the break it was hit
+28:40it did it did the object and the third one it is near to the object and the third one it is near to
+28:46the object but it is heated so while we are up why we are detecting the object
+28:53immediately we have to take that decision like applying the break so that
+28:58decision we have to take means that much accuracy we have to maintain to detect
+29:06the object so if we are failed to detect the object then entire concept is going
+29:12to be fake so that's why this detection part is
+29:16going to be very very important so to detect the object the features whatever
+29:23the images image we got from the previous sensor one from that image we have to get
+29:29a futures from the features we will draw the bonding box like it is a vehicle it
+29:37is a speedbacker it is a lane detection so that bonding boxes are going to be
+29:43drawn over here after that tracking is going to be drawn over here after that tracking is going to be
+29:45if it is a lane lane one then whenever we identified the lane then that object
+29:53detection should be shown continuously so tracking is going to be input and see
+29:59model how the objects and place lanes a combination of 2p a is going to be done
+30:05so this is the scenario with respect to the driver so again I'm repeating so we
+30:14have to identify the object
+30:15after identifying the object we have to apply the we have to give the decision
+30:21so to take the decision these futures and detection are very very important with
+30:27respect to the decision yeah so these are the common perception task with
+30:38respect to the detection so first one is the classification so here we can
+30:45see there are so many classes are there here this is the object
+30:51detection so classes are here what a pedestrian it is a car it is a bus it is a
+30:56traffic light it is a speed sign 50 and it is a some
+31:01decimal point or dustbin point of view or some cycle point of you so these
+31:07classes we have to identify in a single label point of view the image contains
+31:11car so here is the image contains car but when we are
+31:15the detecting the object okay so after giving this input after giving this
+31:23image to our model like a car model car will detect the object after detecting
+31:29the detect after capturing the image in the image what are the things are
+31:33there here so with expect to this we have to train our model then whenever the image is
+31:40coming from the camera the model will detect all these things according to the
+31:45will take the decision like applying the break and this are this some
+31:51representation of the task like the semantic segmentation and this is it stands
+31:57segmentation these two also will discuss in coming coming
+32:02coming slides so in the semantic segmentation we know here you see the two objects
+32:08are next to each other so in the nest to each other means
+32:15both are going to be masked by one color only to see here two colors are looking
+32:22like back to back but system will understand it is a one only but when compared to instant
+32:30segmentation the two objects are also going to be separated with the separate separate color so
+32:36here also see the two cars also representing in a separate separate color so why it is
+32:43if it is two objects are looking like one then instead of looking like a car
+32:50it be the system can understand it is a bus or it is a truck with this long distance to mitigate
+32:57that one only will go for the instant segmentation so okay so these are the four
+33:03common perception task classification object detection
+33:08semantic and instant segmentation and next whatever the image we got from the
+33:17the sensor previously I mentioned it is a it is a cat it is a dog like that we can
+33:25tell but what about the system how the system can understand the image so this is
+33:32the tabler this is the matrix way can understand by the system so
+33:38whatever the cat image is there here so that cat image is going to be converted into
+33:44this matrix point of view so this way the image the computer or the modern can will take and
+33:52will do the mathematical operations so see here the colors are going to be from 0 to 255 whatever
+34:01the color it is this everything is going to be represented from 0 to 255 so
+34:08so here for example you see this is a dog image even though it is a dog
+34:14image some of the places have have a black color some of the images have a white
+34:19color so see here in the matrix system in some of the places it may have a one color
+34:26one means pure white some of the places may have a zero so zero means it is a black
+34:32color okay so similarly you see here
+34:38Similarly you see here in some of the box or some of the part of the dog are represented
+34:48like this so after this if you are giving this a small object also it has to tell which type of
+34:55class it is like cat dog hat mug so now you see here I kept one image suddenly if anybody
+35:05is seeing we cannot tell 100%
+35:08accuracy it is a cat or dog okay even though after seeing as lonely we are
+35:14unable to predict what it is that similarly some of the images will make
+35:22confuse the model also the system also now you see here 82% cat only is
+35:28saying it didn't say 100% cat so because the same features of the cat are similar to
+35:37dog also
+35:38Okay so that's why based on the features we have to identify which type of class it is
+35:44either it is a cat as it is a dog or hat or someone so this classification are understanding
+35:51the features of the image is very very important okay so after doing the content like a detection
+36:06process the detection is sometimes may if our model training is not in a very
+36:14good manner sometimes sometimes the prediction is also going to be wrong okay
+36:24so to make all our detections with accuracy with precision with precision
+36:32so by using this all matrix we have to
+36:36protect the object in a we have to train our model in a very good
+36:41fashion so that the object detection is going to be done in a very clear-cut manner okay
+36:45so these are these are the some of the basic image processing concepts if you
+36:51are a computer science people can understand or have already seen this type of
+36:58images okay so here whatever the image whatever the image are there okay so we are
+37:06going to train our system okay for example if we are giving this type of image
+37:13to the model it has it has to tell that it is a cat okay so like that whatever the images
+37:21we are giving it has to tell it is a cat or dog or something else okay so to do that
+37:27we will use some of the techniques like image processing concept we will use and we will try
+37:34to we'll try to learn the image okay so among those are the four
+37:44important concepts like the filtering and a smoothie here we will
+37:50reduces the noise if it kernels like example gase and blur and some other analysis but
+37:58among all this reducing the noise to reduce the noise in the image we'll use we'll
+38:04use this Gaussian blur as the kernel kernel means filter okay so next the
+38:10identification of the edges in the images we'll use the sobel and the cany filters
+38:16we'll see what is sobel filter what is canny filter we'll see in the upcoming
+38:20slides okay so and next the color space conversion so we will use the convert
+38:27converters from rg to HSV or gray scale image and next threshold based object
+38:32direction is also be done okay for example if you are using very small
+38:37kernels kernels means what getting a one feature from image okay one type of
+38:44applying a one kernel then we'll get one uh information after applying a
+38:49filter we'll get some information after applying a filter we'll get some information
+38:54so like that we can apply it for 32 64 that many filters we can apply on a
+39:02image and we'll get the features so here you see these are the low level and
+39:07the high level features after applying all these filters or kernels on the image we'll get
+39:12the features representation like this if you are going for a very small
+39:20uh kernels or filters then images features are going to be get like this okay
+39:25for example if i'm if i'm hiding the right side right hand side image can you we cannot
+39:32tell what is the image in this one at the low low level features but when we are using
+39:39a high high amount of filters like 64 okay multiplication of 128 so like that the kernels
+39:48or filters if you are goes on increasing the number of filters on the image then the features
+39:53are going to be more if we are going the features are going to be more means we can clearly understand
+40:00or we can clearly train our model to identify the uh to train the image in a very clear-cut
+40:09manner so that's why after from the image we have to get this type of features okay after the image
+40:17we have to get this type of filters by using these filters or kernels okay so again i'm
+40:25repeating if you are going for a very less number of kernels or filters or filters
+40:30then we cannot train our model with this one okay so these are low-level
+40:37features so these are high-level features so that's why we use the number of filters
+40:42or kernels and get more information that is high-level features okay so that's why
+40:52i'm seeing for example if i'm going for a low-level feature if i'm going for a low-level
+40:57feature okay so in the in the one of the we
+41:00the car hit the object okay so means the object is not clearly uh detected by the model why
+41:08it is not detected because the training of the model is very bad why the training of the model
+41:13is very bad because our features are very nice so that's why use the number of filters
+41:18are kernels get more number of features train the model and detect the object in a very clear
+41:28manner so again i'm repeating we have to get more number of we have to use more number
+41:36of filters to get the high level filter so this is the one uh here whatever the
+41:46here one this is the whole image on the whole image here i am going to apply this small
+41:52kernel so this is the kernel so the kernel may be a three by three three matrix
+41:58are two by two matrix okay so all the image processing are going to be done with respect to
+42:04the matrix uh representation okay so in the matrix we'll apply the filtering like kernel okay
+42:12so this matrix is going to be applied throughout the image and the whole image is going to be
+42:18convert convert like this okay so whole image is going to be convert like this so from here we will
+42:27again do the some pooling pooling techniques and we will reduce the size of the image okay
+42:34why and everything we'll see don't worry okay this is the small introduction with respect to the
+42:40convolution neural network to detect the object okay so now now we'll try to understand in a very
+42:47clear cut manner we will spend a time in this convolution neural network pipeline okay so now you see
+42:54here it is the input image here i'm saying it is a
+42:57car can anybody tell which type of model it is like a sedan SUV truck bus like that
+43:06almost everybody can tell it is not a truck or bus definitely almost everybody can see
+43:13because you train with the regular cars but how the system will run later okay so that's why
+43:20first input images like this okay after that you see the here gray color one convolution plus
+43:27relay okay activation filters activation function so here you see here uh here
+43:36stack up stack up the boxes are there overhead okay so here so many convolution
+43:44layers are there over here okay one two three four five six like that okay so here you
+43:51see how many kernels I'm using 64 kernels I'm using 64 filters I'm using
+43:56So filters means what? One filter will get the edges of the future. One filter will get the brightness of the image. One filter will get the
+44:08sharp shapes or sharps of the image. One filter will get the
+44:14any corners are there in the image. So like that, we will train our model with all type of features, all type of features. All type of feature by using
+44:26different different kernels are filters okay so here you see the whole image
+44:35is going to be reduced by using maximum cooling layer so that's why here you see it is
+44:40224 by 224 it is exactly off and we got one one one one two by one one two using how many
+44:46filters 64 filters okay so this is the one convolution block so convolution block one so
+44:55128 kernels we have used and we made the 224 by 224 by 3. So this is the original
+45:04size of the image. 224 by 224 is the image size and 3 like RGB. So this all image is
+45:15represented like this. So see here we have trained like this. For example for easy understanding
+45:23I can tell like it is a celebrity.
+45:25a syllabus okay first unit test one unit test two assignments one assignment two so
+45:31like that how the faculty is covering the syllabus similarly using each and every
+45:40kernel or filter will learn the image okay so this may be this way we can learn so
+45:46this is convolution block one so convolution block what will be there
+45:50convolution plus relu plus cooling so next again same
+45:54convolution plus value plus pooling again next convolution plus pooling plus
+46:00sorry convolution plus relia plus pull so this convolution blocks we can take a call
+46:07like how many times you want to do generally we'll select that with respect to the
+46:11image size okay so after all the pooling operations are done then we'll
+46:18will represent the matrix in a single vector okay so it is a flattened type
+46:23So this many are 25,000 by 8 20,000 808.
+46:30So the whole image, 224 by 224, whatever the value we are getting that is converted into this one.
+46:39Okay, so we can understand now we can understand that this is the one image with this one.
+46:46If I am increasing my number of images then complexity on the model is going to
+46:53to be increased. So that's why we have to train our model of the image with this one.
+47:04So this is the final outcome of the image. Okay. So after that we'll apply the
+47:10pulley connected layers here and at the end we'll classify it is as a car is a sedan car is a SUV type.
+47:19Here we'll see the confidence value here whatever the competence value we are getting 0.90 will call it as the
+47:30sedan type of sorry sorry SUV type okay so we can call like this okay for example sometimes
+47:38some of the cars may wrongly predicted with the point 06 point 55 like that okay there we can keep the threshold like
+47:49like these confidence value if more than 0.80 then only give me the result.
+47:55If I'm keeping the threshold over here, like give me more than 0.60, okay, then what will be that?
+48:02This is the only option we are going to get. Here I didn't get the, I didn't keep the threshold over here.
+48:10So that's why whatever the car it is. Okay. Now at the front side, we also cannot tell. But if you are training
+48:19in a very well manner okay then the system or the model will tell what human being
+48:27can't also this model will tell in a very good fashion so that's why here you see raw
+48:34pixels progressively transform into increasing abstract features edges textures
+48:40shapes objects until the network and output is a decision here the decision is what here it is a
+48:47s uv type okay so whatever the image we are going to get we'll apply for different
+48:54different convolution blocks what is there inside the convolution block convolution
+49:00layer plus relu plus pulley okay so with respect to the filters will it will goes on like this
+49:07so here 128 here it is 26 it is 512 okay so like that if you are increasing the number of
+49:14kernels then the more information we can extract from the image if you are using
+49:20number of kernels very less then getting the information from the image is going to be
+49:26worse and we have to see the bad results in the outcome side okay I hope this is
+49:34clear if it is not clear if it is let me know again I will like playing this
+49:39scene and pipeline so this is the major important
+49:44step in detecting the objects okay so these are the some computer vision
+49:52task with respect to the images or videos okay so here you see the task is the
+49:59image classification so we can tell like it is a cora or bus okay we can tell but
+50:05the system will tell like this and this is the object detection and what and where
+50:10okay so yellow based models you only look once
+50:14models will use to draw the only box at the object next semantic
+50:23segmentation so pixel-wise classification as I have shown in the previous one road
+50:29and sky so different different segment can do instant segmentation separate
+50:35separate each object in the semantic segmentation if the two objects are collide
+50:40together it will consider as a one segment but
+50:44in the instant segmentation that objects are going to be separated okay so for that
+50:50we'll use the concepts called mask r cnn and yellow v8n next object tracking so follow moving objects
+50:58like while we are going on the vehicle the lane markings white color markings are going to be
+51:05continuous okay so continuous means we have to draw the yellow color line like that
+51:13throughout the video we have to draw okay so that's why we will use a technique
+51:19called deep sort next post estimation here human body key points open
+51:27pose and we'll use and optical four here motion motion estimation can be done by using
+51:34LK method and still with these type of huge concepts involved
+51:43in the object detection still some of the challenges are not solved in the
+51:51at us point of like rainy point of view okay so in the rainy point of view even
+51:57normal driver also can't drive the vacuum okay but at the time how the ladder and camera
+52:03will give the clear-cut images to the model and the image can draw the
+52:08bounding boxes okay that is one major challenge in ada's point of view
+52:13and fog point of you snow night driving in night driving uh some of the objects can
+52:21some of the drivers can use their yellow color or red color
+52:26lights at the back side of the vehicle okay so if you want to train that
+52:33train the model with the data nighttime driving data okay then it can detect
+52:39if you are training your data with the day time driving data okay then it can detect if you are training your data with the
+52:43data set then night time is going to be failed that model okay so that is also
+52:49a one of the major challenge you with expect to CVs sometimes the model will predict
+52:57the shadow of the object okay there is a huge truck in front of your vehicle that
+53:07truck vehicle shadow is on the road okay sometimes the shadow
+53:13also look like a object for the model okay so that also a very challenging task
+53:20to avoid that it is not an object but we have to avoid by considering it as a shadow of the
+53:27vehicle and next motion blur when the vehicle is moving in an uneven road okay the camera
+53:35is going to be to give the blur type of you even though we have to overcome the particular
+53:42situation and identifying the small objects because some of the Indian roads
+53:49the traffic signs signals are going to be very very small okay so we have to identify
+53:55that traffic signals in a very clean cut manner then we can not do or we can take
+54:01the decision wisely and next traffic this is the one of the major challenging task in
+54:08sea okay so this is the
+54:12see a vision in action a driving scene again i'm telling so whatever the sensors
+54:19we have discussed camera captured camera frame captured so camera is going to be captured the image
+54:26the image is going to be the tv the digital concept like a cnn feature extraction okay features
+54:33are going to be extracted from the particular image next the vehicles are going
+54:37vehicles and pedestrian detected whatever the features are
+54:41are there for the image there the yellow models are going to be draw the
+54:47bounding boxes there we can identify it is a pedestrian it is a vehicle it is a traffic sign
+54:55signal those are going to be detected unless the lane boundary is segmented okay so
+55:01goes on so you see here if it is a road then identification of a lane is very very
+55:07important like margin point of it okay so in some of the even
+55:11the normal driving human driving human driver also in the park time they will
+55:17try to use the margins as the road okay sometimes in the foggy time while it is
+55:26having it curves okay uh human also will fail but these margins will help a driver
+55:34in a very intelligent manner okay so this in the model also should understand like a human
+55:41Okay next scene understanding so if the things all are whatever the image is
+55:48captured traffic sign features are there the it is a 50 speed only we have to go okay
+55:55if my vehicle is going at 70 then you have to reduce the speed so those
+56:00understand is also going to be see at the end of the one and this is the
+56:06the yellow based detection point of here so now you see here
+56:11this is the object okay here are no objects are there no objects are there
+56:17then what you will do here so here you see the output okay so see the here
+56:22line okay so this lane are going to be important okay so I mentioned
+56:28about throughout the image lines are going to be trapped okay so this is the
+56:32lane marching so in between this only the vehicle winico okay
+56:41okay so here uh whenever we got the image from the camera so we are going to do
+56:48the pre-crossing steps like resizing normalization and whatever the images we can go for
+56:54patch based model and we'll get the patch of bags or patch of works works so that will give
+57:04it to the backbone okay so this backbone we'll try to get the features then the future fusion is
+57:10going to be happen in the neck after fusion though whatever the similar features
+57:16are going to be get there we'll go into draw the bounding box here in the head point of
+57:20of it so after that after the post-crossing the image is going to be look like this okay
+57:27so this is the output so with respect to this the control the decision or actuators are going
+57:33to be play a crucial road whenever you are crossing this lane then actuator will try to reduce
+57:40the speed of the vehicle and will come inside of the lane okay so but this is
+57:47the one of the object detection method we will use so yellow based model and there are
+57:57the so many versions are there in the yellow model like yellow v3 yellow v5 yellow v8
+58:0426 all so many varieties are there are so many versions are there in the yellow series
+58:10but among all this we have to deploy this model in the car okay in the car only we
+58:17have to keep this model to detect that okay so among all this yellow VAT is going to be
+58:23is the real-time point of you like it is a low weight object detection okay so that will
+58:32help us to detect the objects in a very clear-cut manner and the real-time case point
+58:39okay so till now any questions as of no as it is a three three if you don't
+58:47have any questions we'll proceed with respect to the collapse point of you if we
+58:51have any questions I will try to spend five minutes of time
+59:02Madam can we take the questions right madam or at the end madam
+59:09yes sir you can you can before that we can give five minutes break as well
+59:18yeah so if anybody want to take the break five ten minutes you please take if anybody
+59:24want questions you please ask so that we'll go for the co-lab real-time mean object
+59:32detection point of now meanwhile i will open that one also both makes them to you can do you
+59:38Madam my screen is visible right madam yes sir it is visible
+59:46I kindly request everyone if you have any queries please put it in the chat box
+59:51sir will take the questions and meanwhile you can take five to seven minutes
+59:55break guys yes sir you're you're able to see my collab point of you madam
+1:00:03I came out of the presentation right so yes sir yes sir I can see only collab right now
+1:00:08yeah yeah so i will wait for five minutes madam if they don't have any questions uh
+1:00:14we'll proceed sure sir yeah few questions in the chat box sir i kind of request you to please
+1:00:20take few questions from the chat box uh others you can take your break guys
+1:00:38uh sir actually that is Q&A you can see one more option which is chat chat box
+1:00:52chat option is there yeah and sir you uh yes sir sir
+1:01:08I kindly request you to stop sharing your screen and please take the queries
+1:01:13and once the queries are done you may re-share with Collab screen
+1:01:38Thank you.
+1:02:08Yeah type of objects on Indian Street okay so while we are while we are
+1:02:14while we are driving the vehicle it may be a traffic signal we have to maintain 40 50 60
+1:02:20speed okay or else pedestrian crossing traffic signal green color red color or
+1:02:27carving signal okay those are the objects on Indian Street
+1:02:31yeah somebody already mentioned that detecting British things
+1:02:38Yeah, and the other people, they have not.
+1:02:43You know, and you're looking at all the other.
+1:02:46You can't do.
+1:02:47We should be able to.
+1:02:50So, yeah.
+1:02:52What is Renu?
+1:03:11Renu is a activation function.
+1:03:15While we are doing the mathematical operations in kernel, applying the kernel 3x3
+1:03:22on the image we will get negative values also okay so those activation
+1:03:29functions negatively negative values okay wherever the negative values are there it will
+1:03:34keep the zero okay remaining all values are going to be easy or not so in some
+1:03:46yeah yeah I will I will answer this question in the collab point of efficient
+1:03:51net, yellow net, resnet, now we will get the cleric while we are using the collapse.
+1:03:58Yeah, yeah, I will explain to the convolution in your network, one finished the collapse.
+1:04:06Okay.
+1:04:07So, yeah, see, some of the guy I mentioned it is a sedan car.
+1:04:13Okay, yeah.
+1:04:14So, that's it, I mean, should, any question.
+1:04:21Yeah, somebody is mentioned what is an ODD.
+1:04:30Now, ODD means it is an operational design domain.
+1:04:33Okay, so it will extract the operating conditions and boundaries where your driving automation system is safely designed in particular function.
+1:04:44Yeah, maybe answer to all questions.
+1:04:50Yeah, like that after the explanation, I will check the chart box and we'll give the answer for each and every question as I'm sharing the screen. Okay. So now time is 3.7, I will continue at 310. Is it fine, madam?
+1:05:13Yes, sir. Yeah, yeah.
+1:05:20No, no, no, no, no, no, we cannot do like that.
+1:05:24In India, two, two, yeah, that question, we will give in the data sets point of it.
+1:05:30In the data set, fixed size is there.
+1:05:33Okay.
+1:05:34For example, I have two datasets, okay, one is car objects, one is train objects, one is some airplane.
+1:05:47Okay, there are the different data sets.
+1:05:49Okay.
+1:05:50With respect to different different sizes, images size is going to be changed.
+1:05:54Okay?
+1:05:55So that's why we will restrict our model to one size.
+1:06:01Whatever the image size it is, I will resize it to my model point of me.
+1:06:10For example, if it is 640 by 640, my model is around 250 by 250.
+1:06:15Okay, then I will rescale it.
+1:06:17Or else my model is 250 by 250.
+1:06:19model is 250 by 250, but the image size is 100 by 100, then I will make a zoom point of it.
+1:06:25So like that I will adjust the image size. Okay, so we'll continue in two minutes.
+1:06:49Thank you.
+1:07:19Thank you.
+1:07:49Thank you.
+1:08:19Yeah, so let's
+1:08:22Yeah, so let's continue to the screen
+1:08:26Madam,
+1:08:27Is it visible as well as well as well as well.
+1:08:44Yes, sir, you're audible as well.
+1:08:48Thank you.
+1:08:49Yeah, so let's begin guys.
+1:08:52Here some of the cells, total 15 cells we are using to get the final output.
+1:09:01First in the cell one we'll install prior libraries like ultra latex, gradcom, torch, using,
+1:09:10open CV, Python, some pillow.
+1:09:14Okay, so these are the some libraries we'll use to detects,
+1:09:18to detect these objects, okay? So after that, in the second cell, we'll import the libraries,
+1:09:24whatever we have installed in the cell one. After that, third cell, we'll upload the image,
+1:09:30whatever the image you want to get the objects from the image. So after that, whatever the uploaded
+1:09:38image, we are going to display, like just the conversion point of where we uploaded the correct
+1:09:44image or not. After that image, pre-processing, we are going to be,
+1:09:48like resizing or converting it to a grey scale, zooming.
+1:09:54So those operations we can do.
+1:09:56After that, the main part is going to be start, that is a convolution demo.
+1:10:01There will do convolution plus ReLU, maximum pooling or average pooling operation is going to be done.
+1:10:11So in cell 7, Relu, activation function, and after cell 8, maximum pooling demo is going to be done.
+1:10:18After that, we are going to get the features using Resnet 18 Classifier.
+1:10:24Next classification is going to be done by using Resnet 15.
+1:10:28So with respect to classification only, we will use the classifiers.
+1:10:34Okay, one of the guy asked the question like which type of one we can use efficient net, Resnet.
+1:10:41So, Maxim, all our classifiers point of view, we'll use those.
+1:10:46Next, the grad cam image.
+1:10:47whatever the object is there, there, the object is going to be highlighted with reticular.
+1:10:56Next, object detection using yellow V8.
+1:10:59Next, the semantic segmentation is going to be done by using Deep Lab V3.
+1:11:03Next, instant segmentation is done by using Yellow V8.
+1:11:06Next, the final version.
+1:11:08So first cell is going to be represented the library.
+1:11:12So these are the four major libraries to do the object detection.
+1:11:16the object direction task.
+1:11:18Ultra Lattex, Gradam, Torch, Trach Vision, OpenCVPyPyth.
+1:11:22Next.
+1:11:24Libraries, whatever the libraries we have used like CO2 means computer vision point of view.
+1:11:30We will use the UltraLetex, Torch and the Torch Vision.
+1:11:35We have imported all the one with respect to their syntax.
+1:11:40Okay, so from PIL import image, Torch Vision, Transformers, and
+1:11:46and with respect to the Resonet Class pairs from Torch Vision models,
+1:11:50as it is these are Resonet 18 and Resonet 15 are the models.
+1:11:57Next, the third one, Stodzell.
+1:12:02Here I have uploaded my image, that is Carr.
+1:12:07I will share this collab also.
+1:12:09Don't worry.
+1:12:10You can go for assessment.
+1:12:15Ascentment point of view.
+1:12:17Okay, so you can again rent this one.
+1:12:19Again, you can change the input image.
+1:12:23So those exercises we can do.
+1:12:27So this is the input image I applied in the fourth cell I got it as the original image.
+1:12:33So after original image, fifth one is image pre-processing step.
+1:12:38So in the image pre-procing step, what are the operations we can do?
+1:12:44we can do okay so one is with respect to resize image resizing the image and
+1:12:51converting it to the gray scale to the rgb to gray scale next converting it to be a numpy
+1:13:00errors and sensor to normalization okay so these operations we can do and the outputs
+1:13:07can be see like this okay so you see here if we see here if it is a image original image
+1:13:14and it is a resized image okay when compared to this one it is looks like a zoomed
+1:13:20version okay so this is the gray scale image of the zoomed version okay and next the main
+1:13:27come main part is going to be come over here so convolution demo so here you see as I
+1:13:33mentioned there previously these are the edge kernel or edge filter so that
+1:13:39representation is this one minus one in middle it is going to be
+1:13:44be 8 then it will call it as the edge filter so from this edges of the image
+1:13:51will come so this is the short and filter and box blur and a sobel with respect to x
+1:13:59sobel with respect to y okay so these are the some filters I kept okay like this
+1:14:05so many filters are there okay if you are going go on then so many filters will be there
+1:14:10because that many features will get from the image
+1:14:14okay so this is the one this is the image this is the image outputs we are going to get
+1:14:26after applying the filter okay so now here I have I have called the particular output okay
+1:14:34so this is the gray scale this is the gray style image and this is the identity of the particular
+1:14:40one here this is the edge detection of the
+1:14:44a kernel after a plane edge kernel the image is going to be look like
+1:14:51this after a sharpening filter on the image the image is going to be get like
+1:14:57this okay so after this you see here again we kept the blur okay so
+1:15:03and this is sobel with respect to x sobel with respect to y so somebody may
+1:15:08think like sir what is the use of these images what is the use of these kernels are
+1:15:14like that okay so we don't know in which filter will give which
+1:15:20information okay so every time we have to take more filter okay if you are
+1:15:29going for more filter then we'll get more information okay so for example if
+1:15:34you are going from some one place to other place like in your from your home or
+1:15:41you from your hostel to your bus stop
+1:15:44while you are going in a way sometimes from morning time today Monday okay you will
+1:15:51look at one place in the next Tuesday while you are walking on the same time same day okay
+1:15:57you will look at some other thing not on a same object like yesterday okay so like that
+1:16:04if you are if the instances are there that many uh
+1:16:09pictures of that many memories being come into your mind okay okay
+1:16:14so like that so here we will apply for so many filters to get that many features so if you
+1:16:21got the more features then we'll get a more information so now whatever the filters after
+1:16:28after applying the filters then we are going to give it for the uh
+1:16:35Resonit 18 class pair okay so this is the Resonit 18 class pair on features
+1:16:41okay so here feature one two three four
+1:16:44so these are the features so here some of the feature you see here
+1:16:48because of one of the kernel we can up we can able to tell some
+1:16:54vehicles are there but we cannot tell which vehicle it is but you see here in the
+1:16:58f one we cannot tell what is that one other what is that one also we cannot tell
+1:17:03okay it's like that some of the kernels will help us to identify
+1:17:08the information in the image okay so like that here I go
+1:17:14got up to 24 filters okay so visualize land objects after that we are going
+1:17:23to give it to the resonate 18 18 convolution we are going to give it to the
+1:17:29the some relu and pooling layers okay so here the convolution layers are going to be
+1:17:38be applied over here and we will get like this after that the major part is going to be come
+1:17:44into the size reduction point out okay so whatever the f1 to f24 okay like this i'm going to get
+1:17:56yeah like this so this is the convolution layer one this is the maximum pool layer and this is the
+1:18:07layer one means layer one means what convolution layer plus relu plus maximum pulling
+1:18:14so this is layer one next layer two means what convolution layer plus
+1:18:19relu activation function plus maximum layer so like this layer layer two light three
+1:18:26light four up to layer four means four layers one layer again I'm repeating in one
+1:18:31layer convolution neural network plus activation function like relo sigmoide or
+1:18:36our sigmaX plus maximum pooling are average group so the three combination step will call
+1:18:47as the one layer okay so after that the image classification is going to be done by using
+1:18:53resonate 50 and here I'm going to get the classification as I mentioned earlier we'll
+1:18:59get the classes from the image okay using the resonate 850 class here
+1:19:06Here in the image this many caps are there 52.14% is the cab classifier and the trailer truck 1.59% percentage and racer 1.5%
+1:19:20and racer 1.5, I mean racer cars, some sports car. So like that, the class have been distributed. The same classification I drawn over here, top five predictions. So like this, in some of the interview questions will be like this.
+1:19:36What are your top of five prediction classes out of 100 classes?
+1:19:40Here I mentioned about in respect to this image we have only five classes.
+1:19:45Sometimes 10 hundred images also will be there.
+1:19:48If I'm talking about the animal class, animal data set.
+1:19:52In one image so many animals will be there.
+1:19:55So among pretty 20 animals, we have to give only top five class classes prediction.
+1:20:04So like this, they will last.
+1:20:07After this, we are going to get the grad cam images.
+1:20:15So you see here, so yellow color, yellow color are highlighted like this.
+1:20:20See here.
+1:20:21So grad cam images.
+1:20:23If you are training in a very good manner, these grad cam images are going to be, we are very good results.
+1:20:29Okay.
+1:20:30So now you see here a yellow V8 model I have applied.
+1:20:33Yeah.
+1:20:35Yellow V8 object detection.
+1:20:37You see here exactly object detection is done and it is a .
+1:20:40So the confidence value over here is 0.6.1.
+1:20:42So the confidence value over here is 0.78, 0.84.
+1:20:47So see here, bus is represented in other color.
+1:20:52Okay.
+1:20:53Represented in a other color.
+1:20:55Okay.
+1:20:56So like this around three classes are there.
+1:21:00But in our prediction, five classes are there.
+1:21:02Maybe somewhere.
+1:21:03Yeah, see here a bike, we are unable to draw the bonding box.
+1:21:07Like that.
+1:21:08If I am training it for more time, then the bonding box will get for this time, for this bike.
+1:21:15Okay.
+1:21:19So this is the detection objects.
+1:21:23How many objects are there with expected car?
+1:21:26Previously we have seen the table rate.
+1:21:3025% is there and 25 objects.
+1:21:3225 objects are there and buses are some 2, 3 like that.
+1:21:36Are there.
+1:21:42Okay.
+1:21:44So next cement segmentation.
+1:21:48This is the semantic segmentation results.
+1:21:51Okay.
+1:21:52So what are the class, what are the objects are there?
+1:21:55For that objects are going to be drawn the
+1:21:58separate segmentation is going to be done.
+1:22:01is going to be done but here you see here all are aligned one by one so that's why all
+1:22:07will consider as a one class but in the instant segmentation what will happen both are also
+1:22:13separated over here three are clump together but here three are going to be
+1:22:19separated we'll see that in the instant segmentation so yeah this is a
+1:22:25semantic segmentation overlay and this is the yellow weird instant segmentation
+1:22:31Okay, see here, instant segmentation, separate, separate object detection bounding boxes has been drawn.
+1:22:39And next, the last one is the combination of all.
+1:22:44This is the masking point of it.
+1:22:47We'll use the different mask to draw the mask on one object only.
+1:22:52So here, car one, mask, one mask, here mask, two, mask, three, mask.
+1:22:57Okay, so like that, we can use plenty of mask.
+1:23:00plenty of masks so that we'll draw the particular vehicle.
+1:23:05Okay, in our bomb blasting time in YouTube TVs,
+1:23:12this is the person like that one draw one round color circle will draw.
+1:23:17So by using this type of maskings we can do.
+1:23:20We can use this techniques and we can draw the bounding box or circle on the particular object.
+1:23:26Okay, so these are the, this is the entire one.
+1:23:29the entire one. So original image is this one. So this is the cap percentages with
+1:23:342.14% among all the cars and this is the yellow V8 object reduction results and these
+1:23:41are the semantic segmentation results. So this is the semantic segmentation but here
+1:23:46it is in same segmentation. We have the we have wherever it is required there only we
+1:23:52have drawn the are identified with the separate separate segments. So
+1:23:59among all that one so we can call a perception pipeline like classification what is in the image
+1:24:07object direction what and where so like what car is where at the back end of the image like
+1:24:14semantic segmentation what is every pixel and instant segmentation what of what which
+1:24:20object is which that information we'll get from okay so let's back to the class
+1:24:29No, no, no, no, no, no, no, no.
+1:24:59Yeah, so are you able to see my screen? Can anybody confirm? Madam, are you able to see my presentation?
+1:25:14Are you able to see my presentation?
+1:25:18Yes, sir, it is visible.
+1:25:22Yeah, fine, thank you.
+1:25:26Okay.
+1:25:27So, sir, right now the collab file is visible, sir, the presentation is not visible.
+1:25:32I just want to confirm you this.
+1:25:57Yes, sir, right now the presentation is visible. You can put in a full screen mode, sir.
+1:26:01We did. Yeah.
+1:26:04Right.
+1:26:09Yeah.
+1:26:13So these are the stages we have covered in co-lab, image crossing,
+1:26:18image crossing convolution layer, reload and pulling.
+1:26:23Okay, so after this one, we can get...
+1:26:26get the object where it is there, which type of class is, those things we can get.
+1:26:33I will share this collab link also.
+1:26:35And someone asked about the which type of image size we have to use like that.
+1:26:40No, we won't take our personal one, but whatever the data set, for example, here it is a
+1:26:45kitty data set.
+1:26:46If it is having one zero to four by one zero two four image size, we will restrict ourselves
+1:26:52to one zero to four by one zero two four because all the images in the kitty data set,
+1:26:56in one size only but if you are go whatever the model you have prepared on the
+1:27:02kitty data set okay if you are taking the same model on the other data set for
+1:27:08example here some uh uh uh ramo data set okay so it is around the six uh 24 by 624 image for
+1:27:18example there the issues will come images mismatch sizes mismatch as like that so that's why
+1:27:24there we have to restrict our model to one image size whatever the image size you fix it okay
+1:27:34for example if it is uh one zero 24 by one zero two four image size is for your model okay
+1:27:41whatever the input data set in input image is coming if it is the same no issue if it is small
+1:27:47then we have to zoom it if it is more then we have to resize so that operations we have to do
+1:27:54okay so these are the some public data sets for add-offs
+1:27:58kitty data set and ddd like a video point of view
+1:28:02uh i mentioned about lane detection rate so it has to uh go
+1:28:06continuously so there bdddd 100k dataset is very useful
+1:28:11yeah i know here i mentioned like a lane detection traffic signs and object
+1:28:15detection okay so this is the combination of the sensor so this ktt dataset is a
+1:28:21combination of camera and radar data sensor
+1:28:24and nuisance is the combination of camera, radar and radar and this is the Arpan
+1:28:32Street View city-s okay next A2 D2 is a sensor vision and object detection combination
+1:28:40of camera, radar and radar okay so based on your application we can download those
+1:28:45all our open source datasets we can download any dataset and you can upload any dataset and you can
+1:28:52apply okay so these are some key characteristics of Adap datasets like
+1:28:59comment sensors are data set and the diversity in the weather is there in our
+1:29:03data set in the this type of data sets or diversity is there and it supports
+1:29:09object detection lane detection unit sensor sensor because these
+1:29:16data sets only we can use for radars if you are going for radar remote sensing
+1:29:21those techniques won't use full in type of uh in this type of object detection
+1:29:30point of okay so examples of A task using this types with using these data sets are
+1:29:36vehicle detection very important pedestrian very very important traffic signs sign sign
+1:29:41recognition sometimes the police a traffic police will use uh will work manually rather than
+1:29:51automatic that is one major problem and the lane detection yeah some most of the
+1:29:56the now most of the indian roads are mark mark correctly and the semantic
+1:30:03segmentation 3d object detection sometimes 3d object detection especially using the
+1:30:08ladder point of view uh 3d is going to be come so all these are going to be rectified
+1:30:15using these data sets okay now so the main motto here at
+1:30:21know what we did is the object detections has been done successfully now after object
+1:30:27detection what you have to do for example a car is coming near to you okay object is
+1:30:32identified it is very near to you as mentioned by radar then what you have to do
+1:30:38immediately we have to apply the break okay so those techniques we'll discuss now
+1:30:43so these are these some eight critical address functions we will discuss about two to three main
+1:30:51functions like AAB automatic emergency braking and next the adapter cruise control
+1:30:57and the lane keep assistant lean departure warning blind spot detection traffic sign
+1:31:02recognition parking assistance and the driver monitoring system among all these nowadays
+1:31:08can anybody tell sir in my car if possible if not no issue i will continue uh maximum
+1:31:15aAB in some of the cars it is available parking assistance also in some of the cars it is available
+1:31:21from 2027 onwards in a truck's driver monitoring system is there like driver drowsiness
+1:31:27if the driver drowsiness is detected detected then the vehicle automatically will go and stop
+1:31:36side of the road okay that is a major requirement from nestay onwards okay so these are
+1:31:46the things uh there in our edas features
+1:31:51okay so now this is the automatic emergency braking so here you see major three types are there okay
+1:31:59so yeah so this is the warning and brake assistant and so when we are going
+1:32:06near to the uh uh uh in front vehicle then brake assistance will be there or warning and automatic
+1:32:17break if you are going very near then immediately if it is a very nearer
+1:32:21near then automatically a sudden brake is going to be up okay so that ranges
+1:32:27are over here like vehicle targets if it is up to 200 km per hour up to 80
+1:32:32up to uh cyclist up to 80 kilometer per hour but here whatever the sensors whatever the cameras
+1:32:38are going to be give a different different frequency uh point of view but here for forward
+1:32:46one we will use the radar and the two the sound
+1:32:51seven mega H frequency we will do okay so this is the automatic emergency
+1:32:58breaking concept uh when the vehicle is 60 kilometer per hour the
+1:33:03when the radar detection range is 70 meters a front point of view and the
+1:33:08detection point are predicted time to collision 1.2 seconds then a driver reaction is
+1:33:131.5 second okay so this detection we have to do in a
+1:33:19very good point of you okay so if we without AAB with AAB so without AEB
+1:33:26no intervention driver misses the 1.5 reaction window but in AAB it is a 1.2
+1:33:34and full breaking automatically so collision is avoided collision is
+1:33:38happened with only 0.3 seconds duration so here one of the image I'm going to play over here
+1:33:48with respect automatic emergency baking so here they mentioned about four types of
+1:33:54variants in AEP you please see i will play it for two times
+1:33:59times
+1:34:18I don't know.
+1:34:48Okay, so this many types are there, car to car cyclist junction point of view and when
+1:34:59our vehicle is coming back, this AED will help us to avoid the collision.
+1:35:10Okay, so these are these some sensor inputs and the AAPE.
+1:35:16Here, whatever the sensors we have.
+1:35:18we have used all the sensors here I mentioned about in my diagram but we can keep
+1:35:28all type of the sensors here you see here I kept a radar optional ultrasonic sensor I
+1:35:33Amu sensor cold speed sensor and steering line okay so all sensors are going to be
+1:35:40come into one picture but here to do our methods we can operate
+1:35:48play on the camera images for example whatever the yellow model we have used okay so that
+1:35:56is a camera based like image image point of view okay camera only can give images so when we
+1:36:03have an image okay that bonding boxes can be drawn by using this methods like open CV model
+1:36:10yellow V8 faster RCN and single shot detection lane net scene so by using this
+1:36:17models we can draw the bounding boxes on the objects okay next the radar
+1:36:23whatever the radar data set we have on the radar data set we can apply this many
+1:36:31models to identify the particular detection okay so among all this one
+1:36:38Kalman filter is the major one with respect to radar and the later point of view
+1:36:43also as it is having a TD dimensional point of view max
+1:36:47some voxel net everybody will use with respect to radar point of it and like
+1:36:53camera a ladder issue ladder identification of the object in ladder is very difficult and the
+1:37:03human also cannot understand very clearly but this is the huge information when
+1:37:08compared to camera all okay so working on a ladder in coming days is going to be a
+1:37:13crucial one next vehicle state point of view
+1:37:17motion point of you so that we will go for IMU based or extended column
+1:37:22filter methods we will do so these are the some sensors and their algorithm to detect the
+1:37:31objects okay so the main flow is like a raw image
+1:37:35bonding boxes radar targets radar code and object pollution and this is the
+1:37:43ACC method like one of the
+1:37:47our core ADOS PICS is the one of the major one
+1:37:53adaptive cruise control so the main function is maintain set speed while
+1:37:59automatically adjusting the adjusting to save falling distance from preceding
+1:38:04like if the vehicle you are going very near to the other vehicle okay it will slow
+1:38:10slow down when you are crossing the particular vehicle then
+1:38:17our call will automatically increase the speed okay so that is the advantage of
+1:38:22this one so here you see the target detection and tracking the path prediction
+1:38:27gap control logic so if your gap between each and every car is goes on increasing
+1:38:34then we can increase our weight speed of the weight okay so that gaps can be see over here
+1:38:41okay so some standard ACC point of view 32 200 kilometers speed range which it can work
+1:38:47and there are no stop-and-go point of view but in a full speed ACC it is
+1:38:54stop-and-go is there and the navigation point of view also it is there and with respect
+1:39:00to that what we call a CEA level is mentioned in the tabler car and this is the one
+1:39:08of the major four edas feature BHD blind spot detection okay so in the blind spot
+1:39:17now you see here wherever we have okay whatever the sensor it is we have
+1:39:26have to we have to see the range of the detection zone okay so here I
+1:39:34mentioned about 32 50 meters behind the vehicle okay or plus or plus or minus three
+1:39:39from vehicle side okay so that is the spot I have mentioned if any thing
+1:39:47comes in my spot at 360 degrees then all my things are going to be
+1:39:54alerted like warning type LED indicator inside a mirror is going to be activated
+1:39:59audible alert like sounds can come be come into the picture and lane K
+1:40:04position is going to be coming to the picture so now you see here in the BHD
+1:40:08extension features there are the few uh features are there Blaine spot detection so here
+1:40:14the vehicle is going to be detected
+1:40:17a rare corner radar is 24 gig me heads and based on that it will go the speed
+1:40:24more than 10 kilometers per hour and next when we are talking about
+1:40:29RCTA point of view that is the major one like rare cross traffic
+1:40:36elect where once cross trafficking when reversing when going print those things traffic
+1:40:44cross trafficking alerts are going to be a cover in this one and the lane
+1:40:53change assistance alert is going to be done but all these are going to be
+1:40:59RGT and LC are going to be work on the radar point of view okay and next one is
+1:41:07the break attention actuation from a decision to WAKILA as I mentioned
+1:41:13the earlier perception visual detection decision and actuator okay so
+1:41:21whatever the AIM model we use whatever the data set it is at the end of what we
+1:41:29have to what we have to what we have to get is a vehicle should stop or else if is
+1:41:35a ACC then stop for a sometime let the vehicle cross and then increase the speed like that okay so
+1:41:42those are going to be done come like this so camera is the one next canvass
+1:41:49it is going to be connected using the internet cable and there has domain controller
+1:41:53whenever it is a pedestrian if it is a speedbacker then immediately whenever
+1:42:02the type of objects are coming from the object immediately
+1:42:05domain is going to be control the waker if it is possible a brake is going to be
+1:42:11apply okay if it is not a controlling part if it is a ACC part okay then we'll
+1:42:19keep a one algorithm point of you okay you are you're there in between near to the
+1:42:25vehicle okay with respect to some metro point of view okay at the 0 to 10 if 10 is
+1:42:31cross then you can increase the vehicle speed from from existing to the future one okay those
+1:42:40things we can take as the conditions base okay so a decision is you
+1:42:47then control unit and a brake control unit electronic stability control and the ABS
+1:42:53control electro hydraulic booster okay so these things are going to be
+1:42:58help and here the algorithm is going to be pre a crucial role okay so to do this
+1:43:04task these are these some safety standard and control algorithms we are using however
+1:43:10previously I mentioned about some YOLO method or pixel-based or some extent like
+1:43:15Kalferra Kalman filter however we have used to the algorithms with respect to A similarly
+1:43:21here some of the safety standards and control are done okay so some auto fair and
+1:43:28ISO 26-262 and the tan fd a flex ray a Ethernet PAD and the model predictive
+1:43:36control which is the major one and the ABS and the EASC so these are
+1:43:40be some techniques whenever the we are going to get the object from the
+1:43:45AAM model this alter them control algorithm if we play crucial room to control
+1:43:52the vehicle means immediate stopping or reducing the speed okay so here some of the
+1:44:00braking stages with respect to the control algorithm like a forward collision
+1:44:05warning partial braking pull braking as I mentioned okay
+1:44:10base run the input are from the target will apply okay so there is
+1:44:18there is a one small example event I mentioned over it though so here the way
+1:44:2260 km per hour speed I am going time to collision is 1.1 second brake
+1:44:28pressure is 110 and the deceleration is minus 8 then stop speed distance is
+1:44:35going to be clear to be 30 meter okay so like this we
+1:44:40can reduce the vehicle speed yeah so these are the some safety standards
+1:44:48with respect to Indian 1 IS4 2 206 is a international standard for
+1:44:57electrical and electronic system safety on in roads addressing risks from
+1:45:03hardware failures and software failure okay so here some of the lower list to
+1:45:09higher risk okay these are the mention one and here the concepts are going
+1:45:15to be the system hardware software okay if it is a hardware hardware one then we'll
+1:45:22talk about this left side design hardware design component selection if it is
+1:45:29the right side then hardware integration sensing if it is a key delivery
+1:45:33safety mechanism so these are the things are very useful when we are
+1:45:39are dealing with type of applying the brakes these standards we have to use
+1:45:45in a very good manner and you see here ABCD four levels are there those are with
+1:45:53expected to the automatic safety integrity level okay so this film are very very
+1:46:00important and this is the Indian OEM SEDAS requirement of management
+1:46:09As I mentioned earlier at the end I will show which type which car is using
+1:46:19producing which SE level okay so OEM so original equipment
+1:46:27manufacture is the TATA one in the Tata one up to level one and level two it is going
+1:46:35okay so that is a Tata edda's food okay so
+1:46:39So again I'm repeating somebody may have a doubt like what is SAV like society of
+1:46:45automotive engine okay so original equipment manufacturer means OEM okay so in here
+1:46:53what is the representative feature okay so here some AEB concept is there and
+1:47:00the traffic sign recognition is there and the lane detection
+1:47:03warning is also there in the 11 and level of the Sata cars the car's in the car's in the
+1:47:09Tata or so harrier safari okay punch and punch EV vehicle okay and we in the
+1:47:18Mahendra right now Mahindra is they kept ad off in SUvv 700 HV 300 HV 3HO B East East
+1:47:29is these these all of vehicles outside everybody is there but there only L2 model is
+1:47:35there L2 means A EACC okay
+1:47:39So sometimes this will this will very very useful when driver unable to see the
+1:47:48as a very very minute level okay object is coming here at that time this adage will play
+1:47:55crucial will apply immediately without a driver concept okay so if the
+1:48:01when this adage is in an activated mode okay so next the Marthi Suchki in the
+1:48:06Marthi Suchki only Vitar and Victoria
+1:48:09vehicles have this adders in level 2.m. Next to Honda India,
+1:48:15Krita when you lineup 5 or have this deployment, that to up to L2 level only.
+1:48:22Next the Kia, Seltos, New Seltos, Connets and Sairos are have L21,
+1:48:28mention by this special feature okay rare cost, traffic assistance, smart, stop and go
+1:48:38So as I mentioned, when the vehicle is coming near to you, then what decision we
+1:48:43have to take, we have to slow down, after one distance we have to increase the speed of the
+1:48:49vehicle, those can take in this L2-19.
+1:48:53Okay, next MG, so Ashtar and Gloucester and Windsor, these vacants have up to level to SAB model.
+1:49:01Okay, so these are the Indian OEM one manufacturer have,
+1:49:08So these are the some references with respect to whatever we have covered
+1:49:21the SEPA and we have used to be some later concept results from our papers and if
+1:49:28we have time we can go through our papers also yeah so if this I will conclude the class
+1:49:36so still be a better
+1:49:38I want to spend time the question required.
+1:49:42So if you have any questions, you can please ask.
+1:49:46Madam, is it fine, Madam, 8 minutes I left for question.
+1:49:50Yes, sir, absolutely.
+1:49:52And meanwhile, I'll be raising the feedback poll also, sir.
+1:49:55And students, if you have any queries regarding today's session, please do mention in the chat
+1:50:00box, sir, we'll take the queries from the chat box.
+1:50:03I am.
+1:50:08I'm actually pointed as close control.
+1:50:20After applying, you are doing completely.
+1:50:23Yeah, yeah, yeah, under percent.
+1:50:38Yeah, yeah, so that's why, as I mentioned, about the data sets, okay?
+1:50:54Maximum, we will go with the, with respect to a level, okay, at all of that's level.
+1:51:00As I mentioned, the Honda 1st, okay, as I mentioned, the Honda one, okay, our level, okay, or, as I mentioned,
+1:51:07or here point of view, okay, they, in their level, only traffic sign recognition is
+1:51:14here, only traffic sign recognition is there.
+1:51:16So they trained the model with traffic sign recognition.
+1:51:19If it is some lane detection, okay, line following detection, there they may fit.
+1:51:26Okay, so what level you are going?
+1:51:31At that time, the datasets are going to be increased.
+1:51:37Yeah, I will share the fuller notebook.
+1:51:50No, here we are talking about autonomous systems when we are talking about the autonomous system,
+1:51:54when we are talking about the core features of the autonomous system, especially
+1:51:58AED, ACC, and blind spot detection, traffic sign, recognition.
+1:52:04Those are the main features of the ADAS.
+1:52:06of the address.
+1:52:07So that's why there I have covered the main concept.
+1:52:11And here, whatever the break you want to apply, okay?
+1:52:17So training model, like AAML CV model, training is very, very important.
+1:52:23If you are not putting more concentration on training, okay, then object detection is not going
+1:52:30to be done in a clear way.
+1:52:32Okay, then applying the break.
+1:52:35We won't apply the brake.
+1:52:36if the object is not detected.
+1:52:38So we have to put more concentration on the training, A&ML concepts.
+1:52:43If the accuracy is very good like more than 95 to 97, okay, then accuracy is good means, then object is going to be detected
+1:52:53clearly whatever the background or diversity in the background.
+1:52:57Then automatically breaks can be applied.
+1:53:00Okay, so we have to put more concentration on A&ML concepts.
+1:53:05Conscience.
+1:53:06These models are usually in autonomous technology.
+1:53:16Sorry, these are not an algorithm.
+1:53:19The DL models, deep lending models we can use, or machine lending models we can use.
+1:53:24Here I mentioned about the yellow models, right, a yellow detection model.
+1:53:29We can use for object detection.
+1:53:35Yeah, yeah, one of the, one of the person mentioned about, sir, in India,
+1:53:49scenario, implementing these errors is very, very deep, like that.
+1:53:52So that is the reason.
+1:53:54So when the sudden objects are coming, okay, without bothering about the traffic experience,
+1:53:59without thinking about the, following the vacant, okay, so there are a few,
+1:54:05are compulsarily available in India.
+1:54:09So those cases, this L2 will be used to.
+1:54:13For example, in one of the case I mentioned about traffic signals are not there,
+1:54:18only police person will do, manually, go, yeah, come, like that, okay.
+1:54:23If that says this adorce is going to be trading,
+1:54:26so that's why this address is going on increasing slow.
+1:54:30Why not trying on videos than training on?
+1:54:34Yeah, you may this.
+1:54:35I mentioned about one data set, not BDD 100K.
+1:54:38Okay, so their line following is there.
+1:54:41Okay, so by using the data set, here, however, the images I have detected,
+1:54:47that output is goes on, going like a tip on smile models will come.
+1:54:53So like that, the object detection is going to be continues in video.
+1:54:58So data set is there, we can do, we can work.
+1:55:01We have already worked on it also.
+1:55:03So we will not be used.
+1:55:04not be using any LLM models.
+1:55:06Yeah, sometimes we'll use LLM, yeah, turn on the vehicle, so that type of actions we can do.
+1:55:13Yeah, recently one of our robot, yeah, come along, walk with me,
+1:55:19yeah, rotate the speed, increase the speed, so those LLMs we can do.
+1:55:23Action based.
+1:55:34Guys, please give you a feedback for your poll and if you have any other queries, please put it in the chat box.
+1:56:04Thank you.
+1:56:34Thank you.
+1:56:41Thank you, sir.
+1:56:43Can I end the session?
+1:57:04and the co-lab shortly, Madam.
+1:57:06Sure, sir, definitely.
+1:57:08Thank you for your names.
+1:57:09Thank you guys.
+1:57:10I had a very good interaction section and the questions also very, very good.
+1:57:15So I'm very happy.
+1:57:17Thank you, madam.
+1:57:18Thanks for giving this opportunity.
+1:57:21Thank you, sir.
+1:57:23Thank you, everyone.
+1:57:24You can leave the meeting, guys.
+1:57:26Thank you.

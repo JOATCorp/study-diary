@@ -1,0 +1,734 @@
+0:00Very, very good afternoon.
+0:16Can you all see when you have me, my dear, friends?
+0:23Good afternoon, good afternoon. How are you all?
+0:27I hope you all are doing great, dosto.
+0:30Thank you.
+1:00Thank you.
+1:30Okay. So, how many of you have gone through the agenda and how many of you have attended the past sessions? That's more important.
+1:46Have you guys attended the past sessions?
+1:59Okay, great. So, let's get started. So, let's get started, do so. Okay. So, today we'll continue with the discussion on pandas.
+2:23Okay, we'll understand various operations.
+2:27Okay.
+2:29grouping and etc okay so are you guys super duper ready and excited for it to get started
+2:59Okay. Okay. So let's start the session with some practical question.
+3:14So let's say you have a class. Take aware there are 500 students. Okay, we have 500 students in a class. Okay. We have 500 students in a class. Okay.
+3:29Suppose I want to know which students has, which all students have schooled more than 80 marks. Is there any way I can figure it out?
+3:59Thank you.
+4:29Thank you.
+4:59No, up to these, no, if condition or group by.
+5:04Hmm.
+5:06Do you agree those? So it's really difficult for us to find the answer to find the answer manually?
+5:19It's very difficult. Okay.
+5:23Suppose I ask you who are the top of the top 10 students or what is the average? I ask you who are the top 10 students?
+5:25or what is the average score of the entire batch?
+5:55Thank you.
+6:25Thank you.
+6:55No, we can't.
+7:25So we need some way so that we can aggregate and we can perform group level aggregation.
+7:31Okay. So this is the motivation for this is the motivation for today's session. Okay? So let me share one data set with you. Please have a look at this data set once.
+7:55Okay, please have a look at the columns here.
+8:25Please enlarge. Okay. Yeah. I will get this data set because we'll be learning some really cool concerns with these.
+8:55Okay. Okay. Sure. Now, suppose I want to see the number of rows and columns that I have.
+9:25dot head, what were students dot head to?
+9:55Okay. It will give me first five rows.
+10:14Suppose I do students dot shape 10 comma seven. Okay. So there are 10 rows. We have 10 rows and we have seven columns.
+10:2810 rows and seven columns. Ten rows and seven columns. So 10 comma seven.
+10:44Suppose I want to see what are the different columns that I have. Give me a second, guys. There is some call.
+10:51Okay. Yeah. Suppose I want to have all the columns. So I have something called students dot columns.
+11:07Okay. And I will get a list of all the column names.
+11:14Take a list of all the column names. Okay. Are we good so far? Basic things, basic checks are done because then we'll move on to advance.
+11:44Okay. Okay. Now, suppose I want that only give me those students who have scored more than 80 marks.
+12:1480 marks. How will you do this?
+12:44Thank you.
+13:14students.
+13:21Students marks greater than.
+13:44Thank you.
+14:14Thank you.
+14:44Very good. So I will simply say students and within that, instead of indexing, I will put a condition,
+14:55students, marks are greater than 80. So specifically only those students
+15:06will get filtered who follow this criteria. Is that super doca clear the so. Does
+15:16this make sense?
+15:19Yes.
+15:20Okay. So we need to solve many such questions, guys. Okay. Now, so we need to solve many such questions, guys. Okay. Now, if we were not, we need to solve many such questions, guys, okay? Now, if we were not,
+15:50dealing with pandas, do you agree that this would have been really difficult for us to write
+15:54in Python? We would have used loop. Then we would have put a if condition. And the ones who are
+15:59satisfying the if condition, we would have taken them. The ones who are not satisfying, we would have
+16:04excluded them. That's how we would have done it. Okay. But here we can directly write it instead of
+16:11indexing it. But can someone tell me how does it work? Like, how is this internally working?
+16:20Thank you.
+16:50Thank you.
+17:20Very good.
+17:50a condition. Okay? Let's say when I put this condition, what actually happens is for each row,
+17:57it is giving you a bullion value. It is row. Okay. It is looking like column, but it is for each row. Okay. It is
+18:01looking like column, but it is for each row. Okay? True, false, true, false, true false,
+18:07depending on whether the criteria is getting satisfied or not. Okay. Then when you pass this,
+18:16when you pass this inside the data frame,
+18:20It only gives you those rows where it is actually true.
+18:26Otherwise, those rows will not be filtered.
+18:29So, is it clear?
+18:50Okay.
+19:05So then that's why when you pass it over here, it only gives you those rows where the condition is getting set to two.
+19:20Okay, okay? So here is the question. How will you write the code for this? I want you to write the Pandas code for this. Okay, please write the Pandas code for this.
+19:50Thank you.
+20:20Okay.
+20:50So, students of marks equals to equal to 88.
+20:58double equals to is for equality checked.
+21:01So there is only one such student named the Rohan whose marks are exactly equals to
+21:078.
+21:12I hope you got the point.
+21:14I hope you got the point. I hope you understood this.
+21:20Hmm, very.
+21:27Let's go one to go one level up. Ready to go one level up?
+21:37Ready to go one level up?
+21:49So now, let's go to one advance level up.
+22:19Thank you.
+22:49Thank you.
+23:19Thank you.
+23:49So do you agree that here the filtering is happening on a column, okay, on the marks column and we are deciding
+23:58and we are deciding that we need specific rows from the database?
+24:05Do you all agree? After performing filtering, we are selecting data from the database.
+24:09We are performing filtering, we are selecting data from selective columns.
+24:14Does that make sense to you those?
+24:44Okay.
+24:53So we specifically want the names and marks of the student who are scoring above 85.
+25:08So data equals to students, okay?
+25:13Okay. And students of marks, actually that means capital. Mark is above 85.
+25:27Okay? It's greater than 85. And within that we want selective columns. Which columns? We want the
+25:35name and we want name and marks. We want name and marks. We want name and marks. We want name and marks. We want name and
+25:42Name and Marks.
+25:50Again? Shallow. Why is this code or not working?
+25:56Can someone point out the mistake here that we are doing? I know that that is a mistake,
+26:01but I want to see what is that mistake.
+26:12double bracket okay let's put double bracket here still not a solution
+26:42guys, if we are using this syntax, if we are using this syntax, we have to use
+26:50lock. I hope you agree. Okay? If we are using this particular syntax, okay? We need to make use of
+27:06the concept of log. But if I break it down into two parts, if I first select,
+27:11If I first select only the relevant rows, let's forget about all this.
+27:19Okay. Okay. So I have this data. Now within data, if I put selective columns,
+27:41which are name and marks. By the way, it is names or name, name and moms.
+27:57Then I will get the exact required answer. So does that make sense to you all those talk?
+28:09Does that make sense to you all those talk?
+28:11makes sense to you all those. Come on. If yes, say yes, if no, say no.
+28:18But we should, we all should be on the same page.
+28:41Thank you.
+29:11Is this clear, first of all, give me a quick yes or no, before I proceed forward.
+29:41Try this out. Try this out and share the co with me on Tauwagam. Oh, sorry, unchecked.
+29:51Share the code with me on chat.
+30:11Thank you.
+30:41Thank you.
+31:11And, okay, which and will you put here?
+31:14Many of you are putting here?
+31:30Is it working?
+31:41It's not working, right? How many if you have it worked or not working right?
+32:11It is not, right? It does not work.
+32:15So, okay?
+32:27So, guys, whenever you are having multiple conditions in the filtering, you will separate the
+32:37representation of the operator like the and or or that way. Okay, very good. Yes, some of you have written correctly. Okay? So data equals to students and within that. Okay? So, data equals to students and within that, we have two conditions. Marks above 80 and attendance above 85. So let me print the student's data. Here is the student's data.
+33:07So marks above 80 and attendance above 85.
+33:14Okay.
+33:15So we will put this bracket and I will put students of marks greater than 80 and
+33:30Attendance greater than 85.
+33:38Okay, I don't have to write anything apart from this.
+33:43Okay?
+33:44This is subvation.
+33:46Can you manually check?
+33:51If this is working as expected.
+33:53Thank you.
+34:23Thank you.
+34:53Thank you.
+35:23So please, so please, okay, okay, okay, yeah.
+35:39This is sample, okay, yeah.
+35:40This is a sample data. You can also create data from this.
+35:44data set from this.
+35:51I've shared it, guys, okay?
+35:53You can also create data set from this.
+36:14Thank you.
+36:44Okay, are you on the same page so far,
+36:55Give me a quick, yes or no?
+37:01Before I proceed.
+37:02Are you understanding that whenever you are putting two conditions, you cannot put this and
+37:10let me that whenever you are putting two conditions, you cannot put this and let me write that so that whenever
+37:13you come across.
+37:14that error, it reminds you.
+37:16So this and is not allowed.
+37:19Is that clear?
+37:21This vala and is not allowed.
+37:25Please remember that.
+37:27My dad is too.
+37:32My date is too.
+37:33Please remember that.
+37:34So.
+37:50Okay.
+37:52Now, I want the people who have some, by you guys, is it fine if I keep this error here, so that whenever you come across this error here, so that whenever you come across this error, you are aware, you are aware.
+38:03you are aware of it okay yeah
+38:10I want you to share the code for this who are from either CSE or IT department any of these two
+38:17departments
+38:33You know,
+38:35Thank you.
+38:37Thank you.
+39:07Thank you
+39:37this or this very.
+39:45And when we want to use or we will use the pipe symbol we will use the pipe symbol.
+39:49Again, we will use the pipe symbol.
+39:53Okay.
+39:56We will use the pipe symbol.
+39:58Pipe symbol.
+39:59Pipe symbol means vertical.
+40:01So here both the filters are on department.
+40:06Okay.
+40:07So students, okay, this or this, okay?
+40:16So students of, what is the name of the column?
+40:24Branch.
+40:30If branch is equal to IT, or just simply copy it.
+40:36Our branch is equal to CAC.
+40:44Make sense?
+40:47So these are the students who are either from IT or from CAC that we have filtered out.
+40:53Are you on the same page or from CAC that we have filtered out?
+41:05I hope there no doubts.
+41:35So, please show again the code written.
+41:41Okay, here have a look.
+41:42So this pipe symbol works as an or.
+41:45The M percent symbol works as add.
+41:48Okay, both are different.
+42:05Let me know once you guys are done, then we'll proceed forward.
+42:35Thank you, sir. Okay, no worries.
+42:40Super clear.
+42:42100% super clear.
+42:46So let us.
+43:02So let's go.
+43:03So let's proceed forward.
+43:04So let's proceed forward.
+43:05Let's say how will you solve this?
+43:20You have to exclude the students who are from the ECE department and you have to print the details of the remaining students.
+43:29Give me a hint.
+43:32How will you do this?
+43:34Thank you.
+44:04not equals to very good.
+44:18So there are many ways.
+44:20One way is that you can put all the branches one by one separating by and or or condition.
+44:26If you want to put all the branches except for the ECE, will we put and or
+44:34or around them.
+44:56We will say this or this or this or this or this.
+45:01We'll put a or this or this.
+45:03We'll put a or a or condition.
+45:04we will put a or condition.
+45:15But rather than that, isn't it easy to just say not equals to something?
+45:21Rather than this or this or this or this so many things, okay?
+45:26I can simply put not equals to something.
+45:30That is way much more easier for me, okay?
+45:33So I can say students.
+45:34of students, branches, branch is not equals to ECE.
+45:47Okay?
+45:50So every branch, a student of all these students, apart from the ECE branch, does that make sense also?
+46:03In my quick, yes or no?
+46:33They're head of those two.
+47:03Okay.
+47:16Okay.
+47:17So this is that the concept of not equals to consult into the picture.
+47:24Sorry.
+47:26Sol this question.
+47:29How do guys?
+47:30How many of you are really getting confidence?
+47:32How many of you are really getting confidence?
+47:33How many of you are gaining confidence over this topic?
+47:35Because I'm trying to give you as much different, different questions as possible
+47:41so that I can help you get confidence, okay?
+47:44This is a very interesting topic that everyone should understand.
+47:48Okay? Yeah.
+47:50Sure, very good.
+47:51I'm really happy if you are understanding this.
+47:54Really, really happy about it.
+47:57That two.
+48:03Thank you.
+48:33Hmm.
+49:03Mark and and okay.
+49:06So how many few are using and between two conditions which is totally fine because that's what
+49:13Amzendki is, but I'll teach you mentors in the key.
+49:17I will teach you mentors in the key.
+49:20But are you all comfortable with the Amz Indigy?
+49:23The Am Zindiggy code is clear to you all?
+49:28Okay, okay?
+49:29Let me paste one of the students code.
+49:32This code is written by one of the students.
+49:38Students, students marks greater than equals to 75 and marks less than or equals to 90.
+49:44Okay.
+49:45If I run this, I'm getting error.
+49:48Okay.
+49:50I know why we are getting error.
+49:54Why are we getting error?
+49:58Because of this unnecessary.
+50:01Okay.
+50:02bracket.
+50:04Okay.
+50:05And M is capital.
+50:06Now, are we still getting error?
+50:20Can you see that?
+50:22We are still getting error.
+50:24Can you see that?
+50:26And can someone tell me the reason why?
+50:28Why are we still getting an error?
+50:31Why, why, why? Why this collaborate.
+51:01Condition should be clubbed.
+51:08Club in the sense?
+51:11Hmm.
+51:12First of all, you should have students here.
+51:16First of all, you should have students here.
+51:19Okay?
+51:21And second of all, I have told you this, I guess, multiple times,
+51:27that whenever you are writing multiple conditions,
+51:30always.
+51:31put individual conditions in brackets. Didn't I tell you this,
+51:36I still?
+51:37Didn't I tell you this?
+51:39Because now the same code is working fine, those though.
+51:43The same code is working fine.
+51:47Super clear, are those two?
+52:01Super-dipar hear those two.
+52:31Okay, but this is arms in the key.
+52:44Do you want to see mentors in the key?
+52:46So, do you see that we are repetitively writing student marks
+52:50because we want to put two conditions on it?
+53:01So that's why we are repetitively writing it.
+53:06We are repetitively writing students marks, students marks so that we can put a filtering
+53:13condition over it, okay?
+53:15But, but, but, but I have a second syntax.
+53:19Do you want it?
+53:20Where you will have to write students marks just exactly once.
+53:26Do you want to see that?
+53:30Obviously, yes, right?
+53:33Sorry.
+53:35So students, there's very few people know, by the way, students marks and there is something dot between, dot between.
+53:49Okay?
+53:50And this is inclusive.
+53:53This dot include, dot between is inclusive.
+53:59Okay?
+54:00of all, can you confirm if we have got the exact same answer by both the approaches?
+54:08Can you all observe that?
+54:10Exact same answer, hey guys.
+54:13Wow, someone is saying, wow, oh, wow, oh wow, right?
+54:18Oh, wow.
+54:20Oh, wow.
+54:30Yeah.
+54:58Yeah.
+54:59Wow.
+55:00So I'm asking, sir, if you don't want 75 and 90 then.
+55:03Okay, let's say you don't want 75 and 90.
+55:07They are exclusive.
+55:08What could you do?
+55:09I have the answer in my mind, but I want the answer to come from you guys.
+55:16How can we do that?
+55:30between 76 and 90
+55:3989
+55:41very good, very good, very good, very go,
+55:44okay?
+55:45Can I see you will exclude them
+55:48by by moving one one one condition here and there,
+55:53one limit here and there, okay?
+55:55So if you want 75 to be excluded,
+55:57you will improve starting from where?
+55:59starting from where?
+56:01If 75 has to be excluded, you will include starting at 6076.
+56:07And if you want to exclude 90, you would go only till 89.
+56:14Is that clear?
+56:16You will go only till 89.
+56:19So here to clear, friends.
+56:21Here to here, okay, clear, is my dear, those two?
+56:28100% clear, hi-ka.
+56:36Is this clear, my dear, friends?
+56:38If any doubt, please, let me know.
+56:58Give me a yes or no.
+57:28Thank you.
+57:58Okay, let's go ahead to the next question.
+58:05Okay.
+58:06Okay.
+58:07Do you want to the next question?
+58:11Uh, okay.
+58:16Do you want to mentor Zendigui for one more thing?
+58:19I have mentors in the key for one more thing.
+58:22Hmm.
+58:23Wait, let me actually give you
+58:27actually give you Mentos Zendigui logic. So we have this data, right? Okay.
+58:34Okay.
+58:35Okay. Students who students who study ours are either four, five or six.
+58:53Chalo.
+58:55Only those students who study ours are either four, or six.
+58:56hours are either four or five or six. I want to see how will you write the code for this?
+59:02And then I will tell you some mentor Zendagi logic.
+59:26Thank you.
+59:56Between, between between, between, between, between, between, what about others.
+1:00:26Thank you.
+1:00:56Thank you.
+1:01:26Thank you.
+1:01:56Very.
+1:02:03Very good.
+1:02:26Okay.
+1:02:30Many of you are very, very smart.
+1:02:34What you have done is, what you have done is, what you have done is you have done students.
+1:02:42Students study ours.
+1:02:56greater than any sorry is dot between dot between ha ha you guys are very smart nice
+1:03:04four to six both are included right so many of you have done like this tell me yes or no
+1:03:11haven't you done like this?
+1:03:26Right? That's good. But can you tell me a case when it will not work? So suppose I smartly, because I'm your instructor, right? So I will go one step ahead.
+1:03:56and I will make it seven.
+1:03:58Then will this logic work that you have shared with me?
+1:04:03The between-ala logic?
+1:04:06Will the between-val logic work?
+1:04:09No, it will not work.
+1:04:26Thank you.
+1:04:56Will the between work? No, the between will not work.
+1:05:07The between code will not work.
+1:05:11The between code will not work.
+1:05:15The between code will not work. Why?
+1:05:18Because between works only in a contiguous segment. I hope
+1:05:24I hope you all are on the same page. Only where it is a contiguous segment between works. Otherwise, it doesn't work.
+1:05:54most basic approach which will always work no matter what or very good.
+1:06:04Separating three hours.
+1:06:07Do you agree?
+1:06:09This or this or this?
+1:06:12Sorry, why two hours?
+1:06:13This or this or this?
+1:06:15Okay?
+1:06:16So two ors are sufficient to filter three conditions, three checks.
+1:06:23this or this?
+1:06:27Okay?
+1:06:29But what is the problem with this?
+1:06:32Is it feasible for you to check for four, five, six, many, many such values, seven different values, eight different values?
+1:06:40Don't it be too much repetitive in nature?
+1:06:44Writing this again and again.
+1:06:48Won't it be too much repetitive?
+1:06:52Yes or no?
+1:06:59It would be right?
+1:07:03Someone is asking me, sir, we need Mentos Zindagi.
+1:07:07Right? We need Mentos Zindagi for it, right?
+1:07:11So we have a function called Is In.
+1:07:14Again, which is an alternative to writing multiple or conditions.
+1:07:20It is a very, very sophisticated.
+1:07:21very sophisticated way which pro uses which experienced people uses as an alternative
+1:07:30to writing multiple or conditions.
+1:07:38Is that clear those two?
+1:07:51Again, students of students of
+1:08:21study ours dot is in dot is in and here you provide a list here what you do
+1:08:34you provide a list here what you do here you provide a list of values that you have to check within
+1:08:39okay so let's say four five seven and here is the systematic code without writing unnecessary
+1:08:50numbers of odds. Can I have a quick yes? Mind blowing, right? Mind blowing? See guys,
+1:09:00first you should know how much hard work it is saving you and then only you will be able to appreciate it, right?
+1:09:20I hope you are able to appreciate this.
+1:09:24That isn't is saving you a lot of unnecessary, repetitive work.
+1:09:30Isin, isn't, isn't, isn't, is very easier than all, or, or, or, or, or, okay?
+1:09:36So let's do one thing, let's have a short break.
+1:09:39Until then, you can go through this much content.
+1:09:41And after the break, we will have some more in-depth discussion.
+1:09:46How is your experience so far, guys?
+1:09:48Because I hope that you're learning something very much.
+1:09:49that you're learning something very new.
+1:09:51And I'm trying to make it simple as always.
+1:09:53But I hope that you are understanding.
+1:09:55That's also important. Okay?
+1:09:57Okay, any doubts that I've missed by any chance?
+1:10:05Well, I have clarified everything.
+1:10:07Okay, so I've clarified everything.
+1:10:16So back at 318 shot.
+1:10:22Okay, please be back at 318 shot.
+1:10:26My dear, my dear, friends.
+1:10:27will continue from here.
+1:10:57Thank you.
+1:11:27Thank you.
+1:11:57Thank you.
+1:12:27Thank you
+1:12:57Thank you
+1:13:27Thank you
+1:13:57Thank you
+1:14:27Thank you
+1:14:57Thank you
+1:15:27Thank
+1:15:29Thank
+1:15:31Thank
+1:15:33Thank
+1:15:35Thank
+1:15:37Thank you.
+1:15:39Thank you.
+1:16:09Thank you.
+1:16:39Thank you.
+1:17:09Thank you.
+1:17:39Thank you.
+1:18:09Thank you.
+1:18:39Thank you.
+1:19:09Thank you
+1:19:39Thank you
+1:20:09Thank you
+1:20:11Thank you
+1:20:13Thank you
+1:20:15Thank you
+1:20:17Thank you
+1:20:21Thank you
+1:20:25Thank you
+1:20:29Thank you
+1:20:33Thank you
+1:20:34Thank you
+1:20:36Thank you
+1:20:38Thank you
+1:20:39Thank
+1:20:46Thank you
+1:20:47Thank you
+1:20:48Thank you
+1:20:49And
+1:20:51you
+1:20:52and
+1:20:53you
+1:20:54and
+1:20:55you
+1:20:56you
+1:20:57Thank you
+1:20:59and
+1:21:01And
+1:21:02you
+1:21:03and
+1:21:04you
+1:21:05and
+1:21:06and
+1:21:07you
+1:21:08and
+1:21:09you
+1:21:10and
+1:21:11you
+1:21:12and
+1:21:13Okay, guys, are you back? Can you please confirm if you all can see me and hear me too?
+1:21:43Thank you.
+1:22:13Okay, ready to go ahead also.
+1:22:24Let's go ahead, let's go ahead, let's go ahead, let's go ahead.
+1:22:36Okay, okay, chalo.
+1:22:42Now I'll give you a problem statement and I will and I will not give you the answer, okay?
+1:22:48The answer you have to figure out yourself, okay?
+1:22:53Then I'll teach you something really cool.
+1:22:56Mentor's in the concept, so here is your another data set, products data set.
+1:23:03So it's very simple, you have product and you have their corresponding price.
+1:23:08Laptop Pro, laptop air, wireless, mouse, gaming, keyboard, laptop, stand, okay?
+1:23:12and the price is for each.
+1:23:15Now, my task is you have to filter out all those products.
+1:23:21Okay, so have you seen those feature?
+1:23:24Okay, when you're typing the, when you're typing or when you're looking for product,
+1:23:28and it keeps filtering at real time, wherever that is matching.
+1:23:34Have you seen that feature?
+1:23:36When you're typing for something, and on real time, it is filtering out.
+1:23:42as and when you are typing, as and when you are typing, it is filtering out at real time, okay?
+1:23:49So I want to filter out all those rows which are having laptop word in it, all those products
+1:23:56which are having laptop one word in it.
+1:24:12Thank you.
+1:24:42Please share data on chat, okay.
+1:25:12Thank you.
+1:25:42Thank you.
+1:26:12Thank you.
+1:26:42product equals to equals to laptop but is that correct are we looking
+1:26:50for product whose name is that correct?
+1:26:52When you're saying product equals to equals to laptop, is that correct?
+1:26:58Think about it?
+1:27:03Not correct?
+1:27:04Not correct.
+1:27:12It is not correct, okay?
+1:27:25Okay?
+1:27:27Let's try it out, try it out.
+1:27:36Don't, uh, try something out.
+1:27:39Try something out.
+1:27:41Let's see.
+1:27:42If we can figure it out somehow, try it out.
+1:28:12Okay.
+1:28:19Okay.
+1:28:20Okay.
+1:28:37Okay.
+1:28:38So there is a function called contains.
+1:28:40Okay.
+1:28:41It's a very useful method.
+1:28:42I use that a lot. And why not? Okay, why not? It's a very useful method. But the thing is, I'll tell you what the thing is. Okay. I'll tell you what the thing is.
+1:28:55So if I do products of on which I want to do that filter on product, okay? So products, product, okay? So products product dot contains, okay, and what it's
+1:29:12And what it should contain? It should contain the word laptop. Suppose I run like this.
+1:29:19Do you see some error? Like it's not working as expected? Do you see that? I hope you can see that.
+1:29:42Thank you.
+1:30:12Very good. So one thing you have to remember separately. I'll keep this error code as well so that you don't forget it. You have to add STR dot because it is available within the string segment. Is that clear?
+1:30:42Okay, friends. Again, it starts with it also not something that you're doing. Are we saying that it should start with laptop?
+1:31:05Have I said that anywhere?
+1:31:12No. Okay? So we are not saying starts with. Okay?
+1:31:26Muhammad, as I said, we are not, we are not deciding on the basis of starts with. We just want that it should be there.
+1:31:35Starts with is not our concern. I hope that's clear.
+1:31:42Okay, perfect, perfect, perfect, perfect, perfect, perfect, perfect, perfect, perfect, perfect, perfect, perfect, perfect, perfect, perfect.
+1:32:12Suppose, do you agree that it might miss if there is something which is not having laptop with capital letter?
+1:32:24Because obviously, it's not mandatory to have laptop with capital letter L.
+1:32:30So we might miss on something.
+1:32:34We might miss on something.
+1:32:36So what is the solution to that?
+1:32:37How to do it?
+1:32:38Forget that.
+1:32:39We'll talk about it.
+1:32:40But what's the solution to that?
+1:33:10Thank you.
+1:33:40string dot lower then dot contains okay that's a very good answer that's a very good hack i should say
+1:33:57that's a very very good hack that you can first convert the entire string to lowercase
+1:34:03and then you can apply the filter over that and how many few agree
+1:34:10again, again, again, oh.
+1:34:40So what we can do is just so.
+1:34:45We have a feature of ignoring the case.
+1:34:50For example, let me show that to you.
+1:34:53By default, if I would have written laptop with cap, with small L, okay, do you see that I'm getting false, false, false?
+1:35:04Okay?
+1:35:04Okay, okay, if I'm getting all false, if I'm getting all false, if I'm getting all false,
+1:35:10If I put this as a masking, okay, this concept is called masking, right?
+1:35:17If I put that as a mask, okay?
+1:35:22I will get empty.
+1:35:25I will get empty answer.
+1:35:28Why?
+1:35:28Because all are false.
+1:35:30So what is the reason here?
+1:35:32Someone is asking why, sir, all false?
+1:35:34Yeah, you tell me.
+1:35:35What's the reason for this?
+1:35:36Why all false?
+1:35:40Why are false?
+1:35:40Alphals, why alphals? What's the reason for that?
+1:36:10he is sensitive, that's absolutely correct.
+1:36:27case sensitive. Okay. It is case sensitive.
+1:36:37Okay? So that's why as L is capital in laptop, this is not getting filtered.
+1:36:44So what is the solution?
+1:36:47The solution is, the solution is that there is a parameter called case equals to
+1:36:57False. And see the magic. You see some magic, guys. Isn't this cool?
+1:37:09Isn't this super cool? Isn't this something that we were trying to do?
+1:37:27You know, you know, so.
+1:37:57Thank you.
+1:38:27Thank you.
+1:38:57then you can't do anything. If the data is missing, then so you can't do anything.
+1:39:27Okay, let's, come on, please, please say,
+1:39:40guys, come on, please say yes or no, because I'll come to your point, Su-Smith.
+1:39:47I'll come to your point, Sushmit. Okay?
+1:39:50So-Smith is asking, sir, what if the data is missing?
+1:39:57Okay? When data is missing, you have a feature called N.A. Do you remember N.A stands for missing data, N A?
+1:40:05Okay, okay? So you can add that. You can add that parameter. Although here we don't have any missing data, but you can say N.A equals to false. So it will just skip. It will just treat them as, it will just treat the missing data as, it will just treat the missing data as, it will just
+1:40:27the missing data as non-natches. Okay.
+1:40:57Okay.
+1:41:04Okay.
+1:41:09For this.
+1:41:12Right.
+1:41:14Okay. Very good. Now do this. Someone was asking for some advance, right? Just try this. Try this out once.
+1:41:44Thank you.
+1:42:14Thank you.
+1:42:44Thank you.
+1:43:14Hmm.
+1:43:44Thank you.
+1:44:14Very good. See, there are multiple ways to do it.
+1:44:19okay there are multiple ways to do it
+1:44:27the first way is
+1:44:29the first way is
+1:44:34the first way is
+1:44:35the first way is
+1:44:39you
+1:44:41filter out
+1:44:44like
+1:44:49of marks greater than 80. Check? And then from this data.
+1:45:15And then from this data you filter out name and marks specifically. How many if you understood this?
+1:45:18Thank you.
+1:45:48Okay.
+1:45:55Thank you.
+1:45:56All right?
+1:46:03All right.
+1:46:33Thank you.
+1:47:03Okay? See, guys, if I want to do
+1:47:11to do everything at once, okay? We have tried. We have tried this at the early
+1:47:17at the early part of the lecture and we were not able to do that if you remember, we have tried doing that, right?
+1:47:27If you remember, but we were not able to achieve what we were trying to do what we were trying to do.
+1:47:32Okay?
+1:47:33It is because lock is needed.
+1:48:03Okay.
+1:48:12So what I can do is I can use the same syntax that we were doing in NumPy.
+1:48:17Column part, sorry, row part, and then comma, column part, and then comma, column part, like that.
+1:48:33Sir, you know,
+1:48:43your program and the way of
+1:48:45inspiring.
+1:48:46You have to see me
+1:48:48a very opportunity.
+1:48:50Okay, thank you so much, Angush.
+1:48:52It means a lot.
+1:48:53It really means a lot.
+1:48:55See, my whole aim is that you guys should not
+1:48:59struggle
+1:49:01the way I have
+1:49:02the way I have.
+1:49:03when I was learning these concepts, right?
+1:49:05So that's why I try to make things as simple as possible.
+1:49:11Okay?
+1:49:12That's why I try to make things as simple as possible.
+1:49:17But yeah, thank you so much.
+1:49:19It's really, it's really something I really find useful.
+1:49:24Okay?
+1:49:25And yeah, really happy that it's helping you out.
+1:49:28Awesome.
+1:49:30Shut up.
+1:49:31So what I did is, what?
+1:49:32did is, what we should do is, we should say students dot lock, okay?
+1:49:39Students dot lock.
+1:49:42Okay?
+1:49:43Okay?
+1:49:44Not this bracket, actually.
+1:49:47This.
+1:49:48And here you put rows, comma, columns.
+1:49:52Sir, in your class, I understand everything, but in the master class, it's even hard to be there for two hours.
+1:49:59Okay.
+1:50:00Got it.
+1:50:01Got it. What that master class is about?
+1:50:04And who is taking that master class?
+1:50:08Is it your, is it your, is it your subject specific?
+1:50:17Or is it like data analytics general workshop?
+1:50:31Okay.
+1:50:36Autonomous vehicle.
+1:50:38Got it.
+1:50:39So students of marks greater than 80, right?
+1:50:49That's the filter greater than 80.
+1:50:52I want selective columns.
+1:50:54So I only want the name and the marks column.
+1:51:00Super Dupakier, friends.
+1:51:06Soup Dupakierre, friends.
+1:51:30Again, please explain this code.
+1:51:36Okay.
+1:51:37I hope that you have attended the NAMPI lectures.
+1:51:41If not, let me explain it to you.
+1:51:45So students dot log students marks greater than 80.
+1:51:49This is the first condition which is filtering out rows.
+1:51:53So whenever we use this syntax, the first part is for rows and the second part is for rows.
+1:51:59The second part is for columns.
+1:52:15Understood?
+1:52:17Check.
+1:52:19So guys, this is how you can do in one line as well.
+1:52:24And that's the end of the session.
+1:52:26Again.
+1:52:27I really hope that.
+1:52:28I really hope that this made a lot more sense to you.
+1:52:32Then there are some more concepts like grouping by, okay, that we will talk about in the upcoming session.
+1:52:38Because today this was the most important part about teaching you rows and columns together
+1:52:45and all those functions that we have discussed, okay?
+1:52:49So please do share your honest feedback with us about how you found the session.
+1:52:54And most importantly, please keep practicing guys, as I told you, practicing.
+1:52:57you, practicing is the key to success.
+1:53:00Okay?
+1:53:01So I really, really hope that you will practice and you will make the best out of it.
+1:53:05Once again, thank you so much.
+1:53:07Goodbye and take care.
+1:53:09Wish you all the very, very best.
+1:53:11I hope this session added value to you.
+1:53:15Thank you so much once again.
+1:53:18Keep practicing, guys.
+1:53:20Keep practicing.
+1:53:21BJP, CGP, sorry.
+1:53:26CGP, sorry, I don't understand all that.
+1:53:29I'm not into politics at all.
+1:53:32But yeah, I don't know.
+1:53:35Valuable session, as always.
+1:53:37Thank you, sir.
+1:53:38Okay, thank you so much.
+1:53:39It means a lot.
+1:53:40Goodbye, goodbye, take care.
+1:53:42Wish you all the best.
+1:53:44Thank you once again.
+1:53:46Take care.
+1:53:48Take care.
+1:53:49All the best.
+1:53:56Thank you so much, guys. Goodbye. Take care. Have a great day ahead.
+1:54:01Wish you a very happy Saturday and see you all tomorrow.
+1:54:05Okay. Thank you so much. All the best.
+1:54:18Goodbye.
+1:54:26Thank you.

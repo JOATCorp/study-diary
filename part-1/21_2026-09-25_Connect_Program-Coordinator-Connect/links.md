@@ -1,0 +1,15 @@
+# Links & Chronological Journal Flow — 21. Program Coordinator Connect
+
+- **Previous:** [← 20. Tutorial Session](../20_2026-09-22_Tutorial_Tutorial-Session/links.md)
+- **Journal Index:** [Module 1 Master Journal](../00_journal_and_guides/README.md)
+- **Next:** [22. Academic Session 9 - NumPy for Data Manipulation →](../22_2026-09-26_Academic_Academic-Session-9-NumPy-for-Data-Manipulation/links.md)
+
+## Session Files in This Folder
+- [Summary (`summary.md`)](./summary.md)
+- [Full Transcript (`transcript.txt`)](./transcript.txt)
+- [Session Skill Analysis (`skill.md`)](./skill.md)
+
+## Downloaded & Readable Local Resources
+- _No downloadable files or reading notes attached to this session._
+
+## LMS & External Links

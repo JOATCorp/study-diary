@@ -1,0 +1,717 @@
+0:00Thank you.
+0:30Okay.
+0:45Please tell sir.
+0:50Okay.
+1:00So first of all, guys, I have created this Google Collab notebook as you can see, okay?
+1:08So today we'll talk a bit about, so today we'll continue with the concept of functions.
+1:15Today will continue with the concept of Python and within that we'll understand the concept
+1:19of function, okay?
+1:21And then we'll touch upon the concept of file handling.
+1:25So that is the, that is a major discussion for today.
+1:30Within the loop, there are two things that I'm going to cover which is break and continue.
+1:35So I'll also focus upon that.
+1:37Okay.
+1:38So that's going to be the overall plan for today.
+1:41Okay.
+1:42Yeah.
+1:43Are you ready and excited for that?
+2:00So first of all guys, a quick recap of the past session.
+2:19Check it.
+2:22So I hope you all all have seen how you all have seen how to go.
+2:30we play around with loops.
+2:32How do we write the loop concept?
+2:38So suppose I want to I want to iterate over all the numbers from 1 to n.
+2:43So I'll say for I in range 5 or 10, for I in range 10, print I and equals to space.
+2:55So this will print all the numbers from 1 to 9, separated by space.
+2:59is that you?
+3:05It will print all the numbers in this format.
+3:10Okay, sure.
+3:23Now we'll understand the concept of break and continue.
+3:28Okay.
+3:29Okay.
+3:30So what is break?
+3:32Break means it will get you out of the loop.
+3:35And continue means it will skip that particular iteration where you have written continue, okay?
+3:41So let me give you an example, okay?
+3:44So suppose here, if I say if I equals to equals to 5, continue, okay?
+3:57That means, as soon.
+3:59as the value of I will get 5, as soon as the value of I will get 5, it will not go ahead
+4:08in the same iteration, it will skip that iteration and it will go to the next iteration.
+4:13Is that clear, so?
+4:15How many if you understood this point?
+4:29Yes, no?
+4:59Okay?
+5:09So what is the expected output here?
+5:14Can you tell me?
+5:29Thank you.
+5:59three, four, six, seven, eight, nine, ten. How? I told you, nah, that it will skip.
+6:06Okay? It will skip. So as soon as I becomes five, it will skip printing and it will directly jump onto the next.
+6:29two, three, four, six, seven, eight, nine. Is this clear, Dosto? Is this clear? Okay? So everyone
+6:41understood the concept of continue? Continue is as simple as this. Continue is as simple as this.
+6:59Okay. Okay. Okay. I'll give you one more code. Suppose, suppose, suppose, suppose, I write 1.10, comma, 2 and suppose I write four year. Then can you tell me the answer to this question?
+7:29One, three, five, seven, nine. Okay, why?
+7:46Why one, three, five, seven, nine?
+7:59Very good. Because, because the continue never happened. Do you agree? Do you agree with that? The continue never happened? Okay. Okay. Because I never became fourth. The value of I never became fourth. So the continue never happened. I hope you never happened. I hope you understood the point.
+8:27Okay.
+8:28The continue never happened. Okay. So it will be one, three, five, seven, nine. It will never execute the
+8:37continued the continued statement. Are we on the same page also? Can you all please give me a quick? Yes. Can I have a
+8:44please? Yes. Okay. So this is the meaning of continue.
+8:53Sorry. And if I just change this statement to break.
+8:58What will happen if I just change this statement to break?
+9:03Instead of skipping that iteration and going to the next, it will just get out of the loop itself.
+9:10Okay. So as soon as I become five, it will just get out of the loop. That's the meaning of break.
+9:15It means break the loop.
+9:28your break wings break the loop. Okay. So 0, 1, 2, 3, 4. It will be 0, 1, 2, 3, 4. Are we all on the same page? My dear, so.
+9:58Okay.
+10:01Okay.
+10:02Okay.
+10:04Guys, just give me a second. I am just receiving back to back call.
+10:08Give me a second.
+10:28Okay. Cool. Let's continue. So everyone clear with the break and continue.
+10:42So again, if I write break here, okay? So again, if I write break here, will it make any difference?
+10:58will never be, break will not be executed. Okay. So it will be one, three, five, seven,
+11:03nine. Okay. It will be one, three, five, seven, nine as it is. Okay. But if I slightly
+11:13change this code and if I make this five, can you tell me the answer then?
+11:281.35. Will 5 go to the print statement? Will 5 reach the print statement? No.
+11:455 will not reach the print statement?
+11:54Okay. So now. So now we'll start with the new topic of the new topic of
+11:58functions.
+12:05Let's start with the new topic of functions. Okay. So suppose I tell you a task. Suppose I tell you
+12:10that given the length and the breadth of a rectangle, you have to print the area of the rectangle.
+12:17So please write the code for that and share it with me.
+12:28the code and share. Come on, whatever you think is, whatever you think, whatever
+12:38you think, please share that code. The question is, given the length and breadth of a rectangle,
+12:46you have to print the area of the rectangle. That's the question.
+12:58Hmm.
+13:28Very. Okay. So you can say length equals to, let's say, let's say, 10, breath equals to 5, okay? And area of a rectangle is length into breath. Okay? So print the area. Can you say this is the simple task? Oh, sorry, this is the simple way we can get it?
+13:58I hope you all agree with me. Given the length and breadth of the rectangle, this is how we can find it.
+14:28Okay. Okay. Now, if you want to calculate the area of five different rectangles, okay?
+14:58So let's say you have five different, uh, five different length and breadth combination.
+15:06Okay, suppose you have five different length and breadth combinations. Okay. So do you agree? You will
+15:12have to write the code five different types to calculate the area of each of the rectangles.
+15:28So when we want to do a task repetitively, where only the values are changing, but the overall process is same, okay? When we have to do the task repetitively, okay, where the process is same. Okay, where the process is same. Okay, only the value keep changing. The template is same. So this is where we will use the concept of functions.
+15:54Okay. This is where the concept of function will come.
+15:58to the picture. So that's why function is set to be a reusable block of code
+16:04that performs a dedicated, a particular task. Okay. It performs a particular task. And knowingly,
+16:13we all have been using functions so far. Do you agree? Because print is also a function. Type is also a
+16:21function. Take this print is also a function, right? We never discussed the details about it. But it is a
+16:26function. Okay. Print is a function. Okay. Range is a function. It takes some
+16:34parameter and it performs a dedicated task.
+16:56Now the question is, sir, how do we create a function?
+16:59Okay? So we'll start with the very, very basic function, which is, let's say, I want to print hello onto the screen.
+17:05So whenever you want to create your own function, see, print is a predefined function.
+17:10Like, its code is already written. Have you written anything?
+17:26Have we written the code inside this? What happens inside?
+17:37No. Okay. So that's why we will call it as a system defined or a predefined function.
+17:44Okay. System defined or a predefined function.
+17:50Okay. We'll start it with deaf. So deaf, take a deaf.
+17:56say hello okay and its task is to just print hello onto the screen okay i'll run
+18:04this set but guys it it didn't printed hello onto the screen what happened here
+18:26Thank you.
+18:56okay. Very good. So, guys, this is called defining a function.
+19:19Defining a function is a separate task. What we have just done is, we have just done is, we have
+19:26defined a function. Okay. The more important part is to use this function and we can do
+19:34that by calling this function. Okay. So what we do is we say say hello. Okay. And we just call this
+19:41function. This is called function calling. And when you call the function, it is then, it is then that it
+19:47actually gets executed. Can I have a quick yes onto the chat if this part makes sense to you.
+19:55Okay. When you call the function, then only the content inside of the function gets executed.
+20:03When you call a function, then only the content inside gets executed.
+20:12Okay. So this is what you need to understand that function definition is something and function calling is a separate thing.
+20:20Okay. Now, all the statements that you write within the function will be one individual.
+20:25indentation inside similar to the body of the loop. Remember that we can write multiple
+20:30statements inside the if we can write multiple statements inside the loop. Okay. Similarly,
+20:38whatever you will write one indentation inside, all that will become part of the, all that will
+20:44part, all that will become part of the function itself.
+20:50Okay. All that will become a part of the function itself.
+20:55Okay? Okay. So suppose if I modify, if I slightly modify this code, if I say
+21:02Pi. Okay. And if I now call this function. So what will be the output of calling this?
+21:25Thank you.
+21:55Hello, by on the same line or different line? Both will be on the same line or different line?
+22:25Okay, it will be on the different line.
+22:39Okay, both of them will be on the different line.
+22:45Okay, so first of all, is the basics, sorry, are the basics clear to you all?
+22:52Are the basics clear to you all?
+22:55Then I'll move on to slightly advanced stuff.
+23:20Okay. Okay. Now the question is, now the question is, have you seen that whenever you log into
+23:25Zomato, Swigy, or any such I have, it greets you with your name. Hello, Adityo.
+23:32Right? Hello. Hello.
+23:35Navita. Hello. Raj. Hello, Rahul. Like that. So any idea? How is it doing it? How is it doing that?
+23:44Any idea?
+24:14Okay, suppose I write Hello, Aditya.
+24:19Is this the correct code? It is not the correct code. Why? Because whenever I call this, it will keep printing Hello Aditya always, because I have hardcoded the name.
+24:30So when we don't want to hard code, what do we do? When we don't want to hard code something, what option do we have?
+24:44Thank you.
+25:14A variable is created for the exact same use case, we create for the exact same use case. We create a variable for the exact same use case, okay? Okay, we create a variable for the exact same use case, where we want to store something that can change.
+25:38Okay, we create a variable for the exact same use case. Okay.
+25:44So here also, we can pass a variable as a parameter.
+25:49Okay, we call it a parameter and an argument.
+25:53Okay.
+25:54So what will do is, I'll copy this code.
+25:56Okay, but I will correct, I will collect a parameter here.
+26:00I'll see name.
+26:01Okay, name is a variable and I will use that over here, hello, comma, name.
+26:07So whatever name you pass,
+26:08as an argument, that will be stored in name and that will be printed over here.
+26:14So if I say, say, hello, and if I pass AJ here, it will say hello, AJ.
+26:22Okay, if I copy this code, and next time I call this with Raj, it will say hello, Raj.
+26:28If I call this with Rahul, it will say hello, Rahul.
+26:35So isn't this really cool?
+26:37Isn't this something that we were looking?
+26:38for that it should be customizable. It should not be hard coded.
+26:43Okay, depending on what we are passing, it should behave like that.
+26:50Clear here, everyone. Is this making sense also?
+26:58Now, there is a very big confusion about parameter and argument.
+27:03There are two terms, parameter and argument. What is a parameter?
+27:08So parameter is something that you are creating in the definition.
+27:12Okay.
+27:12So this will be called parameter.
+27:17Okay.
+27:17And when we pass it, so that is called argument.
+27:21So while calling the function what you pass is the argument.
+27:25And while printing, while in the definition, what you write is the parameter.
+27:31So this is the parameter. This is the argument.
+27:34Are we clear with this, those are we 100% clear?
+27:38with this are we 100% clear with this okay? And we can have multiple parameters as
+27:55well. You can just write different different parameters by separating via comma. So are you
+28:01able to now relate? Are you able to now relate that when I used to say print 3.4.5, it used to print
+28:08345 separated by space? Because I am passing three different parameters and it is defined
+28:14that whatever you pass as a parameter, print that separated by space. That is how the function
+28:20is defined. That is how they have written the code inside the function. That is how they have written the code inside the function.
+28:38Make sense also?
+29:08Okay. So now you have to write a code.
+29:20Write a code that takes to get that, right a function that prints the sum of the two of the two numbers.
+29:36So you need to define your own function.
+29:38to do everything on your own as per this task. So I'm giving to this task, you have to do remaining
+29:52things as per it.
+30:08Thank you.
+30:38Some print A plus B. How can we do that guys? Without having here, without having A and B, how can you print A and B? How can you do that guys? Without having A and B, how can you print A plus B?
+31:08So,
+31:21how many parameters will you create?
+31:38as per this task, two parameters, okay? So we'll say deaf, deaf, you can call it, you can call it, you can call it, add two, or add,
+32:08can simply print A plus B depending on whatever you are passing. Okay, it can simply print
+32:16A plus B. So this is the function definition. Then in order to call it, we'll call 4.5 and
+32:23we'll print 9. So can I say this is working as expected? Okay, we are just passing two numbers
+32:31and it is printing the addition of those two numbers. Okay, can you quickly write a function to print
+32:37the square of the given number? Like you will you will give it a number and it should print
+32:42the square of that number.
+33:07Given a number, you have to print the square of that number, that number.
+33:37Thank you.
+34:07Very good. There are multiple ways. You can do it. There are multiple ways you can do it.
+34:24Okay. One way is deaf square. So you print n times. And you print n times.
+34:37N. You can call SQ with 4 and print 16. And the other ways you can say SQ 2, take
+34:46n and you can just print n to the power 2. Okay, both are the correct ways of printing the square
+34:55of a number. Can I say these are two ways? So what I'm trying to teach you is that there are multiple
+34:59ways to get the same task done. Are we all on the same page with that? The same task can be performed
+35:06in multiple different ways.
+35:11Okay? But what is happening here is, what is happening here is, that the output is limited to the scope
+35:20of the function. And now, the output is limited to the scope within the function. Do you agree on that?
+35:31The output is limited to the scope within the function.
+35:36That means if I want to use this, if I want to use this sum value later on, can I do that here?
+35:43If I want to use this some value later on, can I do that? Is there any way I can do that?
+36:06No. So this is where the concept of return comes into the picture.
+36:22This is where the concept of return comes into the picture.
+36:27Return means you are actually. You are actually collecting the value that gets returned by the function.
+36:34That gets computed by the function.
+36:36function. Okay. Let's have a look at that. Okay. Let's have a look at that. Let's have a look at
+36:45that how it works. Okay. So suppose I want to calculate the value if I say V or val equals to
+36:53SQ 2 pass 5 and if I print value. So ideally what should be stored in the well? Because if I
+37:01want to store the value that the function is generating.
+37:0625?
+37:1325, right?
+37:2025, right?
+37:22Okay?
+37:24Hmm.
+37:25But you see?
+37:26Sorry.
+37:30But if I print it here,
+37:32yeah.
+37:34But if I print it here,
+37:35But if I print it here, print well, it will be none.
+38:05Thank you.
+38:35Okay, so now why this none? First of all, none means nothing.
+38:42Take it the meaning of none means nothing.
+38:46The meaning of none means nothing.
+38:50Take it the meaning of none means nothing.
+38:55Okay?
+38:57Why nothing?
+38:58Because are we returning here something or are we printing?
+39:01We are simply printing.
+39:03So when you call the function.
+39:04function, it will just print something onto the screen.
+39:08It will not return you anything.
+39:10It will not return you anything.
+39:13Okay?
+39:14So this is where the concept of return comes into the picture.
+39:18Okay?
+39:19Return will actually return you that value.
+39:22So that you can use that value later on outside the scope of the function as well.
+39:26Is that clear?
+39:27Can I use this 25 outside the scope of the function?
+39:30Outside the scope in the sense?
+39:31Later on if I want to use this value,
+39:33value somewhere in the code.
+39:35Okay?
+39:37Will we be able to do that?
+39:39No.
+39:44Okay?
+39:47Because when I try to use the value, it is saying none.
+39:51So I will make a slight change here.
+39:54Instead of printing, this time I'll write a return
+39:59N power 2.
+40:01Okay, this time I am returning.
+40:02I am returning.
+40:03Now what is the use, what will be the impact of this returning?
+40:07If I pass 5, let me do that, let me say V equals to SQ2.
+40:14So when I run this, nothing got printed.
+40:16Why?
+40:18Why?
+40:19Nothing got printed?
+40:32because I'm not printed V.
+40:58That's a separate thing.
+41:00Because here there is no print it.
+41:01There is no print it.
+41:02statement. Earlier, when I was calling a function, it was printing something onto the screen
+41:07because there was a print statement written inside it.
+41:10Is that difference clear, though?
+41:13Is that difference clear?
+41:17Amazing, right?
+41:21So this time there is no output.
+41:24But when I say print V, now 25 is there.
+41:28Now the output is there.
+41:30Okay?
+41:31Okay?
+41:32the concept of print versus return understood the concept of print versus return.
+41:47Understood the concept of print versus return, my dear, Dostov.
+42:01Okay.
+42:08Any doubt so far?
+42:31Thank you.
+42:33Thank you.
+43:03Sir, can we write? Yes, you can write like that as well.
+43:09Okay?
+43:10Very good.
+43:11Okay?
+43:12Someone is asking, sir, can I write like this?
+43:15Print SQ2 and then I pass six?
+43:18Yes, you can do like that as well.
+43:20Because whatever value it is returning is directly getting passed, okay?
+43:25Is directly getting passed to the print statement.
+43:28Everyone understood the way I have written this.
+43:31Everyone understood this second approach as well.
+43:32this second approach as well? Say yes or no?
+44:02Okay?
+44:13So now what I want to do, what I want you to do is, okay?
+44:18What I want you to do is, I want you to do is, I want you to do the same thing with multiplication
+44:24of two numbers.
+44:25You should store the multiplication of two numbers in a variable so that you can use it ahead.
+44:31So please write the code for doing that.
+45:01Thank you.
+45:03Thank you.
+45:33Thank you.
+46:03Very good.
+46:18So I can say,
+46:19Diffel, A comma B, and this time, and this time I'll return A into B.
+46:22And this time I'll return A into B.
+46:26Why?
+46:27Because so that I can store the result.
+46:29I can call multiplication.
+46:33Okay. And I can pass 4.5 to that. And then I can use this result later on.
+46:38Okay. So the result value is 20. Okay. So the result value is 20. So I can say print result into 4, it will be 80.
+46:47So are you understanding guys? It means it is as simple as that goes. It is as simple as that goes. Yes or no?
+47:03It's as simple as that.
+47:06Okay?
+47:07Clear.
+47:08The use case should be clear.
+47:10The use case of it should be clear.
+47:14Okay?
+47:15Okay?
+47:16Okay.
+47:17Okay?
+47:18So now why we started with this?
+47:21Because we wanted to, we wanted to create a function so that multiple areas can be created.
+47:28Okay?
+47:29So can you now write a code where if I give you the length of the length and you.
+47:32you the length and breadth of a rectangle, I can keep getting the area. Can we write to the code for that?
+47:40And share it with me. And please try to give very, very relevant names.
+48:02write a function to calculate the area of a rectangle.
+48:13Obviously, you are given the length and the breadth for it for it.
+48:31for it.
+48:48By the guys, give me second.
+49:01Let me look for that.
+49:05Where is it? Where is it?
+49:09You please share your code.
+49:13In the meanwhile, I look for it.
+49:16I look for it.
+49:31Okay, nobody is. I'll share it in the next lecture.
+50:01So what I would suggest is you please go through the curriculum once, okay?
+50:09And then maybe in the upcoming lectures, I'll try to help you out with your queries around it, okay?
+50:15We'll be meeting over the Saturday and Sunday as well.
+50:18I hope you are aware of that, okay?
+50:20Saturday and Sunday will be having as usual lectures.
+50:23We are having this lecture on Friday because we didn't have a lecture last Saturday.
+50:29Okay, I hope that's fine.
+50:30I hope that's fine.
+50:31I hope you are on the same page.
+50:33Okay.
+50:34Very good.
+50:35So now, this same code I can reuse.
+50:37So I can say depth area, okay?
+50:40And I can pass length and breadth.
+50:43I can collect length and bread.
+50:45And I can simply return length into breadth, which is the area.
+50:49Okay?
+50:50Now if I call area of a flat, which is something like this, it will be 20.
+50:56Area of a flat, which is 3, 6, so it will be 18.
+50:59So do you?
+51:00you see the code reusability concept here?
+51:03Code reusability.
+51:04We are not writing length into bread, length into bread, length into bread every time.
+51:09We are not writing that every time.
+51:12Okay?
+51:13We are simply passing it.
+51:15We are simply passing the parameters and we are using that template to get it ourselves.
+51:21Now to give you very real life analogy, okay?
+51:24Can I assume that everyone here have used WhatsApp?
+51:29That's a basic.
+51:30expectation. Everyone here have used WhatsApp. Okay? So what do you think?
+51:37That whenever you send a message, okay? Is the WhatsApp team writing the same code for you
+51:47and then for me and then for other like that?
+52:00No, okay? So what WhatsApp team has does it? They are using the concept of the concept of they are using the concept of they are using the
+52:30the concept of any idea? They are using the concept of functions. They are using the concept of functions. Okay? They have written the code somewhere. They have written the code to send a message somewhere, okay? And whenever someone wants to send a message, okay? They will just simply use that template. And whenever someone clicks on the send button, that function
+53:00gets called. Whenever someone clicks on that send button, the function gets called. Is that clear?
+53:30Okay? This is what is happening behind the scenes.
+53:44Okay?
+53:46Okay?
+53:48So here is the code.
+53:51Write a function.
+53:55Okay?
+54:00that takes the marks of the students and the total marks and then if students school, and then if students schooled more than 40% print pass, else fail.
+54:30Okay, okay. So please write this code. Now you have to create a function which does this task, okay? I'll just be back after filling my water bottle. You guys, please write the code to this and share it on the pad.
+55:00Thank you.
+55:30Thank you.
+56:00Thank you.
+56:30Thank you.
+57:00very good guys such good guys.
+57:15I was just looking at your guys. I was just looking at your codes.
+57:19Very very beautiful code.
+57:29that I saw was that many of you forgot to multiply it by 100, right? Some of you have forgot to multiply it by 100. So that will create a problem because that will no longer be a percentage, right?
+57:42Right?
+57:59a function deaf, okay, score, okay? And it will, it will take the marks, okay? It will take the marks and it will take the total. Okay? And it will compute the percentage. Okay, what is percentage? Percentage is marks divided by total.
+58:29okay.
+58:31Into 100.
+58:34Okay.
+58:47And depending on whether this is greater than 40 or not, the output should be whether the student has passed or failed.
+58:58If percent is greater than 40, or we have said more than 40, yeah, more than 40, then we will say return, pass, okay? Else return pay, okay? That's it. So we'll call score, we'll say result, or we can say sprint, score, right?
+59:27Okay, 400 out of 500. What do you think? It's a very good score, by the way, right? 80%, right?
+59:344 out of 5 is 80%. So the output should be pass. Okay?
+59:41Whereas if this is 100 out of 500, what will be the output?
+59:48It will be tail. Is this making sense, my dear, dosto?
+59:57Is this making sense to you all?
+1:00:27okay shadow awesome awesome awesome awesome awesome awesome awesome awesome
+1:00:39okay perfect
+1:00:43poof nice nice nice nice nice
+1:00:51now now guys one one one thing here one thing here
+1:00:56that are you understanding that return also acts as the end of the function, although I didn't, I didn't tell you that explicitly, but return is also acting as the end of the function. Okay? What do I mean by that? What do I mean by that? Suppose if I write it like this, okay? If I write it like this, okay, if I write it like this.
+1:01:26So do you see if percentage is greater than for T, then it will return pass, otherwise it will not enter the if statement and it will return fit.
+1:01:35Take this code, you understand there is no else part in this code basically.
+1:01:45Okay? There is no else part within this code. Okay. There is no else part within this code. Okay. There is no else part within this code. Okay.
+1:01:55Okay. So now when I call score with 400 comma 500, still the output will be only pass. Why it happened?
+1:02:04Because return statement also acts as the end of the function. Is that clear to your return is also the end of the function. Okay. So the function got ended year. The function got ended year. It never reached year.
+1:02:23Okay. That's why I don't have to do.
+1:02:25to write else part.
+1:02:33Okay.
+1:02:36Sir, can't see your screen properly.
+1:02:38There is a warning message popping up.
+1:02:39Don't hear anything.
+1:02:40Click anywhere.
+1:02:41Sayantan, sorry, I'm not sure why it's happening.
+1:02:44Maybe because your Zoom is having some issues.
+1:02:48So maybe you try to just log out and log in one more time.
+1:02:52That's the, that's the only solution that works most of the.
+1:02:55the time. Okay. Rest anything, I don't know anything specific because everything is
+1:03:00working fine at my end and for other students. Okay. Yeah. You place try that out. Okay. Cool.
+1:03:09So is this clear, guys? Is this, uh, is this, uh, is this a task clear? How we are using function to do
+1:03:16that. Okay. Okay. Now I'll tell you one last concept and then we'll have a short break.
+1:03:25Okay, let's talk about the last concept.
+1:03:29So here, how many values are we returning, guys?
+1:03:32In all of these questions.
+1:03:39One value, right?
+1:03:42But you can return multiple values as well.
+1:03:49You can return multiple values as well.
+1:03:54Okay?
+1:03:55I say deaf fun, okay? Let's say I don't write anything here. Okay. And if I say return,
+1:04:083.4.5, that's it. 3.4.5. Okay. So when I say well equals to fun, okay? And when I
+1:04:17print well, do you see that it is 3, 4, 5? This is called a couple, by the way.
+1:04:25This is just a kind of a non-modifiable version of a list, okay?
+1:04:32So 3, 4, 5.
+1:04:36And I should, 3, 4, 5.
+1:04:38So this is a tipple.
+1:04:39Now you can access the elements of a tipple.
+1:04:41So, in short, what I'm trying to tell you is that you can pass multiple values as well as part of the return statement.
+1:04:52Okay, okay, as part of the return.
+1:04:55statement. Okay?
+1:04:59Sure.
+1:05:00One last question.
+1:05:02Calculate the GST amount for the given for the given amount.
+1:05:12Okay?
+1:05:13You can print, you can return whatever you want to do.
+1:05:15So 18% GST you have to apply.
+1:05:18So how will you do that?
+1:05:25Thank you.
+1:05:55Thank you.
+1:06:25Very good.
+1:06:55GST and there is some amount okay. So we will just return 18% so we can say GST we can create a variable gst equals to
+1:07:060.18.18 means 0.18 into amount okay and then we can simply return GST okay. So I can
+1:07:17now calculate I can now call calculate GST with 100. Okay and the and the and the and the and
+1:07:25the output should be 180.
+1:07:29Okay.
+1:07:29Huh, you can, you can, you can print the GST plus amount.
+1:07:33That's a separate question.
+1:07:34Okay.
+1:07:35But what is the use case?
+1:07:36What is the use case of function?
+1:07:40Okay.
+1:07:41Are we all clear with that also?
+1:07:43Because in the second half, we'll focus on some other concepts, like the file system.
+1:07:49So are we all on the same page?
+1:07:50My dear, those two.
+1:07:52Okay?
+1:07:53Let me share this notebook with you.
+1:07:55Please go through this notebook in the meanwhile. We are having break and please come with a very, very fresh mind.
+1:08:00If you have any queries, you can ask it in the Q&A part. The team is there to help you out. Okay.
+1:08:07Yeah, we'll try to help you out with your queries if there is anything.
+1:08:14Previous lecture notebook will be shared with you. If not, yeah, I'll ask the team to reshare it with you. Okay. Cool.
+1:08:20So let's have a quick break.
+1:08:25So it's 9.13. Be back at 923 short. Okay. Everyone please be back at 923 sharp.
+1:08:39Sure. Please be back on time, do you see. Good. And if you have any queries, you can let us know in the chat. Okay. We'll be helping with the meanwhile. I'm here only. And yeah. Please. Please. Please.
+1:08:55come with a very, very fresh mind. Okay. Please join us with a very fresh mind.
+1:08:58We'll start with a new topic. Okay.
+1:09:01Is the notebook accessible, though?
+1:09:06Okay. Nice. Perfect.
+1:09:25Thank you.
+1:09:55Thank you.
+1:10:25Thank you.
+1:10:55Thank you.
+1:11:25Thank you.
+1:11:55Thank you.
+1:12:25Thank you.
+1:12:55Thank you.
+1:13:25Thank you.
+1:13:55Thank you.
+1:14:25Thank you.
+1:14:55Okay.
+1:14:59Yeah, if you have any, if you have any, if you have any, please, please, uh, please let us know in the
+1:15:14please let us know in the Q&A part. Okay. There's a team to help you out.
+1:15:18We'll help you out with your queries. Okay. But please ask only the relevant things. Okay. Yeah. And
+1:15:25many people, please come with a very, very fresh mind. Because after the break will start with something really new new. Okay.
+1:15:33See you there.
+1:15:44Thank you.
+1:16:14Thank you.
+1:16:44Thank you.
+1:17:14Thank you.
+1:17:44Thank you.
+1:18:14Okay.
+1:18:18Are you back.
+1:18:21Are you back?
+1:18:44Okay, cool. So guys, first of all, some of you had queries around what is the structure of the course, right?
+1:18:52So first of all guide, first of all, guys, this course we have divided into multiple modules, okay?
+1:19:00So as you know that we cover any course module by module. So every module has certain agenda, okay? So the first module that we are currently in, it is the foundation's model. Okay, so the first module that we are currently in, it is the foundation's module. Okay, where we are learning where we are learning the
+1:19:14foundations where we are learning the introduction to the concepts that will help us build the next skills. Okay.
+1:19:21After this, we'll dive deep into the machine learning part, the hands-on part with the machine learning AI part, okay?
+1:19:29And towards the end, everything would be very, very practical.
+1:19:33Okay. So in every session, you'll see that we are not just discussing the theory, but we're directly jumping on to the real practical stuff, the real coding stuff.
+1:19:41Okay.
+1:19:42So that's how the course flow is going to.
+1:19:44to be it is divided into multiple modules and currently we are in the first foundation stage.
+1:19:49Is that clear to everyone? So see, guys, I'm not intentional telling you everything because you will not
+1:19:54understand and you will unnecessarily get frightened of it. Okay. So as and when we go to different
+1:19:59different segments, you will automatically start getting comfortable with that. Is that clear?
+1:20:04You don't have to know what all is coming next. You just need to understand the current and the next steps.
+1:20:10That's it. The just next step. Okay.
+1:20:14Okay.
+1:20:15I hope we all are on the same page.
+1:20:18Okay?
+1:20:19Okay.
+1:20:36So now we'll type deep into the concept of files.
+1:20:44deep into the concept of files.
+1:20:48Okay?
+1:20:50So guys, why do we need to handle files? Can someone tell me the practical use case?
+1:21:14Read, write, open. Very good. But read right, everything we can do manually as well. Don't you think so?
+1:21:31We can manually create a file.
+1:21:36We can manually create a file, right?
+1:21:38We can manually write something onto the files. We can open a file.
+1:21:42We can write something onto a file.
+1:21:44Okay. Okay. So guys, what happens is when we are working with some complicated systems where there is very less human intervention.
+1:22:11So we want the code to do everything.
+1:22:15I hope you understand that.
+1:22:16We don't want to go and intervene in between.
+1:22:20We want the code should itself, while running, should itself create the file and should itself deal with the file.
+1:22:29Are you getting that?
+1:22:41Okay, so that's why we need to understand how to deal with files using code.
+1:22:48Okay, how to deal with files using code.
+1:22:55Okay?
+1:22:56So, so let's, let's dive deep into that.
+1:23:08Okay, let's drive deep into that.
+1:23:11Cool. So first of all, how to create a file. So, yeah, how to create a file.
+1:23:20Okay. So first of all, there are different types of files that we're going to be talking about.
+1:23:23The first one is the text file.
+1:23:26Take in the first one is the text file. So how many of you have worked with Google Docs?
+1:23:34Google Docs kind of a thing.
+1:23:41Okay. Okay. When you work with Google Docs,
+1:24:01do you work with Google Docs, do you see that there is a share option?
+1:24:08Actually, we can see that there is a share option? Actually, we can see that over year only. I don't know if you are
+1:24:11the pop-up. Do you see this pop-up? Do you see this share pop-up here that I've just opened in front
+1:24:16of you? Do you get to see this? Okay? So this is what we call as access mode.
+1:24:35Okay? This is what we call as access mode. Okay? So here, as, as, as, you know, so here, as
+1:24:41you can see, I have different access view, comment, editor. Are you getting it? So I'm trying
+1:24:47to make it as practical as possible for you guys. Okay. So here you see the different modes in
+1:24:53which I can share this file with you. These are called access modes. Okay. These modes are called
+1:24:59access modes. So in the exact same way, in the exact same way, when we, when we are working
+1:25:06with a file, there are different access modes that we can create a file with. Okay.
+1:25:11So, file handling. We call it file handling. Okay, we call this concept as file handling. So what is file handling? We can create a file in different modes. The most popular modes are read, write, and append.
+1:25:32Okay, read denoted by R, right? Right, denoted by W and appended by A.
+1:25:40Okay.
+1:25:41talk about them step by step. So before we want to read to a file, what should be there?
+1:25:48Tell me from common sense.
+1:26:03Open the file? No. So can I say the file should be there? There should be some content in the file
+1:26:07before we want to read from the file.
+1:26:11before we try to read from a file, there should be a file with some content in it. That's very obvious, right?
+1:26:41Okay. So first we will create a file and we will write something onto it. Okay. How will you do that? So the syntax is file equals to open. First, we write the name of the file. So, let's say, student, dot,
+1:27:10the mode. So let's say I want to create it in right mode. Now what is this file? This is called
+1:27:16the object of the file. It is not mandatory for you to write file, but that's the standard we follow.
+1:27:22That's the standard we follow. We try to write file itself. So I write file equals to open
+1:27:29student.t.t.c in the right mode. Okay. Okay. Now before I do that, I will click on this file's icon. Do you see
+1:27:37this file's icon? Where are my cursor is?
+1:27:40Okay. I'll click on this. At present, do you see any student dot TXT file over here?
+1:28:10No. So now what we'll do is we'll magically create a file. So when I run this, okay? When I run this, do you see some magic happening over here, guys? Do you see some magic happening here? I just showed you right in front of you. I didn't create anything beforehand.
+1:28:39Because I wanted to show you.
+1:28:40this step by step. So what we have just done is we have created our own file,
+1:28:47okay, called student.t. But, and when I first saw this, it was like magic to me. I don't know
+1:28:54about you, but when I first learned this concept, okay? I was so fascinated that guys, this is,
+1:29:01this is real magic. Take, I like that. Okay. Okay. Hmm.
+1:29:10Really magic, right?
+1:29:15Sure.
+1:29:17Now, what is there inside of this file?
+1:29:20Have you put any content?
+1:29:24Have you put any content inside this file?
+1:29:31Yeah, you can. You can also create a CSV file, although there will be a slightly difference in that.
+1:29:36Okay. There is no content in the file. So if I double click on this file, sorry, if I double click on this file, sorry, if I double
+1:29:40on this file as you can see there is nothing okay on the right side student
+1:29:46dot tx is blank okay so obviously we if we have created a file we would write you would like to write
+1:29:53something onto the file we'll like to store something in the file again so what will do is we'll say
+1:30:00file dot write file dot write again and let's say i write a j and i run this so it printed two now
+1:30:09what is this too? Any guess? It's a very easy guess.
+1:30:39number of characters absolutely correct it returns you the number of
+1:30:54of characters that has got written into the file okay so file dot write a j that
+1:31:01means two characters have got written into the file a j okay so what are what is our basic
+1:31:07expectation. Now when I open the file, what is the basic expectation that you have?
+1:31:13When we will open the file, what's the basic expectation that we have?
+1:31:37No, no, basic expectation is that we need, if someone is saying the basic expectation is to read the file.
+1:32:00The basic expectation is that when you know, the basic expectation is to read the file. The basic expectation is that when we open this file, there should be this content.
+1:32:07the file that is our basic expectation that the file should contain these this
+1:32:12information ages should be written into the file a j should be present in the file this is our basic
+1:32:19expectation right check it now let me open the file i'll show you some magic okay is there any
+1:32:28content in the file do we have any content within the file do we have any content within the file
+1:32:34No. So guys, scam got it, right? There has been some scam with us.
+1:32:44Okay, we were expecting AJ would be written into the file, but it is not within the file. So I think
+1:32:51scam has happened with us. Okay, okay? Scam got, sir. Zawani Siding, sir, scam got you guys. So,
+1:33:00guys, this is why I have done it intentionally to teach you.
+1:33:04concepts, okay? So if you try to create a file using this syntax, which we have just
+1:33:12done, okay? The changes in the file will not be permanent unless and until you close the file.
+1:33:21Unless and until you close the file, the changes will not be permanent. What I mean by that?
+1:33:29What I mean by that? I need to do something called file. Let me.
+1:33:34I need to do something called file dot close. As soon as you do file dot close and now I try to open this file. Now do you see that magic happening guys? Just remember this as a rule. Okay? You just need to remember this as a rule those though.
+1:34:04Okay? Just remember this as a rule that you will have to close the file when you're creating
+1:34:10it using this syntax.
+1:34:14Okay, to make the changes permanent. So we have created a file and we have written some
+1:34:18text into the file. Okay. Okay. Okay. You can. Okay. Okay. Okay. Okay. Okay. Okay. Okay.
+1:34:31Now once we have, sir, please tell one more time, sir. Bupana, what exactly do you want to understand once again?
+1:34:39Because I have just, I have just two minutes back told you.
+1:34:43So what is not clear here? Tell me.
+1:34:47I'll try to repeat that part.
+1:35:01Yeah, you just need to write file.close for the changes to be reflected. That's what I said, for the content to be written into the file. Okay?
+1:35:13So we have created a file and we have written into a file. Now we want to read from this file.
+1:35:19So any guess what will change here while opening the file?
+1:35:26What change will be happening here?
+1:35:31If I copy this, take it?
+1:35:37What changes will happen here?
+1:35:38You're those?
+1:35:52Very good. We will now replace it to R.
+1:35:55Because we want to open it in the read mode.
+1:35:59Okay?
+1:35:59And when we are opening in the read mode, okay?
+1:36:00And when we are opening in the read.
+1:36:01read mode will read some content. So we need to store the content and we need to store some content. Okay. So we'll say data equals to file object. Read. So we are reading the content and we are storing it in the data object. Okay. And then again we'll close the file. We'll close the file. So we have stored that content within the variable called data. So now when I print data, now,
+1:36:31when I print data, isn't this really crazy, guys? Isn't this really crazy?
+1:36:39You have just printed something onto the screen by reading it from the, by reading it from the file.
+1:37:01Okay, isn't this crazy guys?
+1:37:11Okay? Now, if you try to do, if you try to open a file in the append mode, what changes is that append means it will not every time remove the past content.
+1:37:26Append means it will keep adding onto the existing file.
+1:37:31that is the only difference. Okay. So if I open this same file, if I open this same file
+1:37:37in the append mode, okay, and I do file. Write, hello, okay, and I do file. Close.
+1:37:49Okay. And then I again write this code to read from a file. Okay. And if I print data.
+1:38:01Okay, if I print data. Just have a look at it. Give me a second, guys.
+1:38:31Thank you.
+1:39:01Thank you.
+1:39:31Yeah. Sorry, guys. Okay. So have you seen this? What appended it is, what appended it is, that it has, that it has added something. What appended it is that it has added something. What appended it is that it is it is adding on top of the existing content. Can everyone type yes? Because this is very important for you to note. This is very, very, very important for you to note.
+1:40:01Okay. Now, how many of you still have the doubt between right and upend?
+1:40:09Because I can show you the difference, but it's very obvious. But if you still have any doubt between the both, let me know.
+1:40:31Not clear with the difference between the both.
+1:40:37Okay. So, okay, let me show you. So append is clear. What is append doing? Append is adding on top of the file. Is that part clear?
+1:40:46Okay. By the way, as you can see, it is, it is actually, if I open this, it is actually appending it just beside it.
+1:40:57Because obviously where the cursor it, wherever the cursor is, it is, it is.
+1:41:01will start putting the content there. So what is the simplest solution to that? Can I say
+1:41:07we can put a new line before writing anything? Backslash n? We can actually write backslash n
+1:41:16before we write any other content. Okay? We can write back slash n before we insert any new content.
+1:41:26Okay, that's that's one basic thing which we can do. Okay?
+1:41:31Awesome. Awesome, awesome, awesome, guys. Okay? So append clear. If append is clear, then I'll move on to the right and I'll tell you the difference between append and right. But is this clear?
+1:41:49Okay. So what we'll do is, I'll create a different file so that this content doesn't get lost. Okay? So I'll say file equals to
+1:42:01I'll say file equals to open, file equals to open, okay, sample dot txt, comma, sample dot txt, comma,
+1:42:17sorry, what am I saying? Write more. Take sample.tttXT and write more. Then I'll say, file. Right. Right. Right. What do I write inside of the file?
+1:42:31What do I write inside of the file? I write, hello, friends, okay? And I'll do file.
+1:42:40Close. Okay? Okay. Okay. Sure. Uh, uh. Here it is. Sample. Takesh. Let's click on this. Okay. As you can see, hello friends, perfect, perfectly fine. This is exactly what we were
+1:43:01This is exactly what we were expecting.
+1:43:31Again, if I open it in the right mode, instead of the append mode, okay?
+1:43:36If I open it in the right mode, instead of the append mode, if I would have opened it in the append mode, what would have happened?
+1:43:44If I, if I rerun this code, instead of W, if I write A, what will happen in this same code?
+1:44:01It will append, it will attach to the existing content.
+1:44:16Simple guys, it will attach to the existing content. It will attach to the existing content. That's what we are expecting.
+1:44:31Okay. But if I do this in the right mode, what happens is listen very carefully. So what I'll do is I'll try to put some other text here. So goodbye. Okay, goodbye. And I run and I rerun this. Okay. But this time I created I opened the same file sample. TXD but in the right mode.
+1:45:01And I said right goodbye and then I closed. Okay. Now if I, now if I go in the folder and if I now open sample. TXT, any guess what will be there?
+1:45:31So you tell me, I will not tell you. You tell me what is the difference between append and right? I will not tell you. What is the difference between append and right?
+1:46:01Right will recreate a file.
+1:46:18Right will recreate a file. Okay. So whenever you create a file in the right move, it will create a file. So whenever you create, whenever you open a file in the right mode, it will recreate a file.
+1:46:26Okay. And then whatever content you say, it will put that content into the file. But append will open the file, existing file, and wherever the cursor is, it will start putting the content from there. So is this basic difference between both clear to you guys. Can I have a quick yes on the chat? Please say yes on another phone. Okay. Because this is exactly what I wanted to discuss. Okay.
+1:46:56This is exactly what I wanted to discuss. So as a as a practice, try to create a file in the right mode, write certain content through that, okay?
+1:47:06Try to read that file and try to append more content and then try to read that file.
+1:47:10Okay. Just do this and you will gain really good confidence.
+1:47:14Again, guys, let me be very clear with you. So when I say file handling, file handling is not about only this much.
+1:47:21Okay. So but what happens is we learn everything in incremental fashion. So later on when we are dealing
+1:47:26with CSV files will also try to learn how to deal with, how to read and write to a CSV file.
+1:47:31So can you all type yes on the chat? Everything will learn in incremental fashion when it is needed.
+1:47:37Unnecessarily will not learn everything at once. Otherwise, we'll not understand anything.
+1:47:42Okay. So that's the process. We'll follow. We'll learn everything at the right time when it is needed.
+1:47:47Okay. So cool, guys. Thank you so much. Let me reshare the notebook link with you. And please share your
+1:47:54honest feedback with us about how you have found this session. As always, I've tried to make
+1:47:59this content as practical and as easy as possible. Okay. I really, really hope that you have
+1:48:06enjoyed and learned from this. Okay. So we are launching the poll, guys.
+1:48:14Please give your honest feedback. And yeah, please write Paka promise on the chat that you will
+1:48:19practice everything. We'll be meeting tomorrow Saturday and Sunday both. Okay.
+1:48:24So see you guys tomorrow and day after tomorrow.
+1:48:28Write people on the chat that you will be there to learn in the most amazing manner.
+1:48:34We'll try to learn as many concepts as possible.
+1:48:38Cool.
+1:48:39Thank you so much, guys.
+1:48:40Thank you so much.
+1:48:41Goodbye.
+1:48:41Take care.
+1:48:42Wish you all the very, very best and a great night ahead.
+1:48:46Keep practicing.
+1:48:48Keep practicing.
+1:48:51Practice as much as possible.
+1:48:54Okay. Thank you, guys. Thank you. I hope that it was really interesting and it added value to you.
+1:49:09Okay. Okay. Goodbye, guys. Goodbye. Take care.
+1:49:17Good night. Good night. Thank you so much.
+1:49:27How was our experience also? How was our experience with the session? Can you please let us know?
+1:49:33Awesome. Amazing. Perfect. Perfect. Thank you so much guys.
+1:49:47Thank you.
+1:50:17Thank you.

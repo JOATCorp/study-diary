@@ -1,0 +1,681 @@
+0:00Hey, Hi, friends.
+0:30Can you all please confirm if I'm clearly audible and visible?
+0:44Great, great.
+0:59Great.
+1:00Okay, let me share my screen.
+1:03Friends, can you all see my screen?
+1:09Thank you.
+1:39Perfect.
+1:46Perfect.
+1:52So, first of all, how are you all?
+1:56We are meeting after a week.
+1:58So how you have been?
+2:00Sub with you guys.
+2:02I hope all good.
+2:06Doing great.
+2:08Doing great. Awesome, awesome. Nice. So how many of you are super-dopened
+2:17and excited for today's session? Like, I hope you have been attending the sessions on regular basis.
+2:24So are you ready and excited for today's session as well?
+2:33You have attended all the sessions? Okay, nice. Perfect.
+2:38Great.
+2:47How many of you are compatible with the basics of Nampai and pandas now?
+3:08after this much of practice.
+3:14Yes, you are.
+3:16You should be.
+3:18You should be because we have practiced in a very, very good depth.
+3:23Okay, ch'all.
+3:32So let's get started.
+3:34So import num pi as np.
+3:37MP import Pandas as PD.
+3:50If import Numpy as NP, import Pandas as P.
+3:55Okay?
+3:59Okay?
+4:00Chalo.
+4:01Give me a second, let me give you the data set for today.
+4:06Why is it not loading? Give me a second, guys. Let me just open my data set.
+4:36I don't know why what's happening today.
+4:43Is my video lagging or anything? Is it a network issue?
+4:49I don't hope so, right?
+5:06Thank you.
+5:36Okay, give me a second. My system is hanged up.
+5:43I don't know what is happening today.
+5:46Okay.
+5:48Okay.
+6:04In the meanwhile, guys, in the meanwhile, I'm loading.
+6:10I have this task.
+6:16Create a data set.
+6:17data set with age and wave and plot a scatter plot such that age and weight are positively correlated.
+6:33So you have to come up with your own data set such that age and weight are positively correlated.
+6:40And you have to plot a scatter plot which can prove that point.
+6:46So this involves.
+6:47your knowledge about graphs and this involves your knowledge about creating the
+6:51data set as well okay kind to do this
+7:17You know,
+7:19you know,
+7:20You know,
+7:21you know,
+7:22Thank you.
+7:52and share it with me on chat.
+7:54Okay.
+8:10One of the students have shared this.
+8:13Let me paste it here.
+8:17Do you all agree with this code?
+8:22or any disagreement?
+8:25If any disagreements, please let me know.
+8:52Thank you.
+8:54Thank you.
+9:24For this, we'll have to, let's write here only.
+9:29Inport.
+9:31Input,
+9:48Matt, dot, Lip dot,
+9:50Lip dot 5 plot as
+9:52PLT.
+9:53Does it look like the task is getting done by this?
+10:00Super yes.
+10:02Okay, okay?
+10:19It's good.
+10:20Okay?
+10:21Okay.
+10:22you can make it 55.
+10:27That would be better.
+10:28Okay.
+10:29Otherwise, it is making it a exponential thing.
+10:32But yeah, it's good.
+10:34Okay, so we have a scatter plot.
+10:36The criteria for scatter plot is that scatter plot is always between two.
+10:41What type of data?
+10:52Scatter plot.
+11:21Have numerators?
+11:22data on both the axis, age and weight, okay?
+11:29Age on the x-axis, weight on the y-axis.
+11:33Okay?
+11:37Okay?
+11:38Okay?
+11:40Sure.
+11:41Now I have a sample data frame for you guys.
+11:45Have a look at this data frame.
+11:51Thank you.
+12:21Yeah, so I can share the data set to chat.
+12:49So we have student name.
+12:58We have study hours.
+12:59How many hours do they study?
+13:01We have the attendance and we have the marks.
+13:03Take the name of the student.
+13:06How many hours they study?
+13:08Attendance and
+13:10Marks.
+13:12Okay, we have all this information about the student.
+13:18Okay?
+13:19Okay.
+13:21If I want to look at the first three rows, what do I do?
+13:40of the data set?
+13:48T.F.T.F. Head with 3.
+14:17with the three. Okay? This we know.
+14:20But if I have to pick, if I have to randomly pick three rows, what should I do?
+14:47Thank you.
+14:49Thank you.
+15:19D.F. Sample 3.
+15:29DF.Sampal 3.
+15:33Okay.
+15:34Okay.
+15:47That's the correct.
+15:48That's the correct answer. We can use the sample method, df dot sample 3.
+15:54Okay?
+15:56Okay?
+15:58But the problem with df.
+15:59sample 3 is that it randomly keeps picking the rows.
+16:05I hope you all agree on to that.
+16:08The more number of times you run df.
+16:10Df. Sample.3.
+16:16Each time it will randomly keep picking the rows.
+16:17keep picking the three rows. Each time, it will randomly keep picking the three rows,
+16:25you're randomly three, you're randomly three. If I rerun it one more time,
+16:31042, here it was 342, here it was 143. So it will randomly keep picking.
+16:37But do you agree this can lead to a problem? Like later on, if I show, if I need to show my analysis
+16:42to a management, to a higher management, okay?
+16:46Okay? If I have done my analysis on some other data set and if I try to run the code and the code is giving me some other data set, don't you agree that it would be a problem?
+17:01Don't you agree that it would be a problem? Because I will not be able to regenerate the same data set again and again.
+17:14Okay?
+17:15I have done my analysis on some other data. Now, when I rerun it, it is some random data.
+17:21So what could be the solution to that?
+17:45Sorting that random, sorting that random.
+17:56But if the rows are random, what will sorting do?
+18:01Sorting will just arrange that random.
+18:03Okay?
+18:05Storing that random value into some variable.
+18:08No, storing will also not help now?
+18:12Ah, just storing.
+18:13No, no, no.
+18:13But you have a.
+18:15written the code, right? You have written the code. How can you, how can you change it?
+18:23Right? Multiple times. So we have something called random state. Okay. Listen very carefully. This is a very, very good skill to have. If I just add random state equals to 40.
+18:40And if I do DF, sorry, if I do nothing.
+18:45Okay. It is 201 as of now. Let me copy this. Let me paste it again. And again, it is 201. Isn't this solving the problem that we had?
+19:15Thank you.
+19:45Thank you.
+20:15it will always regenerate the same data the same data.
+20:33Okay. Now this random state does that for you. It makes sure that whenever it is randomly picking, looking at the random state value, it picks the same random values. Okay. It is random but the same random. Now, what is this 40? 40 is a random number. There is no logic behind 40. Okay. You can put 30 as well. You can put 100 as well. All you have to make sure is that when you put a number to regenerate the same result, you have to
+21:03put the same number. See, when I put 30, every time I put 30, it will regenerate the
+21:09same data. When I put 40, every time I put 40, it will regenerate the same data. Is that clear?
+21:33Thank you.
+22:03Thank you.
+22:33Okay? Awesome.
+22:38random state can be any number.
+22:51Guys, random state can be any number. You know, to use the same number, you know, to use the same number.
+22:55random state can be any number, understood.
+23:03I'm just saying that to regenerate the same result, you need to use the same number that you have used.
+23:09The standard value is 42, by the way.
+23:12Like you will see in lots of books that they, by default, break 42.
+23:16There is no logic to it, but it's an industry standard to use 42.
+23:20So people use 42, but again, I'm repeating, you can use any number.
+23:2542 is the default choice. When people want to use, we use 42. Okay?
+23:32Sure. Okay. Great. So we are on the same page so far. We all are on the same page.
+23:42Suppose I want to check the data type, the types of column, the name of the column, how many null values are there. What can I use?
+23:55Isnally Df.DF. Info. Okay. DF.DF. Info gives me how many rows I have.
+24:25I have these four columns, students, study hours, attendance, marks, okay? Each having five
+24:31non-nals and these are the data types of each one of them. We have the data type of each one of them.
+24:42Okay? Okay. Sure. Now, this is a clean data. Clean data means there is no missing value.
+24:50There are no duplicates, proper data. Okay? Clean data.
+24:55Now, if I give you this data set, any observations that you have about this dataset?
+25:25Thank you.
+25:55Okay. Okay. First of all, one thing we can see that these two rows are repeating, this entry is repeating. Amit, exact same entry here.
+26:08Okay? Exact same entry. Repeating. First thing. Second thing, there are lots of missing data.
+26:16Okay. Missing values are there. Duplicate records are there. What else? Someone is saying.
+26:25incorrect age. Yes. Okay. Incorrect age. Very good. Do you agree 150 is a very random age?
+26:55Okay. So it is having some unrealistic data. Okay. Now, if you're assuming marks are out of 100, do you also agree that 110 marks is an invalid entry?
+27:13Because out of 100, only Einstein, even Einstein can score 110.
+27:19Extra marks for good handwriting. Okay? Extra marks for good handwriting? Extra marks for good handwriting?
+27:25Okay. Yeah. And for attendance also. Sorry, this was age. For attendance also 150%. Okay, this is percentage. So nothing can be more than 100%.
+27:41Not logically speaking. Obviously, you can give your 110% efforts, but it cannot be greater than 100%.
+27:55Okay. So this is having lots of problems. Okay. Now, we learned how to deal with the missing data. All I have to do if df dot is null. And whenever the missing data is there, it will give me true. Otherwise, it will give me points. Sorry, it is not DF. Let's call it DF.
+28:25Okay. Okay. So, Tickshaw, this is not the final data set. We will discuss. Okay. I'll share the nodebook with you. Don't worry. Okay. So this is my data set.
+28:52False is saying that it is not missing. True is saying that there is missing data.
+28:56True means missing data. False means value is present. Okay.
+29:01Now, suppose I want to check, okay? How many missing values are there in each column? What can I do?
+29:22D.Sum. So, okay. So, so D. D. D.S.
+29:52What is null dot sum? It will give me the sum of all the null values or it will give me the number of null values in each of the columns.
+30:04Okay? So far, everything clear. Nothing big. It's fine. Okay? Now let's dive deep into something crazy.
+30:12If I want the roles, if I want to filter out those rows which are having any missing data.
+30:22can I do that? Filter out rows which are having any missing data. Or wait, if I want to check
+30:32if any rows is having any missing data. So I can do df.f. Is null. Dot values. Okay. Okay. Got any. So any
+30:44any tells me if there is any missing data or no. So this gives me true. Okay. So this means there
+30:52is some missing data. Okay. So you can use this as a summarized version,
+30:56he whether the data, whether the data frame is having any missing data or not, any.
+31:01Okay. Whether it is having any missing data or not.
+31:08She can?
+31:22Okay. Now I want to, I want you to tell me what percentage of data is missing.
+31:52This is a bit tricky question.
+32:22Yes, complete data set. Yes, run.
+32:52Thank you.
+33:22Thank you.
+33:52Hmm.
+34:22Very good. I can simply do d s dot is null dot sum it tells me it tells me how many
+34:36how many null do instead of this.
+34:39If I do mean mean mean means some means some means some
+34:46some div divided by count some divided by count some divided by count some divided by count
+34:52But now you'll say, sir, why sum?
+34:54And, sir, why mean?
+34:56Percentage for the sum divided by and unachie?
+34:59Uh, sorry, percentage Kere, total divided by and on each?
+35:03But do you agree?
+35:04That the number, that pandas treats it as true or false.
+35:10And true means one.
+35:12And that's why some is same as total.
+35:17Number of entries is same as some of the entries.
+35:21Because every entry is same as some of the entries.
+35:21Because every entry is.
+35:22one. Are you getting my point? Very important point, arise. Very important point.
+35:33Repeat. Okay. See. Tell me what is, if I give you three, four, five, ten. What is average?
+35:52Oh, forget. Let me give you easy numbers.
+35:57Uh, uh, uh, uh, uh, uh, uh, one, uh, three, three, five, ten. What is the average?
+36:08Okay, okay, very plus five, eight, eight plus ten, eighteen, eighteen, divided by three, six.
+36:21Okay?
+36:22If I give you one, one, one, what is average?
+36:30One, okay?
+36:36Average is one.
+36:38If I give you one, zero, one, what is average?
+36:522 by 3. Okay? Okay. So when it, when you are dealing with only 1 and 0, do you agree sum is equal to equal to count of once?
+37:04If I take sum, it is equal to count of once. Are you getting my point? Count of ones is same as the sum?
+37:11Because 1 plus 1 plus 1 plus 1 is count and sum, both same.
+37:19Getting it or not?
+37:22not adding it or not duster? Come on, means, I cannot tell more simplified than this.
+37:52Okay. So when you are having ones and zeros, sum of ones is same as the count of ones, because everything is one. Okay? I mean, simple. Nothing, nothing huge. So that's why you can take an average. But one thing I should do here if I want percentages. What should be done?
+38:20If I'm looking for.
+38:22percentage values multiply by 100. I should multiply it by 100. So 14.28.
+38:34Okay. Okay. That's how I will get percentages. Okay. Sure. Why go, why go, why go, why go out? Remove. Remove.
+38:52duplicate rows. Suppose we need to remove the duplicate rows. Do you agree that it's a very valid program to be able to do to be able to delete or remove the duplicate rows? Because it is not adding any extra information and it is unnecessarily. It is unnecessarily increasing my data. If there are millions of rows and even if 30,000, 40,000 rows are duplicate,
+39:22you agree? It still matters. A very significant unnecessary data we have. How to deal with it?
+39:30So you have to do DF got duplicated. Duplicated. Okay. So first, let's say duplicated. Just observe. Just observe and tell me
+39:45what exactly is duplicated doing. It's simply observation based. What exactly is. It's simply observation based.
+39:50what exactly is duplicated to you?
+40:200.04 are duplicates.
+40:500 and row number 4 are duplicates, right?
+40:55Ro number 0 and row number 4 is duplicate.
+40:59So, it is telling false to the non-duplicates.
+41:06But whenever the repeat occurs, the repeat is duplicate.
+41:14I hope you agree.
+41:15This repeat entry is duplicate. The original entry is not duplicate. The original entry is not duplicate. The
+41:20The original entry is fresh. The original entry is single entry. Okay. So only when the date, only when the row repeats, only when the row repeats, it's duplicate.
+41:50Is that your?
+42:20duplicate rows okay now if i do df dot duplicated dot
+42:33sum df dot duplicated dot sum
+42:50df. duplicated dot sum. It gives you one. That means it is counting the number of truths.
+42:59So can I say counting the number of truths or summing up the number of truths is same as counting the
+43:07number of truths. It is same as the number of duplicates. I'm understanding the point now.
+43:12Why I am saying that the sum is same as count? Because if you sum all the truths, it will be same as count of
+43:18proofs. True means one for the machine, for the program, you know? Clear
+43:26hi? Guys, can you give me a quick? Yes. Sure. Now I'll teach you how to remove duplicate values. So if I, if I remove duplicate
+43:43value successfully, which row should be missing in my dataset?
+43:48Thank you.
+44:182, 3 and 6.
+44:32I'm not saying null. I'm saying duplicates. Only 4. Only 4 is duplicate. So wherever it is true,
+44:41only that row will be deleted when you delete or duplicate. And how do we delete or duplicate? And how do we delete or duplicate?
+44:48duplicate again to df dot drop duplicates you get this is the name of the
+45:01function drop duplicates so it has duplicate it has dropped the duplicates
+45:18Thank you.
+45:48Hmm.
+46:18see 0123, 4 is missing. That means drop duplicates only removes the only remove those rows which are repeating. Like means the second occurrence onwards. Can I have a quick guess? In short, wherever true, wherever there is true, specifically those rows will be removed.
+46:40It specifically those rows will be removed. Take it? Now, do you want to see something crazy? Something really crazy, guys, something really crazy?
+46:57Yes, sir, crazy. Okay? Let's see something crazy crazy.
+47:03If I check DF now, first of all, I have done DF. Drop duplicates. But if I check my data,
+47:10frame now, any observation which is not something aligned to you?
+47:40very good. It is just showing me, it is just showing me how my data will look if I drop the duplicates. But it is not making those changes on my data set. Those changes are not happening on my data set. Here, are
+48:02those changes are not happening on my data set.
+48:13Okay? Because my data set is same as original. Now, what could be the solution?
+48:20I want from you guys. How can we solve this?
+48:32Okay.
+49:02Perfect answer. And many of you have given the perfect answer, there are two solutions.
+49:07The first solution is that you can say DF1 equals to DF.1 drop duplicates. This is the first and the simple solution. Why? Because you are so drop duplicates is returning you a new data frame without the duplicates.
+49:25So you are storing it back into DF1. That is one way. Okay. You are storing it back.
+49:32into DF1.
+49:41Okay, yeah. That is one thing. That is one thing. That is one thing.
+49:46Okay. Now DF will be unchanged. You know, DF is unchanged. DF is unchanged. Zero one, two, three, four, five, six.
+49:53Okay, but DF one is having that removed Dvalang rows. Are you all on the same page? First solution.
+50:01What solution is this?
+50:31Okay. Second solution, if I want to make that change permanent, okay? So I'll say DF2 equals to DF so that I don't change your original DF. So this is my DF2. Is DF2 having duplicates as of now?
+50:51Yes, it is enough. It is. Now if I do DF2. Dot drop duplicates and I provide a
+51:01parameter called in place. In place equals to true. So in place is by default false.
+51:09In place means change the same data set. Don't return. In place doesn't return you anything.
+51:16It modifies the same data file. Got it? Interesting. It doesn't modify you the same data file.
+51:31Okay. So see, it didn't return me anything. It didn't print anything. But if I do DF2, do you see, 012, 1, 3, 5, 6.
+52:01Okay.
+52:04Clear?
+52:31Okay, so two ways. Two ways, two ways I've taught you.
+52:48First way is storing it into a duplicate, storing it into something because drop duplicates will. So that's one way is,
+52:59increase to true. That will modify the same data frame. Okay. Are we clear with both approaches?
+53:29Okay. Okay. Now we'll talk about handling the missing data. How many ways I have taught you to deal with the missing data. How many ways I have taught you to deal with the missing data?
+53:59data.
+54:05Major like major D.
+54:07D.
+54:15Deletion and imputation. Very good.
+54:21Drop any and fill any.
+54:23Okay. So if I do drop any,
+54:26okay if i have this original data frame okay uh in let's do one thing uh let's do df2.
+54:38drop any what will drop any do what will drop any do what will drop and i do what will drop and i do
+54:46my de friends what will drop and i do do
+54:56column rock containing null rows will disappear very good you agree any row which is
+55:07having any missing data will disappear okay so if i do this do you agree any row that is having
+55:16even one any row that is having even one missing data will be removed any row
+55:26that is having even one missing data will be removed.
+55:56Hmm.
+56:26Any observation?
+56:56When I checked, D.F2, what do you observe?
+57:06Yes, yes, yes, yes, yes, yes, yes, yes.
+57:12Yes.
+57:13Yes.
+57:14Day, everything is still there as it is.
+57:26everything is still there as it is again again okay does it look similar to the previous problem
+57:56Okay, so I can say DF3 equals to DF2 dot draw, sorry, draw any.
+58:13Okay, I can do like this, okay, I can do like this, okay, so that the data, the data after the data after
+58:26removing the duplicate, after removing the null values, is stored in some other data frame.
+58:31Or what is the solution? If I want to modify the same data set,
+58:56equals to true, okay? Setting the in place as true is the simple data set. That is a simple
+59:04solution. Setting the in place as true is a simple solution. Very good.
+59:14Very good, very good, very good. Nice clear, right? Okay, perfect. Shut up. Are you along the same
+59:23base guys? Are you really learning something? Because, B.
+59:26These things you will do every day when you are in job. Like these things you'll have to play around with on day to day basis. These are so frequently used.
+59:56Thank you.
+1:00:26okay now uh what i have to do now is so far i have to do now is so far i have deleted the second is imputation okay so what i want to do is do is i will not do you will do and then we'll have a break i want you to replace all the numerical missing data you figure out where it is okay okay let me write the question
+1:00:56replace all the missing numerical, numerical data, with the mediumerical data, with the median of the
+1:01:13of the corresponding column. It means with the corresponding medium. It means with the corresponding median of that column,
+1:01:26follow. Okay, replace the missing numerical data with the median of corresponding columns.
+1:01:56Thank you.
+1:02:26Can you post the data set? Actually, we have made some changes to the data set.
+1:02:39But it won't be required right? You can see the data set here. You can see the data set here and you can write the code. You just have to write the code. That's it don't have to share the output data.
+1:02:56Thank you.
+1:03:26Thank you.
+1:03:56Thank you.
+1:04:26Thank you.
+1:04:56dot fill any dot fill any sixty is not correct how can you how can you always fill with sixty why that's wrong right you how can you always fill with sixty why that's wrong right you cannot fix sixty you have to fill with the corresponding median the median the median can keep changing as for the data you cannot fix it
+1:05:26Thank you.
+1:05:56Thank you.
+1:06:26Okay.
+1:06:33Okay.
+1:06:51What means?
+1:06:53What means corresponding columns?
+1:06:56means corresponding columns in in the sense replace missing age with the median of the age only replace missing marks with the median of the age only replace missing marks with the median of the marks only like that understood corresponding means that with that specific you cannot mix data here and then okay okay so we have this DF right right how so we have this DF right how so I'll
+1:07:26make this changes to DF2. Let's say DF2 equals to DF3, sorry, DF3 equals to DF2.
+1:07:35I, yeah, and I'll say DF3 dot, okay, DF3H, take a DF3 age equals to DF3 age equals to DF3 age.
+1:07:56N.A with the corresponding median. So DFH.M. How many if you got the point?
+1:08:10Again, same thing. If you don't, if you don't restore it, then again, if you don't restore it, then again, it would be just temporary, not a permanent change.
+1:08:26Do you see that the missing value of H?
+1:08:56Oh, okay, wait, wait, wait, wait, wait, wait, wait, wait, wait, wait, DF3, first of all, this is my DF2, okay.
+1:09:26concept here.
+1:09:28Okay, wait.
+1:09:33Wait, wait, wait, wait, wait, wait, wait, wait, wait.
+1:09:39Let me run all the cells.
+1:09:42Okay.
+1:09:51Okay.
+1:09:52Okay.
+1:09:54Okay.
+1:09:56When you create a copy, when you say DF3 equals to DF2, whenever I make any modifications, I should first create a copy, dot C-O-D-Y copy, okay?
+1:10:16So what I can say is I can say D-F-3 equals to D-F-2. Copy.
+1:10:24Take it?
+1:10:25Okay.
+1:10:26Df3, okay?
+1:10:31Now, Df3H equals to Df3A.
+1:10:35Df3H.
+1:10:38Df3H.
+1:10:39Dot median.
+1:10:40And let me check DF3 now.
+1:10:42Okay.
+1:10:43Now, is it perfect?
+1:10:45Can you see the H replaced?
+1:10:47Okay.
+1:10:50Okay?
+1:10:51Okay.
+1:10:52Okay?
+1:10:55Sure.
+1:10:56Please do the same.
+1:10:59Can I do the same for remaining to columns?
+1:11:03What are remaining to columns?
+1:11:06Marks.
+1:11:09So here also marks.
+1:11:11That's the meaning of corresponding.
+1:11:13Okay.
+1:11:16and attendance.
+1:11:46Clear head?
+1:11:48Cool.
+1:11:50So let's stop here.
+1:11:51Let's have a break.
+1:11:52So first of all, median is defined only for numeric data.
+1:11:56I hope you are aware.
+1:11:58So that's why I have only done it for numeric data.
+1:12:02Okay?
+1:12:03There should not be any doubt here.
+1:12:06Okay.
+1:12:07Right.
+1:12:09That's why I have only done it for
+1:12:12numeric data.
+1:12:15Okay, okay?
+1:12:17So let me share this with you.
+1:12:20I'm really happy that here we are learning these concepts here.
+1:12:23Very amazing concepts, guys.
+1:12:27Beautiful concepts.
+1:12:29Sure.
+1:12:35So break back at 321.
+1:12:41Okay.
+1:12:42Please be back at Chart 321.
+1:12:44See you all.
+1:12:45there. Thank you so much guys. I hope you are enjoying. Please be back on time.
+1:13:15Thank you.
+1:13:45Thank you.
+1:14:15Thank you.
+1:14:45Thank you
+1:15:15Thank you
+1:15:45Thank you
+1:16:15Thank you
+1:16:45Thank you
+1:17:15Thank
+1:17:17I'm
+1:17:19I'm
+1:17:21I'm
+1:17:23I'm
+1:17:25I'm
+1:17:27Thank you.
+1:17:29Thank you.
+1:17:59Thank you.
+1:18:29Thank you.
+1:18:59Thank you.
+1:19:29Thank you.
+1:19:59Thank you.
+1:20:29Thank you.
+1:20:59Thank you
+1:21:29Thank you
+1:21:59Thank you
+1:22:01Thank you
+1:22:03Thank you
+1:22:05Thank you
+1:22:07Thank you
+1:22:09Thank you
+1:22:11Thank you
+1:22:13Thank you
+1:22:15Thank you
+1:22:17Thank you
+1:22:19Thank you
+1:22:21Thank you.
+1:22:23Thank you.
+1:22:53Thank you.
+1:23:23Okay, guys, are you back?
+1:23:53Okay, so we have, so we have solved how many problems? We have solved the problem of dealing with the
+1:24:23missing data. We have solved the problem of removing the duplicates and we have solved
+1:24:31only the problem that is missing is we need to change this name, none name to something.
+1:24:42And what is the other problem that is still left to be solved?
+1:24:53the unrealistic values, the unrealistic values, the unrealistic values, take?
+1:25:06Sure. Tell me a suggestion to deal with the missing name value. Let's say I want to make it unknown because that's the most valid thing to do. Replace it with unknown.
+1:25:23Thank you.
+1:25:53Thank you.
+1:26:23Feeling.
+1:26:53please write the code guys i'm waiting for you very good df3 dot fill any
+1:27:01someone is saying df3 dot fill any it should not be df3 dot fill any it should be df3 dot fill in a it should be specifically what
+1:27:08that will not change them that will not make the chain modification permanent
+1:27:23Thank you.
+1:27:53Hey guys, we have done right now, you know, DF3 student dot fill NA, okay?
+1:28:05Unknown and stored it back into it.
+1:28:23You're not going to be. Okay, thank you so much, Angkush. It means a lot.
+1:28:53Okay.
+1:28:55Sure. Nice.
+1:29:23Okay, now only one problem remains, which is the incorrect values.
+1:29:33Enough, which is the incorrect values, okay?
+1:29:40So I don't want to modify it.
+1:29:42I just want to ignore them, okay?
+1:29:45So can you write a code?
+1:29:47Okay, can you write a code?
+1:29:53So here are the rules. Write a code to get the filtered data as per above conditions. Please do that.
+1:30:23Thank you.
+1:30:53Thank you.
+1:31:23Thank you.
+1:31:53Thank you.
+1:32:23Dot between, very good, very good, very good. Do you remember, we have learned,
+1:32:37dot between. Do you remember we have learned a dot between?
+1:32:41Dot between is inclusive or exclusive?
+1:32:44Dot between is inclusive or exclusive?
+1:32:46Inclusive or exclusive?
+1:32:49Inclusive. Start and end point are inclusive. Okay?
+1:32:53Yeah. So that's what I was expecting you guys to be done to be doing.
+1:32:57DF3 dot DF3H dot between
+1:33:06Okay, that between 20 and 40 if I do.
+1:33:11Okay, okay? So I get 2, 2, 2, 2, 2, 2, 2, false, true.
+1:33:18Okay, okay? 20 and 30 if I do.
+1:33:24So 2, 2, 2, 2, 2, 2, 2, 2, 2, if I do.
+1:33:29If I do, if I do, so, false, false, false, false, false, false, false.
+1:33:34Okay, so 20 and and.
+1:33:3520 and 25 21 and 21 and 25
+1:33:49you get this so I get two false so false like that
+1:33:53okay so if I say DF3
+1:34:05Do you agree with this with this code?
+1:34:17I can put this true falls inside the bracket.
+1:34:21I hope you remember this.
+1:34:23I hope you remember putting this true falls inside the bracket.
+1:34:27What do we call this concept?
+1:34:29There's a name to this concept.
+1:34:34Okay, masking,
+1:35:02masking, bullion indexing or masking.
+1:35:04Very good.
+1:35:05Okay?
+1:35:06So what kind I do?
+1:35:08I can just put these criteria.
+1:35:10Should I separate this criteria with and or with or?
+1:35:32with and, I know?
+1:35:35So I'll say DF3, bracket, criteria.
+1:35:40Okay, I like to, I like to write this code, where I write criteria separately and then I use that criteria here.
+1:35:48Okay?
+1:35:50So DF4, or I would say cleaned data, cleaned DF, this is, this is a final cleaned version.
+1:36:01clean the DF equals to this and criteria is equal to DF3, right?
+1:36:15TF3, age dot between.
+1:36:20What are the between?
+1:36:22So go to the rule.
+1:36:23Age must be between 16 and 100.
+1:36:26So put 16 and 100 year and separate by and.
+1:36:30Will we write this and or we will write A and the and?
+1:36:34You only tell me?
+1:36:35I don't know.
+1:36:36Which and should we write?
+1:36:38Hmm.
+1:36:47This follow and.
+1:36:49We need to write this for a and.
+1:36:51Okay?
+1:36:52Hmm.
+1:36:55Marks and attendance must be 0-200.
+1:36:59Copy.
+1:37:13Or tendance?
+1:37:28Okay.
+1:37:29You have done such a beautiful code, guys.
+1:37:33Can you imagine?
+1:37:34Can you imagine such a beautiful code you have written?
+1:37:37All the problems in the data set that we have discussed at the beginning, we have solved.
+1:37:43And this is why this topic is so important.
+1:37:47Okay?
+1:37:48Everyone understood?
+1:37:59It's neat and clear. Very good. Okay?
+1:38:29I teach you one more extra concept.
+1:38:59with inconsistent data. What is inconsistent data?
+1:39:03This is an example of inconsistent data.
+1:39:04This is an example of inconsistent data.
+1:39:29Hmm.
+1:39:45Let's call it ST.
+1:39:47Okay, can you name few problems?
+1:39:53Whatever, whatever problems you can you see in this?
+1:39:56Can you name that?
+1:39:58Then we'll see one by one how to handle them.
+1:40:28Thank you.
+1:40:58Thank you.
+1:41:28Is sensitive?
+1:41:37What else?
+1:41:58Come on
+1:42:05Come on,
+1:42:23There are so many things.
+1:42:25things.
+1:42:55Can you also see here that we are having unnecessary spaces by mistake?
+1:43:00Someone has added spaces unnecessarily by mistake.
+1:43:25Okay.
+1:43:41Now, do you agree when someone will search for this?
+1:43:45They will not be able to find it because there is unnecessary space and there will not be
+1:43:50not be exact string match.
+1:43:52For exact string match, even even space should match.
+1:43:55Otherwise, you will not be able to filter out this data, you know?
+1:43:59So this is a serious problem.
+1:44:01The problem that you're talking about, inconsistent data, it's a serious problem.
+1:44:07Okay?
+1:44:09It's a serious problem.
+1:44:25Okay.
+1:44:32Okay.
+1:44:33So df
+1:44:39name, okay, okay, equals to, sorry, not DF, ST, listen very carefully.
+1:44:54There is, there is a lot of things.
+1:44:57Dot, first of all, STR.
+1:44:59Why STR?
+1:45:00Because we are working with strings.
+1:45:03So when we are working with strings,
+1:45:05the functions are available with STR, okay?
+1:45:09So dot STR.
+1:45:11Then, dot strip.
+1:45:14What does strip do?
+1:45:17What does strip do?
+1:45:19Strip removes the unnecessary space from the beginning.
+1:45:23Okay?
+1:45:25It removes the unnecessary spaces from the beginning.
+1:45:29Surrounding spaces.
+1:45:31Unnecessary before after spaces, it will remove.
+1:45:35Okay?
+1:45:36Dot, what else I should do?
+1:45:39I need to make each name title sense.
+1:45:42What is title sense?
+1:45:44Title since means first word capital remaining small.
+1:45:50Like that.
+1:45:51Names are in that format only.
+1:45:52format only first alphabet capital like when you write your name first letter is capital then
+1:45:58remaining things are small enough that way only correct okay so dot st.r again
+1:46:08dot title again if you check if you check ST is
+1:46:22Isn't this really amazing guys?
+1:46:24Very sophisticated.
+1:46:25Very amazing.
+1:46:26Yes or no?
+1:46:27All the problems for returning to the name column we have solved.
+1:46:46And you know?
+1:46:48You know that by default.
+1:46:49All the branches we write in the branch problem.
+1:46:51we write in capital letter because each term has each term has its meaning.
+1:46:57It's an acronym.
+1:46:59It is an acronym.
+1:47:01Okay? So I'll copy this.
+1:47:07Branch.
+1:47:12Okay?
+1:47:17Branch.
+1:47:21spaces no there are no spaces so we don't need to strip uh guys give me a second
+1:47:30someone is at the door just give me a second okay i'll be back in a minute
+1:47:51You know,
+1:47:53You know,
+1:48:23You know,
+1:48:53I'm
+1:49:23I'm
+1:49:53I'm
+1:50:23You
+1:50:53Okay
+1:50:57Okay
+1:50:58Sorry
+1:50:59There
+1:51:00There was this
+1:51:01There was this
+1:51:02There was this
+1:51:04They were standing
+1:51:07only
+1:51:08First,
+1:51:09only, then only you can only
+1:51:22you can go.
+1:51:23open the box, check the product like that. Okay, chal.
+1:51:27So I was seeing that there is no need for strip here.
+1:51:31But what is needed to be done? What problem do we need to solve here to make it consistent?
+1:51:39Upper case, okay? So we will do
+1:51:47do string dot upper.
+1:51:52Now we have a very clean data set.
+1:51:57Okay?
+1:51:59We have a proper clean data set here.
+1:52:03Make sense?
+1:52:06Now, the real question?
+1:52:19Now, the real question is, sir, do we need to memorize all?
+1:52:21need to memorize all the functions? The answer is no. There are so, so many functions within
+1:52:27STR. If you want to check, just write STR. And it will give you all the options.
+1:52:39So you don't have to memorize all of them. You should just be aware, okay, STR dot can help me
+1:52:46me with all the string functionalities. And then they are very much explained.
+1:52:51tree, okay? Contains will check whether that contains or not. Capitalize, we'll capitalize it. Okay. So many. Like hardly you will use all. You will use three, four very frequently. Among them, strip and upper, lower, capitalized, title. These are the most frequently used ones. Okay. So this is a general rule that you don't have to memorize everything. Is that clear? You don't have to always memorize everything. Okay. Just
+1:53:21just you should know how to play around with things and does and that does the task. Okay.
+1:53:29Cool. So with this, my dear friends, I would like to conclude today's session.
+1:53:35Let me share the link with you. But please honestly tell me how was your experience and more importantly,
+1:53:42please write Paka promise on the chat that whatever I am teaching you, you will practice it.
+1:53:46Because trust me, guys, you are very lucky to learn all this in a systematic manner.
+1:53:51many people still do random things. They don't know. They don't know what to do, how to do.
+1:53:58Again, you are very lucky that you know how to do what to do. All you have to do is you have to practice.
+1:54:04That's the only thing. Okay. So keep practicing. And with this, I can, I would like to end today's session.
+1:54:13Thank you so much. Goodbye and take care.
+1:54:18Before joining Maasai, I used to wait for weekend.
+1:54:21for holiday break, but now I wait for weekend for AJ Sir's class. Thank you, AJ Sir for
+1:54:27making it more and more interesting. Okay, thank you so much, guys. It means a lot. It means a lot.
+1:54:51Are you able to access the notebook, guys?
+1:55:21i have already shared the notebook link again please check if you're able to access or not
+1:55:27thank you so much once again good bye take care have a great great day ahead have a great
+1:55:34weekend and see you all tomorrow take again see you all tomorrow in the class
+1:55:51Goal. Guys, the pool is launched for you, right? I hope.
+1:56:01Okay. Cool.
+1:56:04Bye, goodbye. Take care. All the best. Thank you so much.
+1:56:21Thank you.

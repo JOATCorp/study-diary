@@ -1,0 +1,770 @@
+0:00Thank you.
+0:02Thank you.
+0:32Hey, hi guys, very, very good afternoon to you all.
+0:51Can you please confirm if I'm clearly audible and visible to you?
+1:02Awesome. So, guys, how was the Saturday night? I hope you had a
+1:32amazing Saturday.
+2:02Good, nice, great.
+2:09Great.
+2:12Okay, can you all please confirm if you can see my screen?
+2:28Chalo, nice.
+2:31So today we are getting started with a new topic which is the machine learning side.
+2:37So I hope you guys are really ready and excited for it.
+2:42Yesterday we had talked in detail about which concepts, what were the concepts that we have discussed yesterday.
+3:01Thank you.
+3:31Inconsistent data. Very good.
+4:01consistent data and other data problems, okay? It was a very fruitful session, I hope,
+4:07because whatever we learned was very practical and something that you'll use in day-to-day life.
+4:14Okay.
+4:15Today we'll getting started with intro to machine learning.
+4:19So before I start, I would like to know from you guys.
+4:23Okay.
+4:25What is machine learning according to you in one simple sentence?
+4:30So what according to you is machine learning?
+5:00machine learns from data, training models with data, hmm, very good. I would say, you are training a model from data, so that it
+5:30can identify the patterns on an unknown data or a new data.
+5:34Can I say that's a simple, to the point definition of what is machine learning?
+5:41Okay, but, but I would like to
+5:53like to simplify it further and I will teach you in a way that you will teach you in a way that you
+6:00never ever forget, okay? But I need your complete attention here. Is it fine? Don't write anything, don't do anything. Just listen very carefully. Because I'll tell you something which I have figured out myself and it helped me understand machine learning pretty well. Okay. So go back to
+6:30go back to when you were a kid okay i'm assuming that you didn't uh you were not born with knowing how to read how to write how to walk okay i'm assuming maybe some of you okay but i'm assuming that none of us were born knowing how to read how to write how to walk how to eat how to talk right how to talk right how to talk right how have we learned all this
+7:00because we are your learning machine learning my god such an advanced topic
+7:04so how it happened how we reached at this stage
+7:30We have been trained with diet, mother taught everything. Very good parents taught you.
+7:36Parents and learning.
+7:55Watching others, okay? Observation skills, perfect.
+8:00everything that you have said, your parents, others, learning by observation, life taught us,
+8:08anything. Can I say that indirectly it is some data entering your brain in some form or fashion?
+8:19Whatever you have observed, whatever someone has taught you, everything is some data that you have
+8:25collected. And you have trained your mind on that data.
+8:30you did something you were appreciated so you thought you learned that it's good thing you did something bad you were shouted on so you realize that it is not good okay like you touched something very hot okay it was like let's say the boiling water and you realize that you should not touch boiling water. On the other hand you touch ice you realize oh wow it's so cold right so you realize you realized you learned from
+9:00experiences you learned by doing you learned by observation. So this is what I will call data.
+9:09All these things I will call it data. You have learned from data. Now data can be in many form or fashion, but directly or indirectly, you have learned everything from data.
+9:23Okay. When you have learned everything from data.
+9:30You as a human being have learned everything from data. So machine learning is all
+9:37about training a machine machine to do a particular task the way you have learned a particular
+9:46task. Does that make sense to you? That's the most interesting way to understand
+9:54machine learning. The way you have learned from your experiences from the data.
+10:00you want a machine to learn from the day.
+10:05The good thing is that you agree that every milestone
+10:10took you some amount of time.
+10:16Like you don't, I guess you learn to walk after one year approximately, if I'm not wrong,
+10:23you know, that's the right age.
+10:26You learn to talk after one year, maybe, you know, slow.
+10:30and steadily after one year, okay? You learn to drive, car at, let's say, 18 years,
+10:3819 years, you know? So you learn everything. You do your graduation at age maybe 20,
+10:48I guess, right? So it takes you 20 years to learn what computer science is and all, right?
+10:57now all these 20 years can be compressed into some data and it can be given to a machine
+11:06and that machine doesn't has to wait for 20 years that's machine learning okay you have
+11:15given the 20 years of experience in the form of data the machine can read that data and it can
+11:24become as smart as a 20 years of experience of someone. Okay, so there should be
+11:33no doubt why machine learning is so beautiful because you, it is saving you 20, 30 years.
+11:43Not to mention, okay? Not to mention with the higher speed and accuracy.
+11:54It is giving you 20, 30 years with high speed, accuracy, and so on. Okay.
+12:01So are we all clear why do we need machine learning and what is machine learning?
+12:11Okay. So this was the whole background of what machine learning is all about. Okay. Now we'll type deeper
+12:18into specific to the day-to-day machine learning problems. Okay.
+12:24So can you tell me your own experience with a few things where you, where you felt that, yeah, this is what machine learning is.
+12:34You can share whatever you thought. Very basic, like very general, which everyone can understand, not very complex things.
+12:54that GPD. Okay. No, I'm seeing some tools, some tasks.
+13:24Claude creating a PRD for me, riding a bicycle.
+13:35Writing a bicycle is a day-to-day machine learning problem? No. I'm saying, tell me a day-to-day machine learning problem.
+13:54Learning mathematics, desktop training training, okay. I think you are going in a very different direction. Guys, simple. When you watch something, take care, when you watch something on YouTube, and YouTube gives you, you may like something, recommendation list.
+14:24That is a very proper example of machine learning in your day-to-day life.
+14:29You have just watched a video and YouTube started recommending you similar videos.
+14:35Okay? Very much. Netflix. You watched a movie. Okay? And you got a recommended list of movies.
+14:47Spotify. You listened to a song and now Spotify has understood your
+14:54taste your pattern and it has started recommending you similar stuff.
+15:01Okay. Okay. Almost all OTT platforms. Take up? Not just OTT, shopping, e-commerce platforms,
+15:14Mintra, Flipcard, Amazon. You just search for something and now that's everywhere in your feed, right?
+15:24correct? In fact, not just that. You have just purchased a cell phone and now the
+15:31mobile cover is also being shown to you for the same mobile. So these are some examples of
+15:40machine learning in day-to-day life. The tool, the website, is so smart that it is actually
+15:50understanding your patterns. It is learning from the data, understanding your patterns.
+15:54and recommending you the next steps after that. So I hope everyone understood
+16:02where we are getting ahead. Where we are getting. Okay. So this is what we will say
+16:11that machine learning is all about. Okay. Talking about Gmail, okay, you have a spam folder.
+16:20Okay. So did you ever decided?
+16:24that this is spam, this is not spam, or does it automatically goes to that folder most of the
+16:30the times, majority of the times, automatically, right? It automatically goes to that folder.
+16:47Okay? So this is happening in real time. Whenever a meal comes,
+16:54Gmail is identifying whether an email is spam or not spam. And it is redirecting it to the specific
+17:05folder. Okay? So that is one very practical example. Okay? Can you give me some more? Apart from
+17:15recommendation related? Because recommendation related ML problems we have covered.
+17:24Thank you.
+17:54Thank you.
+18:24Thank you.
+18:54forecasting sales forecasting that's a very good, that's a very good example, that's a very good example in banking sector autonomous vehicle, very good. It's a data vision, I should say.
+19:22Yeah. Correct. Face recognition systems, attendance systems. Yeah. iPhone face recognition. Very good. That's some machine learning problem. Perfect. Come on, come on. Keep telling. Healthcare. Okay. Can you specify a bit?
+19:52Google Maps for traffic. Speech to text, voice typing. Perfect.
+19:59Any natural language related task. Understanding your voice, understanding your language, understanding your language, understanding your text.
+20:07photo search in gallery. Beautiful. Face recognition problem. Perfect.
+20:16Cancer detection. Perfect. Transfication. Translator. Perfect. Awesome, guys. So I'm really happy that you are able to understand.
+20:30Dynamic pricing. Beautiful. Flight booking. Sales. Sales. Sales on the base of demand and
+20:37pricing keeps fluctuating. Okay. So yes, all these are examples of machine learning. Okay. Something which I think you missed was email, auto completion, auto correct. That's also one thing which we see on day to day basis. Okay. So all these are standard examples examples of machine learning in day to day basis.
+21:07life. Okay. Okay. So I would say machine learning is a branch of AI. Okay. I would not segregate both. I would say it is a sub-a-part of AI in which the machine is learning from the
+21:25patterns and the data. Okay. So machine is learning from the data, some patterns, and then those patterns will help make certain predictions or certain
+21:37decisions. Okay? So this is what I would categorize the machine learning as.
+21:49Okay. But what actually does learning from data means? Like, what does it mean?
+22:07Patterns. Pattern recognition.
+22:37this. So okay, I'm not okay, I'm not formatting it.
+22:53But you are again, study hours, then attendance percentage and result, then second,
+23:04second value is attendance and the third value is result. Okay. Now what can you learn from
+23:12this data? Suppose I give you this data and I don't say anything else. What will you learn? What
+23:18will you observe from this data?
+23:34Very good. You see a pattern that.
+24:04After 60 marks, okay, after 60 marks, your, sorry, after 60 attendance percentage, the student is getting passed.
+24:19So in a way, this is something that you have observed.
+24:24Okay. So you notice that students who study more and attend more classes tend to pass because
+24:31first column is study arts. So the ones who are studying more,
+24:34having more attendance are having more chances of getting past. Okay. So machine learning
+24:42will observe the data and will learn the relationships between the data to come to a conclusion.
+24:52Understood. It will learn the data. It will learn the relationships from the data and then it will
+24:58draw some conclusions by prediction. Okay. So tomorrow,
+25:04if a student, tomorrow if a student comes who studies for, let's say, 3.5 hours
+25:10per day. Okay? Tomorrow if a student is studying for 3.5 hours per day and they are having, let's say,
+25:1880% retendums. And if I ask you, will you, will, does this student has more chances of getting
+25:24failed or passed? What could be your suggestion? Is it more likely to pass or fail? Pass. On the
+25:33With the hand, if a student comes who studies for two hours and is having 50% attendance, what is more likely, what would you guarantee, what would you predict, sorry?
+25:48It is more likely to fail as per the data. As per the data, the student is more likely to fail. The student is more likely to fail. But is it mandatory that what you're predicting will always be correct?
+26:02No.
+26:03you can just make the best guess.
+26:09Please remember always, you can just make the best possible guess.
+26:14You can make the best possible guess, but you can't guarantee.
+26:20Okay? Even chat GPD can't guarantee. Have you seen?
+26:27Have you seen that at the bottom, it says that chat GPD can make mistakes.
+26:33Okay, so in chat, Jeopardy can make mistakes. Be mindful about it.
+26:40Okay, again. So, yeah, that's one thing.
+26:52Now, let's understand the relationship between, the relationship, the relationship, the
+27:01the categorization between ML, AI, and deep learning. How many people have heard of deep learning?
+27:31Neural networks. Beautiful. Anything that you're doing with the
+28:01into the deep learning bucket. Is it clear? Anything that you're doing with the
+28:09neural networks segment, you can categorize it into the deep learning framework.
+28:16Okay? So, if you talk about AI, ML, and DL. This is the ordering. This is the ordering
+28:26which you should remember. AI is the super set. It is the broad field. Although,
+28:31Today we have started saying AI AI, but AI has already always been there because machine learning is a subset of AI.
+28:39Okay. So at the very broad level, we have AI.
+28:52What is AI? AI is anything that is making machines smarter.
+29:01or make machine solve intelligent problems. That is what you can call artificial intelligence.
+29:08Machine with intelligence is artificial intelligence, right?
+29:15Within it, specifically a subpart where AI is learning from patterns, okay, sorry, AI is learning patterns from data.
+29:31Okay? That is what we'll call as machine learning. Okay? So AI is the broad field with
+29:45intelligent. Again, I'm not, I'm not giving you a bookcase definitions. These are just easy to understand definitions with intelligent machines.
+30:01subpart, subset, that learns patterns from the data. Now, DL is a part of ML.
+30:17Okay? Okay.
+30:18My subset of ML that involves, involves neural networks. These are not bookish definitions, okay? So don't write it in interview or somewhere. This is just easy to understand. Is the relationship between the three of? Okay. So when we say machine learning, we are learning AI itself. But it is a
+30:48specific field within AI.
+31:02Okay? So can I say every DL, every deep learning model is an ML model?
+31:08As part of this.
+31:16Okay?
+31:17But every ML model need not be a deep learning model.
+31:27Okay? The concept of subset and supersight.
+31:39Now, the other important part is that, have you seen that nowadays, everything, everything,
+31:47and I think I have discussed this yesterday.
+31:50And I've discussed this yesterday with you guys.
+31:53Almost everything is getting sold as AI.
+31:56Right? We discuss this topic.
+31:58Marketing team packages, everything as AI.
+32:03So everything is getting sold stating that it is AI.
+32:09But what is
+32:11the difference written traditional programming and machine learning?
+32:15Because traditional programming has.
+32:17has been here for years.
+32:47Thank you.
+33:17human written rules to generate an output, code in specific to problem.
+33:27Hmm.
+33:33So in traditional programming, we are writing instructions that explicitly tell the computer what it should do
+33:42do when a particular thing happens.
+33:45Okay.
+33:46Suppose.
+33:47Here is an example.
+33:51Suppose I tell you that you have to determine whether the student is passed or failed.
+33:57Okay, based on the marks.
+33:59And I give you a simple rule.
+34:01If marks are 40 or above, pass, otherwise fail.
+34:05So will you call it as an intelligent system or just a simple rule-based system?
+34:12It's a simple rule-based system.
+34:16It's a simple rule-based system.
+34:17based system. The reason is that it is not using any other parameter.
+34:26Okay. It is simply following the strict rules of comparing the marks and deciding.
+34:30Okay. But do you agree that not every time, just on the base of the marks, you can decide if pass off field?
+34:44Let's say a student has scored.
+34:4738 marks. But the student is really very good at one of the subjects, one of the other
+34:55subjects. Okay? They have scored 99% marks in every subject. Okay. So let's say if you are not
+35:03part of the traditional school system. Do you agree that that student deserves to be given a chance
+35:07because he's just failing at one particular subject and that too just by one mark? So when I add a lot
+35:15of context, a lot of background, then the rule-based system fails. You agree?
+35:23Because it is not capable of capturing the intelligence. It is not capable of capturing the context.
+35:45Thank you.
+36:15Thank you.
+36:45Okay.
+36:52So this is a simple rule based system.
+36:55Okay.
+36:57Suppose I give you this code.
+37:00I have another sample for you.
+37:03Will you call this as an intelligent system or a simple rule based system?
+37:15SRB, wow. It's a real time shortcut. That's intelligent. That's intelligence.
+37:31SRB. Simple rule-based. Nice. Yes, so it is a simple rule-based system.
+37:38Okay? Without looking at any other context, we don't we don't, we don't care.
+37:45about what the product is. We don't care about what the total amount of the entire product
+37:52combined is. If that particular amount is greater than goes to 2000, give discount. Else don't give
+37:58discount. But do you agree there can be more context to this? How much time the user has spent on the
+38:04platform? What is the background about that user? How the past orders have happened?
+38:15been placed? Are they high purchasing power or low purchasing power? Are they new to the
+38:21platform? Okay. So there are so many other intelligent patterns that can be detected. Okay?
+38:45I give you this example. Let me reshare. So suppose I want to device a spam detector.
+38:53Do you remember this kind of a copy we discussed yesterday?
+38:59Similar, not same, but I gave you a very good idea about where the root base system fail.
+39:15Thank you.
+39:45Thank you.
+40:15Thank you.
+40:45message.
+41:01Message dot lower means last word.
+41:15Message, congratulations, you win a price. Message. Lower. If win in message or price in message or lottery in message, possible spam, probably not spam. Okay?
+41:29Now, do you agree that hackers are always kind of if not one step ahead, but almost at the same level of the coders, right? Because hackers are also coders, right?
+41:41So what quotas? So earlier, earlier spam systems were to be like this. They used to put all the possible words.
+41:50Price, win, lottery, then discount, any, okay? Okay? Bonus. So they used to put all such words in our list and they used to check whether these words exist in the email or not. Okay.
+42:05What were the problem with this? Any guess?
+42:11What was the problem with this kind of a system? Any guess?
+42:41You miss an actual price. That's correct. How many if you agree? You might miss an actual price. Okay? A genuine price that was given to you. Okay? That is one problem. The other problem is that anyone can skip one T, okay? Anyone can skip one T. You will still read it.
+43:11as lottery, but it will pass, it will surpass the system. So problem with the rule based
+43:18mechanism is clear. Yesterday, I also give you some very good examples. Not good.
+43:25Was categorized as positive instead of negative. Remember? Remember that discussion?
+43:41Give me a second, guys. Suddenly.
+44:11Yes. Yesterday when sir?
+44:41Yes or no? I give you examples.
+44:57Okay. Okay. Okay. So basically.
+45:11a tool to segregate positive positive and negative negative reviews on a product.
+45:41I really had a good experience, okay? And then let's say your system is, if good in message, then
+46:08and positive, okay, else negative. Okay? So it is negative. Okay? So, it is a positive and the system is explaining it to be positive. Okay? But the problem is that if the user has written, I really had not
+46:36at all a good experience with the product. Okay, many people write like this, I had,
+46:44I had, I not at all had a good experience with the product. Okay. Okay. Very much possible, right? So what is
+46:54the expected class? What, what is the right class to put this response within?
+47:06the negative, okay? This is a negative sentiment, but the model will
+47:20categorize it as a positive sentiment. Why? Because of the simple word matching. Okay, because the
+47:27good word existed. Okay? The other problem is now the person is way, now the person is way beyond
+47:36happy, okay? Fabulous experience. So it is positive, but the system will
+47:56categorize it as negative. So you understood the limitations of a rule-based system. Again, this usually, this
+48:05actually used to happen at the very initial stage of, you know, when the machine learning
+48:11was not so equipped. So people used to really write code like this and perform segmentation
+48:20like this. Okay, cool. Okay? So I don't know if you know these words. So have you know these
+48:31words. So have you heard of false positives, false negatives? False positives means
+48:39it is actually negative, but the machine is saying it is positive. So it is called false
+48:45positive. Incorrect positive. False means incorrect, incorrect. So incorrect. So incorrectly positive.
+48:52Okay. So what will be false negative?
+49:01Thank you.
+49:31You're going to me false negative?
+49:56Not bad.
+50:14Absolutely.
+50:15Can I say this example is what?
+50:21false positive. This is an example of false positive. And this is an example of false positive. And this is an example of false negative. So you understood both the important terms false positive and false negative. False means incorrect. So incorrectly positive, incorrectly negative. That's how you will read it.
+50:51Okay.
+50:57Okay. Everyone on the same page? Why this system fails?
+51:02Okay. Now I would like to ask you, how could you enhance this system? Like, because enhancement
+51:09will be made by machine learning. But how could machine learning enhance this system?
+51:21Thank you.
+51:51Thank you.
+52:21making it automated. Define function for this type of problem, feeding different
+52:28cases and examples. Very good. So instead of writing every spam rule manually, we
+52:35can give a machine learning algorithm, many examples of emails labeling it as spam or not spam, positive or negative.
+52:43And that's how you have learned as well. Are you understanding? No one set with you and
+52:50and gave you to memorize. If this, then this, if this, then this, if this, then this, if this, then this. Okay. No one gave you this list. Correct? Do you agree? No one sat with you and they told you that when someone says amazing, it's good. When someone says fabulous, it's good. No. You automatically learned it by listening to others, by talking to others, by reading, by
+53:20by watching movies, you know, exactly the same way a machine learning model will do.
+53:27It will ask for data. It will say, give me millions of rows and tell me which message you will say positive, which message is negative.
+53:36It will ask you for it. It will ask you for this input.
+53:41Like you have learned in over 20 years. Give me data. Give me data. I will also learn from that data.
+53:50Whenever you see this sentence, it is positive, this sentence negative.
+53:53It will not hard code learn that sentence.
+53:56Only when this sentence comes, it's positive.
+53:59It will learn the patterns.
+54:01Understood why machine learning is about learning the patterns?
+54:05Because we don't want exact.
+54:08We don't want this.
+54:11We don't want exact both.
+54:13We don't want only when it's exact, then only do this.
+54:16No.
+54:17We want pattern.
+54:18Pattern means similar.
+54:20context captures. Okay? So the machine learning model will learn patterns.
+54:28It will not learn the data. It will learn the patterns from the data.
+54:35Okay. And after training, it will predict whether the given email is spam or not spam or whether the given message is positive review for the product or the negative review for the product.
+54:50Everyone on the same page.
+54:59Okay. Are we all on the same page? Okay. Again, guys, I am writing very few things because this is a very
+55:06discussion-driven session. I hope you are understanding. Okay. We don't have to memorize.
+55:12We need to discuss and understand these concepts. Okay. So if I tell you what is the difference between
+55:18traditional programming and machine learning. Okay. So in traditional, rules are written by whom?
+55:29Programmers, humans. Okay? To humans write the exact rules. Okay. Programmers write the exact rules.
+55:44In machine learning, the patterns are learned.
+55:48from the data. Not from the humans. Okay. The patterns are learned from data.
+55:54Okay.
+55:58Okay.
+56:02Traditional versus ML. Who is better for subjectivity related tasks?
+56:14Where the, where the patterns are not that specific specific. It is not to the, it is not to the patterns. It is not to the
+56:24set in stone. Machine learning.
+56:30And how traditional? Traditional works when it is objectively defined.
+56:35If greater than 40 and less than 10 and machine and spam word involved,
+56:42like that, it is completely rule-based, okay, specific.
+56:51Okay? Okay. Okay. But. But I have told you so many.
+56:54disadvantages of traditional, right? But can you tell me one advantage of traditional over
+57:01Aml? No, no one one?
+57:24No one?
+57:54Output always follows the given logic. That's the advantage of objective.
+58:09That's the advantage of objective. If it is a rule-based question, then you can't, marks are greater than 40, pass, else fail.
+58:24guarantee it will give you correct answer. Okay, because it's simple rule-based.
+58:29There is no subjectivity. But in machine learning, the model is learning from the data. So,
+58:37it is not developing simple rules. It is still learning from the patterns, and it may be wrong
+58:45at times. Okay? It can handle complex tasks, but it may be wrong sometimes.
+58:51Okay? Okay.
+58:52Obviously, rule-based can be wrong, but for the specific input, which is rule-based
+59:01input, it will guarantee you answer. But machine learning might not guarantee you answer,
+59:06even if it is simple rule-based question. Is that part clear? Because machine learning
+59:11is developing patterns, not specific rules.
+59:22Okay. Okay. Okay. ML thought like philosophy. Yes, can we said. Can we said like that?
+59:52So here I have given, I have brought you one simple example. I will look at this.
+1:00:01So these are different, different messages. And this is how a simple rule-based system can still help with the objective-related queries.
+1:00:22Thank you.
+1:00:52Okay. So please share the collapse so that we can copy paste. Okay.
+1:01:22Yeah, I've shared the link.
+1:01:52Thank you.
+1:02:22Okay. So how is this working?
+1:02:30So, win a free price now, these are the different statements, right? So spam words, win price,
+1:02:35now, these are the different, different statements, right? So spam words, win, price, lottery,
+1:02:39claim, if message in message, first, do lower. If any word is present within this,
+1:02:45okay? Then possible spam, otherwise not spam. Okay, so each one of them of them will be
+1:02:52categorize as spam or not spam. So this is an example of, again, which one,
+1:02:56ML or rule-based? Where will you categorize this?
+1:03:15So any doubt so far, guys? First of all, are you guys learning, are you guys in this,
+1:03:19are you guys in this understanding these things? Because
+1:03:22many students have reached out to me, sir, we are learning ML for the first time.
+1:03:25So that's why I'm going from the very ground level. Okay? So that you don't miss on any
+1:03:32important concepts. So any doubts, anything which is not here?
+1:03:52Everything clear?
+1:04:00Yes, sir, learning first time, but you are explaining from basics for helping a lot. Thank you, sir.
+1:04:04Okay. Thank you so much. It means a lot.
+1:04:08So great, guys. So let's have a quick break because after the break, I'll jump on to some advanced concept.
+1:04:13So please go through this. Have some tea, coffee. Okay? So we'll have break. And back at
+1:04:223 12 sharp, okay? If you have any queries, uh, please let us know, but make sure that you
+1:04:29come with a very, very fresh mind. Okay. Okay. Assushmuth, not exactly like that, but again,
+1:04:37you will understand with the experience, okay? Yeah. So please be back on time,
+1:04:43though. Thank you so much. See you there.
+1:04:52Thank you.
+1:05:22Thank you.
+1:05:52Thank you.
+1:06:22Thank you.
+1:06:52Thank you.
+1:07:22Thank you.
+1:07:52Thank you.
+1:08:22Thank you.
+1:08:52Thank you.
+1:09:22Thank you.
+1:09:52Thank you.
+1:10:22Thank you
+1:10:52Thank you
+1:11:22Thank you
+1:11:52Thank you
+1:12:22Thank you
+1:12:52Thank you
+1:13:22Thank you
+1:13:52Thank you
+1:14:22Thank you
+1:14:52Thank you
+1:15:52Thank you
+1:15:56Thank you
+1:16:03So,
+1:16:07So, guys,
+1:16:09So,
+1:16:10guys,
+1:16:11Ready you,
+1:16:13Ready you get ahead.
+1:16:14Okay.
+1:16:15Okay.
+1:16:18Okay.
+1:16:20Okay, guys.
+1:16:27Ready you get ahead.
+1:16:28Okay. So now we'll dive deep into into some advance, which is about the
+1:16:36which is about the workflow of the workflow of any
+1:16:39any machine running project.
+1:16:43Okay?
+1:16:44So,
+1:16:45ML pipeline.
+1:16:47Again, the detailed pipeline will understand some time later
+1:16:54because that will need us a lot of context.
+1:16:57But today I'll talk about in very broad terms.
+1:17:01So whenever you want to solve any business problem, what is the first and the most important thing
+1:17:07the most important thing for you to start with.
+1:17:22Very good.
+1:17:27Understand the problem statement.
+1:17:33Okay?
+1:17:34Once you've understood the problem statement, again,
+1:17:36it's a machine learning problem statement.
+1:17:37okay?
+1:17:38So what would be the next step?
+1:17:39What would be the second most important point?
+1:17:42What would be the second most important point?
+1:18:12collecting the data.
+1:18:20Very good.
+1:18:22Data collection.
+1:18:27Okay?
+1:18:28What would be the third?
+1:18:30Once you have collected the data.
+1:18:33Will that data always be in the required format?
+1:18:41Will that data always be in ready to use format?
+1:18:46No.
+1:18:48Okay?
+1:18:49So cleaning and pre-processing.
+1:18:52Okay?
+1:18:54Data cleaning and pre-processing.
+1:18:58Okay?
+1:19:00Data cleaning and pre-processing.
+1:19:10Okay, again, they are cleaning and pre-pressing.
+1:19:12Once you have collected the data, you need to clean and pre-process the data.
+1:19:16Okay.
+1:19:17Then what do you do with it?
+1:19:19We will train the model.
+1:19:34We will train the model.
+1:19:37We will train the model.
+1:19:39model.
+1:19:40Once you're trained to the model, again, will you directly start using it?
+1:19:47Okay, sir, this is my trained model.
+1:19:49Please use.
+1:19:55Test it.
+1:19:58So test or evaluation.
+1:20:01Okay, evaluate.
+1:20:07Evaluate.
+1:20:08And then.
+1:20:09Once you have evaluated it, once you know the good and bad thing about it, you will further improve and then you will make use the model for prediction.
+1:20:23Okay.
+1:20:24And then deployment and monitor it.
+1:20:30Okay.
+1:20:31So this are the broad aspects of any machine learning problem.
+1:20:37And I hope that it makes completely.
+1:20:38It makes completely common sense to you.
+1:20:41Like, that's why I was discussing this while writing.
+1:20:45Because it's so obvious, right, that these steps should be there.
+1:20:50Now, each of these steps can be further bifurcated.
+1:20:54For example, collecting the data can be synthetic or many ways.
+1:21:00Data cleaning and pre-processing is a very broad topic.
+1:21:03Handling missing values, removing the duplicates, making the data.
+1:21:08making the data consistent.
+1:21:10Okay?
+1:21:11So it can further, it can be further broken down into multiple steps.
+1:21:17Okay.
+1:21:19So there are lots of sub problems within each problem.
+1:21:22Okay.
+1:21:24There are lots of steps within each of the sub problem.
+1:21:27Okay.
+1:21:29Okay.
+1:21:34Okay.
+1:21:38Is that clear?
+1:21:42Okay?
+1:21:44Okay.
+1:21:45Okay.
+1:22:08Now what I'll do is I'll use some predefined model just to tell you how it looks.
+1:22:16We will understand that model in depth later on.
+1:22:19Is it clear?
+1:22:20So you will not understand 30, 40% of it, but just focus on to get the idea about machine learning.
+1:22:26Is it fine?
+1:22:31Okay.
+1:22:32Okay.
+1:22:33So have a look at this data set that I've prepared for you guys.
+1:22:37Thank you.
+1:23:07Study hours and results and result.
+1:23:36result again we have study hours and we have the result
+1:23:43okay one study hours and we have the result okay one study are
+1:23:48fade two fail three three four pass five pass six pass okay so this type of
+1:23:58problem is what we'll call us a classification problem okay because given the
+1:24:04given the number
+1:24:06of study hours of the student, we want to understand whether they are passing or failing.
+1:24:14Okay? So this is what we understand. Okay. Now, any cricket fans here? Those who like to watch cricket.
+1:24:29Oh, what about yesterday's match, by the way? Yesterday, rain happened and
+1:24:35and it was a nine worse match, right? And again, I watched still seven point, some seven words or something, and again, it happened. I didn't check what was the result? What happened? Was it conducted? Who won?
+1:24:50Okay, match was, oh, so it was final, right?
+1:24:59Then what will happen with that match? I'mended, okay. So what are, what I ordered? They will
+1:25:04re-conduct it?
+1:25:08Wrong. Seriously? Shet. Oh, they should re-conduct the match, I think. Oh, they should re-conduct the match, I think.
+1:25:15Oh, okay. Sad. India would have one year. No, it is. Okay. Profi is shared. Who will take home?
+1:25:29Who will take that trophy home? One trophy only. They will create a copy and share with both.
+1:25:40Half half. Half half. Bottom part and upper.
+1:25:45part, two parts, half, okay.
+1:25:52BCCI will take. Okay. Okay. Okay, God. So yeah, those who watch cricket, you know that
+1:25:59every player before the match, they do next practice, correct?
+1:26:04So in next practice, they try to train themselves. Okay? In next practice, they try to train themselves. Okay. In next
+1:26:11practice, they try to train themselves. And then in match, they get tested in a way. Do you agree?
+1:26:19Next practice, they are training themselves. He please give me this type of ball. Please give me a
+1:26:24bouncer because I'm not good at bouncer. So I need to practice that. Okay. So they are learning,
+1:26:31their training. But in a match, will the bowler tell them, that I will give you a bouncer now. I will, I will give you this face ball.
+1:26:40I will give you a slower bouncer. I will give you a yorker. No. Okay. It's a surprise. It's an unknown data.
+1:26:48Okay. So similarly, there are two types of, actually there are three types, train, test, validation, but
+1:26:55validation is something which is kind of comes at a very later stage. Okay. So for now for us, there are two
+1:27:01types of data, training and testing. So do you agree that if we are having 100 rows,
+1:27:10For example, it is very important for us to create two types of data.
+1:27:14Otherwise, we will not be able to, you know, test the model's performance after training.
+1:27:22If we use all the data in training, we will not be able to use any data for testing, okay, for validating.
+1:27:31So what we do is we do something called train test grid.
+1:27:35Whenever we have some data, we take majority of it.
+1:27:40By standard, 80% as a standard. We take 80% of the data as training data and the remaining
+1:27:4820% goes for testing. Okay. And this thing is for training test split.
+1:27:59Okay. And do you agree that it is very important to segregate it before training the model?
+1:28:07Okay. Why can't we do it after training the model?
+1:28:10Let's have it in the model and then we randomly pick 20 rows for testing.
+1:28:14Why not like that?
+1:28:19Any problem with that approach?
+1:28:40Thank you.
+1:29:10Any which can be understood and connections possible before actual implementations.
+1:29:40Thank you.
+1:30:10Thank you.
+1:30:40very good if i if i if i have hundred questions see everything
+1:30:51i explain you with the help of real life examples okay if i have hundred questions okay if i have
+1:30:56hundred questions and if i give you all those hundred questions in the exam okay sorry
+1:31:04in the class while while discussing concepts okay and
+1:31:10Later, I want to test your knowledge.
+1:31:15I want to give you a test.
+1:31:18In that test, I pick 20 questions from the same hundred questions.
+1:31:27Will that be a real test of your knowledge?
+1:31:40Thank you.
+1:32:10Yes, that would not be a real test of the knowledge because the data is not unknown.
+1:32:19It is not an unseen data.
+1:32:22It is a seen data.
+1:32:24People know the patterns.
+1:32:26Okay?
+1:32:28So the same way, like, will you remember that technology always?
+1:32:33Because that way you will never ever have confusion?
+1:32:36Okay.
+1:32:38So the same way is if you have 100 rows.
+1:32:40First, you split the data into train data and test data.
+1:32:45And then you use the trained data for training the model.
+1:32:51And then the unknown part of the data for testing the model.
+1:32:56So that is how you do a fair test of your model.
+1:33:02Can I have a yes simple, easy, easy.
+1:33:10Okay, okay?
+1:33:11Shut up.
+1:33:12Now we'll dive deep into one of the most important segments, which is supervised learning.
+1:33:21What is supervised learning?
+1:33:24So supervised learning is a type of machine learning problem in which the training data is having
+1:33:30both the label as well as the, sorry, the records as well as the label.
+1:33:37Okay?
+1:33:38Okay.
+1:33:39Okay.
+1:33:40records as well as the label, okay?
+1:33:44For example, email along with the tag, whether it's a spam or not spam.
+1:33:50A message with a response, whether it's a positive or a negative response like that.
+1:33:56Okay?
+1:33:57Okay.
+1:33:58Understood.
+1:33:59So this is what we call as supervised learning where the data is having a message along with
+1:34:05its target, along with its label.
+1:34:08Is that clear?
+1:34:38Okay.
+1:34:39So study hours attendance along with whether the whether that combination
+1:34:51of attendance resulted in pass or fail.
+1:34:55Okay.
+1:34:56So that is what I'm calling as label.
+1:34:59Okay.
+1:35:04And later to test what will be provided.
+1:35:07if I want to predict or if I want to test.
+1:35:23Not unsupervised data, but yeah, you got the point.
+1:35:26Then I will only give the number of hours the student studied and the attendance.
+1:35:32Because I don't know whether the password field.
+1:35:33That is something the model will predict.
+1:35:36Okay?
+1:35:37So, understood?
+1:35:41So supervised is having a labeled data.
+1:35:45Remember that. Supervised learning deals with labeled data.
+1:35:54Okay?
+1:35:55Okay.
+1:35:56Data with output class.
+1:36:04Okay.
+1:36:05Data with the output class in it or target variable in it.
+1:36:11Okay.
+1:36:12For example, email with spam not spam.
+1:36:20Okay.
+1:36:21Study arts.
+1:36:23marks attendance whether pass fail okay so these are called target these are called features okay so these are called features plus target features plus target okay so this is the right terminology features and target
+1:36:53Clear?
+1:36:55Now the supervised problems can be further categorized into two types.
+1:37:12The first is anyone who knows the most famous two types of supervised learning problems.
+1:37:22So.
+1:37:24classification and regression.
+1:37:54Thank you.
+1:38:24Classification and regression.
+1:38:54classification and degradation and regression, very good, very good.
+1:39:24Okay, like, okay, we will talk about this.
+1:39:31Okay, for example, spam, not spam.
+1:39:38Can you give me some more example?
+1:39:54child or adult, okay?
+1:40:10Cancer, not cancer, diabetic, not diabetic.
+1:40:12Clear, not clear.
+1:40:15Okay.
+1:40:16But you are giving me specific examples of binary classification.
+1:40:20I want multi-class classification.
+1:40:22So these are called binary classification.
+1:40:23binary classifications, two classes, two output, two output classes. So binary classification. I want multi-class classification.
+1:40:31So multi-class classification. Hmm. So multi-class can be given an image, predict whether it is dog, cat, cat or rabbit, yeah.
+1:40:53image, categorize whether it is apple, orange, banana, strawberry,
+1:41:07understood.
+1:41:08So these are some examples of multi-class class classifications.
+1:41:13Where you're not restricting it to just two output classes.
+1:41:18Okay?
+1:41:21Okay?
+1:41:22Okay.
+1:41:23Multi-class. Simple. Binary class means two classes, two output classes.
+1:41:28Multi-class is multiple output classes.
+1:41:32Okay?
+1:41:33In a regression, we are predicting a numerical value.
+1:41:53Okay. For example, give me some examples of regression problems.
+1:42:23Thank you.
+1:42:53Stud Yards versus past fail.
+1:43:01No, but outcome is past fail, not.
+1:43:04Predting price of oil during war.
+1:43:07Wow, super amazing.
+1:43:23House price prediction, okay?
+1:43:52Oil price prediction sales forecasting.
+1:44:01Okay?
+1:44:04These are some examples.
+1:44:07Customer churn prediction.
+1:44:13What is customer churn prediction?
+1:44:15Have you heard of this?
+1:44:16Customer churn prediction?
+1:44:21Customer churn prediction means an already existing customer leaving your platform.
+1:44:33That is what you categorize as a churn.
+1:44:39Okay?
+1:44:40When your existing customer leaves the platform, that means the customer has churned out.
+1:44:49Yeah, that is the meaning of churning out.
+1:45:19Okay?
+1:45:21Okay.
+1:45:22Hmm.
+1:45:23Very good.
+1:45:28So, understood the two classes or the two major types of supervised problems, classification and regression.
+1:45:36Are you all on the same page?
+1:45:38Thank you.
+1:46:08Yeah.
+1:46:10Sure.
+1:46:11Now let's dive deep into unsupervised learning.
+1:46:27So if supervised learning.
+1:46:30So if supervised learning.
+1:46:32What is?
+1:46:34Unsupervised learning?
+1:46:35What is unsupervised learning?
+1:46:37common sense.
+1:47:07Basically without a tag.
+1:47:14Okay, without a tag.
+1:47:18Okay.
+1:47:23So unsupervised means unlabeled data.
+1:47:37target label. So if there is no target label, how do we solve this problem?
+1:47:46Okay? So here the outcome, the outcome is a group or pattern.
+1:48:01Okay, here we are trying to understand the groups or the patterns.
+1:48:05Similar items.
+1:48:06There is no definition.
+1:48:07of similar. Okay. There is no definition of these two are similar. You just create a model which identifies, which comes up, which comes up with its own definition of similar. Okay? Like that.
+1:48:37Okay. And anyone who knows the name of such a problem?
+1:48:42Very famous. Come on, you can tell from whatever I've just told you.
+1:48:50You can easily detect what is that.
+1:48:54Image recognition.
+1:49:05Clustering. Have you heard of the term clustering?
+1:49:09So clustering problems fall into this category.
+1:49:23Okay.
+1:49:24So some examples.
+1:49:28Again, customer segmentation.
+1:49:34The most famous use case.
+1:49:37Have you seen that Zomatosvigi, Zomatosvig and all gives notification depending on the data, depending on the user type?
+1:49:47For the newly joined users, they have some kind of notification.
+1:49:53depending on your mother term, depending on the language you speak, they give you different notifications.
+1:50:00How do they do that? They categorize similar users by performing customer segmentation.
+1:50:10All these users are new users. All these users are high paying users. All these users are low paying users.
+1:50:17Okay. So they are categorizing the users into multiple buckets.
+1:50:22And then they are defining.
+1:50:23defining that for this type of bucket, this is the rule, for this type of bucket, this is the rule, for this type of bucket, this is rule like that.
+1:50:30Understood how this thing works?
+1:50:53Okay?
+1:51:08Okay.
+1:51:09News
+1:51:14or I should say,
+1:51:17Grooping similar products.
+1:51:22together. This is also another very good example, okay? Anomily detection and now
+1:51:32anomaly detection. Have you heard of this problem called anomaly detection? What is anomaly detection?
+1:51:40Detection? Detecting the unusual patterns. Anomily means unusual pattern. Okay? The anomaly detection
+1:51:51means detecting the unusual patterns in the data.
+1:51:55Okay?
+1:51:57So anomaly detection is another very famous example of unsupervised learning.
+1:52:05Okay?
+1:52:06So an anomaly detection is like fraudulent transactions, okay?
+1:52:11Hacking related activities, they also fall into this.
+1:52:15Anything which is unusual.
+1:52:17Anomily means anything which is unusual, which is away from.
+1:52:20which is away from the trend.
+1:52:22Because that is what we will categorize it as anomaly detection.
+1:52:27Okay.
+1:52:28Clear? So what are features? Okay. Let me give you one example of features.
+1:52:36So can you tell me some features of house price prediction? Features means the input variables.
+1:52:41Target means the output class.
+1:52:45So what could be the input features?
+1:52:49Give me three, four at least.
+1:52:54Car parking, very good. Locality, I can say. Locality.
+1:53:00Size area, size or area.
+1:53:05BHK. How many BHK?
+1:53:10Okay.
+1:53:11Imminities.
+1:53:13And then the outcome is price.
+1:53:15Similarly, all price prediction.
+1:53:18Okay.
+1:53:19So crude, again, I don't know oil price's features, but one could be dollar price, you know?
+1:53:30One could be dollar price.
+1:53:33One could be quality, okay?
+1:53:35One could be season, okay?
+1:53:40And then location, okay?
+1:53:46And then it is giving you the price.
+1:53:49Okay, sales forecasting.
+1:53:51Okay?
+1:53:53So, marketing response, okay?
+1:54:05And many such things are okay.
+1:54:10Customer term prediction.
+1:54:12What was the last time the user has logged in?
+1:54:17How many tickets were raised?
+1:54:18How many tickets were raised by the user?
+1:54:22Okay.
+1:54:23What is the amount of money that the user has spent on a platform, customer lifetime value, okay?
+1:54:30All these things could be the feature to predict whether they will churn or not, okay?
+1:54:35So a customer churn prediction will give you.
+1:54:38So customer churn prediction, I will actually categorize year, okay?
+1:54:45Because I am expecting the outcome to be yes or
+1:54:48know whether the customer will turn out or not.
+1:54:51Okay?
+1:54:52So I will categorize this as a classification problem.
+1:54:55Cool.
+1:54:57So that's pretty much about it, guys.
+1:55:00How was this?
+1:55:02Again, means this is a very detailed discussion we'll do.
+1:55:05There are lots of things to learn here.
+1:55:08But yeah, I hope that this added value to you.
+1:55:13Mind blow you.
+1:55:14Awesome.
+1:55:15This is one of my favorite topics actually.
+1:55:17because the way I started, right, that's the most important thing.
+1:55:22You need to understand machine learning as something that you yourself have learned from the environment, right?
+1:55:30Very few people think like that.
+1:55:32And I always try to tell students that that is the right way to imagine it, okay?
+1:55:37It was very fascinating, how we as a human being have evolved, right?
+1:55:42So thank you so much, guys.
+1:55:44Obviously, you can please launch the poll and yeah, thank you so much.
+1:55:47guys.
+1:55:48So in which year you studied it?
+1:55:51I guess, uh, 2016 maybe.
+1:55:562016, yeah.
+1:56:00So it's almost a decade.
+1:56:04It's almost a decade that I have learned these things.
+1:56:08Thank you. Thank you so much, guys.
+1:56:13Thank you.
+1:56:14Thank you so much, God off.
+1:56:15It means a lot.
+1:56:16goodbye guys, have a great day.
+1:56:18Have a great Sunday.
+1:56:20Enjoy with family and friends.
+1:56:24And also, have a balanced week ahead.
+1:56:28Goodbye, take care.
+1:56:30Thank you so much. All the best.
+1:56:33I hope this was useful.
+1:56:35I hope it added value to you.
+1:56:38Take care. All the best.
+1:56:40Thank you.
+1:56:43Goodbye.
+1:56:46Thank you so much.

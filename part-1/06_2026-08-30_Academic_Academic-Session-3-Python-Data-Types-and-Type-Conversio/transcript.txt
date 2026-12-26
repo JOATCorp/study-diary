@@ -1,0 +1,830 @@
+0:00how are you all friends how are you all friends how are you all great all good awesome awesome
+0:18very welcome those very very welcome how are you all guys doing how are you all guys doing
+0:30very good afternoon let me share my screen though so we're going to see you again okay
+0:47same year ha ha same year
+0:54tell you how are you guys all great all
+1:00good awesome awesome awesome awesome awesome awesome
+1:30Okay, guys, how many of you have
+1:44how many of you have attended yesterday's session?
+1:58Can you please confirm if you have attended yesterday's session or not?
+2:05Yes, okay. So today we'll continue from where we have continued from where we have left.
+2:28Okay, let's wait for another minute.
+2:38So how many of you have gone through agenda for today?
+2:43Okay, okay?
+2:50Chalo.
+2:51So today is our third lecture.
+2:56Okay, let's connect the notebook.
+3:26Recap of yesterday's session. So yesterday we have learned so many amazing things, guys. Can you quickly tell me what were the major learnings from yesterday?
+3:38What were your major learnings from yesterday?
+3:56Different types of operators.
+4:26Okay, we started with addition.
+4:31So 4 plus 5, okay, let me do print, 4 plus 5, then subtraction, then multiplication, then
+4:48division.
+4:49What will be the answer to the last question?
+4:55last thing, what will be the answer to the last?
+4:590.8.
+5:11Very good, let me run that, okay, 0.8, okay?
+5:14rest is fine, 9 minus 1, 20 and 0.8.8.
+5:19Okay?
+5:21Then we have talked about 6 double.
+5:246 double division 4. What is 6 double division 4?
+5:28The floor value. The floor value, it will give you the floor value.
+5:42So it will be 1. 6 double floor, a double arrow 4 would be 1.
+5:54Okay, then we talked about 3 to the power 4 or 3 to the power 2.
+6:04Okay, the power operator will give me 9.
+6:07And then we talked about the mod operator, the 5 mod 3.
+6:12What will be 5 mod 3?
+6:24Thank you.
+6:54I am asking mod guys, mod.
+7:06Okay, it is 2. The remainder obtained is 2.
+7:15I have one interesting question.
+7:17What is 4 mod 5?
+7:22What is the remainder when 4 is divided by 5?
+7:52The answer is 4.
+8:01The answer is 4.
+8:02Everything is a remainder.
+8:030 is the wrong answer.
+8:05Clear?
+8:064 mod 5 would be 4.
+8:13Okay?
+8:174 mod 5 will be 4.
+8:20everything is a remainder.
+8:24Is that clear?
+8:25So whenever you divide, so we can generalize it,
+8:28that whenever you divide a smaller number by a larger number,
+8:32the entire smaller number will be the remainder.
+8:35Is that learning clear?
+8:36I'm just trying to make it easy to remember for you.
+8:40Okay?
+8:41So this is the generalized variant.
+8:50do so.
+8:55Okay?
+8:56This is the generalized variant.
+8:59Okay?
+9:00Okay?
+9:02Sure.
+9:03Then we talked about the comparison operator.
+9:05So comparison operator will always result in true or false.
+9:10So print 4 equals to equals to 5.
+9:13Print 4, not equals to 5.
+9:17Okay?
+9:18They will result in either true or false.
+9:19or false.
+9:20We have done all this.
+9:22Okay?
+9:23And then we started with the concept of if else.
+9:25We have covered actually lots of things.
+9:27But again, I know that you have practiced all of that.
+9:30Okay?
+9:31So then we started with conditional statements.
+9:35Okay?
+9:36Then we started with control flow.
+9:40Okay?
+9:41So we started with A equals to 5.
+9:44If A is greater than 3,
+9:47Right.
+9:48Hi.
+9:49So what will the output for this particular code?
+9:51Specifically for this particular code?
+9:54Specifically for this particular code, what will be the output?
+10:17Hi.
+10:18Because you will enter the book.
+10:28But on the other hand, if I just slightly modify this code and make it less than, then what will be the answer?
+10:37Will it be by?
+10:40Will it be by?
+10:43If this is high, this should be by, right?
+10:46Will this be by?
+10:50No.
+10:58It will be no output.
+11:16No output.
+11:40There will be nothing in the output.
+11:46I hope we all are on the same page.
+11:51Chicken?
+11:52Shut up.
+11:53Now, now, now, now, now, listen very carefully.
+11:57Now, now, I'm giving you a question.
+12:00Okay, are you ready for the question?
+12:03Are you ready for the question?
+12:05Are you ready for the question?
+12:16Here is the question. How will you solve this?
+12:30First of all, tell me, is this question solvable from whatever I have told you?
+12:45Thank you.
+12:47Thank you.
+13:17Okay.
+13:47So see guys, there is a flavor of else.
+13:50And do you agree that in real life also it is like this?
+13:52If this happens, do this, else do this?
+13:55If this happens do this, else do this?
+13:58This is how we say.
+13:59If this happens, do this, do this, else do this.
+14:03So can I say else is an alternative to otherwise?
+14:17Thank you.
+14:47So else means otherwise,
+14:49Okay?
+14:51Okay?
+14:54Else means otherwise, okay?
+14:59So I will introduce you to something called else.
+15:02So, I will introduce you to something called else.
+15:05So given the age of the person, check if it is eligible to vote, if age is at least 20, then they are eligible, else not.
+15:12Take it?
+15:13So let's say, age is 18.
+15:16Okay?
+15:17right if age is at least that means later than or equals to 20 so print eligible
+15:24okay and now we will introduce else print not eligible is this clear
+15:47Is this clear, Dost?
+16:17works. How many conditions are there if I ask you? In this code, how many conditions are there?
+16:24Two conditions? Two conditions? That's the wrong answer. Again, I'm asking you,
+16:43how many conditions are the same question. How many conditions are there in this?
+16:47There is only one condition. There is only one condition.
+16:54Okay? Please remember this. There is only one condition here.
+17:02There is only one condition here. Okay?
+17:07If age is greater than equals to 20, do this.
+17:10Otherwise, for all the other cases, for all the other cases, it doesn't matter about that cases.
+17:16that case is if this is false, then enter this.
+17:21So can I say in a way, any one of these two will be working at any point in time?
+17:46Okay? Yeah. So let's run this. So this will say not eligible, okay? Which is absolutely correct? But if age is 28, then what will be the output?
+18:16Thank you.
+18:46Thank you.
+19:16eligible.
+19:32So this is how?
+19:33So this is how if else works.
+19:35So in if else, there will be only one condition.
+19:38If this condition is true, then it will enter this.
+19:45else this.
+19:47Clear, friends?
+19:51If this condition is true, do this, else do this.
+19:54So this condition is to do this.
+19:56If this condition is false, do else.
+19:58Is that clear?
+19:59Is the working of if else clear, guys?
+20:01Because now you will have to write one code.
+20:04Are you ready for one challenge question?
+20:07Are you ready for one challenge question?
+20:10Here is the challenge question.
+20:13Tell you.
+20:40Write the code for this.
+20:42Thank you.
+21:12Thank you.
+21:42Thank you.
+22:12Very good.
+22:19You have trading password as input from the user guys.
+22:23Remember that.
+22:42Thank you.
+23:12Okay.
+23:27Good.
+23:29So you have to take the password from the user.
+23:34The password equals to
+23:39and then
+23:41if you have to take the password from the user.
+23:42Password entered is equal to equal to the password that you're looking for, which is Aditya at the rate 1, 2, 3.
+23:55Okay?
+23:56Then you will print correct.
+24:01Else print incorrect.
+24:05Okay?
+24:07So if I enter Aditya at the rate 1, 2, 3, then it is correct.
+24:11then it is correct.
+24:13Okay?
+24:15And if I enter Aditya, then it is incorrect.
+24:20Is this making sense, my dear, dostu?
+24:23Can you please confirm, do?
+24:27Can you please confirm my dear, just do?
+24:32Any doubt so far,
+24:38Do you know anything wrong?
+24:43Right?
+24:46Sir, you have written double equals to?
+24:48Yes, guys, I will write double equals to now.
+24:50Because I am checking the condition.
+24:52How many of you agree?
+24:54How many of you agree that I will have to write double equals to?
+24:58As I am checking the condition, dosto.
+25:01Condition checking will always be double equals to because I'm checking for equality.
+25:07I am checking whether they are equal or not.
+25:11So it has to be double equals to write.
+25:16Yes, it has to be a conditional operator.
+25:19Are you on the same page?
+25:20Ready for the next question?
+25:23Ready for the next question?
+25:27Ready for the next person?
+25:30Ready for the next person?
+25:33Okay.
+25:35Okay?
+25:37Now, what is the limitation of this? Can someone tell me? What is the limitation of this piece of cold?
+26:07Okay.
+26:37check for two cases. Do you agree? That is the limitation.
+26:41The limitation for if else is that it can only check for two cases, either if or else.
+26:49Okay? But suppose I give you another question where there are more than two checks.
+26:55For example, okay? If marks are less than 30, then you have to print low. If marks are between 30 to print low. If marks are between 30 to
+27:0770 both included, then you have to print medium. Yeah, average. Okay, medium.
+27:14Okay. Okay. Okay. And if marks are greater than 75, you have to print high. Can you do this code yourself from whatever I have taught you?
+27:37Think about it? How will you do it from whatever I have taught you?
+27:41Only from the concepts I have taught you. Nothing new. How will you do this?
+28:07Yeah.
+28:37Thank you.
+29:07Thank you.
+29:37Hmm.
+29:53If, if that's right on to that I would agree on to that.
+30:06on to that. First of all, do you agree that all the three conditions are non-overlapping?
+30:13Give me a second. All the three conditions are non-overlapping? Do you agree? All the three conditions are non-overlapping?
+30:36Okay. So from whatever we know, is this if this if else, is this if else, is this if else, is this
+31:06If else, based question?
+31:36Thank you.
+32:06Thank you.
+32:36So first thing is, there are three conditions. So I can write if marks, so first of all, I can define marks. So, so first of all, I can define marks. So marks equals to, let's say, 40, let's say.
+32:49Okay? If marks are lesser than 25, I will print low. Then then. Then, if marks are between 25, I will print low. Then, then if marks are between 25 to 25, both included.
+33:06Okay. If marks are greater than or equals to 25 and marks are less than or equals to 75, then print medium. And then the third condition, if marks are greater than 75, print high.
+33:36Do you agree with this code? And this will work absolutely correct. Okay. So what would be the answer for 40?
+34:06For 40, it will be in this range, which is medium range.
+34:26Okay, it will be in this range. Okay. It will be in this medium range. Okay. And the answer is, so it is 100%
+34:36correct. Do you agree, those two? This is 100% correct. Okay. But what is the problem with this code?
+34:43What is the problem with this code? This code is absolutely working fine. Okay, but can tell me what is the
+34:48what is the problem with this code? Because I can tell you that there is some problem. But what is that?
+35:06What is that problem?
+35:22No else statement? That's not a problem. The code is working. The code is working. So that's not a problem. There is no upper limit. No, that's not a problem. I'm asking what's the problem. I'll give you a hint.
+35:36So tell me how many conditions will be getting checked in this question? How many times the conditions will be getting checked?
+35:46Actually, four times because there are two conditions here.
+35:50You know? So two years, one year, one year, one year. So can I say four times?
+35:54Can I say four times? The condition will be getting checked four times?
+36:06Thank you.
+36:36Okay, one year, two year, three year, four years. So total four conditions will be getting checked. A total of four conditions will be getting checked.
+37:06Okay. Now listen, very carefully, guys. A total of four conditions are getting checked.
+37:12Okay? But do you agree that if this condition is true, will these two ever be true? Can these two ever be true? I should ask.
+37:21If the first condition is true, can the second and third condition ever be true?
+37:36No. Okay? Because these conditions will never be true, but still they will be checked. So do you agree that there are so many unnecessary checks here?
+38:06So many unnecessary checks. Unnecessary in the sense, which will never be true, but still getting checked.
+38:15Which will never be true, but are still getting checked.
+38:19Okay? There, which are not true, but still getting checked.
+38:24Okay?
+38:28Okay? Okay. Okay? Huh. It is correct, but it is not efficient. Is that clear?
+38:33It is correct, but it is not appreciate. Just say yes or no. Come on, guys. Come on, come on, come on, come on. You have to party. Then only you will understand this amazing concept that I'm about to teach you. I'm about to teach you a very beautiful concept. Okay? Okay. Okay. Now, what if I want to write it using if else? Can you somehow do that and share the code with me? I want to introduce else into this. So how will you introduce else?
+39:03Thank you.
+39:33Thank you.
+40:03Okay.
+40:10Okay.
+40:12So, right.
+40:33Okay. Print low. Okay. Print low. Else. Now I am entering else. Now else will be checked only when the if condition is false. I hope you agree on to that. Okay. I hope you all agree on to that. Okay.
+40:51So here within else I can write if again. I can again create two conditions. So I'm breaking it down into two conditions. So I'm breaking it down into two conditions. So I'll write if.
+41:03are greater than or equals to 25 and marks are less than or equals to 75.
+41:12Friend, medium is train. Friend.
+41:20Hi. How many of you agree that even this code is, even this code is superb?
+41:33How many of you agree with that? How many of you agree with that? Do you are you?
+42:03Okay. Okay. Okay. So if I set marks to, if I set marks to, if I set marks to, if I set marks to 20, what should be the output? What should be?
+42:33What would be that we will check? What should be the output?
+42:45Low? Okay? And the answer is low. Okay? Okay? Chaly, right? Right. Right. Right. Right. Right. Correct. Right. Okay. If I put 50 here, what should be the output?
+43:03Medium. Okay. Medium. Absolutely. Medium. Absolutely. Absolutely correct.
+43:33Okay. And if the value is 90, what should be the output. So far, everything is working as per the expectation.
+43:43Hi. And this will be high. How high? How we got to the output high? How it reached our answer high.
+44:03Can you tell me the flow?
+44:09Can you write the flow of the code?
+44:13Can you write the flow of the coat?
+44:16Can you write the flow of the cut that though?
+44:33Very good. First, this will be checked. If this is false, we will go to the else part. Within else part, these two conditions will be checked. As this is false, the else part will be printed. Do you all agree? It will be as simple as this. It will be as simple as this. Yes or no?
+45:03Yes or no?
+45:18Okay? Okay? Okay. Now, now, now, now, now, now, now. Can I see. Can I see, this is good. Can I see, this is good? Can I see, this is good?
+45:33Okay? So this is what we call as a nested if else, okay? This is what we call as a nested if else. Okay, this is what we call as a nested if else, so.
+46:03Okay?
+46:19Why nested if else? When something is written inside another thing, so we call it as nested.
+46:33we call it as nested. So do you agree that your if else is written inside another if else?
+46:57So this is called nested effels. So is the logic clear? But then I'll tell you a better way to write.
+47:03this code. If the logic is clear, I will share a better way of writing the same piece of code.
+47:11The same piece of code can be written in a very different easy manner.
+47:20Ready for that?
+47:23Now what we can do is see. So I will introduce something called L if. L if is a combination of else if. So do you see that this is
+47:33else if in a way? Do you see that this is else if in a way? This is else if in a way.
+47:46So when you combine this else if, when you combine this else if, it will become L if.
+47:54When you will combine this else if, it will become L if.
+48:03Thank you.
+48:33Okay, okay?
+48:39So the same piece of code, the same piece of code, the same piece of code, the same piece of code, the same piece of code, we will write here, take it?
+48:52The only change that we'll make it is we will just remove this and we'll make it LF, L if.
+48:58That's it.
+49:00So this else part will also go one side back.
+49:02back. Is this code super-duper making sense also?
+49:10Is this code making sense? Because then I'll make it further better.
+49:32Okay.
+49:39Okay, Chalo, very nice.
+50:02Now guys, how this works. So L if works only if the previous condition is false.
+50:08So you will always check L if only in the previous all conditions are false.
+50:13So if this condition is false, then this condition will be checked.
+50:16If this condition is false, then next condition will be checked.
+50:19If all else if are false, then only the else part will run.
+50:23The else part will run only when all the previous conditions are false.
+50:27Is that clear also?
+50:30Is that clear?
+50:31Is that clear?
+50:32Is that clear?
+50:33Is that clear?
+50:34Okay?
+50:35Now, can you tell me, if this is clear, there's a serious important discussion in.
+50:41If this is clear, can you tell me if there is some unnecessary piece of code here?
+50:50Because now we'll see how people at Google write code, how people at MNC's right code.
+50:58So can this be further simplified?
+50:59simplified?
+51:00Can this be further simplified? Or do you think?
+51:29Okay, very good.
+51:36So guys, by the day, guys, one thing, next Saturday I might not be available, there is nothing confirmed.
+51:44So please wait for the communication from the team's side.
+51:48They will inform you about the final thing.
+51:49If I'm available on Saturday, we'll have Saturday class as usual, otherwise we'll shift
+51:53it to some other day.
+51:56Is that fine?
+51:59Is that fine also? The content will be covered. The lecture will not be canceled. It will just be shifted. If, if required. Okay. So just informing you very in advance. I am yet to discuss it with the team. I haven't discussed it yet. So once my discussion is done, once things are finalized, you will be informed. Okay. Yeah. But just giving you a head job. Okay.
+52:23Awesome.
+52:24Sure. Nice, nice, nice, nice. Nice, nice.
+52:29Chalo.
+52:31Chalo, chalo, chalo, chalo, ch'o, ch'o, ch'o, z, ch'o, ch'o, ch'o, j. Okay. So this is done. Take it? This is done.
+52:43Okay? Okay. Now, do you agree that if marks are less than 25th, then it will get stuck here?
+52:52Otherwise, what? Otherwise, what does otherwise means? When will this? If
+52:59be false? Tell me? When will the if condition be false? If marks are greater than or equal to 25? The marks are greater than or equal to 25? The marks are greater than or equal to 25.
+53:29So can I see this is by default true if it is coming down?
+53:33So this condition can be easily removed.
+53:37Understood the shortcut?
+53:39Understood the shortcut duster.
+53:43Underestead the shotgun duster, duster, duster, duster, duster, duster, duster, duster.
+53:49This condition can be easily removed.
+53:53Because you will come to this condition, you will come to this condition, only when the previous
+53:58condition is false.
+53:59Can you type yes or no, so? Can you type yes or no?
+54:06Very amazing shortcut. Because we use this shortcut a lot, a lot.
+54:15See? We use this shortcut a lot.
+54:19Okay?
+54:23So now I'll share some quotes with you. Are you ready to tell me to tell me the answer for that?
+54:29So give me a second.
+54:36So give me a second.
+54:40Hmm. What is the answer to this question?
+54:46B, correct. What is the answer to this question?
+55:16Very good.
+55:46Either A or B, how is this, how this can happen?
+56:04How can this happen?
+56:05How can this happen either A or B?
+56:07Read the code and tell me.
+56:16If 2 is less than 3, then this, else if 5 is greater than 4B as C, okay?
+56:23Now, this is a tricky question.
+56:25So how many conditions are true here?
+56:27There are two conditions, two if statements, you know?
+56:30Two conditions are true.
+56:32But second one is else if.
+56:35Second one is else if.
+56:38Okay?
+56:39So do you agree?
+56:40the second condition gets checked only when the previous condition is false.
+56:45I hope you repeat.
+56:46Remember, I told you that.
+56:48I told you that.
+56:50I told you that.
+56:52I told you that.
+56:53I told you that.
+56:55So this condition will get true and it will get stuck there.
+57:12So it will be A.
+57:13So is this clear?
+57:14This is the exact example.
+57:15exact example that I wanted to give you. This is the exact example that I wanted to give you.
+57:25So is this making sense, my dear friends? Is the working now clear to you?
+57:45What about this?
+57:53What about this? What about this?
+57:59What about what?
+58:153. Very good. So 2 greater than the 3 is false. So this will be stuck. This will be skipped. And else if it will be true, so this will be stuck. It will not go ahead. So the answer will be B.
+58:45very good and what about this what about this see i've written this already
+58:55so that we can save your time and cover more concepts
+59:15Very good. See, okay? Because this condition will be false, this condition will be false. So else will come to the rescue and it will be C. This is how it will work.
+59:29Clear ahead those two? Clear he can those two? Let's proceed ahead those two. Let's proceed ahead of two.
+59:45Let in case, one.
+1:00:15Before I proceed ahead, any doubts? Because now you will, you are about to write one of the most famous
+1:00:27question that everyone solves when they are learning this concept. Okay. By the way, are you enjoying
+1:00:33this? Are you enjoying this concept? I hope you are enjoying this concept. I hope you are enjoying
+1:00:37this concept, okay. Tell the answer to this question. Tell the answer to this question. Tell the answer to this question.
+1:01:07Thank you.
+1:01:37Thank you.
+1:02:07Yeah.
+1:02:14Ha, means you have to print.
+1:02:37Thank you.
+1:03:07Thank you.
+1:03:37Very good.
+1:03:53So, can I say the simple, can I say the simple definition of even.
+1:04:07Okay.
+1:04:18Let's simply say n equals to end input taking a number as a number as user, uh, as input from the user from the user, okay?
+1:04:29If n mod 2 for even what would be the, for even what would be the modulus outcome?
+1:04:37Hmm. If N mode 2 is equal to equal to equal to equal to, if N mode 2 is equal to equal,
+1:05:07to 0, if n mod 2 is equal to equal to 0, if n mod 2 is equal to equal to 0, if
+1:05:16N mod 2 is equal to 0, if the remainder is 0, okay, we'll print even, else will print or, do you
+1:05:30agree? There are only two possibilities either even or odd. If the number is divisible by 2,
+1:05:36it will be even, otherwise it will be odd. That's it.
+1:06:06Thank you.
+1:06:36Yeah, Ronith, that's what I'm saying, I'm not saying, I'm not responding to everyone's answer, okay?
+1:06:56Because more important is that you should try it, okay?
+1:06:59If there is something very wrong, then I would obviously highlight.
+1:07:02But you can ask your queries in the Q&A section.
+1:07:04Is that clear?
+1:07:06Is that here? Okay? Fine? Yeah. Sure. So if I want to do zero even else or
+1:07:16okay. So if I give some number as input, let's say six, what should be the answer? Let's check, let's
+1:07:23validate. What should be the answer? Answer should be even. And if I give input as 7, what will
+1:07:33be the answer? What should be the answer? Sorry? Odd, because mod will result in
+1:07:42non-zero. It will be odd. So is this code working absolutely correct as we expected it to be?
+1:07:52Okay? Okay. Let's solve one more question and then we'll go for a break. Let's solve one more
+1:07:58question, guys.
+1:08:03All this question.
+1:08:10Warpa.
+1:08:13It's a lot of time.
+1:08:16I don't know.
+1:08:17Thank you.
+1:08:18Thank you.
+1:08:20Thank you.
+1:08:22Thank you.
+1:08:52Okay, share it,
+1:09:22Thank you.
+1:09:52Thank you.
+1:10:22Very
+1:10:26Very good.
+1:10:27So, guys, this can be able to be able to be able to be
+1:10:52Okay.
+1:10:59So,
+1:11:00So,
+1:11:02write a number of 0,
+1:11:19if there are 3.
+1:11:20There are 3.
+1:11:21There are 3.
+1:11:22negative or 0. So I can say n equals to 5. If n is greater than 0, I can say it is positive.
+1:11:33Okay?
+1:11:36If n is less than 0, then it is negative.
+1:11:38If n is less than 0, then it is negative.
+1:11:46And else, I can say it is 0.
+1:11:510.
+1:11:52Does that make sense, my dear,
+1:11:54do you,
+1:11:55please confirm?
+1:11:56Thank you.
+1:11:58Thank you
+1:12:00Thank you
+1:12:30Okay, so yes, so positive.
+1:12:35Okay?
+1:12:37Let's take all the three conditions.
+1:12:39If I make it minus 5, it will print negative.
+1:12:43And if I make it 0, then it should print 0.
+1:12:47So is the flow of the code clear to you?
+1:12:50Do you?
+1:13:00Clear here, friends, clear, friends, clear,
+1:13:18so that's pretty much about it.
+1:13:21Now let's have a quick break before we go ahead.
+1:13:25But before we go for a break, do you have any doubts, do you have any doubts, guys?
+1:13:28Please confirm.
+1:13:29because this should be very much clear to you.
+1:13:31Otherwise, you might get struggled with the upcoming questions.
+1:13:34I don't want you to struggle with the upcoming questions.
+1:13:37There's no shortcut.
+1:13:42This is the, this is it. There is no shortcut.
+1:13:45Yuvraj. Okay? There is no shortcut.
+1:13:48Chally.
+1:13:50So everyone, please be back.
+1:13:52Back at 320 sharp.
+1:13:56320 sharp.
+1:13:58Okay.
+1:14:00But if you have any doubts in the meanwhile, you can ask me.
+1:14:05Remaining people, you can go for a break.
+1:14:08Okay?
+1:14:09And I'm sharing this notebook with you.
+1:14:11You can write your queries in the chat in the meanwhile.
+1:14:14Okay?
+1:14:15So that after the break, I can solve your queries before I proceed ahead.
+1:14:18Is that clear, though?
+1:14:21Is that clear, though?
+1:14:24Is that clear, though?
+1:14:27Okay?
+1:14:29Here is the link to the notebook.
+1:14:31Sure. Please be back on time.
+1:14:34And guys, if we have any queries during the break, please ask it in the Q&A section.
+1:14:42The team will help you out, okay?
+1:14:44Or in the chat, wherever.
+1:14:45But please go through the notebook and come with a very fresh mind.
+1:14:49We'll resume, okay?
+1:14:57You know,
+1:14:58You know,
+1:15:28You know,
+1:15:58I'm
+1:16:28I'm
+1:16:58I'm
+1:17:28Thank
+1:17:30Thank
+1:17:32I'm
+1:17:34I'm
+1:17:36I'm
+1:17:38I'm
+1:17:40I'm
+1:17:42I'm
+1:17:44I'm
+1:17:46I'm
+1:17:48I'm
+1:17:50I'm
+1:17:54Thank you.
+1:17:56Thank you.
+1:18:26Thank you.
+1:18:56Thank you.
+1:19:26Thank you.
+1:19:56Thank you.
+1:20:26Hello,
+1:20:56Okay.
+1:21:00Okay.
+1:21:01Okay.
+1:21:26doubts. Let's wait for others to join in.
+1:21:56Thank you.
+1:22:26Thank you.
+1:22:56Okay, so welcome back.
+1:22:58So how to memorize all these?
+1:23:00See, you don't have to memorize all this, okay?
+1:23:03Because after some practice, this will be automatically so natural to you guys.
+1:23:08So do you all agree, do you don't have to memorize all this?
+1:23:12There is no need to memorize all this.
+1:23:26Okay?
+1:23:27There's nothing to memorize.
+1:23:28With the practice, all this will become so simple to you guys.
+1:23:56you are feeling confident about conditional flow that we have learned so far about if else
+1:24:02it else and using it.
+1:24:04Okay?
+1:24:05Cholo, very good.
+1:24:11Chalo, please, please solve this question then.
+1:24:26Resodus.
+1:24:56Thank you.
+1:24:58Thank you.
+1:25:28Thank you.
+1:25:58Thank you.
+1:26:28Very
+1:26:41Very good.
+1:26:43Very good.
+1:26:58Okay.
+1:27:03So first of all, we will take two numbers as input.
+1:27:07So A equals to int input and B equals to int input.
+1:27:12And B equals to int input.
+1:27:15So we have taken two numbers as input from the user.
+1:27:19Okay?
+1:27:20If A is greater than V, okay?
+1:27:24Then I will print.
+1:27:26I will print.
+1:27:27A is greater.
+1:27:36Sorry, let's just print A. I will print A.
+1:27:40Okay?
+1:27:41Else print B. Is this code correct?
+1:27:49If I just write this much, is it correct?
+1:27:56No. Because if two numbers are equal, listen very carefully.
+1:28:20If two numbers are equal, what will be the answer the answer?
+1:28:26Nothing?
+1:28:37This is the wrong answer, guys.
+1:28:40Why nothing?
+1:28:41How nothing?
+1:28:42It will be B.
+1:28:44Because else cover equality case as well.
+1:28:47Else covers equality case as well.
+1:28:52Okay?
+1:28:53So if this is 5 and this is 7
+1:28:55and this is 7, then the answer will be 7.
+1:28:59Okay?
+1:29:00Okay?
+1:29:01But, but, but, but, but, but, but,
+1:29:06if first is 6 and the other is 6, then the answer will be 6.
+1:29:24Make sense?
+1:29:25Make change just cool?
+1:29:33So this is a problem.
+1:29:35In case of equal, I need to print equal.
+1:29:39I don't have to print them.
+1:29:41So is this clear?
+1:29:55I'll copy it, paste it here, and I will introduce L if here,
+1:30:03L if B is greater than A,
+1:30:07L if B is greater than A, print B,
+1:30:11and else print, else print,
+1:30:15equal.
+1:30:18Clear is, my tear,
+1:30:20D,
+1:30:25Is this super duper clear, does too?
+1:30:29Is this super duper?
+1:30:30Is this super duper, duper, super duper, super, super, super, super, super, super, super, super, super, super,
+1:30:35so far, okay?
+1:30:39Sure, good.
+1:30:40So, if I give 6 and 6, it will not print 6, it will print equal, okay?
+1:30:46But if I give, but if I give, 5 and 7, it will give 7, it will give 7.
+1:30:52Clear is, though?
+1:30:54Are we all on the same page?
+1:30:55So are you now very much confident on this topic how to use these concepts?
+1:31:02Okay?
+1:31:04Okay?
+1:31:05And so far behind.
+1:31:06Oh, don't worry here.
+1:31:07You just have to practice.
+1:31:09You just have to practice, okay?
+1:31:12Okay?
+1:31:13Ready to solve an advanced portion on this?
+1:31:15And then we'll move on to new topic.
+1:31:17Okay?
+1:31:18So you have to assign grades based on the marks.
+1:31:22It's a very, very realistic problem.
+1:31:24Okay?
+1:31:25So 95 and above, you have to print grade A, okay?
+1:31:3094, okay?
+1:31:34Here, all the ranges are considering equal.
+1:31:39Okay?
+1:31:41All the ranges are considering equal.
+1:31:48Sorry.
+1:31:52So you have to print A, B, C, D or fail.
+1:31:54or fail, depending on the criteria that gets satisfied.
+1:32:24Thank you.
+1:32:26Thank you.
+1:32:28Thank you.
+1:32:58Thank you.
+1:33:28Thank you,
+1:33:30Thank you,
+1:33:33Thank you,
+1:34:03Thank you
+1:34:33Thank
+1:34:35You
+1:34:36Thank
+1:34:38You
+1:34:40Thank
+1:34:42You
+1:34:44Thank
+1:34:46You
+1:34:48Thank
+1:34:50You
+1:34:52Thank you.
+1:34:54Thank you.
+1:35:24Thank you.
+1:35:54All right.
+1:36:01Very good.
+1:36:02So any of you have written correct codes.
+1:36:04I was going through your code.
+1:36:06Many, many of you have written very good goal.
+1:36:10Are you ready guys?
+1:36:15Are you super duper ready guys?
+1:36:24Okay.
+1:36:40So first of all, assign grades on the base of the marks.
+1:36:48So basically we just need to print or you can create a variable grade and you can set it to empty.
+1:36:53By the way.
+1:36:54Do you agree this is an empty string?
+1:36:56And usually we and usually we initialize strings as empty, not with space.
+1:37:02This is space, this is empty.
+1:37:04Is that clear?
+1:37:06This is empty string.
+1:37:07Empty strings means nothing, not even a space.
+1:37:24Thank you.
+1:37:54So if marks are greater than 95 and above, so greater than 95 and above.
+1:38:21So greater than or equal to 95,
+1:38:24Okay?
+1:38:25So I will not print.
+1:38:26I will set grade equals to A.
+1:38:29Okay?
+1:38:30L if 70 and 94.
+1:38:35If marks are less than or equals to 94 and marks are greater than or equals to 70, okay?
+1:38:44Then grade equals to B.
+1:38:47Okay, if if marks are greater than or equal to
+1:38:53to less than or equals to 69 and marks are greater than or equals to 50
+1:39:07then grade equals to C L if marks are less than or equals to 49 and marks are
+1:39:17or equals to 49 and marks are greater than or equals to
+1:39:23to 30, okay, then grade equals to D, okay?
+1:39:29Else below 30, okay?
+1:39:32So I'll write below 30.
+1:39:34L if marks are less than 30, print or grade equals to fail.
+1:39:44Okay, and finally I will print grade.
+1:39:47Is this code correct?
+1:39:52Anything wrong here?
+1:39:57Oh, who, so, so, so, so, so, so, so, so, so, so, so, so, so, so, so, so, so, can we please confirm?
+1:40:22Thank you.
+1:40:24Thank you.
+1:40:54Okay.
+1:40:56So let's say marks are 90.
+1:41:03So the grade expected is B.
+1:41:05The marks are 90, the grade expected is B.
+1:41:08Let's say the marks is 50.
+1:41:10The grade expected is C.
+1:41:13The marks is 30.
+1:41:15The grade expected is D.
+1:41:18And the marks are 20, the grade expected is Faye.
+1:41:22And the marks are 100.
+1:41:23Okay.
+1:41:24the grade expected is A.
+1:41:26So all the cases are working absolutely correct.
+1:41:30Yes or no, so, come on, come on, come on.
+1:41:33Because then I will type deep into this.
+1:41:35All the cases are working absolutely correct.
+1:41:39All the cases are working absolutely correct.
+1:41:54Now, can you suggest anything better in this?
+1:41:59This is correct.
+1:42:00This is correct.
+1:42:01But can you suggest anything better in this?
+1:42:04Thank you.
+1:42:34Yes.
+1:42:45So do you agree that this is unnecessary inefficient guys?
+1:42:50Say yes or no?
+1:43:03Thank you.
+1:43:33So the same thing, the same thing I can rewrite.
+1:43:38Take it?
+1:43:40Marks equals to 100.
+1:43:41Marks greater than equals to 95.
+1:43:43L if marks are greater than or equals to 75.
+1:43:47L if 70, marks are greater than equals to 50.
+1:43:51Okay?
+1:43:52L if marks are greater than or equals to 30.
+1:43:56And that's it.
+1:43:57Do you agree those two?
+1:44:00Do you agree, my dear, do you?
+1:44:02Do you agree with the other, so?
+1:44:06Make sense.
+1:44:08Make sense, make sense, make sense, make sense.
+1:44:11Because now you will solve the last question of the day and the most advanced question of the day.
+1:44:17Okay? By the way, yes, that's also correct.
+1:44:20Do you agree here, even else is sufficient?
+1:44:24Okay, but what I want you to teach you is that else is not mandatory.
+1:44:28Many people think that else is mandatory.
+1:44:31Okay.
+1:44:32But else is not mandatory,
+1:44:41friends.
+1:44:42Thank you.
+1:45:12Okay, so you can write it with else as well.
+1:45:23That's also absolutely fine.
+1:45:25Okay?
+1:45:26Because less than 30 is all else part.
+1:45:30Okay?
+1:45:31Okay?
+1:45:36Chalo, okay?
+1:45:37Now, let's move on to the last question and the most advanced question of the day.
+1:45:41So, what have already? Challenge accepted?
+1:45:45Challenge accepted.
+1:45:47Last question, okay?
+1:45:50This is very famous question and asked in interviews a lot many times.
+1:45:56Take it? A lot many times.
+1:46:11Okay, solve this question and share your answers on the chat.
+1:46:27And if you have any doubts, you can let me know.
+1:46:32But before you ask any doubt, you have to share your code.
+1:46:35Okay?
+1:46:40Yeah.
+1:46:41Thank you.
+1:47:11Thank you.
+1:47:41Thank you.
+1:48:11Okay.
+1:48:15Okay.
+1:48:16Some people have shared.
+1:48:41Thank you.
+1:49:11Thank you.
+1:49:41Very good.
+1:49:48Very good.
+1:49:53Very good.
+1:49:56Very good.
+1:50:11Thank you.
+1:50:41Okay, very good.
+1:50:50So how many of you felt that the order in which you are writing the sentence is
+1:50:55and I'll take one of your quotes.
+1:50:57Okay?
+1:50:58So this is one of your sports.
+1:51:00And put it here.
+1:51:02Int number, enter a number.
+1:51:04Okay?
+1:51:06So what is the question saying?
+1:51:09Write a Python program.
+1:51:10Write a Python program that takes an integer as input and checks its divisibility.
+1:51:16Display the appropriate message based on the following conditions.
+1:51:23Display the message based on the following conditions.
+1:51:27If the number is divisible by both 3 and 5, print divisible by both 3 and 5.
+1:51:32If the number is divisible by 3, print, divisible by only 3 or 5, print 5.
+1:51:37And if it is not divisible by both, print not divisible by 2.
+1:51:40both.
+1:51:41Okay?
+1:51:42If number 3 is 0 and number 5 is 0, so divisible by both 3 and 5, else if num is nom is mod 3
+1:51:48only 3, else if num 0 is not divisible by 3 or 5.
+1:51:54How many of you agree that this code is super correct?
+1:52:10Thank you.
+1:52:13Thank you.
+1:52:40Agree. Agree. Agree. Agree. Okay. If both, if num is divided by 3 and is num is divisible by 5,
+1:52:50then do this. Okay. Now guys, suppose, suppose, suppose, suppose. I would have changed the order.
+1:53:00I would have changed the order like this. Listen very carefully.
+1:53:10Huh. Will this code be correct? If yes. Sorry, if no, I know. If no, why no?
+1:53:40Correct. Correct. Correct. Correct. Correct.
+1:54:10correct. Correct. My dear. Very good. My dear,
+1:54:35those though, if I input 15, what should be the output? If I input 15, what should be the answer?
+1:54:48What should be the answer? Divisible by both 3 and 5, right? That should be the answer. Because 15 is
+1:54:55divisible by both 3 and 5. But what would be the answer?
+1:55:05What would be the answer?
+1:55:35Divisable by only only 3. That would be the answer.
+1:56:05Hmm.
+1:56:12The answer is revealed by only 3.
+1:56:27And this is, okay, because here, the condition, the condition got true, and because of else if, else, else, else, else,
+1:56:35If one of the condition is true, the other conditions will never be checked.
+1:56:41So, are we all on the same page?
+1:56:45Are we all on the same page,
+1:57:05Okay?
+1:57:20So the order matters for the exact result, and that's why you need to be very, very careful with the conditions. Is that clear? So, so?
+1:57:29Can you all type here on the chat? This is exactly what I wanted to show you. Okay?
+1:57:33So always you write to the most.
+1:57:35specific condition at the top. So when I give 15, it will be divisible by about 3 and 5.
+1:57:41Okay? Here, I don't have to write not divisible by 5 because, because when this condition will be
+1:57:48false, then only it will go one step down. Isn't this crazy, guys? Okay, isn't this crazy? Okay?
+1:57:55So with this, we are done with a very, very important topic. Many, many congratulations to you.
+1:58:01Okay? And see you next week. Okay, we'll discuss the time and the date.
+1:58:05Okay, team will let you know. So here is link to the notebook and please share your honest
+1:58:11feedback with us, so. Okay? Please let us know how was your experience with the session. I hope that
+1:58:18it was useful and I hope that you will practice as much as possible. Okay? Thank you so much,
+1:58:24guys. Wish you a great Sunday ahead. Keep practicing, keep rocking. And for the ones who are
+1:58:31finding this a bit basic, that will happen because there are lots of people for who,
+1:58:35whom it is very difficult. So as I told you at the very beginning of the course,
+1:58:40that first we will focus on the ones who are starting from very scratch. So if these things
+1:58:45are very much easy for you or if you have done this earlier, so please have some patience.
+1:58:50Okay. Thank you so much. Sir, you're very much, sir. Excellent session, sir. Okay. Thank you. Thank you so
+1:58:59much, guys. It means a lot. Thanks for attending. I wish you a happy Sunday. Enjoy time with your
+1:59:05family and friends. Okay. Thank you so much, guys. Goodbye. Take care and all the best.
+1:59:11Thank you so much. Goodbye.
+1:59:17Take care. Take care. Thank you so much once again.
+1:59:25Thank you, bye. Goodbye, guys. Goodbye. Have a great evening. Thank you so much. See you all in the next lecture.
+1:59:35Thank you.

@@ -1,0 +1,775 @@
+0:00very very good afternoon to you all how are all you guys let me quickly share my screen
+0:30hey hi guys very very good afternoon how are you all
+0:49perfect perfect can you all please confirm if i'm clearly audible and visible to you all
+1:00can you all see me and hear me clearly nice nice okay perfect very welcome guys very
+1:14very welcome i hope you all are doing great
+1:30so guys uh how has your week been so far how has your week been so far
+2:00hmm what about others i hope it has been great
+2:30so guys first of all
+2:39please confirm if you all have attended the last session
+2:44have you all attended the content of the last session or at least have the watch the recording for it
+3:00perfect okay so guys today we are getting started with a very interesting topic
+3:11of numpai first of all how many few are aware of numpai how many few have heard of a
+3:18library called numpai any idea what exactly is numpai what does numpai stands for
+3:30np okay that's the most famous abbreviation for nampai
+4:00set of mathematical functions provided to us by the library okay so guys first of all
+4:09numpy stands for numerical python okay numpy stands for numerical python
+4:16that means it is the most famous and predominantly used library whenever we want to work with numerical data
+4:28okay so that's why it's called numerical python numpy numerical python okay
+4:35so whenever we work with numerical data okay it is a predefined choice it is a perfect choice for
+4:41that okay that is the most basic thing of num pi okay so today we are getting
+4:50started with num pi okay num pi intro or num pi one we can call it okay
+4:57okay so first of all uh if i need to use some maths function okay like square root and all
+5:05can i directly write it or do i need to do anything before that if i may if i want to make use of
+5:11any predefined function within the math i need to import very good what do i need to import
+5:27Thank you.
+5:57very good so we import numpy as np so whenever you want to use numpy functions we'll say import numpi as np okay we will first import numpi before using it is that clear and this is the most famous abbreviation it's called alias the technical term for this is alias okay it is not mandatory for you
+6:27to write nb you can write any other thing as well but the most followed the most followed
+6:34abbreviation is nb okay that's why we all use nb otherwise if if you'll ask so it is not
+6:41mandatory it is not mandatory to be used
+6:57okay so import nambi as np now let me give you a task and you write a code for that
+7:27you have been given let me copy the sample data suppose i give you certain marks okay
+7:38and do you remember in in college or in school it used to happen that if by mistake one
+7:43question it was wrong from the college side or the school side then they update the marks for all
+7:49that they gave bonus marks to everyone have you seen that happening
+7:57right then they give bonus marks to everyone okay so let's say there has been some
+8:04mistake in one of the questions and the college has to assign bonus marks of five to all the
+8:08students so can you write a code to print the updated marks of the students and can you share
+8:14it with me on chat
+8:27you know.
+8:57very good uh you have the question is that you have been given a marks error
+9:11a list of marks and you have been given some bonus marks you have to give this bonus marks
+9:17to all the students and you have to reprint their updated marks that's the question
+9:27You know,
+9:29you know,
+9:31and
+9:33you know,
+9:35Okay,
+9:45Okay, very good.
+9:49So, many of you have written this question.
+10:03So many of you have written this quote.
+10:05Okay, so we can say for M in marks, okay, I can create new marks, new M, initialize it to an empty list.
+10:17Okay, and I can say new underscore m.
+10:22And I can append and I can append M plus bonus.
+10:28Okay, and then I can print new M. Do you agree with this piece of code,
+10:33Thank you.
+11:03Okay?
+11:05Okay?
+11:06So this is the piece of code for that, okay?
+11:10Now, if I do, listen very carefully, okay?
+11:15If I have to do this using NumPy, are you ready for that?
+11:18I will draw this bomb of Numbi.
+11:20This amazing thing that has been designed to play around with numbers, play around with numerical data.
+11:28Okay?
+11:29Let's talk about that.
+11:32Okay?
+11:33So all I have to do is, friends, all I have to do is,
+11:38all I have to do is I have to convert this list to a Numpai array.
+11:43How do I convert this to a NAMP array?
+11:46I can say NPM equals to NP. Array.
+11:52Okay. And here, I just need to pass this normal list, Python list.
+12:22over you.
+12:52Now, once you have a Numbai array, once you have a number array, all you have to do is you have to just say NPM plus M.
+13:05What is M?
+13:06What is M?
+13:07So let me write bonus here as with.
+13:09Just see the magic guys.
+13:11Just see the magic.
+13:12Okay?
+13:13So you can stroll it in A.
+13:15A equals to NPM.
+13:16And I'll just print A.
+13:19Isn't that crazy?
+13:21My dear.
+13:22Isn't that crazy?
+13:25How many of you understood what just happened?
+13:52Wow, right? Super bright. When I first saw this guys, I was like out of my mind.
+14:01Okay? I was like out of my mind.
+14:04That in just one line, it is performing this operation over all the elements of the array.
+14:22Thank you.
+14:52Okay.
+15:03And we'll play around with this a lot.
+15:06Now, if I do this on Python, sir, because we could have done, we could have done this in Python as well.
+15:12So why didn't you try that, right?
+15:14That could be a question.
+15:15So let's say I have this Python.
+15:17If I check the type of marks, what will it be?
+15:20Go on, we have studied all this.
+15:21I've studied all this.
+15:22Type of marks would be, it will be list, very good.
+15:34So if I try to do this on a Python list, if I do marks plus five, it will give me an error
+15:39that you cannot concatenate in two list, okay?
+15:42You cannot concatenate in with a list.
+15:46Okay?
+15:47So does that make sense also?
+15:49Did you understand the difference?
+15:50the difference that Numbai is creating.
+15:53Numbai is allowing you to write like this.
+15:56Numbai is allowing you to write code like this.
+16:01Clear here?
+16:02So, so, sir, why was this?
+16:17Why was this happening over here?
+16:18Because if I check the type of NPR.
+16:19of NPM.
+16:20Okay?
+16:21NPM.
+16:22It is not a Python list.
+16:24It is Numpai.
+16:25D array, which is a data type of Numpai array.
+16:28A array.
+16:33Understood my idea, my dear,
+16:47So.
+16:49Okay.
+16:51Okay.
+16:55Okay.
+16:59Sure.
+17:00Very good.
+17:18Very, very good.
+17:20So this is NUMPI array and this is a Python list.
+17:24Both are different things.
+17:25Okay?
+17:26Both are different things.
+17:28Sir, can you also do?
+17:29Yes, we can also do?
+17:30That's a good question.
+17:31I was about to tell you that.
+17:33So guys, you can do NPM plus equals to bonus.
+17:36Absolutely.
+17:37Yes.
+17:38So when you will print NPM, one more times 5 would have been added.
+17:42Okay?
+17:43So you are adding 5 to it and you're showing back it into the same.
+17:46Here what I was doing?
+17:47I was doing here I was adding bonus and I was storing it in a new Numpai array.
+17:52So my original NAMPI array was not getting modified.
+17:55Okay?
+17:56But here my original Numbai array is also getting modified.
+17:59Is that clear?
+18:02Can I have a quick here?
+18:07Can I have a quick here?
+18:10Am I making sense?
+18:15Is this real, so?
+18:16song?
+18:17Okay.
+18:46Very nice, okay?
+18:53Now, one special thing about it is that whatever you have studied, whatever you have studied for list, okay?
+19:03For example, you can also, so how do I access a particular element, a specific element in a
+19:10specific element in a Python list?
+19:12We use the concept of indexing.
+19:28We use the concept of indexing.
+19:31So we have the marks list.
+19:33And if I do marks of two, what will I get?
+19:37If I use the index two over here.
+19:39All guys, give me a second.
+19:42Oh.
+19:49Thank you.
+20:12It would be 40.
+20:27This is called, this is called indexing.
+20:41Indexing is.
+20:42starting from 0. So when you do 2, 0, 1, 2. So you get the element 40.
+20:49Okay? Okay.
+20:50Now, given a Python list, you have to write a code to make square of every number.
+20:56Square of every number.
+21:01Okay? So you have to create square of every number in the marks list.
+21:05Please write a code for that or any list. You can create your own list.
+21:09Please do that.
+21:11Thank you.
+21:41No, first do this using Python list. You have been given a list.
+22:11Thank you.
+22:41Thank you.
+23:11Okay, okay.
+23:18So we can do again again the same thing.
+23:21SQ M equals to empty list.
+23:24And then you can say for every M in marks, okay?
+23:28SQM dot append, dot append, okay?
+23:34M to the power 2, okay, and print SQM and print SQM.
+23:40Okay.
+23:41So this is one way we can do it.
+23:45This is one way we can do it.
+23:48Okay?
+23:49Now can you write this code using NMPI?
+23:52You all know how NMPI can help us?
+23:55So can you write this code using NMPi once?
+23:58Please try this using NMPi.
+24:11Thank you.
+24:41Very good.
+24:56So first I will convert it to an umpire array.
+25:01So I will say NPM equals to NP dot array and pass marks within it.
+25:10Okay?
+25:11Okay.
+25:12Now I can simply do NPM or I can say NB1 equals to NBM to the power 2.
+25:22So have you understood the beauty of NAMP?
+25:25Whatever operation you are putting on the NAMPai list, that operation is getting performed
+25:32to every element of the list.
+25:34How many if you got to that distinction, guys?
+25:40See the same answer.
+25:41exact same answer you are getting. So how many of you got that distinction,
+26:11Okay, okay, understood those know, very good.
+26:35So this is how we can do it using Numbai Erring.
+26:41Okay. And then you can do other operations as well. So if this is the marks list, okay, sorry, this is the marks number array. Okay. So if you do NPM into 2, it will be multiplied by 2. But if I do NPM, divide by 10 or divide by 10, yes. Can you tell me the answer to this?
+27:11Thank you.
+27:41Thank you.
+28:11So, so, listen very carefully, whenever we divide elements, whenever we divide elements, okay, whenever we divide elements, okay, whenever we divide a number,
+28:29division of what?
+28:32more.
+28:49Float. Okay? It results in a float.
+29:02that when I am dividing, here also there is chances of decimal. So that's why it will prefer to give all the numbers in the decimal. So even though these numbers are perfectly divisible by 10, it would still result in division or in decimal. It would still result in decimal.
+29:32Thank you.
+30:02Thank you.
+30:32Okay, sure. Let's go ahead. Okay. Now, can you tell me, if I want to access this element, if I want to access this element, if I want to access this element of a NAMPi array, how can I do that? Let's say I want to access 17. Any guess how I can do that?
+31:02Thank you.
+31:32Very Good.
+32:02and four. Okay? But indexing starts from zero, so we'll say three. Okay? So what I'm trying to tell you is that even in Numbai array, you can use the concept of indexing. Is that clear, my dear, though? Can you say yes or no?
+32:20Even in Numbai error, we have the concept of indexing.
+32:32special? Want to learn something really special? Okay? Shut up. If I want you to access the last element in T, how will you do that? You can write the quotes for that?
+33:02Thank you.
+33:32The question is you have to access the last element of the array or list.
+34:02Very good. Okay, one way is we always be able to calculate.
+34:32Will we always able to calculate how many numbers are there?
+34:41No, it is not feasible. Okay? Still, if there are five elements, one way is I can do marks of four.
+34:51Okay? Or more generalized way would be. More generalized would be, I can find the total number of elements using the function length. There is a function length.
+35:00So if you write n equals to length of length of.
+35:02marks, it tells you the number of elements in it. So what will be the value of n now?
+35:32Okay. Okay. Okay. So what I can do. So what I can do is, so what I can do is,
+36:02I can also say marks of n minus 1. Do you agree? This is also one way to look at it?
+36:12Let me know. This is also one way we can think of it.
+36:32Thank you.
+37:02Okay. Now, now. Now, this is also perfect. But let me tell you. The most crazy way of doing this is, okay?
+37:32There is something called negative indexing in Python.
+37:37What is negative indexing?
+37:39Negative indexing states that you index elements from right end to the start from minus 1 onwards.
+37:47So the right most element is minus 1. The second last element is minus 2.
+37:51The third last element is minus 3 and so on.
+37:54Okay? So if I want to access the last element, I can also simply do marks of minus 1.
+38:00Is this making sense thus?
+38:01this is also one way of doing the same thing. You can simply do marks of minus 1 and you will get the last element. So can I say this is very much more easy?
+38:13Because here you don't have to calculate the number of elements. Here you don't have to find N. Okay. So if I ask you give me the third last element, how will you write the code for that?
+38:24to give me the third last element.
+38:54Thank you.
+39:24Very good.
+39:38No, good.
+39:42No, so I'm seeing the last, the last element.
+39:54n minus 3 but guys don't you think that it's way much more easier to just do minus 3
+40:13here you don't even have to find n again let me print marks so marks so much 90 70 70 80 so if you do
+40:21do marks minus 3. It will be 40. How many if you understood the use case of negative
+40:29indexing? Come on, guys. It's a very powerful tool. It's a very, very powerful tool.
+40:40Okay? You should be able to use it properly.
+40:51Thank you.
+41:21Okay?
+41:23Okay?
+41:24Now let's talk about 2D number array.
+41:27So what is a 2D list?
+41:29Any guess what is the 2D list?
+41:31What is a 2D list?
+41:33What is a 2D list?
+41:35It is like a matrix.
+41:48But what exactly is it?
+41:50List inside the list. Correct.
+42:07Okay?
+42:083D list means
+42:20element of the list is a list where every element of a list is itself a list.
+42:34When every element of the list is itself a list. Okay? So this is our 2D list.
+42:46This is our 2D list.
+42:47Okay?
+42:48This is our 2D list.
+42:49Okay?
+42:50So how many rows and how many columns can you see there?
+42:55It's like a matrix.
+42:56It's like a rectangle or a square depending on the dimensions.
+43:20Thank you.
+43:50Three rows and three columns.
+44:06Okay, we have three rows and three columns.
+44:08Okay?
+44:10We have three rows and three columns.
+44:14Okay?
+44:15Very good.
+44:17So each of the element of a 2D list is itself a list.
+44:20So if I print marks of one, what will I get? If I do marks of one.
+44:501.
+44:53Marks of 1 will be 6-3-1.
+44:56Oh sorry, sorry, A of 1.
+44:59A of 1 will be 6-3-1.
+45:03Okay?
+45:04A of 1 will be 6-3-1.
+45:06So the entire list is the first index element.
+45:09Underst, you know?
+45:11So.
+45:27So this is why we call it as a list within a list.
+45:32Yes, this is what we will call us row.
+45:36This is one single row.
+45:38That's correct.
+45:41This is a row.
+45:43Okay.
+45:54So can you tell me how can I access this element 3?
+45:59Can you just think of it?
+46:02Can I just think of it?
+46:10Thank you.
+46:12Thank you.
+46:42Okay.
+46:52So I can simply say print.
+47:07So I can simply say print A of 1.
+47:11This will give me the list and from that list I want to access the index 1 element.
+47:16So that's why in 2D NumPy array or in 2D Python lists, if you want to access a particular
+47:22element, you need two dimensions, one dimension over the row and one dimension over the column.
+47:28Is that clear to you all?
+47:30Very important point.
+47:35Okay?
+47:37Now can you tell me a code?
+47:40How can I convert?
+47:41to this store 2D number array. Sorry, from a Python list to a number array.
+48:11Thank you.
+48:41Thank you.
+49:11Same code, guys, same code.
+49:27Instead of single list, instead of single list, you will have to pass the 2D list.
+49:32it will be the exact same code.
+49:38Okay.
+49:39So you will just do A equals to np dot array and within that you will pass A.
+49:45So it's for B bolderb.
+49:47Okay, okay.
+49:49So print B.
+49:50It will be a 2D number array.
+49:52If you check type of B, it is a 2D number array.
+49:55Clear ahead those two?
+49:57My idea those two?
+49:58Is this clear?
+50:02Thank you.
+50:32Yeah, we'll do that.
+50:43We'll learn lots of things.
+50:45So I'm asking, sir, how can we get a particular column values?
+50:48Okay, we'll learn that as well.
+51:02Okay?
+51:04We'll talk about all that as well.
+51:06Okay?
+51:07Sure.
+51:08Now we have some shortcuts.
+51:09Just you will understand the use case later on.
+51:12Okay?
+51:13So if you want to create a number array having all zeros.
+51:16So you have something called np.0s.
+51:20And there you have to pass the shape.
+51:23So if I pass 3, it will create a number array of one dimension with three elements.
+51:28Now, is there anything special about this?
+51:31Do you say something special here?
+52:01the float value. Okay. So remember this, that whenever you do NP dot zeros, okay, it will be floating point by default.
+52:23Similarly, we have something called NP.1s, okay? If you do N2.1s 3, it will create your number.
+52:31by array having three elements each one. Okay, give me a second. So this concept should be clear.
+53:01Is that can say prior to this?
+53:31Okay.
+53:38Okay?
+53:39Now, let me tell you,
+53:41let me tell you,
+53:57to create a 3 cross 2.
+53:583 cross 2 number arrays of all ones, what can I do?
+54:28Thank you.
+54:58Thank you.
+55:28So not
+55:46So not as a list, but as a list, but as a tappel.
+55:50You are giving as a list.
+55:52But you are giving as a list. You don't have to give dimensions as a list. You have to give that as a double.
+55:57What I mean by that?
+55:58So you have to do np.0s, okay? And you have to pass a tuple of 3 comma 2.
+56:04Okay? What is 3? What is 2? What is row? What is column? Identified.
+56:28Very good. The first parameter is the row and the second is the column.
+56:42Okay? So three rows having two columns each. So that's why three cross two.
+56:48Three rows having two columns each.
+56:53Okay?
+56:58rows having two columns each, three comma two. Similarly, NP dot once, I can say two comma three, so two rows having three columns each like this.
+57:10Clear have, my dear, those two?
+57:13Can you confirm?
+57:16Can you please confirm?
+57:28Okay?
+57:32Shut up. Now, guys, first of all, are you comfortable with whatever I have covered so far? Like, be very honest. Are we all on the same page? Are you understanding these concepts?
+57:43Say yes or no? Pucka, Pucka. Everyone with me? So are you enjoying Nampai so far? Whatever we have discussed?
+57:58Okay.
+58:28Now, let's continue. Okay? Let's continue. How many remember the concept of range we have used for for loop?
+58:42What was that actually? What were the parameters can you describe indicate? What were the parameters that we were using?
+58:58Okay.
+59:05Raying, start, end, and, and, not difference, it's called jump.
+59:35Thank you.
+1:00:05Start and Step.
+1:00:35So similarly, there is something called a range. There was range. Here we call it a range. Okay. So if I do A equals to np dot arrange. You don't have to worry about what is arranged. You just have to think of it as a range. So 2.6.1. Can you tell me what will it be if you if you imagine it as a range?
+1:01:05Thank you.
+1:01:35Thank you.
+1:02:05Very good.
+1:02:152, 3, 4.5. Can I say it is exactly same as range. Start is included and is not included and step size is by 1. Same. Exactly same. Exactly same. Okay. Start is included and is not included. Okay.
+1:02:35So now the question is, can you, so please write a code.
+1:02:42Please create a numpy array of all of all the even, all the even
+1:03:05numbers from 0 to 10 both included, take if you have to include both 0 and 10, sorry, 1 and 10.
+1:03:16So 1 and 10 can be part of it if they are even. So please write a code for this.
+1:03:35No, it's arrange.
+1:04:05Thank you.
+1:04:350.1.1.1.2.
+1:05:05Thank you.
+1:05:35Thank you.
+1:06:05Okay.
+1:06:12First of all, you don't have to do an array, you have to do an array, you have to do NP dot Arrays.
+1:06:35parameters, 0.11, is that correct? Many of you have written 0.2.
+1:06:42Sorry, 0.11.2. That is not correct because it will start from zero and we need to start from 1.
+1:06:50So 0 should not be included. So, 0 should not be included. So can I say I need to write one here?
+1:06:55I should start from 1. That's correct. I should start from 1. That's correct. I should start from 1. That's correct.
+1:07:04No. That's also not.
+1:07:05correct. Because it will be starting from 1. It will include 1. It will include 1. Okay. So here you use, here you need to use your own thought, thought process. And you need to understand that the first even number starting from 1, starting after 1 is 2. And you will have to specifically start with 2. Because start is included. Is this making sense? My
+1:07:35We are friends. Please confirm.
+1:07:40Super Dubai. Yes.
+1:07:45So let's have a break. Okay. But before we go for a break, do you have any doubts? I'll share this notebook with you.
+1:07:52So that you can explore it a bit.
+1:07:56Ha ha ha. No, when I say 1 and 10 are included, that means in the range they are included. They're not included. They're not included in the answer.
+1:08:05enough? That's wrong. Okay. So here I'm sharing the link to the notebook, guys.
+1:08:12So, but by the way, how is your experience with Numbai before we go for a break? Is it amazing?
+1:08:18Because this is one of the most amazing skills that you can have.
+1:08:23Great, right? Amazing, great.
+1:08:27Okay. So let's have a break.
+1:08:31And we'll be back at 3.14 sharp.
+1:08:35Okay. So we'll be back at 314 sharp. Everyone please be on time. See you there.
+1:09:05Thank you.
+1:09:35Thank you.
+1:10:05Thank you.
+1:10:35Thank you.
+1:11:05Thank you.
+1:11:35Thank you.
+1:12:05Thank you.
+1:12:35Thank you.
+1:13:05Thank you.
+1:13:35Thank you.
+1:14:05Thank you.
+1:14:35Thank you.
+1:15:05Thank you.
+1:15:35Thank you.
+1:16:05Thank you
+1:16:35Thank you
+1:17:05Thank you
+1:17:35Thank you
+1:18:05Thank you.
+1:18:09Thank you.
+1:18:39Thank you.
+1:18:43Are you back.
+1:18:44Are you back, are you back.
+1:19:09Thank you.
+1:19:39I hope
+1:19:43I hope you
+1:19:44I hope you guys
+1:19:45I hope you guys are back.
+1:19:46I hope you guys are back.
+1:20:09Let's continue.
+1:20:14So we have understood the concept of arrange, right?
+1:20:17So quickly tell me what will be the answer to the answer to this.
+1:20:39Thank you.
+1:21:09Thank you.
+1:21:39Very good.
+1:21:49Okay, 5, 6, 7, 8, 10. 10.
+1:21:55So everyone on the same page, understood the concept of arrange.
+1:21:59Okay?
+1:22:00So tomorrow, if I ask, if I ask,
+1:22:02you guys, please create a number of
+1:22:08Please create a
+1:22:10For December, please create all the dates.
+1:22:14For the month of December, please create all the days, all the day's number.
+1:22:18How will you write it?
+1:22:19I'm just setting you another use case for it.
+1:22:38For December month, yeah.
+1:23:08So December has how many days?
+1:23:1031 days.
+1:23:12So will you write 31?
+1:23:14Will you write 31?
+1:23:16No, we will write 32.
+1:23:19We will write 32.
+1:23:22So NP dot arrange 1.32.1.
+1:23:27The last one is not mandatory.
+1:23:29It is optional.
+1:23:31This last one is kind of optional guys.
+1:23:35It is not mandatory.
+1:23:37But is not mandatory.
+1:23:38Is this part clear, Dosto?
+1:23:52Okay?
+1:23:53Chalo.
+1:23:54Are you on the same page?
+1:23:55Because now I will teach you a new concept of lynned space.
+1:23:58There is another new concept of lynn space.
+1:24:01Ready for that?
+1:24:03Let go.
+1:24:04What is LinSpace?
+1:24:06Whenever you need to divide,
+1:24:07you need to divide a range into equal parts.
+1:24:11So suppose I say 0 to 10, both included.
+1:24:14In lane space, remember, starting and ending both are included.
+1:24:18Can you type yes on the chat?
+1:24:21Unlike a range where the last is excluded.
+1:24:25Here both are included.
+1:24:27Okay.
+1:24:28So if I ask you that from 0 to 0 to 10, you can include 0 and 10.
+1:24:33You need to include 0 and 10.
+1:24:34Can you tell me how can you?
+1:24:37can I divide it into five equal numbers, like five equally spaced numbers, 0 to 10 both are included.
+1:24:43Can you write on the chat? Do your own calculation?
+1:25:07code. I'm saying can you tell me the numbers? Five equally space numbers between 0 and 10.
+1:25:37No, you're not getting my point. Wait. 0 to 10 is a range. It's a number line. Can you draw it first of all? Take up a pen and paper. And draw a number line.
+1:26:00our number line from 0 to 10. And write done.
+1:26:30Done.
+1:26:46Now, you have created a number line.
+1:26:53Tell me the numbers.
+1:26:59five numbers like zero then what then what then what then what and what and ten come means i cannot explain in more simple terms guys
+1:27:29Thank you.
+1:27:59Thank you.
+1:28:29Let me.
+1:28:36Let me, let me do that.
+1:28:53np dot lyn space
+1:28:57chicken np dot lynn space 0 0.10.5 and just see the output and you yourself will automatically understand what i was telling you
+1:29:07five
+1:29:08five equally spaced numbers
+1:29:12understood
+1:29:13come guys it was so simple question
+1:29:15it was so so so simple question here
+1:29:23Clear here?
+1:29:53if a range use then what will happen?
+1:30:08It's a different thing.
+1:30:11Let me first explain you.
+1:30:13Let me first explain you this concept in space.
+1:30:16So 0 to 10 and you need to have to have five equally spaced elements.
+1:30:22So 0 to 10.
+1:30:232.5, 2.55, 7.5, 10. Do you see all of these number are equally spaced?
+1:30:30Okay? So this is the count of the numbers you want. How many if you understood?
+1:30:37How many if you understood? If you didn't understand, that's fine.
+1:30:41But if you understood, say yes or no. Yes or no.
+1:30:46Come on, it's easy. This is the easiest.
+1:30:50Okay?
+1:30:510, then plus 2.5, then plus 2.5. So 2.5, you don't know. I don't know 2.5. I'm just saying that divide it into equal parts. So let's take some example. So if I do np. Lin space, okay? 0.10, 2.
+1:31:09no, two, no, three.
+1:31:15Let's think about it.
+1:31:16Let's see.
+1:31:390510, come on, guys, from where, guys, from where 06,000, how are 069,
+1:32:04from where? How are 069, 3 equally? How are 063 equally space?
+1:32:09numbers tell me in which universe in which match is 06 and 9 equally space relevance?
+1:32:20Understood?
+1:32:23Under East 2 to those, so?
+1:32:39Okay?
+1:32:51Okay.
+1:32:52Okay.
+1:32:53Ready to get ahead?
+1:32:56Ready to get ahead some really crazy questions.
+1:33:09Okay.
+1:33:16What you have to do is, you have to create a new array with the element,
+1:33:36with the element wise sum.
+1:33:38you have to use Python.
+1:33:40Use Python to create a new list with element-wise sum.
+1:33:45First element-sum, second element kind of sum,
+1:33:47the sum, the sum of the first element of both, second element of both, like that.
+1:33:52Please create it.
+1:34:08Thank you.
+1:34:10Thank you.
+1:34:40Thank you.
+1:35:10Thank you.
+1:35:40Thank you.
+1:36:10Hmm.
+1:36:40Come, guys, please do it.
+1:36:43Simple Python code guys.
+1:36:44Please write simple Python code guys.
+1:36:45Please write simple Python code.
+1:37:10Okay.
+1:37:19So I can create an empty list first of all.
+1:37:23Then I can say I, sorry, n equals to length of A.
+1:37:29N equals to length of A.
+1:37:31Then for I in range N, for I in range N, for I in range N, C dot append,
+1:37:39And, okay, A of I plus B of I.
+1:37:46I making sense, man, dear desktop.
+1:37:50Is this code making sense to you?
+1:37:52Please confirm.
+1:37:56Is this code really making sense to you?
+1:37:59Is this code really making sense to you?
+1:38:04Okay, element-wise sum?
+1:38:07Is this exactly what you?
+1:38:08exactly what you expected it to be?
+1:38:38Thank you.
+1:38:40Thank you.
+1:39:10Okay, that's all.
+1:39:14Okay.
+1:39:15Now, suppose I do A plus B, what will happen?
+1:39:19What will happen?
+1:39:40It will go on catination.
+1:40:10It will do attach.
+1:40:11It will attach both.
+1:40:24It will attach both.
+1:40:27So A plus B means, we have A3-56.
+1:40:29On to that we attach 5-6.
+1:40:31On to that we attach 5-61.
+1:40:34Concatinate, attach.
+1:40:36Okay?
+1:40:39Okay, three, five, six, attach, five, six, one.
+1:40:43Clear is?
+1:40:45My dear, friends.
+1:40:47Super-Duba clear.
+1:40:51Yes, yes, yes, perfect, perfect, very good.
+1:40:58Okay?
+1:40:59But is this the task we wanted to do at the first stage?
+1:41:08Thank you.
+1:41:10Thank you.
+1:41:12Thank you.
+1:41:42No, okay?
+1:41:46Now, who is the master?
+1:41:50The master is Numbai.
+1:41:52The master is Numbai.
+1:41:55So how do we do this using Numbai?
+1:41:58So first of all, we'll convert both of them into Numbai.
+1:42:01Okay?
+1:42:02So we'll say C equals to NB.
+1:42:04Array, A, and D equals to any variable
+1:42:08equals to np.
+1:42:09Array B.
+1:42:11C equals to NP.
+1:42:12dot array A, b equals to nv dot array B.
+1:42:16Okay, we have C and we have T.
+1:42:19Okay, once we have two Numeri arrays,
+1:42:22see the magic guys, see the magic, isn't this magic?
+1:42:27Isn't this magic?
+1:42:32Isn't this magic, though?
+1:42:42Everyone is like, wow.
+1:42:44Everyone is like, this is crazy, sir, this is crazy.
+1:42:47Isn't this crazy, doesn't this super crazy?
+1:42:51Superdiba crazy, guys, this super duper crazy.
+1:42:56Super Dope magic, superdapa crazy.
+1:43:26Yes or no, guys? Come on, confirm.
+1:43:36Yes or no?
+1:43:38I hope this makes sense to you, right?
+1:43:41This is another level.
+1:43:42So this is what happens when you use Numbi.
+1:43:46Okay?
+1:43:47It is automatically adding each of them, element by element.
+1:43:52Okay?
+1:43:54You don't have to write loose.
+1:43:55You don't have to write loops. You don't have to write anything.
+1:43:59Okay?
+1:44:00So, if I want to take difference between the both, I will just do C minus D.
+1:44:05Okay?
+1:44:06So, corresponding elements of C minus corresponding elements of D.
+1:44:10If I do C into D, what will be the output?
+1:44:25You know,
+1:44:27Thank you.
+1:44:571536.
+1:45:011536.
+1:45:18Absolutely.
+1:45:27Thank you.
+1:45:57Thank you.
+1:46:27Thank you
+1:46:57Okay, sure.
+1:47:01Any doubt so far guys?
+1:47:03I need out so far guys
+1:47:05I need out so far so far because because now I'll tell you
+1:47:09I'll tell you one major difference between Python list and Numbai array
+1:47:27Okay?
+1:47:37So, A equals to 355.7A.
+1:47:44Will this work?
+1:47:47Is this correct if I run this?
+1:47:57Yes. Why? Because Python risks are allowed.
+1:48:24Python risks are allowed.
+1:48:26allowed Python lists are allowed to store multiple data types together.
+1:48:39I hope you are aware.
+1:48:41Heterogeneous data.
+1:48:43In a Python list, in a single Python list, we can store integer, float, string, bullion, everything.
+1:48:53Okay?
+1:48:54So we can store everything in a Python list.
+1:48:58Okay?
+1:48:59But we cannot do that in a Nambai array.
+1:49:02So if I do np.
+1:49:03Array, okay?
+1:49:06If I do np.
+1:49:07Array, 3.5.A, let's say, just as an example, okay?
+1:49:16And if I run this, any idea what happened here?
+1:49:20Any guess what happened here?
+1:49:22guess what happened here? Let's print it.
+1:49:28Any idea what happened here?
+1:49:52Thank you.
+1:50:22Thank you.
+1:50:52Okay.
+1:50:56Every element is converted to string.
+1:51:02Is this correct?
+1:51:06No.
+1:51:07This is not what we intended to string.
+1:51:10Every element is converted to string.
+1:51:15Okay?
+1:51:16Very good.
+1:51:17Is this correct first of all?
+1:51:18Is this correct?
+1:51:19No.
+1:51:20This is not what we intended to do.
+1:51:23So as the name suggests, Numpai is an array.
+1:51:26Okay? Numbai is an array.
+1:51:29It is a property of array that every element in it should be of the same type.
+1:51:37Every element in an array should be of the same type.
+1:51:39Okay?
+1:51:40of the same data time. Okay? So even when you did 35A,
+1:51:45it saw that there is three, there is five, there is string. I cannot convert a string to a number.
+1:51:54Okay? Like, I cannot convert a adi to a number. But I can convert number to string to make it
+1:52:03of same data type. Got the point, guys. Got the point.
+1:52:10Got the point?
+1:52:40Okay?
+1:52:41Okay?
+1:52:42Okay?
+1:52:43Okay?
+1:52:44Okay?
+1:52:45So this is one very important difference.
+1:52:54Okay?
+1:52:55Okay?
+1:52:56Okay.
+1:52:57One more thing.
+1:52:59Are you ready to solve one last question?
+1:53:01It's a very practical question that will tell you the use case of whatever we have learned.
+1:53:07Okay?
+1:53:08And that's last question.
+1:53:09Then we'll wrap it out.
+1:53:10So how many of you know that we have GST of 18% I guess almost everyone.
+1:53:17We have 18% GST on most of the products, right?
+1:53:20So these are the prices of different products given to us.
+1:53:24I want you to create a new pricing list with the GST included prices.
+1:53:2918% with 18% GST included pricing.
+1:53:36Chow.
+1:53:39It's an advanced question, but I am sure that you will be able to do it. Or should I give you this as a homework?
+1:53:44What do you guys say? Should I give it to you as homework? Or do you want to try it now?
+1:54:09Homework. Do it now.
+1:54:18Someone is saying homework.
+1:54:20Someone is saying, do it now.
+1:54:22Let's have it as homework, guys.
+1:54:24Let's have it as homework.
+1:54:26Okay.
+1:54:27Because you will have to think about it.
+1:54:30Okay.
+1:54:31But do you promise me that when I meet you in the next lecture,
+1:54:34which is tomorrow's lecture, you will have an answer to this.
+1:54:37Can you write?
+1:54:38Can write people?
+1:54:39on the chat. Some of you have written, that's a good answer. Some of you have written
+1:54:44incorrect answer as well. So that's why let's give you some time.
+1:54:47Right, people on the chat, that tomorrow when we meet, you will have the answer to this pool.
+1:54:54We will discuss this. And even if I forget, please remind me.
+1:54:59Even if I forget, please remind me.
+1:55:04Okay?
+1:55:05Cholo, with this, my dear friends, I would like to end today's session.
+1:55:08please give your honest feedback.
+1:55:11Vineith, Vijay, I will do it tomorrow. Don't worry.
+1:55:14It should be fair for others who take some time.
+1:55:17There are a few people who need some time.
+1:55:20So I don't want to forcefully cover it today.
+1:55:23Don't worry. We are already done. This was a bonus concept.
+1:55:26And I will cover this tomorrow.
+1:55:28Okay, okay?
+1:55:30So thank you so much, guys.
+1:55:33Wish you a very, very happy Saturday.
+1:55:37okay and yeah thank you so much do let me know how was our experience with the session
+1:55:43keep practicing keep rocking
+1:55:45tomorrow we have lecture right tomorrow we have a lecture
+1:55:49no sorry guys tomorrow is Sunday right
+1:55:53Sunday we don't have a lecture yeah
+1:55:55so we'll meet in the next lecture
+1:55:57tomorrow you have a master class right
+1:56:00yeah as a result excellent session AJ sir
+1:56:03hey guys not Jay and all but yeah thank you so much
+1:56:07It means a lot. I really tried my best to make it as simple as possible.
+1:56:14Thank you so much.
+1:56:15So goodbye, take care and wish you all the very best for your master class.
+1:56:21Okay. Thank you. Goodbye. Take care. All the best.
+1:56:25Sir, you are great.
+1:56:28We need more time with you.
+1:56:30Okay. We'll do it.
+1:56:32Chile.
+1:56:34Bye.
+1:56:35Thank you guys.
+1:56:36Goodbye.
+1:56:37Thank you.

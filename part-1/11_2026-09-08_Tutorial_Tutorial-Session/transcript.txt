@@ -1,0 +1,386 @@
+0:00very good evening everyone i hope i'm audible and visible can you please
+0:30confirm in the chat box am i audible to everyone all right very very good evening guys
+0:40hope all of you are doing good how's your weekend and how's your monday and tuesday good great
+0:52nice very good evening all boring great good evening good evening all boring great good evening
+1:00all right guys so today in our session we will be discussing about one of the very prominent
+1:06important topic in our python which is nothing but loops so loops are started in our previous
+1:13class right yes please confirm in the chat box loops started in our previous class right
+1:19so tell me did you felt loops are interesting or loops are tough do let me know your opinion on this
+1:27how are loops easy
+1:30interesting easy did you all understood about loops or any issues or anything
+1:40that you're facing yes all clear for now it seems easy yes once we go to the
+1:49application level maybe that time you might feel a bit tough but not not that tough so let's
+1:55discuss about this now so yes tell me how many types of loops we
+2:00we have in Python. How many types of loops we have in Python? Absolutely yes. We have two types of loops. Can you tell me what are those two types of loops? Anyone? What are those two types of loops? Again, furloup and while loop. This is also correct?
+2:30till this point it is absolutely correct so now the important question of the day you may consider
+2:38and to be frank in one of my interview which i have taken almost three to four years back i had this
+2:46question in my first in my interview itself what is the difference between furloup and while loop so yeah this
+2:53is really important i'm the live example because it is asked in my interview as well this is a common
+3:00question which you can expect with anyone so rather than a google definition or a
+3:05google answer you have to actually understand this to answer so tell me genuinely how many of you
+3:13are ready with this if anyone who wants to answer it's okay if you're completely wrong no one is
+3:18here to judge you you may please raise your hand i'll be giving you the mic access or you can even
+3:24put it in the chat box but i would request if anyone of you really want to answer this
+3:30please raise your hand i'll be giving you the mic access okay we have anjali yes anjali
+3:39you may come onto the mic if you really want to if you are okay then please come onto the mic
+3:46mic anyone because as this particular concept is already done yes anjali please
+3:55ma'am looks
+3:58no worries anjali please be comfortable it's okay if you're wrong
+4:06but still you may put your perception here
+4:09you can unmute anjali i guess you're muted currently if you're comfortable
+4:15no force nothing totally up to you okay we have one answer
+4:21akash while can be used for true or false or to run till
+4:25condition is false can be used to something for a number of times okay that's a good
+4:30answer akash give it up any other answers or simply say no if you don't know this
+4:36answer simply say no totally fine but if you are saying yes then please answer
+4:44okay don't know while can be used for a condition for is for iterating through set okay
+4:55while loop has to have initialization increment decrement is outside but furloup
+5:01has everything in one line okay simply no all right so can i explain you this answer yes can i
+5:10explain you this answer okay so please listen to this very carefully guys this is very important
+5:17so to explain this initially i want you to explain you with the scenario tell me maybe when you are
+5:25studying okay how many of you have taken punishment from your faculty because of not
+5:32doing homework or coming late to the class how many of you have taken yes maybe at some point
+5:41maybe we have we have came a lot of way right so at some point any one of us have taken any
+5:47punishment every student must have taken a small punishment from their faculty am i right yes
+5:55yes many times yes so tell me what kind of punishments you're having in
+6:02your schools not colleges schools what kind of punishments you used to have yes what kind
+6:12of punishments you used to have everyone
+6:20impositions okay kneel down on the corridor
+6:25writing thousand times sorry scoldings what else standing on the bench have you ever faced
+6:35that kneel down beating stand up and face the wall
+6:42okay now at the current schools there are so many restrictions that they cannot directly punish
+6:52students but at our time i believe that majority of us may have punishments at some point
+6:59if i'm not wrong right so okay one of the common punishment is imposition one of the common
+7:09punishment is imposition do you know what is imposition means yes do you know what is imposition
+7:16means everyone do you know what is imposition means
+7:22Okay, imposition means, okay, considering simply imposition means, let's say if I ask you to do a homework, you have not done, tomorrow I'm asking you to do the same thing for 5 times, 10 times, 50 times, 100 times, any number of times. Am I right? Let's say in the first scenario, okay, I'm asking you to write the homework for 10 times.
+7:52as you have not done as a punishment, I have asked you to do 10 times.
+7:56So how many times you'll be rewriting the homework here?
+8:00Yes.
+8:01How many times you will be rewriting the homework here?
+8:05Do we know how many times I have to rewrite this?
+8:09Clearly, there is a number here which is 10.
+8:12Now in the second scenario, okay, the same.
+8:16So now in this case, what I told you, keep writing your homework until I come back to the
+8:22class. Now, here also same punishment, imposition, but what I told, you have to keep writing
+8:29this imposition until I come back to the class. So now tell me how many times you have to write
+8:35here, do you know this? How many times you have to repeat this task? Do you have any idea?
+8:41Absolutely no. Am I right? Absolutely no. Why? Because I have not mentioned anything
+8:48explicitly that you have to write these many number of times. Instead,
+8:52I just told you when to stop writing.
+8:54When I come back to the class, you may stop writing.
+8:58Isn't it? That's what I've told you. Am I right?
+9:01Yes or no?
+9:03So in the first situation, what we have, we know exactly how many times one thing is being repeated.
+9:10But in the second scenario, we don't know how many times it has to repeat.
+9:14But we know when to stop that task.
+9:18So, my dear guys, so this is the same scenario for furlough.
+9:22and while loop also. The first scenario is furloup. Furloup always knows how many times
+9:28some things has to be repeated. So that comes under furloup. Coming to this, the second scenario,
+9:35this is while loop. So what exactly while loop means while loop? We don't know how many times
+9:41we have to repeat the things. Instead, what we know? We know when to stop it.
+9:46Understood my point? Yes. Everyone, understood my point?
+9:52So simple thing is, when you know the number of iterations, you have to use furlub.
+9:57When you don't know the number of iterations, only you know when to stop.
+10:01In that case, please use while loop.
+10:03This is the exact answer you have to give.
+10:06Okay?
+10:08And considering one more example for the people who needs a bit more clarity,
+10:13similar kind of example I'll be doing.
+10:16So imagine we do have a school grounds.
+10:20That time we used to have some play.
+10:22period, if I'm not wrong. Am I right? We do have one period dedicated for playing.
+10:29We used to actually go and play some outside games. But currently all the schools are focused
+10:33on entire IITs and ITs from fifth, sixth classes. Recently, I've seen my cousin, my very small
+10:42cousin, she is studying sixth class with IAT syllabus and she's very stressed. But artists are kind
+10:48of different. Even though competition is there, but a half.
+10:52healthy competition compared to now. Right. So that day, that time we used to have
+10:57this grounds and all. So imagine if I ask you to run for 10 times. The ground, you have to run
+11:06entirely for 10 rounds you have to do in the entire ground. Okay. So here I have told you a clear
+11:12time. Am I right? When you hit the 10th round, you may stop doing it. Yes or no. Yes, everyone do
+11:19let me know. In the second scenario, let's say if I asked you, you run until one hour. That means
+11:27till 60 minutes, this person has to keep running. So do we know how many times he runs? No, it is
+11:35subjective to speed of that person. Maybe he may run 10 times, 15 times, 20 times, maybe even less
+11:41or more. So in this scenario, we don't know how many times we are repeating the task,
+11:46but we only know after one hour, we can stop.
+11:49Now, did you understand the difference between furloup and wild loop? Yes.
+11:55Please acknowledge in the chat box, everyone.
+11:59Now did you understood clearly?
+12:02Everyone.
+12:05Yes, please acknowledge in the chat box.
+12:08Now did you understood clearly?
+12:12All right. Great. Good. Very good.
+12:17Very good.
+12:19So I hope this scenario is clear. So now, can we do some hands-on on the same? Yes.
+12:29Can we do the hands-on on the same?
+12:38I'm not sure when I've done this.
+12:41Okay, let me just open any file and continue the same.
+12:49All right. Let's do this. Okay? So now tell me for loop. How do we start for loop?
+13:04So for loop means we already know how many things we need to run. So for this, do you know about range?
+13:11Yes or no or maybe? Do you know about range? So what exactly is range? What is range? What is range?
+13:19Can you tell me? What is a range? What is range? What do you know about range? Simple question. Okay, it is a function and the maximum value? Not exactly. But there is a meaning regarding that as well. Limits, okay.
+13:45So range is basically, let's say for example, I want to.
+13:49to take one, two, three, four, five, six, seven, eight, nine, ten. Okay, ten numbers somehow I have written. Okay. Now tell me, can I write
+14:01hundred numbers? Okay, maybe I'll take some time and keep on writing 100, till 100. Can I write 1,000? Can I write 1,000? Can I write 1 lakh, or maybe 1 cro? Is it possible on keeping it manual? Is it possible, guys? Tell me everyone in the chat,
+14:19Yes. Is it possible? It is not possible. So maybe there are chances where we need very huge amount of data. So to solve this particular problem, we use this range command. So for example, let's say I'm taking for
+14:49I in, I means it's a temporary data guys, temporary variable I can say, range of what I'll be doing?
+14:591 comma, if I need 100. Should I put 100? Is this correct? If I need numbers still 100, can I put 1 comma 100?
+15:08Very good. Always the second number is excluded here. So what you have to do when you need numbers still 100, you need to give 1.1 over there.
+15:18Then only it is correct. Otherwise, it is wrong.
+15:22Always ending a furloup, you have to give a column.
+15:25So let's say I'm giving a colon.
+15:28Imagine I'm giving a colon here.
+15:31Okay? This is good.
+15:33So now let me just print eye.
+15:36Exactly. Angkosh and few others are giving.
+15:39Ranges basically when we go to statistics concept, it is the maximum value minus minimum value.
+15:45Let's say if I'm going to purchase television or
+15:48a fridge or anything. When you go to a shop, they'll be asking your range. So I can say
+15:54maybe I'm looking from up to 80,000 to 90,000. So 80,000 is my minimum value. 90,000 is my
+16:01maximum value. The difference between that is basically range. That is as per statistics,
+16:08but this is different. This is basically to generate the data, we use it as a function.
+16:13So let's run. Let it connect to the backend and let it give the answer.
+16:21Let it get the answer.
+16:29See, did I got?
+16:33Let's check.
+16:35It is starting from 1 to 100.
+16:38Yes or no?
+16:39It is starting from 1 to 100.
+16:42Yes.
+16:43I can do in the same way, let's say, I'm just applying the same, but with a lesson number, check this guys. Okay. I'm taking an x. X equals to 1, 2, 3, 4, 5. Okay? Imagine in place of this range command, I'm using for I in X. Either I can take it in this way as well.
+17:10But for small amount of numbers this way,
+17:13way it is sustainable but whenever you are aiming for a huge amount of numbers it is not
+17:18recommended that's the reason why we use this range comment especially in fur loops or loops
+17:24clear yes is this point clear everyone is this point here this is this point here this is the basic
+17:33structure of fur loop okay so can we also check about while loop can we also check about while loop can we also
+17:41check about while loop while loop can we check are you ready can we check okay then
+17:51then so coming to the while loop while loop don't know exactly way to start or way to end where to end
+17:58we have to give the condition am i right it doesn't know how many times it has to repeat so we will
+18:04be giving where you'll be starting where you have to end a clear condition am i right so let's give
+18:10that for example i want the numbers to start with one i have given okay similarly way to stop i
+18:18have to give that clear condition also let's say i need to start i am giving i should be less than
+18:26six okay i have to give a colon again okay simply i am printing i so is this correct
+18:35is this correct in this particular point in this is this is this correct can i run
+18:40this is it okay can i run this is it okay or not infinite loop infinite loop okay so that's the
+18:58reason what we'll be doing i equals to i plus one this is what we will be doing am i right this is what we
+19:06will be doing let me run this now it is getting run properly so
+19:10so why do we need this abdation let me answer that let's say for example a person is running from here to this is the start point okay consider this is the end point so they have to start from here and simply run all these things and this is the end point okay now he have run one run done now this person is coming again on the same way
+19:40should i mark it as one or two tell me after first run should i mark it as one or two should i mark it as one or two
+19:51obviously i need to mark it as two why why because that's his second run similarly he's going next time so should i again
+20:02mark it one or two or three this is third time right so obviously i need to choose three
+20:09so each and every time i'm incrementing one here also plus one again two three also plus one so whenever you are doing it multiple times every time when it is doing the same thing i have to add one particular increment so that is the reason why we do this particular i equals to i plus one this is what the significance of while loop is this point clear yes is this clear completely any other doubts
+20:39to anyone to anyone yes so can i give one question on this note can i give one question on this note after this will be doing a small quiz can we do that yes okay please print odd numbers from one to twenty using furloup
+21:09and while loop as well the same problem statement with two different loops you have to do can you give a try yes yes if you're not giving updation it will go to infinity loop banu prianka hope you got it so please try doing this print odd numbers from one to twenty using furloup also and wild loop also for in wild loop both you have to check check and confirm me i'll be
+21:39please share your entire answer. I'll be waiting for your answers please share.
+21:46Please complete it. I need your answers in the chat box.
+22:09Thank you.
+22:39Thank you.
+23:09Thank you.
+23:39everyone
+23:42everyone I'm waiting for your answer.
+23:46everyone I'm waiting for your answers, please complete it and share your answers, and share your answers the same question with furloup and also while loop as needed.
+24:16ways. There is no restriction or no single way that you have to only proceed with this.
+24:22You can use it in any way. Please check. One more minute, please complete and share your answers.
+24:46All right.
+25:16Okay, first thing with furloup let's do. Again, you can do this multiple ways, but let me just tell you which way I would choose or maybe which is easy and I got at this particular moment. Let's say furloup. Okay, for I in range. So till which number do we have to consider 1 to 20 right. So I have to give till 21. This is also something which many people mistake. Okay.
+25:45So what are odd numbers guys tell me? If we are starting with 1 plus 2 will go to 3.
+25:54Again, 3 plus 2 is 5, 5 plus 2 is 7, 7 plus 2 is 9, 9 plus 2 is 11.
+26:00So on 13, 15, am I right? 17, 19, all this way it goes. So simply, range always have three steps.
+26:11Start, stop, step. So if I'm just,
+26:15adding one more thing to which is step. Okay? So what I can do at this particular point,
+26:21first of all, a colon, print I. Now tell me, did we got all the odd numbers here? Yes or no?
+26:31Did we got all the odd numbers here? Yes. Easy. You might have done in a different way. Completely correct. Only you have to check the output over there. Okay. Now consider the same example with
+26:45while loop. Consider the same example with while loop. Now, similarly, I'm starting with 1. Okay. Now what I'm doing? When to stop? So simply I'm giving, it should be less than 21 or less than or equals to 20. You can give either ways. Okay? Let me put colon. And simply what I have to do, print I'll. So as the logic is again same, instead of one increment, if I do two increments, if I do two increments,
+27:15I can go from 1 to 3, 3 to 5, the same logic I'm applying and this time I'm doing the increment with I plus 2. Let's give it a try.
+27:26Got? Got it or not? Yes. The approach which we are doing is different, but again the logic and the output is same. Yes or no?
+27:36Isn't it easy? Yes. Isn't it easy?
+27:42For everyone?
+27:45Isn't it easy?
+27:48Alright, great. So now tell me, are you ready for a small quiz?
+27:54Are you ready for a small quiz?
+27:57I need responses from everyone before starting.
+28:02Are you ready for a small quiz?
+28:04For you, I have created one quiz, so I want you to please be active and share your answers.
+28:12The timer will start once I start.
+28:14once I start the question. Okay? So let me just give you the question. Please be ready.
+28:24Total 15 questions we are having 50 seconds per questions. We will be having questions related to fur loop,
+28:32while loop and the output and a few questions which may be involved with conditional statements as well.
+28:38Are you ready? Can I start? Everyone, can I start?
+28:44Okay, let me start.
+28:48Which type of loop is generally best choice when you already know the exact number of times you need to repeat an action?
+28:58Yes. I need the option. Please give me the option.
+29:04Whoever is giving the majority, I'll just stop.
+29:07Yes.
+29:09Are you sure it is for?
+29:12Pucka?
+29:13Pucka?
+29:15Okay.
+29:17Absolutely correct. Very good.
+29:20Furloup is ideal when you actually know the number of iterations.
+29:23So it is correct.
+29:26What sequence of values does range of five produce when you use in furloup?
+29:31So right now I'm only giving five.
+29:34Now what I'll get?
+29:36Now what I'll get?
+29:38Range of five, only five.
+29:41Just give me an option.
+29:42option i'm getting multiple options guys so sorry in that case i'll not answer
+29:47ultimately it will end up with zero marks one common answer needed quickly from everyone
+29:58b or d or c what's your opinion or a okay i'm getting majority as b so i'm opting b
+30:07which is absolutely correct when you're not giving any number
+30:12then it will consider from zero okay now whenever you are giving five five again it will exclude which will give you 0 to 4
+30:22so the option b is absolutely correct but many people are there who have actually confused
+30:28so please check before answering okay hope you got this particular point right now right
+30:34what is the key difference between break and continue statements inside a loop
+30:42is this part covered to you sorry can you confirm is break and continue covered i don't
+30:48think so right okay for now let me just opt this thing we will be discussing once after once that part
+30:57is done because these are control flow statements please answer this question
+31:02when does else block attach it to a fur lock for actually execute now tell me
+31:12attach it to a fur loop actually execute if i want to get this print finished what's the
+31:19situation give me a common answer guys if you are giving d if you are giving b
+31:27b or d only one answer is allowed b or d okay majority are giving d so i have opted which is allowed
+31:42wrong answer so we can still use else in loops also guys there is nothing wrong
+31:49so whenever we have used this if nothing is getting printed then all the points are done and
+31:56there is no break statement then we will get this else print finished we'll get so let's say
+32:01if you want to check this live let's check quickly see it got printed right it got printed right it
+32:12will get printed so it's not a problem it is outside that's the point if it is inside
+32:19the furlough then it's a problem let's say if it is somewhere in this way then that's the problem but
+32:24it is independent to furloup right so once after this get printed so immediately this will also get
+32:30printed if there is no break statement easy yes no problem but still majority of you have also
+32:38given b but there are more ds so no problem just learn it
+32:42next question what will the following code prints tell me what will this print
+32:50yes everyone quickly what will this print sure is it b sure one one answer needed one
+33:05most repeated answer i'll be using okay still there are people who are
+33:12giving b and a i need one common answer is it a or b okay now i'm getting more a switch
+33:21is correct guys whenever there is a ending number 10 understand that is not included if you have 11
+33:28only then 10 will get printed otherwise 10 is excluded here you cannot do that okay hope you understand
+33:36now okay just let's skip this particular question also because you know you know you know
+33:42no continue is not covered for you let me just answer anything random and let's move
+33:48to the next question just give me a moment i guess these are okay yeah try this question
+33:58you wanted to repeatedly ask the user to type something until they enter the word quit but
+34:04you don't know in advance how many attempts it will take which structure is most appropriate good good
+34:10question actually try and tell me are you sure it is b i'm getting all unanimous answer
+34:21as b can i opt absolutely correct very good let me check next question okay try can you try this
+34:33try let me help you to break this question okay
+34:40we do have time i believe okay quickly total i have zero okay for i in range 1.11
+34:51what all the numbers i'll be i'll be getting 1 2 3 4 5 6 7 7 8 9 10 if it is divided by 2 the
+35:04reminder has to 0 then only even numbers you have to consider add all these things what
+35:10is the number you'll be getting quickly is it d sure sorry guys i got d as the answer from you
+35:19but the correct answer is 30 you should have added this but no problem understood the question
+35:26understood the question two plus four plus six plus eight plus ten you have to do okay
+35:32no problem few people have confused but as this quiz is given by you the majority only i have to go with
+35:40that's why i've opted b no problem hope you got this right did you understood this
+35:46particular point everyone understood yes understood
+35:53now try now try one more question now try what would be the answer of this again let me
+36:03break down this for you i started with one i should be less than five minutes one two three four we are
+36:10now if we are printing this is how it has to come but i is giving i minus one this
+36:18is how we'll get when it is i plus 1 now you have to check how i minus 1 will react are you sure it
+36:26is b yes very good because it will never reach 5 if we are doing subtracting it will go with
+36:37minus 1 minus 2 so on it will never reach 5
+36:40it will go to infinite loop absolutely correct hope you got till this particular point
+36:47rest of the questions are related to control statements once those things are covered
+36:51then i'll be explaining you guys tell me if you are interested can i give you one
+36:57AI update today because as you're learning AI currently i felt understanding the world
+37:03currently is also important if you are interested this is not in the syllabus or not in the curriculum part
+37:09but if you're interested still i can explain you a big yes exactly harshit so yes have you
+37:17seen this gp t astra gpt astra yes how many of you have seen this gpt astra we have yes we have
+37:29few nos gpt astra is released on september 3rd and they are doing so many wonders guys let me just
+37:39give me a moment let me open a video and show you how exactly it is you know changing our
+37:46world they have released an official video also so as we have time i just want you to just show that
+37:57maybe if you're interested that would be great how many of you have watched the official
+38:04video that they have released yes how many of you have watched the official video that they have released yes how
+38:09How many of you have actually watched the official video?
+38:17Okay, official video.
+38:23Yeah, this is the one.
+38:39can you draw me a small yellow circle done okay take this and make it the window of a rocket ship
+38:49so now the main point which i would like to tell you is see it's like just we are
+38:59explaining them and it is it is able to do all the things especially in 3d modulation it is doing
+39:05amazing let's say there is a person who is just
+39:09just telling you okay this presentation i wanted
+39:12for next season's rainwear for retailers make sure that it feels really high-end and that it's
+39:19colorful make it fun right i can help with that can you go to ebay and make this listing of this
+39:26table i bought if you're like we are just telling okay please do this changes please do that changes
+39:31i need this and it can able to do it in very real time isn't it great yes
+39:39So we are entering to official AGI artificial general intelligence from AI and it is it will make wonders guys.
+39:50So if anyone is interested to please watch this maybe I cannot play this entire video but I'll be sharing this link with you.
+39:58If you are interested then please watch this. I just wanted to share these things with you because we are learning AI so we also have to understand what's the progress currently in this
+40:09world don't you yes yes or no no problem now if you're interested in tutorials i'll try
+40:17to explain you something new like this as well but this can you confirm me is this loops clear to you
+40:23until what we have discussed yes until what we have discussed is those things clear to you
+40:31everyone if you have any doubts please do let me know in the chat box if you are clear then
+40:39please do let me know clear and i'm open to take doubts if you want to please come on to the mic you may raise your hand also and please check about open aai astra
+40:53it is really doing wonders and the people who are really shocked about magic it is doing the way it is created is too high away and we don't know how next after next five years how the system will be how much
+41:09how modern life will be in it's truly amazing to see all these things we are the generation
+41:14i believe we are watching all things from beforehand to right now we have also seen the manual
+41:19works we are also seeing the AI automation works right do you agree with me and i hope all of you
+41:27are fond of air that's the reason why you are here today and yeah let's see how it turns and meanwhile
+41:33we have to update ourselves every single day possible on learning new things
+41:39okay all right meanwhile let me launch the feedback poll please give your feedback and if
+41:47there are any questions please do let me know in the chat box we have time i'm open to take your
+41:52doubts yes any doubts regarding fur loop regarding wild loop or any concepts any doubts
+42:01please do let me know in the chat box guys any doubts to anyone
+42:09yes okay i if you have doubts please raise your hand i'm completely
+42:17okay to give you the mic access as well please do let me know if you have any sort of
+42:22doubts are you sure no one is having any doubts
+42:30I cannot see anyone who is asking for doubts yes any
+42:39doubts to anyone okay we have one person yes uh ritika please do let me know what doubt
+42:46you're having i've given you the mic access uh hello ma'am this is ritika here so i was just doing
+42:53the assignment for the loop section today okay and then there was one uh statement wherein it was
+43:03saying uh control flow so it had a condition
+43:09and loops okay uh so inside that uh i just wanted to know if in case by mistake
+43:16i run a infinite loop like how how will it come to an end so that i didn't understand okay
+43:23so let's say for example if you want to run an infinite loop uh let me just share my screen here
+43:30okay so you just wanted to know if in case if you're running an infinite loop how to stop that loop is
+43:36thank you okay correct so that was not mentioned manually or do you want to stop using
+43:42some commands we do have both ways okay i do not have an idea about it ma'am so i just had this doubt
+43:50in my hand like how do i actually end it understood let me just tell you for example imagine i'm
+43:57just giving this way the same loop if i'm just removing this increment i'm just running this increment i'm just
+44:05running this okay so this will ultimately give us the infinite loop right yes okay so
+44:14simply to interrupt this i can just use this particular i can just run this this is the way where
+44:19you can stop your code manually okay okay we do have three sort of codes these are called
+44:27control flow statements break continue and pass so break is used for you know you know
+44:35exiting the loop it will stop the loop let's say if i want to stop the loop at some specific time
+44:42i can stop the loop it is used for breaking the loop continue will skip the iteration even these concepts
+44:48also will be covered for you without covering in the theory session as i cannot discuss in the tutorial
+44:54that's where i've not not about these things but yes there are some control flow statements
+44:58which are specifically used to control the flow of the loops
+45:03got it got thank you so much ma'am
+45:05thank you rashmi any other doubts to anyone yes please acknowledge in the chat box any
+45:16other doubts yes any other doubts i have dedicated last 10 minutes for doubts guys so if you
+45:27have any doubts respective of whether it is small or big so please ask me okay we have a question
+45:35when we use for else depending upon the situation seconder let's say for and else usually
+45:43see when we are learning we are learning conditional statements as different loops as different
+45:48am i right conditional statements and loops are completely different for for us but when we
+45:54are comparing about any real time world we'll not use them separately
+45:58inside the loops itself we need conditions and there are multiple conditions which we can give
+46:04inside the loops we will be using loops and we'll be using condition
+46:08in the same code in the same different different lines inside a loop i can give a condition
+46:15for example to just let you know i'm just sharing my screen once again okay so for example in
+46:26this scenario if i want to write a condition here i've selected i can just give a condition here
+46:32so inside the fur also i can give okay or else inside i can give it independently as well
+46:40else i can give it in this way as well it totally depends upon how the problem statement will
+46:46course but without if also we can still use else there is no certain condition only with if we have to use
+46:53no we can use it independently completely depending upon our perspective and our conditions
+46:59what we want to impose on that particular loops hope you got it seconder if your
+47:06doubt is still unclear please do let me know once again i'm happy to explain once again
+47:12any other doubts from anyone any other doubts guys can you explain the last question okay
+47:22definitely i'll be explaining you this question i hope you're asking about not this
+47:29this question right let me run this so now the point in this particular loop is please
+47:35check everyone who is having doubt in this okay let me just run this okay so now the point is i'm
+47:45saying that okay i is currently one all right and i whenever i sorry i is currently one
+47:53whenever this one comes to five this loop has to stop valid yes but
+47:59but instead of increasing we are decreasing after one one minus one is when we are just doing
+48:05minus one zero minus one minus two minus three this will go in this way right now tell me if you're
+48:13going in this way will you ever get five yes rajish will you ever get five when you're
+48:18going to minus one minus two minus three minus four minus five so on will you never get five when
+48:24you're not getting five will the loop ends now let me run this will the
+48:29loop ends check this the loop is not ending see it is going to very higher numbers
+48:36but it is still not getting stopped see a huge amount of numbers it is giving it will never stop because
+48:42it will never see a number five that is the reason okay instead of minus one if we have one this
+48:50would be easy it will simply run right so but whenever it is going with minus one it will never encounter five
+48:59we have to stop this by simply clicking this navita simply by clicking this
+49:03execution button itself you can stop hope you got the point and yes that's all from my
+49:11end thank you everyone for joining the session i hope you enjoyed the session and quiz
+49:17and the AI update as well please check about open aai aastra it's really fascinating
+49:23and yes let's call it a day thank you then have a great day good night we'll meet
+49:29in the upcoming tutorial thank you thank you everyone good night

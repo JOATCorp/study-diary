@@ -1,0 +1,754 @@
+0:00Thank you.
+0:02Thank you.
+0:32Thank you.
+1:02Hey, hi guys, how are you?
+1:19Can you please confirm on the chat, those too?
+1:28If I am clearly audible and visible those two.
+1:31Do you, do you?
+1:43Do you, do you all see me?
+1:46Can you all see any of my idea, Dostoo?
+1:51Very good.
+1:53Very, very good afternoon.
+1:56How are you all?
+1:58How are you all those stuff?
+2:00I'm good.
+2:19I'm good.
+2:20Thanks a lot for asking.
+2:29So, guys, first of all, I would like to know how many of you have attended yesterday's session.
+2:44All good.
+2:47Yes, all the good, friends.
+2:50Attended?
+2:58Okay, sorry, yesterday it was not mine session, right?
+3:05Oh, okay.
+3:06So it was some workshop, right?
+3:09Okay.
+3:12Somebody is saying, sir, very boring.
+3:15Why boring here?
+3:17It should have been interesting, right?
+3:20Hmm.
+3:25Too boring.
+3:26Why?
+3:27Okay.
+3:34No worries, guys.
+3:35Just try to revise it one more time, maybe.
+3:39Workshop sessions.
+3:41Not interactive and fun like you.
+3:46Okay.
+3:47See guys, everyone has their own way of teaching, right?
+3:50But you should try to, you should try to, you know, make the best out of everyone's sense.
+3:57session.
+3:59Foof.
+4:05Surely, no worries.
+4:07So first of all, how are you?
+4:12How is everything at your end?
+4:16Great, perfect.
+4:21Nice, awesome, cool.
+4:24Sure.
+4:25So, first of all,
+4:26First of all, we were discussing some really interesting concepts in the last session.
+4:32In the last session means in the last session of this, my lectures, right?
+4:39What was that?
+4:41Do you remember?
+4:43What was the last concept that I've talked about?
+4:46It was a very interesting concept.
+4:49Let us.
+5:01Yes, we were talking about the concept of lock and I lock.
+5:05How many if you remember that?
+5:07The concept of lock and I lock?
+5:11Okay.
+5:12So I was not able to cover it completely.
+5:15So let's have a quick recap and along with the recap, I will cover it.
+5:18I will cover it.
+5:19the remaining concepts.
+5:49Okay, so PD is not defined.
+6:01Let me import pandas.
+6:04Okay, okay.
+6:13So let me print the employees table.
+6:18So this is our simple employee's table, employee ID department and salary.
+6:23Okay?
+6:24Okay?
+6:25Chalo.
+6:26Suppose I want the salary.
+6:28So suppose I want employee ID department and salary in three different, you know, data frames.
+6:36Extract, I want to extract these three columns separately.
+6:39How can I do that?
+6:41Can you help me with the code for that?
+6:44Please share the code guys.
+6:53Come on.
+6:54Let's be interactive and let's discuss the code
+6:59so that we can dive deep into the implementation part.
+7:02Very good.
+7:13So I can say employee ID equals to employees and within that employee ID.
+7:31Okay.
+7:32ID.
+7:33Then department.
+7:34Department equals to employees.
+7:46So these will be the departments and then salary.
+7:49Salary equals to employees.
+7:53Salary.
+7:58So this will be my salary.
+8:00So I have extracted each of them into a separate data frame.
+8:09Okay.
+8:10Now why is this useful?
+8:11You can call it C.Ds.
+8:12You can call it data frame for now.
+8:14Now, if I want the average salary, okay, I want the average salary of all the employees.
+8:21Can you let me?
+8:23So guys, today don't wait for me to ask you.
+8:26Just whenever I ask you a question, just keep sharing the code.
+8:29Okay.
+8:30Today, I will not tell you after every sentence, please share the board.
+8:34If I will just give you a question, I want the average salary.
+8:37So you have to share the poll, okay?
+8:39Simple.
+8:40We'll keep it very, very participating with that logic.
+8:45Okay.
+9:00Why do you have to extract employee salary once again?
+9:18Okay?
+9:19So we'll say in employees
+9:23salary, no.
+9:26We already have salary with us.
+9:29So salary.
+9:30I mean we will do.
+9:39So this is my average salary.
+9:43If I ask you, tell me the maximum salary and the minimum salary among all the employees.
+9:59Very good.
+10:23Salary equals to salary.
+10:27.
+10:29So this way I'll get the maximum salary and minimum salary equals to
+10:37salary.
+10:38This way I'll get the minimum salary.
+10:42So, in short, we know how to perform aggregation over a panda's data free or a specific
+10:51column.
+10:52Can I have a quick yes?
+10:54We all know how to extract.
+10:58Okay, and perform operations over a specific column.
+11:06Okay?
+11:07Now, I want you to extract.
+11:14You have to create a separate data frame with employee ID and their salary.
+11:22Can you share the code for that?
+11:27S.
+11:28S.
+11:29S.
+11:30S.
+11:31S.
+11:57Thank you.
+11:59Thank you.
+12:01Hmm.
+12:03Okay.
+12:33Very good. So DF you can say DF equals to. So here we will use the concept of multi-indexing.
+12:41Do you guys agree?
+12:43Multi-indexing.
+12:45Instead of providing a single column name, we will provide a list of column names.
+12:51We will provide a list of column names.
+12:53We will provide a list of column names.
+12:58Okay?
+12:59So within this, we will do salary.
+13:02salary and employee ID.
+13:09So we have employee ID.
+13:26So we will specifically extract these two columns.
+13:31Okay.
+13:32do it. Okay? Now I discussed that there are multiple ways to extract the row and column
+13:43information from a data frame. So for that, I will make use of this data frame just because
+13:52you will be able to relate to the past lecture. I am using the same dataset.
+13:59Okay?
+14:01Okay.
+14:02Now, let's see how many if you remember. So if I want to extract the first row, can you write the code for that?
+14:09First row I want to extract specifically.
+14:32Thank you.
+15:02dot lock
+15:18So here we will understand lock and I lock.
+15:21So here we will understand lock and I lock.
+15:26So lock I have already explained you that day.
+15:29So if I do students dot
+15:32log 0. Okay?
+15:36Lock is doing it on the basis of which index, this index, this 0 1, 2, 3. And do you agree that it automatically comes? Like, I have not created. Is this a column, guys? This 0123?
+15:54This serial number, is it a column? No. It is not a column. Okay? That indexing is
+16:02coming automatically. That indexing is coming automatically. Okay. So if I want to extract the 0th row, no, sorry, the first row to
+16:17to this much part. Can you tell me how to do that? I want to extract this much contiguous part.
+16:32Thank you.
+17:02So I will use the concept of slicing.
+17:09Students dot lock, okay, 0 colon, sorry, 1 colon 3, okay?
+17:20Now, did you observe something here?
+17:23When I do 1 colon 3?
+17:25What is something you should definitely observe you?
+17:31Thank you.
+18:01index has shifted to one, that's not, you have shifted to 1, that's not, that's not, that's not, that's not the case. Index has not shifted. You have specifically extracted. You have, you have, you have, you have, you
+18:31have specifically extracted them. So what has changed here is, listen very carefully,
+18:38what has changed here is, 1 colon 3, 3 is included. Can I have a quick yes on the chat.
+18:503 is included. Is usually, when I do normal slicing, is it included in normal slicing. Is it included?
+19:01In usual cases? No. In usual cases, it is not included. But in this case, it is included. So please remember this as a special case. Will you? Will you those two?
+19:19Will you those two? Okay?
+19:21Very.
+19:23Chalo. Now, if you understand this much, I have another task for you. Do the same thing.
+19:29Okay? Do the same thing using lock concept. Using lock concept, you have to extract the name columns and the branch columns using lock. I want to see how do you do it using lock.
+19:59Thank you.
+20:29Thank you.
+20:59Some people are doing 1 colon 2. And this is the mistake people do. And let me tell you why I have given you this question you this question.
+21:10Okay. So if I do students dot log, okay? And first thing that many people have done is,
+21:20so colon for all the rows and they have done one colon three.
+21:27Okay.
+21:29Is there anything one? When you're doing lock, when you're doing lock, is there any column name one? It is looking for one. It is looking for label. Is there any such column label out there? No. There is no such column label out there.
+21:59There is no such column level out there.
+22:29There is no such column label out there.
+22:59So, okay, okay, okay, so, you are going to do you have to do you,
+23:29the exact column name. So if I want name, I will do name, comma. If I want marks, I will do
+23:37marks. So this is a combination of slicing and indexing or I should say multi-indexing. This is a
+23:44combination of slicing and multi-indexing. This is a combination of slicing and multi-indexing. Okay. And
+23:49now I get the thing that I was looking for. Give me a quick yes. If this
+23:59makes sense.
+24:29Okay, okay. So are we all comfortable with lock? Because this is all, this is the, this is the highest level of thing, which is a combination of slicing and multi-indexing. This is the highest level of complexity we need to worry about. Okay. Now, so lock was using labels. Okay. What was the second I-lock? What was I-lock based on? I told you, right? So what was I-lock based on?
+24:59So I will tell you one technique which has helped me remember this concept. Do you want to learn that? Because, trust me, I used to be very confused. I used to be very confused that, which is what? Okay? I used to be very, very confused about that.
+25:23Then I used my engineering brain. Okay. I used to be very confused.
+25:29my engineering brain and I tried to came up with some remembering method, okay? So I-lock has
+25:36extra I-lock. I-lock. So I is extra. And I-strand-I-lock. And I stands for indexing. That's it. So
+25:46indexing, I-lock. I-lock, indexing, I-lock, I-lock, indexing, I-lock, indexing. I-lock, indexing.
+25:53Understood? So when I am using I-lock. I-lock. I am using.
+25:59the default indexing. What is default indexing? Is default indexing dependent on label?
+26:08No, default indexing has nothing to do with label. Default indexing has nothing to do with labels.
+26:15Default indexing has nothing, nothing to do with labels. Okay. So I log.
+26:29works on the basis of position, the actual indexes, which are the positions,
+26:38okay? Numerical positions. So if I have students data, okay? And if I ask you, give me
+26:49the 0th row. How will you do that? Zero through using I lock this time. Not lock. I lock.
+26:59Thank you.
+27:29So, you know, the labels are the same.
+27:59you don't have to worry about it. Okay? So here you can simply do students dot I lock and
+28:04the same thing. And the same thing is zero. It will give you the zero. By the way, let me also tell
+28:12you that this is a row, this is not a column. I hope you understand. It is looking like a column.
+28:20It is looking like a column, but it is not a column.
+28:29I hope you can see that. It is looking like a column, but it is not a column.
+28:36Okay? Okay? Chalo. Now you have to extract the, let's see how you will do it. Now you have to extract the, let's see how you will do it. Now you have to extract these two, these two rows using ILOC.
+28:57Sorry.
+28:58Sorry, in the original data, not in this data. In the original data, you have to extract these two rows.
+29:05Sorry. These two rows using iL. How will you do that?
+29:28Thank you.
+29:58Thank you.
+30:28very, very good.
+30:37So now you have to remember you have to remember that we are making use of the actual index starts
+30:47from what? Columnix also starts from zero. Okay, okay? So students.
+30:53start I log take a colon comma one colon three or two you are saying two why two why are you saying two why are you saying two what's the reason behind two because you you are thinking you are thinking that it is included right let's see is included right let's see is included is it included
+31:22Is it included in ILO? Come on guys, come on, come on, come on, tell me. These are very frequently asked concepts in interview. Because many people make the same mistakes again and again. And that's why I am I am also playing around with these concepts until you are comfortable.
+31:45So we understand that it is excluded. Yes?
+32:15So this is. Oh, yeah, sorry. Sorry, sorry. I asked for rule. Yeah, sorry. So this is only, sorry, sorry, my bad. So this is only giving me one row. Okay. So in lock, let me write.
+32:45End is inclusive. In I log, end is exclusive. Can I have a yes on the chat? Please don't forget this guys. Okay. Again, do you want a way to remember this? I have many ways because obviously I, myself was a student.
+33:14Okay. So I have this. I'll share it with you. Okay.
+33:44I lock. Okay, I log works on all those things that we have studied. And even, all of those things that we have worked, all of those things that we have studied, and even sizing.
+34:14that we have studied, is end included?
+34:44included and is not included in default setting. Okay, default slicing. And ILO is default.
+34:52So ILO is exclusive. Does that make sense? Easy to remember. I haven't found easier way to remember
+35:00this than what I just shared. Okay. So I stands for index and index means actual index.
+35:08So I lock will work with actual index on actual index and is exclusive. So for I lock will work with actual index on actual index and is exclusive.
+35:13So for I lock also the end will be exclusive. For lock, the end will be inclusive. So in short, lock is a special case. Rest apart from that, every in everything, it is exclusive only. Okay. Okay. Okay. I want. I want.
+35:43I want the element at first row and second column.
+35:51First row and second column.
+36:13Throw table. Here is the table.
+36:21Extract the first row and second column element.
+36:43Very good.
+37:02Students dot I lock 0.1.1.
+37:07Simple.
+37:08First row and second column.
+37:110 based index here, so 0 comma 1.
+37:14Clear?
+37:16Okay.
+37:18Okay.
+37:18I want first three rows and last two columns.
+37:25Uh, last two columns.
+37:27First two columns.
+37:31First three rows and first two columns.
+37:41Thank you.
+38:11Very good. I log. Yes, you need to use I lock.
+38:41agree. First three rows and within them the first two columns. I hope that makes
+38:49sense. So in short, lock means labels, I lock means positions or indexing. That's it.
+39:11Okay.
+39:41Okay, so comfortable with lock I lock. I hope you will not have any doubts in lock.
+39:58I hope you will not have any doubts in lock I lock.
+40:02Okay, let's proceed ahead.
+40:04Okay.
+40:05Now I'll give you a task.
+40:07I'll give you another data set.
+40:09Okay.
+40:10Here is the data set.
+40:11What I want from you is write a code, write a code to count the number of students within each department.
+40:26Okay?
+40:27I'll just fill my water bottle and I'll be back.
+40:30So please write the code for this in the meanwhile and share it on chat.
+40:41Thank you.
+41:11Thank you.
+41:41Thank you.
+42:11Thank you.
+42:41Thank you.
+43:11Thank you.
+43:41Thank you.
+44:11Thank you.
+44:41Okay, guys.
+45:11see the video panel, yeah, show video panel.
+45:14Okay.
+45:16Okay, so, sure, very good.
+45:21So many of you have.
+45:23So many of you have written good amount, good amount, good, good quality, okay.
+45:31So as the task was to count the number of students across each, okay?
+45:40One, okay?
+45:41students of branch.com aggregation over the branch. What will this do exactly?
+46:11It will simply count the number of elements within that column,
+46:41entire data. Okay? This will print the number of elements within that column. Okay? But is this the question we were trying to solve?
+47:11are the number of students. Okay. Okay. Do one thing because I want to tell you the use case. Okay. Many of you have done students branch dot value counts. And that's absolutely correct. So this is absolutely correct. So this is a functionality
+47:41provided to you by Pandas, that there is a function called value counts. And what it does is, it
+47:48it iterates and it picks all the unique values, okay, and it arranges them in alphabetical order.
+47:57And with that, it gives you the corresponding counts. Isn't that really crazy?
+48:01So many things it is doing for you.
+48:11So many crazy things just doing for you, right?
+48:41Suppose you are not given pandas, okay? Can you write a code using Python only? You are not allowed to use any Nampaya Pandas operations. Can you please write the code using Python only? Come on. It's a very important exercise. Please do it, my dear Doso. I want to see what is the data structure that you use.
+49:11And how do you get this done?
+49:15I would like to see that.
+49:41Thank you.
+50:11Very good. This is the code that I have been looking for.
+50:28Let me paste that.
+50:32How many of you super-duper agree with this piece of code?
+50:37Such a beautiful code. And the choice of data structure matters a lot.
+50:44We have studied so many different variety of data structures. And why have we studied them? Because every data structure has studied them.
+50:50Because every data structure has its own use case. Every data structure is defined for some specific
+50:58use case for some specific ease of use. So whenever you are looking for
+51:08counting occurrence of something kind of a question, okay? Have we discussed this multiple times
+51:15or not? That it's always better to use. It's always, always better to use dictionary for such
+51:22questions. Because you can have the element as the key and its value
+51:28as the, the, uh, and its count as the value.
+51:33Make sense, my dear, those two?
+51:58Thank you.
+52:28Thank you.
+52:58Thank you.
+53:28Sorry, guys, suddenly laptop got switched off.
+53:38Give me a second let me let me share my second let me share my screen.
+53:43Let me share my screen.
+53:44Okay.
+53:49Can you all please?
+53:52Can you all please confirm if now, if now everything is back to normal.
+53:57Again.
+53:58Again, back to normal.
+54:02Okay.
+54:04Yeah. So this very beautiful code using Python, okay, where we are using the dictionary data structure.
+54:14So we are defining, we are defining the empty dictionary.
+54:20Okay?
+54:21For branch in students branch, if branch in counts, then counts of branch plus equals to one.
+54:28Okay?
+54:30Else count of branch equals to 1.
+54:33If this is in counts, that means you have already created that key.
+54:38So you just need to add value 1 to that count plus 1.
+54:43But if that key is appearing for the first time, you are creating a key value pair.
+54:48Gorov, I have explained, is that clear? I have explained you this book.
+54:51You are creating a key value pair if it is appearing for the very first time.
+54:55And finally you are printing the count.
+54:57counts with all the key and value associated with them.
+55:02Okay.
+55:05Okay.
+55:23Now why I told you to do this using Python?
+55:26Because now you understand.
+55:27the importance and the ease of use by pandas.
+55:57Yes or no?
+56:09Are you understanding how simplified code find us provides you with?
+56:15Just simply do value counts.
+56:17That's it.
+56:18Just simply do value counts.
+56:27Okay?
+56:29Okay?
+56:30So how many students are belonging to each department?
+56:34We have got the value counts for that.
+56:37Now what I want is, how many unique branches do I have?
+56:41So write a code from whatever you know, then I'll tell you another function.
+56:46So I'll teach you some lots of cool functionalities of pandas, one by one.
+56:56Thank you.
+57:26Sir, please repeat the question.
+57:33The question is you have to find how many unique branches do I have, do you have?
+57:38How many count?
+57:40And which are those both?
+57:43Which are those and how many?
+57:45How many?
+57:56Thank you.
+57:58Thank you.
+58:28So we have a function.
+58:32So we have a function called unique.
+58:58and dot unique.
+59:03So it gives me all the unique branches as a list, a list of all the unique branches.
+59:09Again, if I want the count, I have multiple ways of doing it.
+59:16One simple way is just to pass it within the length function, 3.
+59:22Or if you want to do it using Panda's functionality.
+59:25So instead of unique, you have to do any unique.
+59:27do any unique.
+59:29Instead of unique, you have to do an unique.
+59:32It gives it a count.
+59:33So both the ways are clear.
+59:57Okay, okay?
+1:00:07So these are the ways to find the unique values and how many unique values you have even that.
+1:00:15Okay.
+1:00:17Now, if you want to sort the data, okay?
+1:00:21If you want to sort the data, on the basis of, so,
+1:00:25let me print the data.
+1:00:26So let me print the data.
+1:00:27students data. So I want to sort the data on the basis of the branch name.
+1:00:34So we have something called sort values. So all I have to do is students dot sort values.
+1:00:42And I need to provide the column on the basis of which I want to solve. So do you see? And let
+1:00:48me tell you the entire row is getting shifted above and below. It is not that just a particular column
+1:00:56values, the entire row is getting shifted above or below.
+1:01:26Okay.
+1:01:30Okay.
+1:01:33Cool by school.
+1:01:51So C. C.C. C.C. C.S. E.C. E.C. E C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C C.
+1:01:55Okay? Which is the default order here? Without even saying?
+1:02:00Svati, no. Because Svati, huh, yeah, you are correct. But I will not say it's issue. I will say that it's fine.
+1:02:09You have the name of the indexes. You can access it using anything. Okay. So that's not an issue.
+1:02:15Okay. That's not an issue.
+1:02:25Which order by default, when I'm not providing it with anything, alpha particle.
+1:02:38But what? Ascending, descending, just look at the lines and tell me.
+1:02:55I don't know.
+1:03:25Okay, branch-wise, alphabet order.
+1:03:28Now, do you agree that it's not mandatory that I will always like to sort it in ascending order?
+1:03:36Sometimes I might want to sort it in descending order as well.
+1:03:42Right?
+1:03:43I did not always want it in ascending order.
+1:03:46So we have a parameter called ascending.
+1:03:51All I have to do is
+1:03:52comma, ascending equals to false. So by default, ascending is true.
+1:04:00By default, ascending is true.
+1:04:03So when you said ascending equals to false, any guess, and I guess what is
+1:04:09what is the opposite of ascending? It is dissenting.
+1:04:14So this is how you can sort the data.
+1:04:19Super-d-up clear am I dear, friends?
+1:04:21Because then I will move on.
+1:04:22on to the new set of questions, which is around filling missing values.
+1:04:28So let's have a quick break and then we'll continue with the remaining concepts.
+1:04:32So let me share the notebook link with you.
+1:04:34During the break, you can go through the content.
+1:04:38And then we'll jump upon the concept of missing values.
+1:04:43Okay.
+1:04:52So we'll be.
+1:04:52back at 315 start everyone please it back at 315 shot do you have any
+1:05:03doubts before we go for the break guys or are you understanding are you enjoying
+1:05:09because after the break will go a bit level up okay sure so please be back on time
+1:05:15have some tea coffee and please you back okay see you there
+1:05:22Thank you.
+1:05:52Thank you.
+1:06:22Thank you.
+1:06:52Thank you.
+1:07:22Thank you.
+1:07:52Thank you.
+1:08:22Thank you.
+1:08:52Thank you.
+1:09:22Thank you.
+1:09:52Thank you
+1:10:22Thank you
+1:10:52Thank you
+1:11:22Thank you
+1:11:52Thank you
+1:12:22Thank you
+1:12:52Thank you
+1:13:22Thank you
+1:13:52Thank you
+1:14:22Thank you
+1:14:52Thank you
+1:15:22Thank you
+1:15:52Thank you
+1:15:56Thank you
+1:16:00Thank you.
+1:16:30Okay, guys, are you back?
+1:17:00Sure, so now let's dive deep into the missing data related concerns, okay?
+1:17:10So, the first thing is what exactly is missing data and why is it a problem?
+1:17:30Thank you.
+1:18:00Data not provided or documented or curated, okay?
+1:18:30It can use with the mathematical functions like mean.
+1:18:44Very good.
+1:18:46So, guys, if the data is missing, do you agree that you will let you will not get a true understanding of the data?
+1:18:56Okay.
+1:18:57Okay. And in Pandas, missing values are represented by a null or nan.
+1:19:05Okay, null or nan.
+1:19:08So that is the basic representation of missing values in Pandas.
+1:19:14Okay?
+1:19:15Can you give me some examples?
+1:19:17How does missing value occur?
+1:19:27Thank you.
+1:19:57Thank you.
+1:20:27deleting or when we enter no values, students absent, no marks recorded.
+1:20:35Very good.
+1:20:36Let's say the customer registration form is rolled.
+1:20:40And the customer might miss to give you certain values as input.
+1:20:49So do you agree that's one of the ways a missing value can occur?
+1:20:54Sometimes the data is not collected.
+1:20:57Okay.
+1:20:58Okay.
+1:20:59Sometimes older database is not having a particular column and you have changed the, you have added
+1:21:05one more column into the new database and you have appended the data.
+1:21:08So it will lead to missing values in that particular column.
+1:21:11Okay.
+1:21:12Okay.
+1:21:13Sometimes you are, let's say extracting data from a machine, okay?
+1:21:21Let's say you are extracting data from a machine and that machine skipped adding some.
+1:21:27some data point.
+1:21:30Okay?
+1:21:30So do you agree that it can lead to missing values?
+1:21:57Okay?
+1:22:04So these are some examples of dealing with missing values.
+1:22:13Okay?
+1:22:15Now as someone suggested and which was a very good example, that the problem with the missing values is that,
+1:22:21if I want to have the average marks of the entire class.
+1:22:25Okay.
+1:22:32If we want to have the average of the entire class and one of the students' data is missing.
+1:22:55that if you assign a random value to that, it will impact the entire data set.
+1:23:06If you give a higher value, it will move the average above.
+1:23:13If you give a lower value, it will move the average down.
+1:23:17So the average will be very much dependent, like average will fluctuate depending on what that value is.
+1:23:24I hope that makes sense.
+1:23:54Okay, okay.
+1:24:10I have a data set for you guys.
+1:24:24Okay.
+1:24:31So can you tell me how many missing values are there in total?
+1:24:54Files.
+1:25:01Okay.
+1:25:18So when I see the missing values, one, two, three, four, four.
+1:25:24Five. So we have five missing values.
+1:25:32Okay? We have five missing values.
+1:25:34Nan stands for what?
+1:25:40NAN stands for what?
+1:25:53NAN stands for not a number.
+1:25:57Okay, okay?
+1:26:00So, Pandas usually uses NAM to represent a missing value.
+1:26:07Okay?
+1:26:10So it can be of multiple types.
+1:26:12It can be none.
+1:26:13It can be NAN.
+1:26:14It can be null.
+1:26:15Okay?
+1:26:16All these three things mean the same.
+1:26:18Can you all type yes on the chat?
+1:26:20NAN.
+1:26:22NAN.
+1:26:23None, all are to represent the missing values only.
+1:26:28Okay?
+1:26:29Okay?
+1:26:30Now, if you want to detect, because this is a very small data set, but is it always practically possible
+1:26:36for you to count the missing values?
+1:26:38What do you think?
+1:26:41No, right?
+1:26:42It is not, it is not always possible.
+1:26:46Okay?
+1:26:47So Pandas provides us with a function called is null.
+1:26:52So we can do true.
+1:26:53is null.
+1:26:58Any guess what it does?
+1:26:59Very, very common sense.
+1:27:23Okay.
+1:27:30Very good.
+1:27:47Wherever there is missing value, it says true.
+1:27:50Wherever there is no missing value, it says false.
+1:27:52So it's like asking a question.
+1:27:53Is this null?
+1:27:55Okay?
+1:27:56It is like asking a question, is this null?
+1:27:59True, when there is a missing value, false, when there is not any missing value.
+1:28:04Basically when a value exists.
+1:28:07Okay?
+1:28:08There is another way called is N.A.
+1:28:10So if I do students dot is N.A.
+1:28:13That will also do the same thing.
+1:28:16Do you observe that?
+1:28:18Is N.A is null?
+1:28:20Everything is giving you the same answer.
+1:28:22is giving you the same answer.
+1:28:23Both are meaning the same.
+1:28:26Suppose I ask, now this is very interesting.
+1:28:30For every column, I want to know how many missing values are there.
+1:28:34Can you share me idea?
+1:28:36You might not be knowing the code, but can you share me the idea of that?
+1:28:52So.
+1:29:07Students dot is an a dot sum.
+1:29:15Very good.
+1:29:17So basically, if we simply count the number of truths,
+1:29:22that will give me the count of the missing values okay so i have functionality of
+1:29:30students dot is null dot sum okay because it considers null as zero as zero
+1:29:40or null as one a true as one falls as zero okay okay
+1:29:52And so.
+1:30:22Okay?
+1:30:37So student ID 0, name zero, name zero, branch zero, marks two, attendance one, study,
+1:30:44R's two.
+1:30:46So do you agree that it is giving you the number of missing values in each column?
+1:30:52As simple as that.
+1:31:14So, this is how?
+1:31:16So, this is how it simply counts the number of missing values.
+1:31:19Now, if I want to know the total.
+1:31:21That total.
+1:31:22missing values in the entire data frame. Any guess what I can do? Any guess what can be done?
+1:31:52No, info will also give you column wise. So if I do, listen very carefully.
+1:32:08If I do one more sum over it, isn't that, isn't that a good shortcut?
+1:32:13If I do one more sum, oh, sorry.
+1:32:22crazy and you have also counted it as five.
+1:32:52Again,
+1:33:22can you tell me how I can do row wise?
+1:33:25Anyone can tell me how I can do row wise?
+1:33:29Anyone can tell me how I can find the missing values.
+1:33:37Row wise.
+1:33:52Thank you.
+1:34:22Okay.
+1:34:39Whenever you have to do something row-wise, just
+1:34:41just use to do something row-wise, just use the concept of access.
+1:34:47Okay.
+1:34:48So students dot is null.
+1:34:51dot sum and just set axis equals to one okay, okay?
+1:34:58Understood guys, it's pretty, it's pretty simple and straightforward
+1:35:02once you understand what is happening.
+1:35:21Okay? Now, can you write a code?
+1:35:29Can you write a code?
+1:35:31Sorry, dot sum.
+1:35:35Yeah, 01, now.
+1:35:37See, it's row-wise, now.
+1:35:39So rows, there is no row having two missing values, guys,
+1:35:43Muhammad, okay?
+1:35:45So that's why we are getting 0 and 1.
+1:35:48Row, row-wise.
+1:35:49These are row indices and these are.
+1:35:50indices and these are how many?
+1:35:52Okay?
+1:35:54How many missing values?
+1:35:56Now the task is
+1:35:59you have to find only those rows
+1:36:03where there is at least one missing value.
+1:36:06Please write the code for that.
+1:36:09Thank you.
+1:36:39Thank you.
+1:37:09Okay.
+1:37:12Hmm.
+1:37:39So there is this concept of any, okay?
+1:37:42There's this concept of any.
+1:37:44So if you do, instead of sum, if you do is null, any, any, so it tells you if there is any missing value in that row or column, whatever.
+1:37:58So does this true and false make sense?
+1:38:01It simply tells you is there any missing value?
+1:38:05True means yes, false means no.
+1:38:08It is only telling you.
+1:38:09you yes or no. It is not telling you the counter. It doesn't care about the count.
+1:38:13Okay. Okay.
+1:38:14Okay.
+1:38:16So can I use this? Can I use this as my masking?
+1:38:37concept as masking.
+1:38:52Okay?
+1:38:56The students of
+1:38:59masking.
+1:39:05And here is the crazy.
+1:39:06Here is the crazy thing, guys.
+1:39:08Clear right guys, crazy.
+1:39:10Super jupa crazy.
+1:39:36where there is at least one missing value.
+1:39:38So do you agree that whenever you want to handle missing value,
+1:39:41you can be very laser focused and work only on this much data set?
+1:39:46Again, guys, I am repeating.
+1:39:49In real life, we'll be working with millions, 10 lakh, 15, 30 lakh, 1 croix,
+1:39:54rows maybe.
+1:39:56So think from that perspective.
+1:39:58Can you all type?
+1:39:59Yes?
+1:40:00Don't think, sir, there are only 15 rows we can manually check.
+1:40:03No.
+1:40:04Think from that perspective about this idea.
+1:40:05about these ideas you will apply on millions of rules.
+1:40:08Okay?
+1:40:09Yeah.
+1:40:11So.
+1:40:12No.
+1:40:13Right.
+1:40:15Right.
+1:40:18Okay.
+1:40:19Okay.
+1:40:23Okay.
+1:40:24Now, the question.
+1:40:26Now, the question is how to identify
+1:40:47how to identify
+1:40:48How to deal with the missing value?
+1:41:18Very good.
+1:41:35So there are two more, there are two most prominent ways.
+1:41:39There are two most prominent ways.
+1:41:42The first one is the first one is.
+1:41:48The first one is, drop the missing values, remove the rows having missing values.
+1:41:59And the second approach is, the second approach is to fill the missing values with some relevant data.
+1:42:07Okay?
+1:42:08Now, the first one is like ostrich mentality.
+1:42:11Have you heard of ostrich mentality?
+1:42:14Ostrich something, ostrich mentality?
+1:42:17Ostrich mentality.
+1:42:18Something ostrich means, yeah.
+1:42:21So have you heard of ostrich mentality?
+1:42:23Hide the head when it's danger?
+1:42:30Yes.
+1:42:31So when ostrich sees that some cyclone is about to come, okay?
+1:42:39So ostrich puts its head inside the sand and it thinks that it thinks that it thinks that it
+1:42:48that there is no cyclone.
+1:42:52Got it? Ostrich. What is ostrich? Oh, ostrich is a bird.
+1:42:57So basically, in short, we can say that it operates on ignorance is bliss mindset.
+1:43:18plus mindset.
+1:43:22Okay?
+1:43:27Okay?
+1:43:30So first way is to drop the missing values and that is like ostrich mindset, that remove the data
+1:43:35having missing values and you no longer have missing values.
+1:43:39Okay?
+1:43:40The second approach is filling the data with missing values.
+1:43:43Can you tell me the drawbacks of the first approach?
+1:43:48Thank you.
+1:44:18Thank you.
+1:44:48most reached. Lose other data is related to it. Very good guys. Beautiful. Okay. Do you agree that simply deleting, simply deleting the data, let's say rows or columns, only because they have some missing data is quite unreasonable. It can reduce down the data by a huge amount. Do you agree with that?
+1:45:18Okay? Just because of one missing value, the entire column can be removed, okay?
+1:45:26Or the entire row can be removed. And that can lead to lots of loss of data.
+1:45:37Okay? So usually, if the missing values are significant, if the missing values are significant, we prefer
+1:45:47if the missing values are significant, we prefer to fill the missing values. If the missing values are insignificant, we prefer. Now, the question can come, sir, what is significant, what is insignificant?
+1:46:14So there is no such standard. It depends from company to company to
+1:46:17company, it depends from project to project. If the project is very sensitive, so you can't
+1:46:23just simply remove any data, but if the project is fine, like, if you have the context, so you can
+1:46:29remove the missing data. Okay? It's like that. Okay? Very good. Second approach is filling the missing
+1:46:40data and the other word for that is imputation.
+1:46:47Okay?
+1:46:49Imputation means filling with something.
+1:46:51So if I do, let's say if I want to fill marks with, let's say, if I want to fill marks with, let's say, 50.
+1:46:56So DF of marks, I will say, DF of marks.
+1:47:01F.N.A.
+1:47:03Fill N.A is the method that you will use.
+1:47:05Fill N.A.
+1:47:07That means fill done missing values.
+1:47:09And I will simply pass 50 years.
+1:47:14Okay.
+1:47:14Key error, marks.
+1:47:16The name of the.
+1:47:17column is marks only? Oh, students. Sorry.
+1:47:47Thank you.
+1:48:17But you know.
+1:48:47what to add.
+1:49:00So there are multiple techniques.
+1:49:03Sometimes you replace it with medium. Sometimes you replace it with median. Sometimes you replace it with
+1:49:06means. Sometimes you replace it with a fixed value. And there is no correct answer to that.
+1:49:12Okay.
+1:49:13Sometimes if the data is missing, we try to remove.
+1:49:17we'll try to replace it with unknown. So let's say, let's say if, okay, only the numerical data is missing.
+1:49:26Let's say if branch was missing. Okay. So what we can do is we can write, we can create another category
+1:49:32called unknown. So we can say fill any with unknown. Understood. Okay. So can you write a code
+1:49:42to replace the missing attendance with the average attendance?
+1:49:47Can you all please write a code for that?
+1:50:17Come on. It's very simple, guys. This is the last concept of today.
+1:50:33How can we do that? Instead of a constant value, you just have to fill it with some mean value.
+1:50:47Thank you.
+1:51:17Very good.
+1:51:24So as you can see, I'm doing fill NA with some value.
+1:51:28Instead of that, I can say, I can say, mean or average, average marks equals to
+1:51:47mean and I can provide those average marks over the year. Understood my idea,
+1:51:59those. Okay? So this is one very simple way of filling the missing values with a constant
+1:52:11value. Filling the missing value with a constant value, but that constant value, but that constant is coming up,
+1:52:17from the average of the remaining data. And have you heard of this statement when you don't know,
+1:52:23average is the best choice in some cases, average, not always, sometimes median also, but statistical values
+1:52:29are the best choice when you don't have any idea, when you don't have any clarity. And you want
+1:52:37to rely on some, what can I say? Some alternative.
+1:52:47If you want to guess, average is the best guess like that, okay?
+1:52:51Cool. So there are lots of things over here. And what we'll do is we'll continue with this in the next session, okay?
+1:52:58Because, again, this is today's introduction so that you can explore it.
+1:53:03But can you write Paka promise on the chat that you will try to learn and extract information out of this?
+1:53:08So that when I teach you the next concepts, you can bridge in both of them.
+1:53:17Cool. So thank you so much, guys. Please share your honest feedback with us. Pucka promise. Okay. I'm sharing the notebook link with you. So please let me know how was our experience with today's session because we covered some really cool concepts today. Concepts like after knowing which you will really feel quite motivated to solve real world projects. Okay. So do share your honest feedback and wish you a very, very happy Sunday in advance.
+1:53:47I'm not advanced. Sorry, this Sunday. So wish you a very happy Sunday. Enjoy with your family friends. Okay.
+1:53:54Great session. As always. Thank you, AJ, sir, for making it simple. Anytime, guys, anytime.
+1:54:00Thanks a lot for your feedback. Awesome. So wish you all the best, guys. Keep practicing. Keep rocking.
+1:54:08And I hope that this session added value to you.
+1:54:12Goodbye, take care and all the best.
+1:54:17sessions. Thank you so much. Goodbye. Goodbye. Goodbye. Thank you so much.
+1:54:35Goodbye. I'm really happy that this helped you. And keep practicing, guys. That's the best way.
+1:54:41Okay. That's the best way to get comfortable with the concepts. Thank you so much.
+1:54:47Goodbye.

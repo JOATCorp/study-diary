@@ -1,0 +1,603 @@
+0:00Hi everyone. Very good evening and I'm here again in the again we met last week. So I was very excited to meet you this week also.
+0:30to this particular session and very happy to I can see there are a lot of people
+0:35joining and a very good evening from my side very happy to host you again so
+0:41folks who do do not know me yet so my name is Imanchu Sagar so I am working as a
+0:48program coordinator for you guys for this particular batch right talking about me
+0:54I have an experience of more than five years handling
+1:00student experience and programs. So it's my pleasure to work as a program coordinator for you guys, right?
+1:08I hope till now everybody knows me by my name and by my face.
+1:13Students you, I think you can check the settings. You can unmute yourself, right?
+1:24Friday, why? So yes, a very good question by Mohammed Sard.
+1:30Guys, you can chat, send the chat in everyone also. So I have, wait, I'll just check the settings.
+1:37Ah, now you can do chat with everything. Anjali, you would like to say anything?
+1:47Yes, sir.
+1:49Hi Anjali, yes. Very good evening.
+1:51Good evening, sir.
+1:53Good evening. How are you?
+1:55I'm fine.
+1:56Great. So Anjali, first of all,
+2:00welcome to the session and once I answer Mohammed Saab question that why this program
+2:08coordinated session is held on every Friday why so why of this is basically
+2:14guys normal your academic sessions are going on tutorial sessions are going on right
+2:21so this particular session is kept with me that how was the your week last week
+2:28so far is there anything
+2:30you would like to highlight to me is there anything because the quickly i get feedback from you guys
+2:37the quickly i can act and you know implement that same in the very next week possible so that is why
+2:44this this is kind of unformal session that is kept between me and you so we can talk directly
+2:50so this is the reason so improving your experience week by week is our goal that is why it is kept
+2:59So I hope I answered the question of Mohammed Saar.
+3:03So Anjali, coming back to you, a very good evening again.
+3:06Anjali, would you like to add that how was the experience of last TA session, I think?
+3:13There were many feedbacks from your side which I gave to Divya, right?
+3:20And we'll discuss how we can give a solution to it.
+3:24I hope you received those solutions in the last TA session.
+3:27Anjali.
+3:28Anjali?
+3:29Good.
+3:30Okay.
+3:31It was good.
+3:32Anything you would like to add?
+3:34No.
+3:36Okay.
+3:37Fine.
+3:38So we have, hi, Dr. Kalyan.
+3:41Very good evening, sir.
+3:43Welcome to the session.
+3:45We have you.
+3:46Hi, Yov.
+3:47Good evening, sir.
+3:49Good evening, sir.
+3:50I remember your name, Yov.
+3:52Kalyan, sir.
+3:53Because we had a great conversation in the last session.
+3:57Your last session.
+3:58We had.
+3:59Yeah.
+4:00So that question that you raised in the last second, was it cleared?
+4:03Yeah, yeah.
+4:04That was cleared and ma'am has suggested some book also and I was looking for that on Amazon.
+4:12And then I thought let us take some time and then we'll decide.
+4:17And till now I'm getting, I'm going to enough enough stuff to learn from you guys only.
+4:23Great, great, sir.
+4:25Thank you so much.
+4:26So this week also guys.
+4:27also, guys. Hi, Navita. Hi, Suryans. So this week also, guys, this week on, if you look
+4:34your LMS, this week Saturday, we have a revision session, right? Problem Solvings come revision
+4:42session. We are organizing this, right? This is on your LMS calendar also. If you will check,
+4:49you'll find it out. Happy Janmas to me, Shelf. Thank you, Ankosh, and a very happy Janmas to me to
+4:57everyone across India, right? It's a very auspicious moment today. It means Sard said it means we do not attend then no Sard. There is no loss if you are if you are not attending this session. This is a completely optional session that you come, attend, interact with me, share your feedback of the last week so that I can work on it. So it's completely optional. But I request if you join that would be true. Okay.
+5:27Okay, guys, so back to having one-one-one conversation because, as I said last time also,
+5:33reading chats is boring, right? To be honest, reading chats is boring. Let's interact.
+5:40Interact is like, I speak, you also speak, then we can have a good debate or, you know, good discussion on something.
+5:47So anybody would like to, although I'm reading your feedbacks on, like after the class with the feedbacks which you gave,
+5:57we are reading it and it's going great. I'm touchwood. Everything is fine. So I'm just asking your particular feedback. How was the last I am, this academic session? How was the last tutorial session? Anything would you would be, you know, like to add up in the next tutorial session or something like that?
+6:20You can unmute guys or if you are not comfortable, it's okay, you can put it on the chat. I'll read.
+6:50Guys, it would be great if you can unmute or you can put in chat.
+6:57Okay, Aksha has wrote something.
+6:59Sir, like if there would be a real world test case for the program, we are doing that, would be great.
+7:05Okay, so you are asking some practical, is it practical implementation of the concept or more
+7:13examples that you want, Akshai?
+7:17Can you just elaborate on that?
+7:20more case study approach or, you know, more practical example, which, okay, okay, example on the real world basis. Okay, fine. I'll, what I'll do? I'll note it down.
+7:35We know, we need more examples to practice. Okay. Okay.
+7:43Okay, I got two points. I'll surely communicate. Okay. What all things you guys, uh, okay.
+7:50thing we can add in the current session going far going so far so far so one is more practical
+7:57examples which we need to add real world example right for the concept because you know
+8:05abi uh conceptual learning is right in the sessions so conceptual learning in the sessions so
+8:09conceptual learning in kind of practical example come to make like i'll speak in english that whenever we
+8:18learn you know conceptual things we tend to see or you know more curie-type things
+8:24we tend to see less practical example because that is a set fact that we have to understand right
+8:32but i'm sure and i'm pretty much sure that in this curriculum your real world basis example
+8:37case it is these things are included which we'll get but don't worry i'll try to implement these
+8:43this exam this view back that real world basis or more example to practice which should be
+8:49implemented in the coming weeks i have noted it down and i'll just post it here in my notes
+8:59okay so we have navita hi navita so sure i'm going to ask one of the ravi
+9:05we are finishing so we know how many marks we got assigned so see uh yes
+9:13if you have solved assignment and you've got any marks that you know majorly gives a boost
+9:19to our efforts but the thing is uh the assignments which you're solving is completely optional
+9:26right optional in the sense it either it is our practice purpose so hence there is uh no marks
+9:33attached to it okay nabita so that is why uh you are not getting that particular thing that you are asking
+9:41that if you get marks or something but do not worry once we'll conduct the evaluation okay
+9:49once we conduct the evaluation you will get marks you'll get proper paper solution everything okay
+9:59there you can please show that how much you have done right and how much you can score out of that
+10:05but i'll see navita i'll note it down okay i have let me note down your
+10:15feedback too because if we can do something here you surely do okay this is some there's something
+10:23doable ask okay i've noted down thanks amvita for the feedback we have call answer saying
+10:29i think at least i'm literally learning alphabets and literature which will come slowly if i'm not
+10:35or so can you please elaborate on your feedback see i come from a totally different
+10:44background no so this all phython and everything is very something like alphabets i'm trying to learn
+10:52and i presume i'm i'm trying to understand it fairly well but this problem solving
+11:00it takes some time for me but i cannot i'm i'm going to understand it really well but i'm
+11:05be limitation on others that's what i wanted to say no it's it's great thing sir
+11:12at the end we are learning that how to solve a problem right this is the main big problem
+11:19solving skills is what we need to uh enter so Vijay are you saying something because if you're
+11:25saying something else you are not audible Vijay sir voice is very slow uh is it now fine
+11:33i'mkush may know what is this session mainly for hi dakshita so dakshita very good
+11:42evening why this why let me just move to weijer because there is disturbance here okay so why of
+11:52the session dachshita this session is mainly to have a one-on-one interaction between program
+11:58coordinator that is me and you student directive because we have uh academic
+12:03tutorial session that is going you know it's a kind of one way right that you are someone
+12:09is using you are just asking question and it's done this is a session which which has a two-way
+12:15interaction you can directly let me know every week every week that okay this is something i
+12:23faced a problem or this is something i believe that can be added to program and the
+12:29experience would be bridged so these small small things makes a large
+12:33experience for whole of the batch and we want to make sure that your voice should be heard
+12:39to me and i should be a voice too in front of the management and everything right so and i'll help
+12:46you to implement that particular suggestion as soon as well so give an example last friday we had a
+12:53session daksita and there was some feedback for that tutorial session which we implemented in the last
+13:00a session in this week which you conducted on tuesday and it was implemented so this is the beauty
+13:06of this session right uh then mhmat saud says sir whatever assignment right that's boring
+13:17objective okay okay but please find something else so that we enjoy and solve okay so
+13:25more challenging assignments is what i'm understanding saad from your uh uh
+13:30that you want more the assignments more real world and more challenging
+13:36yes angelic please go on so there is a form assignment
+13:44sorry assignments assignment you can go on your lms okay click on learn right
+13:54then you'll see classes assignment session there you can as a nurse
+14:00look like as the notes no you have just have to go to uh login your lMS go
+14:08to learn option right at the uh you know below the learn you'll find these options sessions
+14:14then you have assignments okay so you can find it there okay and also yes and sart this
+14:24feedback is taken uh this is also i'll make sure this comes up in the upcoming practice
+14:30assignments okay thanks for sharing again
+14:42great uh so guys we have around 27 people here anyone else would like to share how was the
+14:51experience so far in the program is there anything from your side that you want to suggest that
+14:57because i see saad shared one thing right i got feedback from i guess uh navita to right so
+15:07these helps a lot so anything you would like to speak i'm here till 730 right so currently we are
+15:15doing this program coordinator session for one hour gradually we'll uh once everything is you know
+15:21more feedbacks is implemented we'll make it to half an hour around right but now it's um
+15:27I'll be there till 7.30.
+15:29Okay.
+15:31And also guys, it's a request that do, uh, for all the updates and everything, do refer your LMS, okay?
+15:40Every day, once you wake up right in the morning, you open Facebook, you open Instagram, you open in social media, right?
+15:48I also do the same.
+15:50But please make a habit that you once open LMS, check the announcement, check anything which needs your assets.
+15:56needs your attention, right? So this is a kind request from myself.
+16:04Great. Thanks, Anfush.
+16:12Okay, so let's launch a poll. So how's your mood today? How are you feeling today? Right? So there's a poll. So there's a poll on your mood today. So, there's a poll on your, you're, you feeling today. So, there's a poll. So, there's a poll on your,
+16:26Let's see how many people are excited, how many people are bit tired, how many people are great, or a bit overwhelmed.
+16:37You know, from your office or in your home.
+16:41Okay, sir, I've already started learning.
+16:46Hi, Githendra, Githendra Verma. Yes, hi.
+16:50Sir, I've already started learning pie torch two months ago from books. Should I go through whole pie torch?
+16:55documentation for advanced concept please tell if I have enough possibility.
+17:01I'm afraid that I should I can answer this question. This question is very technical, right?
+17:08What I'll do that I'll note this question for Divya.
+17:13Okay, Divya will take care of this question in the Saturday session that is tomorrow, okay?
+17:20I'll pass on this question to Divya just after the session.
+17:25Okay, Githel. I'll give your name also that you have asked this question. She'll take care of that.
+17:35Okay, so we have 80% participation in the poll. It says that. It says that.
+17:55We have 29% of the people excited, 38% of the people are failing great, 33% of the people are a little tired, because yes, it's a Friday, right?
+18:10On Friday, you have to join a session with me.
+18:14But what I'll do? Because since this is a kind of weekend batch, so I have to take your time on, you know, on Friday, Saturday, Saturday, a Sunday,
+18:25I can engage you, right?
+18:26So, yes, apart from TA session, I have to find a slot for you, right?
+18:35And Friday is something I've found it.
+18:38It's a small request if Saturday session will be conducted after 5, it will be very helpful,
+18:43thankful.
+18:44Novita, I understand timing constraints may happen.
+18:48Of your home or work concerns.
+18:52But the thing is, we have decided this time.
+18:55slot by thinking a lot, right? So currently I'm afraid that it cannot be changed.
+19:03Right. But Navita, as I have said, I always write your feedback. I'll note it down and see what can be done. But for now, it's a no, that it can't be changed.
+19:15Okay. Okay. Okay, guys. So.
+19:25Thanks for the poll. I have understood. So again, we have around 26 people. Okay. We have Shibin also. Hi, Shibben.
+19:37Yeah. Hi, Manchu. Hi, Shibum. So, yeah. Would you like to introduce yourself? Yeah. Hi, everyone. So I'll be your curriculum coordinator for this program. So the thing is that if you have any kind of queries or something in regards to the curriculum, you can just directly ask me. And before that, I'll be your curriculum.
+19:55I will just explain you just like how you have to prepare, what all things we are providing, how the sessions are all those kind of things.
+20:02So basically before your sessions, we'll be releasing some kind of pre-rates.
+20:05So pre-rary are something just like which you can go through before the session.
+20:10So you will get a clear idea just like what all things will be taught in the section.
+20:15Just like, it will be just like a brief kind of idea where what all things the item is going to be covered.
+20:20And once the section have been done, on the next day, we will be releasing assignments and nodes.
+20:25So I think if you of the students may, I mean, not knowing just like what we use to get the assignments, what's purpose of assignments, all those kind of things.
+20:34So basically, notes are something just like, based upon what all things you have learned in the main section.
+20:41So we'll be just like have a recap of and their topics, what all those topics, I mean, just like in a flow chart diagrams and everything will be included.
+20:50And also you can see in the pre-read just like how that section has been helping to connect.
+20:55with the other upcoming sessions also.
+20:57So you can just go through the pre-read before the session and after the session, go through the nodes.
+21:02And once you have gone through the end there nodes, you will be having two assignments, just like subjective as well as the objective assignments.
+21:09So in objective assignment, it is just like how you know, it will be MCQ kind of questions where you have to choose out of four options.
+21:16One will be correct and also in MCQ also we'll be having multiple correct answers.
+21:20So what you have to do, you have to go through the sections recording.
+21:23You have to go through the news.
+21:25Sir, DSA preparation is basically DSA won't be there because you're mainly this post is on AAML.
+21:31So all the just like, even I will just explain just like what all your curriculum is, what all things you will be learning all those kind of things.
+21:38I will go through it.
+21:39But DSA, we won't be covering because DSA is something just like for interview preparation kind of things.
+21:44So basically our course is on mainly on EAML, just like how EAML, machine learning, deep learning and everything.
+21:51Yeah, so basically the objective questions.
+21:53So objective questions are just like, yeah, objective questions are just like,
+21:58and therely just like out of four options, you have to choose one.
+22:00So you can just go through the entire nodes.
+22:02You can read it.
+22:03So you can have key points like what all things you have learned from that notes.
+22:08And do the objective questions.
+22:09Once you have done with the objective questions, subjective question is there.
+22:13I think this is just like your starting stage.
+22:16So mostly you all be finding difficulty just like how to solve that subjective questions.
+22:20What is the expectation of these subjective questions?
+22:23and why we are releasing a subjective question just like that.
+22:26So the thing is that you will get subjective questions in the starting state,
+22:31bit intermediate level, just like you have to be practiced with that.
+22:34So what all topic has been covered in that section, you have to prepare just like in an interview
+22:38also.
+22:39It won't be just like any simple kind of question they won't ask.
+22:43So you have to apply your logic just like even though you have learned the concepts.
+22:47Next thing is that you have to understand just like where you have to apply this thing,
+22:50how you have to apply that thing.
+22:52So what?
+22:53you have to do first you just go through the scenario just like you just read the scenario
+22:57and this two times so once you have done reading all those kind of things next thing
+23:01we'll be giving some kind of stuff just like you have to do this thing you have to do this thing
+23:06so first try to focus on the first task so once you have done this thing just start i mean if it is a
+23:12python section we'll be asking you to write the python code so in that case what you have
+23:17to do what were things you know you write it make you so i mean try to go through the node sections
+23:23and everything if it is wrong also there is no issue because it's an barely a practice
+23:27kind of thing so mainly the thing is that it's not about whether you have submitted this thing because
+23:32it doesn't carry any kind of marks or something so main purpose of releasing some kind of
+23:37assignment is something for you to practice because just like if you practice in the first
+23:41sessions so you will get a clear idea just like what will be the next assignment or how i what all
+23:47things i have learned from the first assignment all those kind of things so you should have a clear
+23:52idea just like what all things has to be so but reading notes is boring so it's okay to only follow the
+23:58live yeah the thing is that notes are mainly i mean there is there is a one more thing for the notes also
+24:03the thing is that you will be having just like after first module you will be having some kind of
+24:08evaluation which is totally graded so at that time for you guys it will be very difficult just to watch
+24:14the end of three hours of sessions or all those kind of things so if we see in a module we'll be
+24:19having around 10 to 12 sessions so it will be very difficult for you to watch
+24:22and their thing just like one by one just like if you see each and every recordings in the last day
+24:27of the exam it will be very difficult for you so at that time what you have to do i mean before the just
+24:33like if in the coming saturday or something your exam is there you just want to read that notes because
+24:38it won't even take more than 10 minutes you have already read you have you know what all things are
+24:42there so at that time it will be very useful just like we have run multiple batches or all those kind
+24:47of things so student will be continuously asking so if there is any
+24:52kind of recap notes or if something just like a short note will be there that will be very helpful so that's
+24:56the thing which are which we are providing you can watch the live recordings and everything because
+25:01that you will get you will gain your attendance and everything from that recordings only but notes will
+25:05be helpful if you i mean if you find any kind of doubt in the assignment also it will be very difficult
+25:10to scroll to the video just like to watch that part and everything so it will be helpful to note and
+25:16from the notes you will be able to get that and also in the evaluation just like in the evaluation we
+25:22also you can prepare entirely from the notes and apart from that what i want to
+25:27tell you just like you will be having the tutorial sessions so basically you are having a good
+25:31so in the tier section so what do you have to mainly ask you what you have to do is just like uh
+25:37you have to know down all your doubts all your queries and everything that is a space where you can
+25:42speak up so whatever query just like if it is a normal query if you didn't understand any
+25:47simple topic don't hesitate just like if i ask this questions what the tier
+25:52will think what others will think don't do that because everything is for you only so ask the questions
+25:57make the section more interactive and if the pa needs to prepare or anything you can ask that here
+26:02to explain in the next sections and everything has to be sold in this same section itself
+26:08and apart from this thing you for the evaluations at that time and everything we'll be giving some
+26:12kind of additional results just like we'll be releasing some kind of more papers mock evaluations
+26:17and some consolidate a note of ender module all those kind of things
+26:22we'll be releasing i think many messages are coming let me just
+26:26shenbill has bm view uh two queries which were there earlier can you please address those
+26:32two queries first is by getendr you can check my dm in the zoom chat
+26:44okay sir and who knows a different program and then we can't have
+26:52So basically, okay, your courses on a M.m. So I will just go to regarding their language, right?
+27:09Yeah, there are two different questions. First is on, uh, I think. Okay, I didn't read that. Okay, I didn't read that. Okay. I've already started.
+27:22Yeah, basically, uh, Python will be too much.
+27:25Yeah, basically that will be very helpful for you to have tons of floors.
+27:29So you can create many kind of all those kinds of things.
+27:32Yeah, that will be very additional kind of things.
+27:34Just like it's all about you, what you have learning.
+27:36I mean, if you learn by the tensor flow, anything, that will be just like an additional point for you.
+27:41I mean, wherever you are integrating any kind of frag application or you are building anything,
+27:46all this kind of libraries are very required just like for each and everything,
+27:50if you see in the real world.
+27:51Because if you are working in any kind of organization also, there will be multiple tasks.
+27:55It's like sometimes you need to automate, sometimes you need to create any kind of ML pipeline,
+28:00AML pipeline, all those kinds of things, you have to be built.
+28:03So basically it will be very helpful. I mean, you can learn PyTorch, you can learn TensorFlow,
+28:07and for learning, before learning TensorFlow, you should be have idea about Pyotoxone.
+28:13And regarding that language issue, the thing is that if I see about your curriculum and how we
+28:19have structured your curriculum. It's totally an AML course. So we will be mainly focusing
+28:25into the Python. And also in this industry also Python is growing like what I like what we can say
+28:31is growing like anything. So in this module also we'll be dealing with Python. I mean the starting
+28:38stage it's all about just like we'll be introducing Python from a scratch itself. So you will be
+28:42and also I have heard someone just like we are not introducing any kind of industry. I mean real
+28:48world cases or industry kind of things, that kind of things. So we'll be introducing just like
+28:54as it is a starting stage, we have mainly focusing into Python because some of the learners
+28:59are the who want to, I mean, who want to learn the Python from the scratch. So that's the main
+29:04purpose we have going like this. So once the module progresses, we'll be building everything on top
+29:10of them. So everyone will be in a single stage where they all will be able to understand. Because
+29:16in the starting stage itself, if we come by just like in this organization,
+29:18or in this company we are focusing on this kind of thing. So this is the product they are using.
+29:23This is where we have to automate and this is where the AML stands or how the AIL engineers works in the starting stage.
+29:30It will be totally confusing for you. Just like in the case of assignments, in the case of notes, what we are delivering, what is the technical terms we are using. It will be very difficult for you.
+29:39So we'll, I mean, just like we'll include all the real world scenarios, industry level experts, all those kind of things.
+29:46So first we will go in, I mean from a normal
+29:48just like we will be learning Python and we will be going just like how all the things, how to code, all those kind of things.
+29:55And also if I explain you about the curriculum also, I will just give a brief idea just like how we have designed this curriculum and everything.
+30:02So first and foremost, we will be going with the Python and we'll be explaining just like how data science has been important.
+30:09Why under data science, just like AIML, all those kinds of things, it's just like a bloke.
+30:15So all those kinds of things and also we'll be explaining just like
+30:18Mumbai, Fanda, all those kind of things.
+30:22And apart from that thing, you should have a clear idea just like what is visualization, what is A, what is M.L., what is deep learning?
+30:29All those kind of things will go in a correct flow.
+30:33And what is the other query?
+30:36Reading out since boarding.
+30:38And regarding that DSA, DSA, we won't be covering in this course because it's totally an AML course.
+30:46And so we took student.
+30:48know which courses?
+30:49I see.
+30:52So as in CC students.
+30:55And I know if this goes, yeah, of course for CSC students,
+30:59AML is one of them, I mean, most and major topics which you have to learn.
+31:03And also all the interviews, all the kind of things were A engineer, is their ML engineer.
+31:07Because it's an A world.
+31:09You should have the idea just like how A works, how A tools works, what are the A,
+31:13agency, all those kinds of things.
+31:15I mean, for a CAC students, it didn't work properly.
+31:17Just like.
+31:18we should have a clear idea just like what all things, all those kind of things working behind why we are using ML.
+31:24In ML also different kind of algorithms are the where we have to use this algorithm.
+31:28What is the purpose of, I mean, in each and every place we are dealing with the data.
+31:32So everywhere it will be coming.
+31:38Okay.
+31:40So I want to ask one note regarding the assignment.
+31:43We are finishing the task and it's of the only mask.
+31:47So basically as I have.
+31:48have mentioned, assignments are totally for your practice purpose only.
+31:51So for the subjective questions, there won't be any kind of mark.
+31:54So for the objective questions, if you have attempted within the 14 days,
+31:58we will get to see your marks, but it's totally just like an optional thing.
+32:02Just like you don't want to take care about what is your mark and on all.
+32:05What you have to mainly focus, attend the assignments consistently.
+32:09Just like after each and every assignments, you have to attend the,
+32:13I mean, after each and every sections, you have to attend the assignments.
+32:16So why we have really just like, we are really just like, we are
+32:18following this objective and subjective pattern.
+32:20So for that, the thing is that after each module, we'll be having some kind of evaluation.
+32:25So in the evaluation also, you'll be having multiple number of questions.
+32:28In that thing, we'll be following the similar pattern, just like we'll be having the objective questions
+32:33and also we'll be having subjective questions.
+32:35So at that time, it will be very useful.
+32:37So that is what something which is totally graded.
+32:40So just one with example, what if someone we need more,
+32:45yeah, we'll be giving, we'll be providing as the course is
+32:48been progressing, we will be more focus into more practicals.
+32:52As is the starting stage, you will be handling just like,
+32:54you should have clear idea, just like theory plus the practicals.
+32:58So once the course progresses, you will have clear hands on activity, everything will be introducing.
+33:02The thing is mainly focusing because we are having multiple learners from multiple background.
+33:07I'm sorry, multiple backgrounds, so everyone has to be in a single phase.
+33:12So in the starting stage, you will be fine, I mean for few of them,
+33:16it will be just like not that complex topic.
+33:18because more real-word examples. So we'll be introducing in the upcoming models.
+33:22Two worries, you will be sharing any feedback on the assignment we have submitted.
+33:28We currently are in seeing any feedback, so it's difficult to understand, understand.
+33:32So basically, once you have submitted the assignment, there is an option on a show submission button.
+33:37So once you click on that assignment, you will be able to see, just like we have provided you the answer of the assignment itself,
+33:44just like how to solve each and everything.
+33:46So in that case, what you have to do.
+33:47that case, what you have to do? I mean, once you have submitted to the other way show submission button, just click on that.
+33:52So you can see your answer plus a sample answer. So you can compare each and every answer.
+33:57And apart from this thing, you will be having a tutorial section.
+34:00So in the tutorial sections, the subject key questions will be discussed properly.
+34:05And if you find any kind of doubt or if you need any kind of feedback, or if your answer and the sample answer is different,
+34:11you can ask that here just like why this approach is not correct, whether we are having any kind of
+34:17alternative approach to solve these questions and each and everything. That's the main purpose of your
+34:22tutorial sessions. You just want to clear about your assignments, all those kind of things.
+34:26So that's why we are keeping the tutorial sections. So you can ask each and, I mean, you can take the
+34:30feedback from your TA, you can give the feedback, all those kinds of things you can do in the tutorial
+34:35sections. Also, we'll chat option will be unable at some points. If there is any group
+34:41chats, it will be helpful to receive reminders and regarding that group chat.
+34:47Hymansu, we can provide that thing, right? Just like with all the students.
+34:54Chat option in specific sessions, you are asking, Suman.
+35:04So that is enabled, right? In the tutorial session, it is enabled. So there you can interact.
+35:12If we help to do this, you remind us and participate in this session.
+35:16So someone, there is no.
+35:17such groups specifically made in this program.
+35:21Mainly the communication goes on to the LMS, the email, your WhatsApp DM, right?
+35:27So this is how the voice is so.
+35:31Okay, so I'm saying that, I hope the voice is audible.
+35:35So I'm saying that in this particular program, we do not have any
+35:40you know, WhatsApp group or something like that, right?
+35:43So mainly how you'll, the communication goes through the LMS.
+35:47the email, your email, your WhatsApp DM, or via call, these are the mediums, right?
+35:54And specifically if you talk about how you can interact among each other is basically in the tutorial
+36:01session itself where we like you can have a chat, chat box is enabled for everyone,
+36:09even in the, I guess, academic sessions too, right?
+36:15So we'll also make sure that we will also make sure we will
+36:17have some some of the activities in the near future where you can interact with each
+36:22other.
+36:23Yeah.
+36:24So anybody is having any other queries, any kind of doubt regarding?
+36:28There's one query which Saar, Mohammed Saar, claimed me that he just want, this is a general
+36:35query that he's asking that without DSA, can he get job in this particular field if it doesn't
+36:42know DSA?
+36:43So basically DSA is also one of the most important thing.
+36:47But before the DSA also, you should have the concept idea.
+36:50Just like with the DSA only, we won't be.
+36:53I mean, if you know DSA properly also, we won't get a job because the DSA is just like a round, just like first time.
+36:58Because we're not dealing with the DSA once you have focusing on AML roles.
+37:02Because if you're focusing on something which is studying DSA in Python, yeah, of course, if you are studying DSA in Python, it's very useful.
+37:10Just like most of the coding grounds and everything, they will be having a limited time of time.
+37:15just like if you're using C plus plus and all the thing is that you have to write the syntax a lot just like if you see if you want to print or anything just like that and also in Python if you're learning DSA you will be able to answer or you can have the approach within a few lines of code.
+37:32So actually it's very good to learn the DSA in Python while while we are comparing with the other language.
+37:39So in DSA I mean just like around 30 minutes and all.
+37:44So within that.
+37:45time you'll be able to complete if you're using Python but if you're focused on any other language you should be that much expertise in that language then only you will be able to write that because this in if you see the Java and all it will be syntax is too much so even I I I am also learning the
+38:00I mean when I also know the Python in DSA only so learn DSA properly just like from your side so basically for the AML rules just like you don't need this like a DSA in the starting stages because you will be an
+38:15with the AML knowledge just like whether you will be able to so these things which algorithms will be able to use
+38:21so I'm actually learn things from books rather than the Lexington yeah it's all about just like for the DSA it's all about just like for the DSA it's all about just like whether you are able to find out the approach just the optimal approach so that will be just like if you use by Forlope itself you will be get the output or if you use any kind of just like how efficient your algorithm is how efficiently you are coding all those kind of things so
+38:45wherever we are learning that is it's not a problem just like try to learn properly where you you know just like whether what is a complexity of the program what is the time
+38:53space from the city all those kind of things we should be have a clear idea
+38:58the subject class in the sense i mean do you need a particular session for the subject question
+39:10actually can you please specify that thing i didn't get what is the subject class
+39:15us means i mean do you mean just like for discussing the subjecty question
+39:20i guess shevin he's asking about he's asking in the sense like do we have one
+39:32subject like one concept per week taught right i think this is how he is asking
+39:40like they are explained like that it's just like your module has been decided
+39:45in such a manager as per the concept how much you can learn in a three hours a section so if you see python
+39:51python will be having around four to five sessions because we can cover with python in a single sessions
+39:57so whereas nambi we can cover within three sessions so it's all about depending upon how the things goes
+40:03so as for the topics conversation just like if you see machine learning algorithms and all so within a single
+40:09sessions we can cover each and every algorithm so just like we'll have the same the curriculum just like for one
+40:14algorithm one session so we can go in deep to it and just like we can explain why this algorithm
+40:20so are you know class tomorrow yes we have class tomorrow so basically tomorrow we are having that
+40:28psc section right yes so yeah so yeah basically tomorrow you'll be having psa hands on sections
+40:35where you'll be explained just like till now you have learned just like python right i mean you just
+40:40know how to write this index all those kind of things so in a case so in a case
+40:44study managers like if you gave any kind of scenario or something with the
+40:48what are things still now you have learned you will be able to solve some kind of scenario
+40:52just like we'll be explaining some kind of scenario has been there in tomorrow
+40:56session you just join and just see just like how the session goes because the
+41:00t a will be explained some kind of scenario based upon the scenario she will be explained
+41:04just like by using python code how you'll be able to resolve that so that is the purpose of
+41:09learning just like if you learn just like print hello worlds yeah that is for printing it's not like
+41:14so it's something just like where you need to apply i mean what is the purpose of learning all
+41:18those things should be there so we'll be conducting some kind of psa sessions our and some practicals
+41:23everything in the session so we'll be informing regarding that also so try to learn probably
+41:28just like it's all about how you learn i and also try to practice just like some assignment will be
+41:34a bit difficult in the starting stage so at least try to do that i mean even though if you are not
+41:38getting whatever things you know just write it submitted and also try to learn i mean what is the approach
+41:43there are many tools i mean you're learning an AML course so you should have a
+41:47idea just like how to use AI how to use GPD how to use cloud how to learn properly all those
+41:53kind of things so initially you will find difficulty in each and every space so you have to find
+41:59the solution and if you are not getting any kind of solution we are there to help this basic
+42:03connect you can join you can tell what is your concerns so we can you provide you with
+42:08additional kind of materials for additional resources and each and everything and apart
+42:12from this thing the TA sections are if you find any kind of things any kind of topic
+42:17we can provide in the TA sections and also you can ask your PA you can ask your IM
+42:22which in every I mean you have the right to do all those kind of things so join the sections
+42:28properly learn properly it's all up to you so any other queries
+42:35like explaining Python so there is a single yeah I think that is answered
+42:40so anybody has any other queries
+42:42yeah and one more thing you are weekly you are having three sessions try to attend all the
+42:49sessions even though i mean if you're well worse with all the assignment statements all the things
+42:54if you are able to do again i mean just uh join the tutorial session just watch i mean tm
+42:59might be explaining some new topics some new extra things you might be explaining some different
+43:04way of explain i mean solving that problem statement all those kind of things so don't skip
+43:10any classes only three sections in a week right so it will be easy for you to join also and also two
+43:15sessions are on saturday sunday so anyway you guys are free so don't depend upon the recording
+43:20because if you watch the recordings the main problem is that you might feel just like
+43:25boring you might be feel many kind of doubt will be there in your head just like what is this what is there
+43:30how it's like that but if you are attending the live sessions your doubt will be cleared in the right moment
+43:35at the right time each and everything so try to watch the i will
+43:39will try to attend the live sections at each and every point of time so i think everyone's
+43:48query has been untressed so if anybody has any kind of queries or something you can just ask
+43:56and also you assign i sir will the final exam be based on only the closed syllabus
+44:04or let me talk about other things for engagement and just nothing so it will be based upon your account
+44:09so what all things has been there in the academic sessions where i am has been taught
+44:14for the sections it will be based upon that only so we will be tracking just like in each and every
+44:19session what all topic has been covered from your curriculum perspective what all things has been
+44:24covered from what all things we have mentioned your curriculum it will be covered for sure a hundred
+44:28percentage so it will be based upon your topic just like we will be providing you the syllabus we will be
+44:34providing you the lecture ideas for from which lecture each and everything and module weightage and everything
+44:39we will be giving you it will be based upon what he has taught in that class
+44:42nothing out of syllabus questions will be coming your assignment months won't be counted
+44:49all your assignments are basically for your practice only for your evaluations so your assignment
+44:54mark won't be counted yeah your attendance will be definitely counted just like you have to watch
+45:01the live you have to attend the live sessions and if you in case if you are not able to attend any
+45:06kind of live sections you have to watch the end there recording without skipping because if you are skipping
+45:12there is a way just like weightage i mean out of 100 percentage they have to cover around 80
+45:17percentage right 80 or 60 he manju so i need 65 yeah at least you should complete 55 percentage of the
+45:27sessions to get your attendance so attendance is something which is counted you have to be eligible i mean
+45:33some attendance Friday day is there that he much will explain so that you need to i mean
+45:39balance that attendance minimum of 65 percent yeah 65 65 65
+45:48so regarding that DSA we will see i can guarantee you right now because it's not part of your
+45:57curriculum but i will talk with the team but i don't know how much we can able to do that
+46:03anyway i'll raise this concern once so anybody has any other doubts or queries
+46:13takshita if you are asking attendance for this program coordinated session no attendance for this
+46:20particular program coordinated session is not counted apart from that your academic session yes
+46:26it is counted right so hope that answers yeah one more thing just like water sessions are optional
+46:32things you don't want have any kind of attendance so mainly your saturdays and
+46:37sunday session these are the two main sessions which we will be counting attendance
+46:41and also your tutorial section is also optional thing
+46:47uh riko i think you were kieran his attendance has some kind of issues or something
+46:57he man should please look into it yes yeah yeah so i'll just give you a uh
+47:02direct number right uh you can connect connect with adity from my team okay on this number or also
+47:09you can raise a support ticket we'll make sure that it is it is sold in less than 24 hours okay
+47:15although it's just a small information uh attendance gets updated it takes 24 uh 24 hours to get
+47:23updated if there is any issue i have shared uh the number in the chat if you do not get
+47:30any response anything like that just raise a support ticket we'll make sure it is addressed
+47:35within 24 hours okay so can i speak yeah you can speak please i'm not asking the attendance regarding
+47:48the classes like there is an attendance report for the whole course right you can check it in the profile
+47:55at that at that report it's not showing any progress that's what i was asking not the class
+48:00you're asking the overall overall report it's not been updated till now
+48:06i was just asking sure sure i'll check it with the tech team right on this i have noted this
+48:14i have noted this well no okay thanks you i'll check this and i'll get this updated on the
+48:22okay thank you sir oh great domain system i have shown this one
+48:30or whether explain the bridge uh shibin can you please take this question from shiva
+49:00So then we'll be providing in the
+49:14course i guess yeah basically the thing is that we will be providing the space systems also for this course i guess
+49:15yeah yeah i Manchu yeah so you have to be clearing some kind of wages is there for your
+49:22there is an offline examination that you need to clear right at the end of the end of model point
+49:28yeah basically if you see your career just like whether you will be able to land in an a
+49:32course or something i mean if you should take this course of course you will be able to do i mean you
+49:37will be able to land in an a career just like what you have to do you have to put some kind of additional
+49:42effort from you just like don't depends only on this course and go and not do anything
+49:47everything will come from the preparation just like you should be able to prepare just like if one
+49:52topic has been covered you should be able to see why it has been thought and how it has been taught
+49:58what is the purpose of that anyway we'll be i mean within two three hours or something we'll be
+50:02giving you something so you should have i mean do the preparation from your side and everything
+50:08because we'll be covering each and everything it's like a ml deep learning computer vision everything so
+50:13if you focus on any kind of a a role all the questions will come just like if i take any kind of scenario
+50:21they will ask just like this is your data set so you have to predict something so which algorithm
+50:27you will be able to use so whether it is linear regression logist
+50:30regulation random forest decision decision tree all this algorithm out of this thing
+50:34which one will provide you with the matrix just like uh recall value of
+50:38precision so accuracy all those kind of things they will be tested so if you will be able to
+50:44learn properly if you are consistent with the course attending all the live
+50:47sessions asking your all the doubts clearing all your doubts in the
+50:51tutorial in the main sessions and everything i can get new just like you will be able to
+50:55land in a good position.
+50:58Attendance report please sir you will also be getting guidance with severe
+51:05receiving patients so regarding that severe risk
+51:08patience basically right now in the starting of it we're course we won't be providing
+51:14you anything so regarding this thing i need to check with the team i think
+51:18once your course is about to end i think we'll be providing something like this
+51:22but i can guarantee you i have to check with the team then i will
+51:25i will let you know by the next specific connection uh sada if you okay i'm audible
+51:32sada so there is a uh trading policy on your lms right so i request you to please go through that
+51:41right so in case you are asking if this is related to the placement assistance right is what
+51:49you are asking right so uh if if you want to avail the placement assistance
+51:55by massage school so it is uh man there are some criteria and criteria says that
+52:01minimum overall cgpia should be seven 70 percent plus attendance requirement of 65
+52:08percent and above is required like minimum 65 percent attendance plus cgpio of seven
+52:15is required okay so if this you can do it then there will be placement assessment from our side
+52:25There is a proper grading policy on your lMS uploaded. Please you can just check and refer it.
+52:34No Githendra. So everyone is in the one batch. Okay, thank you.
+52:48Saad, as I said, anything related to placement with assistance will be given at the
+52:54towards the end of the program who so ever soon matches the placement assistant criteria
+53:01which is there in the grading policy thank you sir and jellie says okay okay okay
+53:09okay guys uh thank you so much uh i'll launch a feedback poll today i'm very happy that you guys
+53:16that you guys didn't like uh had a good number of questions this is what i expect that you ask
+53:22questions this is what i expect that you should ask question in the uh in the revision
+53:28session in the t a session or in the academic session ask questions and get your queries
+53:34cleared that is very important can you provide one tutorial session and how to solve
+53:39approach shibben if you are there can you just uh so basically in your tutorial sessions uh one tutorial i
+53:47mean your subjective questions will be clear and also for the upcoming tutorial session also we'll align
+53:51the tier properly so he'll be taking the subjective questions from the previous
+53:55session so in the coming section just like for the saturday's and sunday session so he'll
+54:00be focusing just like the saturday subjective question and he'll be solving just like we'll align in
+54:05properly just like he'll be sorting throughout just like from starting to end how you guys
+54:10has to solve like that he'll be sorting and he'll be teaching you so from now onwards we'll be
+54:15following that and also i think for the last tutorial section also your subjective question has been
+54:20answered right
+54:21I mean whether your T has answered all the subjective questions or previous section.
+54:33there no issues uh we can uh
+54:37ask debia once again tomorrow yeah yeah i think yeah debia has been covered all those topics
+54:43anyway i will align her once again so the subjective questions will be properly answered
+54:47and also i will give students idea and everything so she will be covering just like she will be
+54:51she'll be explaining more in detail maybe they record more in detail explanation so i will align
+54:56no issues it will be clear great thanks chabin uh for passing this feedback to dubya uh
+55:04thank you so much guys uh it was a really helpful session i guess for you also right uh you asked
+55:10a lot of question and i'm happy that uh shabin is here from the team and thank you so much
+55:15for giving all the answers and guys there is a feedback poll on your screen so i request
+55:20everyone to fill the feedback that is what some some minimum thing which i asked to ask from
+55:26you guys right in the last session also and this session also every time whenever you get a
+55:31get a feedback something from our end right it can be a poll it can be a it can be a form right
+55:37it can be a pop up anything please do fill it okay because it really helps us to help you better
+55:45that is the minimum thing which i ask thanks youa good night
+55:50And again, a very happy Janmaster me to everyone, everyone who is celebrating a very happy Janmaskimi.
+56:00And uh, great, great thanks, thanks, bye, Ankhosh. Make sure that you fill the feedback poll, guys.
+56:07It's on your screen. I can still see around 30% of people, or 20% of people are still left to attempt.
+56:15Good night, good night, Gaitain. Thank you so much. Hope your queries were answered.
+56:20Great. Achshah says I'm amazed by the question I asked today. Great, we are also amazed to answer you guys.
+56:29Good night, sir. Thanks and goes. Good night. Have a very good night.
+56:37Bye, bye, Aksha. Please take care. Take care of yourself and your family.
+56:46Great. I got everyone's feedback on the feedback poll. That's great.
+56:50Thank you so much. I am ending the poll at the moment.
+57:05Thank you so much. Thank you so much, guys. Very good night and make sure that you join today, tomorrow's session, okay?
+57:13Sharp at 2 p.m. Thank you so much.
+57:20Thank you.
+57:50Thank you.

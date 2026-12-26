@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Study Module 1 &amp; 2 — Visual River Flowchart (Bubbles 1–33)</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #f1f5f9; color: #0f172a; line-height: 1.4; }
+  .topbar { background: linear-gradient(135deg, #1e1b4b, #0369a1); color: #fff; padding: 14px 22px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; }
+  .topbar h1 { margin: 0; font-size: 1.2rem; }
+  .topbar .sub { font-size: 0.8rem; opacity: 0.9; }
+  .actions { display: flex; gap: 8px; flex-wrap: wrap; }
+  .btn { background: rgba(255,255,255,0.16); color: #fff; border: 1px solid rgba(255,255,255,0.3); padding: 6px 12px; border-radius: 8px; font-size: 0.82rem; font-weight: 700; cursor: pointer; text-decoration: none; }
+  .btn.green { background: #22c55e; border-color: #16a34a; color: #052e16; }
+
+  .wrap { max-width: 1320px; margin: 18px auto 48px; padding: 0 16px; }
+  .river-grid { display: grid; grid-template-columns: 1.35fr 1fr; gap: 20px; align-items: start; }
+  @media (max-width: 980px) { .river-grid { grid-template-columns: 1fr; } }
+
+  .river-col { background: linear-gradient(180deg, #eff6ff 0%, #f8fafc 100%); border: 2px solid #bfdbfe; border-radius: 16px; padding: 16px; position: relative; }
+  .river-col.mc-col { background: linear-gradient(180deg, #faf5ff 0%, #f8fafc 100%); border-color: #ddd6fe; }
+  .col-banner { text-align: center; padding: 8px 12px; border-radius: 10px; font-weight: 800; font-size: 0.95rem; margin-bottom: 14px; }
+  .main-banner { background: #1d4ed8; color: #fff; }
+  .mc-banner { background: #7c3aed; color: #fff; }
+
+  .stage-box { background: #fff; border: 1.5px solid #cbd5e1; border-radius: 12px; padding: 12px; box-shadow: 0 3px 10px rgba(15,23,42,0.05); }
+  .stage-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 4px; }
+  .when-pill { font-size: 0.72rem; font-weight: 700; background: #e2e8f0; color: #334155; padding: 2px 8px; border-radius: 999px; }
+  .stage-sub { font-size: 0.78rem; color: #475569; margin-bottom: 8px; }
+
+  .nodes-wrap { display: grid; grid-template-columns: repeat(auto-fill, minmax(215px, 1fr)); gap: 8px; }
+  .node { border: 1.5px solid #e2e8f0; border-left: 5px solid var(--c); border-radius: 9px; padding: 7px 9px; background: #f8fafc; transition: transform 0.12s; }
+  .node:hover { transform: translateY(-1px); background: #fff; }
+  .node.is-done { background: #f0fdf4; border-color: #86efac; }
+  .node-top { display: flex; align-items: flex-start; gap: 7px; }
+  .bub { display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 999px; color: #fff; font-weight: 800; font-size: 0.72rem; flex-shrink: 0; margin-top: 1px; }
+  .n-title { font-size: 0.79rem; font-weight: 700; line-height: 1.25; }
+  .n-foot { display: flex; justify-content: space-between; align-items: center; margin-top: 5px; font-size: 0.7rem; color: #64748b; }
+  .n-links a { color: #4338ca; font-weight: 600; margin-left: 5px; text-decoration: none; }
+  .n-links a:hover { text-decoration: underline; }
+
+  .flow-arrow { display: flex; justify-content: center; color: #3b82f6; margin: 4px 0; }
+  .mc-col .flow-arrow { color: #8b5cf6; }
+
+  .bridge-note { margin: 12px 0; background: #fffbeb; border: 1.5px dashed #f59e0b; border-radius: 10px; padding: 10px 12px; font-size: 0.8rem; color: #78350f; }
+
+  .merge-box { margin-top: 18px; background: linear-gradient(135deg, #065f46, #047857); color: #fff; border-radius: 14px; padding: 16px 20px; text-align: center; box-shadow: 0 6px 20px rgba(5,150,105,0.22); }
+  .merge-box h2 { margin: 0 0 6px; font-size: 1.12rem; }
+  .merge-box p { margin: 0; font-size: 0.86rem; opacity: 0.94; }
+  .merge-arrows { display: flex; justify-content: space-around; margin: 8px 0 -4px; color: #059669; }
+
+  @media print {
+    @page { size: A4 landscape; margin: 8mm; }
+    .actions { display: none; }
+    body { background: #fff; }
+    .bub, .col-banner, .merge-box, .river-col { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  }
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div>
+    <h1>Module 1 &amp; 2 Visual River Flowchart (Session Bubbles 1–33)</h1>
+    <div class="sub">Two parallel curriculum streams flowing into Dec 18 Weak Queue Sweep &amp; Sat Dec 19 Evaluation · Green cards sync automatically with your Practice Arena progress</div>
+  </div>
+  <div class="actions">
+    <button class="btn green" onclick="window.print()">&#128424; Print River Flow</button>
+    <a class="btn" href="./Study_Practice_Arena.html">Practice Arena (1–33)</a>
+    <a class="btn" href="./Study_Dec11_to_Dec19_Timetable.html">Printable Timetable</a>
+    <a class="btn" href="./Study_AIML_Exam_Portal.html">Journal &amp; Notebooks</a>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="river-grid">
+    <!-- MAIN RIVER -->
+    <div class="river-col">
+      <div class="col-banner main-banner">MAIN RIVER: Core Python &rarr; Data Science &rarr; Machine Learning (`AS 1–25`)</div>
+      
+        <div class="stage-box main-stage">
+          <div class="stage-head">
+            <strong>Stage 1 · Python Core</strong>
+            <span class="when-pill">Done (AS 1–5)</span>
+          </div>
+          <div class="stage-sub">Completed foundation</div>
+          <div class="nodes-wrap">
+      <div class="node" data-aids="82506,82507" data-num="1" style="--c:#2563EB;">
+        <div class="node-top">
+          <span class="bub" style="background:#2563EB;">1</span>
+          <span class="n-title">AS 1 - AI Map and Program Overview</span>
+        </div>
+        <div class="n-foot">
+          <span class="n-date">23 Aug, 02:00 PM</span>
+          <span class="n-links">
+            <a href="./Study_AIML_Module_1/02_2026-08-23_Academic_Academic-Session-1-AI-Map-and-Program-Overview/summary.md">summary</a>
+            <a href="./Study_AIML_Module_1/02_2026-08-23_Academic_Academic-Session-1-AI-Map-and-Program-Overview/skill.md">skill</a>
+            <a href="./Study_AIML_Module_1/02_2026-08-23_Academic_Academic-Session-1-AI-Map-and-Program-Overview/links.md">links</a>
+          </span>
+        </div>
+      </div>
+      <div class="node" data-aids="82779,82780" data-num="2" style="--c:#7C3AED;">
+        <div class="node-top">
+          <span class="bub" style="background:#7C3AED;">2</span>
+          <span class="n-title">AS 2 - Python Basics - Variables and Data Types</span>
+        </div>
+        <div class="n-foot">
+          <span class="n-date">2026-08-29</span>
+          <span class="n-links">
+            <a href="./Study_AIML_Module_1/05_2026-08-29_Academic_Academic-Session-2-Python-Basics-Variables-and-Data-Typ/summary.md">summary</a>
+            <a href="./Study_AIML_Module_1/05_2026-08-29_Academic_Academic-Session-2-Python-Basics-Variables-and-Data-Typ/skill.md">skill</a>
+            <a href="./Study_AIML_Module_1/05_2026-08-29_Academic_Academic-Session-2-Python-Basics-Variables-and-Data-Typ/links.md">links</a>
+          </span>
+        </div>
+      </div>
+      <div class="node" data-aids="82826,82827" data-num="3" style="--c:#DB2777;">
+        <div class="node-top">
+          <span class="bub" style="background:#DB2777;">3</span>
+          <span class="n-title">AS 3 - Python Data Types and Type Conversion</span>
+        </div>
+        <div class="n-foot">
+          <span class="n-date">2026-08-30</span>
+          <span class="n-links">
+            <a href="./Study_AIML_Module_1/06_2026-08-30_Academic_Academic-Session-3-Python-Data-Types-and-Type-Conversio/summary.md">summary</a>
+            <a href="./Study_AIML_Module_1/06_2026-08-30_Academic_Academic-Session-3-Python-Data-Types-and-Type-Conversio/skill.md">skill</a>
+            <a href="./Study_AIML_Module_1/06_2026-08-30_Academic_Academic-Session-3-Python-Data-Types-and-Type-Conversio/links.md">links</a>
+          </span>
+        </div>
+      </div>
+      <div class="node" data-aids="83161,83162" data-num="4" style="--c:#DC2626;">
+        <div class="node-top">
+          <span class="bub" style="background:#DC2626;">4</span>
+          <span class="n-title">AS 4 - Python Control Flow - Conditionals and Loops</span>
+        </div>
+        <div class="n-foot">
+          <span class="n-date">2026-09-06</span>
+          <span class="n-links">
+            <a href="./Study_AIML_Module_1/10_2026-09-06_Academic_Academic-Session-4-Python-Control-Flow-Conditionals-and/summary.md">summary</a>
+            <a href="./Study_AIML_Module_1/10_2026-09-06_Academic_Academic-Session-4-Python-Control-Flow-Conditionals-and/skill.md">skill</a>
+            <a href="./Study_AIML_Module_1/10_2026-09-06_Academic_Academic-Session-4-Python-Control-Flow-Conditionals-and/links.md">links</a>
+          </span>
+        </div>
+      </div>
+      <div class="node" data-aids="83361,83362" data-num="5" style="--c:#D97706;">
+        <div class="node-top">
+          <span class="bub" style="background:#D97706;">5</span>
+          <span class="n-title">AS 5 - Python Functions and File Handling</span>
+        </div>
+        <div class="n-foot">
+          <span class="n-date">2026-09-11</span>
+          <span class="n-links">
+            <a href="./Study_AIML_Module_1/13_2026-09-11_Academic_Academic-Session-5-Python-Functions-and-File-Handling/summary.md">summary</a>
+            <a href="./Study_AIML_Module_1/13_2026-09-11_Academic_Academic-Session-5-Python-Functions-and-File-Handling/skill.md">skill</a>
+            <a href="./Study_AIML_Module_1/13_2026-09-11_Academic_Academic-Session-5-Python-Functions-and-File-Handling/links.md">links</a>
+          </span>
+        </div>
+      </div></div>
+        </div>
+            <div class="flow-arrow">
+              <svg width="34" height="28" viewBox="0 0 34 28"><path d="M17 0 L17 22 M9 15 L17 24 L25 15" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+        <div class="stage-box main-stage">
+          <div class="stage-head">
+            <strong>Stage 2 · Stats &amp; Prob</strong>
+            <span class="when-pill">Day 1 Check</span>
+          </div>
+          <div class="stage-sub">Mean/Median/SD, Conditional Prob</div>
+          <div class="nodes-wrap">
+      <div class="node" data-aids="83437,83436" data-num="6" style="--c:#059669;">
+        <div class="node-top">
+          <span class="bub" style="background:#059669;">6</span>
+          <span class="n-title">AS 6 - What is Data Science? Structured Data and Descriptive Statistics</span>
+        </div>
+        <div class="n-foot">
+          <span class="n-date">2026-09-12</span>
+          <span class="n-links">
+            <a href="./Study_AIML_Module_1/14_2026-09-12_Academic_Academic-Session-6-What-is-Data-Science-Structured-Data/summary.md">summary</a>
+            <a href="./Study_AIML_Module_1/14_2026-09-12_Academic_Academic-Session-6-What-is-Data-Science-Structured-Data/skill.md">skill</a>
+            <a href="./Study_AIML_Module_1/14_2026-09-12_Academic_Academic-Session-6-What-is-Data-Science-Structured-Data/links.md">links</a>
+          </span>
+        </div>
+      </div>
+      <div class="node" data-aids="83438,83439" data-num="7" style="--c:#0891B2;">
+        <div class="node-top">
+          <span class="bub" style="background:#0891B2;">7</span>
+          <span class="n-title">AS 7 - Probability Basics for Data Science</span>
+        </div>
+        <div class="n-foot">
+          <span class="n-date">2026-09-13</span>
+          <span class="n-links">
+            <a href="./Study_AIML_Module_1/15_2026-09-13_Academic_Academic-Session-7-Probability-Basics-for-Data-Science/summary.md">summary</a>
+            <a href="./Study_AIML_Module_1/15_2026-09-13_Academic_Academic-Session-7-Probability-Basics-for-Data-Science/skill.md">skill</a>
+            <a href="./Study_AIML_Module_1/15_2026-09-13_Academic_Academic-Session-7-Probability-Basics-for-Data-Science/links.md">links</a>
+          </span>
+        </div>
+      </div></div>
+        </div>
+            <div class="flow-arrow">
+              <svg width="34" height="28" viewBox="0 0 34 28"><path d="M17 0 L17 22 M9 15 L17 24 L25 15" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+        <div class="stage-box main-stage">
+          <div class="stage-head">
+            <strong>Stage 3 · NumPy Arrays</strong>
+            <span class="when-pill">Day 1–2</span>
+          </div>
+          <div class="stage-sub">Shapes, Slicing Views, axis=0/1</div>
+          <div class="nodes-wrap">
+      <div class="node" data-aids="83723,83724" data-num="8" style="--c:#4F46E5;">
+        <div class="node-top">
+          <span class="bub" style="background:#4F46E5;">8</span>
+          <span class="n-title">AS 8 - Introduction to NumPy - Arrays and Operations</span>
+        </div>
+        <div class="n-foot">
+          <span class="n-date">2026-09-19</span>
+          <span class="n-links">
+            <a href="./Study_AIML_Module_1/18_2026-09-19_Academic_Academic-Session-8-Introduction-to-NumPy-Arrays-and-Ope/summary.md">summary</a>
+            <a href="./Study_AIML_Module_1/18_2026-09-19_Academic_Academic-Session-8-Introduction-to-NumPy-Arrays-and-Ope/skill.md">skill</a>
+            <a href="./Study_AIML_Module_1/18_2026-09-19_Academic_Academic-Session-8-Introduction-to-NumPy-Arrays-and-Ope/links.md">links</a>
+          </span>
+        </div>
+      </div>
+      <div class="node" data-aids="84100,84101" data-num="10" style="--c:#BE185D;">
+        <div class="node-top">
+          <span class="bub" style="background:#BE185D;">10</span>
+          <span class="n-title">AS 9 - NumPy for Data Manipulation</span>
+        </div>
+        <div class="n-foot">
+          <span class="n-date">2026-09-26</span>
+          <span class="n-links">
+            <a href="./Study_AIML_Module_1/22_2026-09-26_Academic_Academic-Session-9-NumPy-for-Data-Manipulation/summary.md">summary</a>
+            <a href="./Study_AIML_Module_1/22_2026-09-26_Academic_Academic-Session-9-NumPy-for-Data-Manipulation/skill.md">skill</a>
+            <a href="./Study_AIML_Module_1/22_2026-09-26_Academic_Academic-Session-9-NumPy-for-Data-Manipulation/links.md">links</a>
+          </span>
+        </div>
+      </div></div>
+        </div>
+            <div class="flow-arrow">
+              <svg width="34" height="28" viewBox="0 0 34 28"><path d="M17 0 L17 22 M9 15 L17 24 L25 15" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+        <div class="stage-box main-stage">
+          <div class="stage-head">
+            <strong>Stage 4 · Pandas &amp; Viz</strong>
+            <span class="when-pill">Day 2–3</span>
+          </div>
+          <div class="stage-sub">loc vs iloc, Filtering, Cleaning, Plots, EDA</div>
+          <div class="nodes-wrap">
+      <div class="node" data-aids="84112,84114" data-num="11" style="--c:#B91C1C;">
+        <div class="node-top">
+          <span class="bub" style="background:#B91C1C;">11</span>
+          <span class="n-title">AS 10 - Introduction to Pandas - Data Frames and Series</span>
+        </div>
+        <div class="n-foot">
+          <span class="n-date">2026-09-27</span>
+          <span class="n-links">
+            <a href="./Study_AIML_Module_1/23_2026-09-27_Academic_Academic-Session-10-Introduction-to-Pandas-Data-Frames/summary.md">summary</a>
+            <a href="./Study_AIML_Module_1/23_2026-09-27_Academic_Academic-Session-10-Introduction-to-Pandas-Data-Frames/skill.md">skill</a>
+            <a href="./Study_AIML_Module_1/23_2026-09-27_Academic_Academic-Session-10-Introduction-to-Pandas-Data-Frames/links.md">links</a>
+          </span>
+        </div>
+      </div>
+      <div class="node" data-aids="84435,84436" data-num="13" style="--c:#047857;">
+        <div class="node-top">
+          <span class="bub" style="background:#047857;">13</span>
+          <span class="n-title">AS 11 - Data Cleaning with Pandas</span>
+        </div>
+        <div class="n-foot">
+          <span class="n-date">2026-10-04</span>
+          <span class="n-links">
+            <a href="./Study_AIML_Module_1/27_2026-10-04_Academic_Academic-Session-11-Data-Cleaning-with-Pandas/summary.md">summary</a>
+            <a href="./Study_AIML_Module_1/27_2026-10-04_Academic_Academic-Session-11-Data-Cleaning-with-Pandas/skill.md">skill</a>
+            <a href="./Study_AIML_Module_1/27_2026-10-04_Academic_Academic-Session-11-Data-Cleaning-with-Pandas/links.md">links</a>
+          </span>
+        </div>
+      </div>
+      <div class="node" data-aids="84744,84745" data-num="14" style="--c:#0E7490;">
+        <div class="node-top">
+          <span class="bub" style="background:#0E7490;">14</span>
+          <span class="n-title">AS 12 - Data Exploration with Pandas</span>
+        </div>
+        <div class="n-foot">
+          <span class="n-date">2026-10-10</span>
+          <span class="n-links">
+            <a href="./Study_AIML_Module_1/30_2026-10-10_Academic_Academic-Session-12-Data-Exploration-with-Pandas/summary.md">summary</a>
+            <a href="./Study_AIML_Module_1/30_2026-10-10_Academic_Academic-Session-12-Data-Exploration-with-Pandas/skill.md">skill</a>
+            <a href="./Study_AIML_Module_1/30_2026-10-10_Academic_Academic-Session-12-Data-Exploration-with-Pandas/links.md">links</a>
+          </span>
+        </div>
+      </div>
+      <div class="node" data-aids="84785,84786" data-num="15" style="--c:#1D4ED8;">
+        <div class="node-top">
+          <span class="bub" style="background:#1D4ED8;">15</span>
+          <span class="n-title">AS 13 - Data Visualisation with Matplotlib</span>
+        </div>
+        <div class="n-foot">
+          <span class="n-date">2026-10-11</span>
+          <span class="n-links">
+            <a href="./Study_AIML_Module_1/31_2026-10-11_Academic_Academic-Session-13-Data-Visualisation-with-Matplotlib/summary.md">summary</a>
+            <a href="./Study_AIML_Module_1/31_2026-10-11_Academic_Academic-Session-13-Data-Visualisation-with-Matplotlib/skill.md">skill</a>
+            <a href="./Study_AIML_Module_1/31_2026-10-11_Academic_Academic-Session-13-Data-Visualisation-with-Matplotlib/links.md">links</a>
+          </span>
+        </div>
+      </div>
+      <div class="node" data-aids="85126,85127" data-num="16" style="--c:#6D28D9;">
+        <div class="node-top">
+          <span class="bub" style="background:#6D28D9;">16</span>
+          <span class="n-title">AS 14 - Exploring a Real Dataset End-to-End</span>
+        </div>
+        <div class="n-foot">
+          <span class="n-date">2026-10-17</span>
+          <span class="n-links">
+            <a href="./Study_AIML_Module_1/34_2026-10-17_Academic_Academic-Session-14-Exploring-a-Real-Dataset-End-to-End/summary.md">summary</a>
+            <a href="./Study_AIML_Module_1/34_2026-10-17_Academic_Academic-Session-14-Exploring-a-Real-Dataset-End-to-End/skill.md">skill</a>
+            <a href="./Study_AIML_Module_1/34_2026-10-17_Academic_Academic-Session-14-Exploring-a-Real-Dataset-End-to-End/links.md">links</a>
+          </span>
+        </div>
+      </div></div>
+        </div>
+            <div class="flow-arrow">
+              <svg width="34" height="28" viewBox="0 0 34 28"><path d="M17 0 L17 22 M9 15 L17 24 L25 15" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+        <div class="stage-box main-stage">
+          <div class="stage-head">
+            <strong>Stage 5 · ML &amp; Regression</strong>
+            <span class="when-pill">Day 3–4</span>
+          </div>
+          <div class="stage-sub">Leakage Split, SimpleImputer, OLS, MAE/MSE/R²</div>
+          <div class="nodes-wrap">
+      <div class="node" data-aids="85172,85173" data-num="17" style="--c:#C026D3;">
+        <div class="node-top">
+          <span class="bub" style="background:#C026D3;">17</span>
+          <span class="n-title">AS 15 - What is Machine Learning? Supervised vs Unsupervised Learning</span>
+        </div>
+        <div class="n-foot">
+          <span class="n-date">2026-10-18</span>
+          <span class="n-links">
+            <a href="./Study_AIML_Module_1/35_2026-10-18_Academic_Academic-Session-15-What-is-Machine-Learning-Supervised/summary.md">summary</a>
+            <a href="./Study_AIML_Module_1/35_2026-10-18_Academic_Academic-Session-15-What-is-Machine-Learning-Supervised/skill.md">skill</a>
+            <a href="./Study_AIML_Module_1/35_2026-10-18_Academic_Academic-Session-15-What-is-Machine-Learning-Supervised/links.md">links</a>
+          </span>
+        </div>
+      </div>
+      <div class="node" data-aids="85346,85347" data-num="18" style="--c:#E11D48;">
+        <div class="node-top">
+          <span class="bub" style="background:#E11D48;">18</span>
+          <span class="n-title">AS 16 - Data Preprocessing and Feature Preparation</span>
+        </div>
+        <div class="n-foot">
+          <span class="n-date">2026-10-24</span>
+          <span class="n-links">
+            <a href="./Study_AIML_Module_2/02_2026-10-24_Academic_Academic-Session-16-Data-Preprocessing-and-Feature-Prep/summary.md">summary</a>
+            <a href="./Study_AIML_Module_2/02_2026-10-24_Academic_Academic-Session-16-Data-Preprocessing-and-Feature-Prep/skill.md">skill</a>
+            <a href="./Study_AIML_Module_2/02_2026-10-24_Academic_Academic-Session-16-Data-Preprocessing-and-Feature-Prep/links.md">links</a>
+          </span>
+        </div>
+      </div>
+      <div class="node" data-aids="85380,85381" data-num="19" style="--c:#EA580C;">
+        <div class="node-top">
+          <span class="bub" style="background:#EA580C;">19</span>
+          <span class="n-title">AS 17 - Linear Regression - Concepts and Hands-On</span>
+        </div>
+        <div class="n-foot">
+          <span class="n-date">2026-10-25</span>
+          <span class="n-links">
+            <a href="./Study_AIML_Module_2/03_2026-10-25_Academic_Academic-Session-17-Linear-Regression-Concepts-and-Hand/summary.md">summary</a>
+            <a href="./Study_AIML_Module_2/03_2026-10-25_Academic_Academic-Session-17-Linear-Regression-Concepts-and-Hand/skill.md">skill</a>
+            <a href="./Study_AIML_Module_2/03_2026-10-25_Academic_Academic-Session-17-Linear-Regression-Concepts-and-Hand/links.md">links</a>
+          </span>
+        </div>
+      </div>
+      <div class="node" data-aids="85685,85686" data-num="20" style="--c:#65A30D;">
+        <div class="node-top">
+          <span class="bub" style="background:#65A30D;">20</span>
+          <span class="n-title">AS 18 - Evaluating Regression Models</span>
+        </div>
+        <div class="n-foot">
+          <span class="n-date">2026-10-31</span>
+          <span class="n-links">
+            <a href="./Study_AIML_Module_2/05_2026-10-31_Academic_Academic-Session-18-Evaluating-Regression-Models/summary.md">summary</a>
+            <a href="./Study_AIML_Module_2/05_2026-10-31_Academic_Academic-Session-18-Evaluating-Regression-Models/skill.md">skill</a>
+            <a href="./Study_AIML_Module_2/05_2026-10-31_Academic_Academic-Session-18-Evaluating-Regression-Models/links.md">links</a>
+          </span>
+        </div>
+      </div></div>
+        </div>
+            <div class="flow-arrow">
+              <svg width="34" height="28" viewBox="0 0 34 28"><path d="M17 0 L17 22 M9 15 L17 24 L25 15" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+        <div class="stage-box main-stage">
+          <div class="stage-head">
+            <strong>Stage 6 · Classification &amp; Trees</strong>
+            <span class="when-pill">Day 5–6</span>
+          </div>
+          <div class="stage-sub">Sigmoid, Decision Trees, Random Forests, Precision/Recall/F1 + Coding</div>
+          <div class="nodes-wrap">
+      <div class="node" data-aids="85663,85664" data-num="21" style="--c:#0D9488;">
+        <div class="node-top">
+          <span class="bub" style="background:#0D9488;">21</span>
+          <span class="n-title">AS 19 - Logistic Regression for Classification</span>
+        </div>
+        <div class="n-foot">
+          <span class="n-date">2026-11-01</span>
+          <span class="n-links">
+            <a href="./Study_AIML_Module_2/06_2026-11-01_Academic_Academic-Session-19-Logistic-Regression-for-Classificat/summary.md">summary</a>
+            <a href="./Study_AIML_Module_2/06_2026-11-01_Academic_Academic-Session-19-Logistic-Regression-for-Classificat/skill.md">skill</a>
+            <a href="./Study_AIML_Module_2/06_2026-11-01_Academic_Academic-Session-19-Logistic-Regression-for-Classificat/links.md">links</a>
+          </span>
+        </div>
+      </div>
+      <div class="node" data-aids="86005,86006" data-num="23" style="--c:#4338CA;">
+        <div class="node-top">
+          <span class="bub" style="background:#4338CA;">23</span>
+          <span class="n-title">AS 20 - Decision Trees - How They Work and When to Use Them</span>
+        </div>
+        <div class="n-foot">
+          <span class="n-date">2026-11-07</span>
+          <span class="n-links">
+            <a href="./Study_AIML_Module_2/10_2026-11-07_Academic_Academic-Session-20-Decision-Trees-How-They-Work-and-Wh/summary.md">summary</a>
+            <a href="./Study_AIML_Module_2/10_2026-11-07_Academic_Academic-Session-20-Decision-Trees-How-They-Work-and-Wh/skill.md">skill</a>
+            <a href="./Study_AIML_Module_2/10_2026-11-07_Academic_Academic-Session-20-Decision-Trees-How-They-Work-and-Wh/links.md">links</a>
+          </span>
+        </div>
+      </div>
+      <div class="node" data-aids="86138,86139" data-num="25" style="--c:#9F1239;">
+        <div class="node-top">
+          <span class="bub" style="background:#9F1239;">25</span>
+          <span class="n-title">AS 21 - Random Forests - Stronger Predictions Using Many Trees</span>
+        </div>
+        <div class="n-foot">
+          <span class="n-date">2026-11-14</span>
+          <span class="n-links">
+            <a href="./Study_AIML_Module_2/14_2026-11-14_Academic_Academic-Session-21-Random-Forests-Stronger-Predictions/summary.md">summary</a>
+            <a href="./Study_AIML_Module_2/14_2026-11-14_Academic_Academic-Session-21-Random-Forests-Stronger-Predictions/skill.md">skill</a>
+            <a href="./Study_AIML_Module_2/14_2026-11-14_Academic_Academic-Session-21-Random-Forests-Stronger-Predictions/links.md">links</a>
+          </span>
+        </div>
+      </div>
+      <div class="node" data-aids="86173,86174,86175" data-num="26" style="--c:#C2410C;">
+        <div class="node-top">
+          <span class="bub" style="background:#C2410C;">26</span>
+          <span class="n-title">AS 22 - Classification Metrics and Model Comparison</span>
+        </div>
+        <div class="n-foot">
+          <span class="n-date">2026-11-15</span>
+          <span class="n-links">
+            <a href="./Study_AIML_Module_2/15_2026-11-15_Academic_Academic-Session-22-Classification-Metrics-and-Model-Co/summary.md">summary</a>
+            <a href="./Study_AIML_Module_2/15_2026-11-15_Academic_Academic-Session-22-Classification-Metrics-and-Model-Co/skill.md">skill</a>
+            <a href="./Study_AIML_Module_2/15_2026-11-15_Academic_Academic-Session-22-Classification-Metrics-and-Model-Co/links.md">links</a>
+          </span>
+        </div>
+      </div></div>
+        </div>
+            <div class="flow-arrow">
+              <svg width="34" height="28" viewBox="0 0 34 28"><path d="M17 0 L17 22 M9 15 L17 24 L25 15" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+        <div class="stage-box main-stage">
+          <div class="stage-head">
+            <strong>Stage 7 · Unsupervised &amp; Pipelines</strong>
+            <span class="when-pill">Day 6</span>
+          </div>
+          <div class="stage-sub">K-Means, PCA, ColumnTransformer Pipeline, Wrap-up</div>
+          <div class="nodes-wrap">
+      <div class="node" data-aids="86591,86592" data-num="28" style="--c:#0F766E;">
+        <div class="node-top">
+          <span class="bub" style="background:#0F766E;">28</span>
+          <span class="n-title">AS 23 - Unsupervised Learning - Clustering and Dimensionality Reduction</span>
+        </div>
+        <div class="n-foot">
+          <span class="n-date">2026-11-22</span>
+          <span class="n-links">
+            <a href="./Study_AIML_Module_2/19_2026-11-22_Academic_Academic-Session-23-Unsupervised-Learning-Clustering-an/summary.md">summary</a>
+            <a href="./Study_AIML_Module_2/19_2026-11-22_Academic_Academic-Session-23-Unsupervised-Learning-Clustering-an/skill.md">skill</a>
+            <a href="./Study_AIML_Module_2/19_2026-11-22_Academic_Academic-Session-23-Unsupervised-Learning-Clustering-an/links.md">links</a>
+          </span>
+        </div>
+      </div>
+      <div class="node" data-aids="87011,87012" data-num="31" style="--c:#86198F;">
+        <div class="node-top">
+          <span class="bub" style="background:#86198F;">31</span>
+          <span class="n-title">AS 24 - Building a Complete ML Pipeline</span>
+        </div>
+        <div class="n-foot">
+          <span class="n-date">2026-11-29</span>
+          <span class="n-links">
+            <a href="./Study_AIML_Module_2/24_2026-11-29_Academic_Academic-Session-24-Building-a-Complete-ML-Pipeline/summary.md">summary</a>
+            <a href="./Study_AIML_Module_2/24_2026-11-29_Academic_Academic-Session-24-Building-a-Complete-ML-Pipeline/skill.md">skill</a>
+            <a href="./Study_AIML_Module_2/24_2026-11-29_Academic_Academic-Session-24-Building-a-Complete-ML-Pipeline/links.md">links</a>
+          </span>
+        </div>
+      </div>
+      <div class="node" data-aids="87611,87612" data-num="33" style="--c:#15803D;">
+        <div class="node-top">
+          <span class="bub" style="background:#15803D;">33</span>
+          <span class="n-title">AS 25 - Module Wrap-up: Hands-On Predictive Modelling Practice</span>
+        </div>
+        <div class="n-foot">
+          <span class="n-date">2026-12-05</span>
+          <span class="n-links">
+            <a href="./Study_AIML_Module_2/28_2026-12-05_Academic_Academic-Session-25-Module-Wrap-up-Hands-On-Predictive/summary.md">summary</a>
+            <a href="./Study_AIML_Module_2/28_2026-12-05_Academic_Academic-Session-25-Module-Wrap-up-Hands-On-Predictive/skill.md">skill</a>
+            <a href="./Study_AIML_Module_2/28_2026-12-05_Academic_Academic-Session-25-Module-Wrap-up-Hands-On-Predictive/links.md">links</a>
+          </span>
+        </div>
+      </div></div>
+        </div>
+    </div>
+
+    <!-- TRIBUTARY RIVER -->
+    <div class="river-col mc-col">
+      <div class="col-banner mc-banner">PARALLEL STREAM: AV, Sensors, ROS &amp; Navigation (`MC 1–4 + Rev 1–4`)</div>
+      <div class="bridge-note">
+        <strong>Flow Rule:</strong> Pause this entire right-hand stream until Stage 5–7 (ML) is done, then run Pairs 1–4 sequentially on <strong>Dec 17–18</strong> via <code>summary.md</code> + <code>skill.md</code> + Arena.<br/>
+        <strong>Conceptual Bridge:</strong> Stage 5 (<code>Leakage Split + Sigmoid</code>) flows straight into <strong>Bubble 12 (MC 2: ReLU/Tanh/Outliers)</strong>!
+      </div>
+      
+        <div class="stage-box mc-stage">
+          <div class="stage-head">
+            <strong>Pair 1 · AV Stack &amp; AMRs</strong>
+            <span class="when-pill">Day 7 Morning</span>
+          </div>
+          <div class="stage-sub">MC 1 (SAE L0–L5) -&gt; Rev 1 (Diff Drive, Blind Spots)</div>
+          <div class="nodes-wrap">
+      <div class="node" data-aids="83789,83790" data-num="9" style="--c:#9333EA;">
+        <div class="node-top">
+          <span class="bub" style="background:#9333EA;">9</span>
+          <span class="n-title">MC 1 : Introduction to Autonomous Vehicles</span>
+        </div>
+        <div class="n-foot">
+          <span class="n-date">2026-09-20</span>
+          <span class="n-links">
+            <a href="./Study_AIML_Module_1/19_2026-09-20_Masterclass_Masterclass-1-Introduction-to-Autonomous-Vehicles/summary.md">summary</a>
+            <a href="./Study_AIML_Module_1/19_2026-09-20_Masterclass_Masterclass-1-Introduction-to-Autonomous-Vehicles/skill.md">skill</a>
+            <a href="./Study_AIML_Module_1/19_2026-09-20_Masterclass_Masterclass-1-Introduction-to-Autonomous-Vehicles/links.md">links</a>
+          </span>
+        </div>
+      </div>
+      <div class="node" data-aids="86004,86003" data-num="22" style="--c:#0284C7;">
+        <div class="node-top">
+          <span class="bub" style="background:#0284C7;">22</span>
+          <span class="n-title">Rev: Introduction to Autonomous Vehicles</span>
+        </div>
+        <div class="n-foot">
+          <span class="n-date">2026-11-06</span>
+          <span class="n-links">
+            <a href="./Study_AIML_Module_2/09_2026-11-06_Revisiting-Masterclass_Revisiting-Introduction-to-Autonomous-Vehicles/summary.md">summary</a>
+            <a href="./Study_AIML_Module_2/09_2026-11-06_Revisiting-Masterclass_Revisiting-Introduction-to-Autonomous-Vehicles/skill.md">skill</a>
+            <a href="./Study_AIML_Module_2/09_2026-11-06_Revisiting-Masterclass_Revisiting-Introduction-to-Autonomous-Vehicles/links.md">links</a>
+          </span>
+        </div>
+      </div></div>
+        </div>
+            <div class="flow-arrow">
+              <svg width="34" height="28" viewBox="0 0 34 28"><path d="M17 0 L17 22 M9 15 L17 24 L25 15" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+        <div class="stage-box mc-stage">
+          <div class="stage-head">
+            <strong>Pair 2 · Sensors, Activations &amp; Nav2</strong>
+            <span class="when-pill">Day 7 Noon</span>
+          </div>
+          <div class="stage-sub">MC 2 (ReLU/Sigmoid/Leakage bridge!) -&gt; Rev 2 (BLDC, Hall, Nav2)</div>
+          <div class="nodes-wrap">
+      <div class="node" data-aids="84373,84374" data-num="12" style="--c:#B45309;">
+        <div class="node-top">
+          <span class="bub" style="background:#B45309;">12</span>
+          <span class="n-title">MC 2: Sensors and Activation</span>
+        </div>
+        <div class="n-foot">
+          <span class="n-date">2026-10-03</span>
+          <span class="n-links">
+            <a href="./Study_AIML_Module_1/25_2026-10-03_Masterclass_Masterclass-2-Sensors-and-Activation/summary.md">summary</a>
+            <a href="./Study_AIML_Module_1/25_2026-10-03_Masterclass_Masterclass-2-Sensors-and-Activation/skill.md">skill</a>
+            <a href="./Study_AIML_Module_1/25_2026-10-03_Masterclass_Masterclass-2-Sensors-and-Activation/links.md">links</a>
+          </span>
+        </div>
+      </div>
+      <div class="node" data-aids="86100,86101" data-num="24" style="--c:#A21CAF;">
+        <div class="node-top">
+          <span class="bub" style="background:#A21CAF;">24</span>
+          <span class="n-title">Rev: Sensors and Activation</span>
+        </div>
+        <div class="n-foot">
+          <span class="n-date">2026-11-13</span>
+          <span class="n-links">
+            <a href="./Study_AIML_Module_2/13_2026-11-13_Revisiting-Masterclass_Revisiting-Masterclass-Sensors-and-Activation/summary.md">summary</a>
+            <a href="./Study_AIML_Module_2/13_2026-11-13_Revisiting-Masterclass_Revisiting-Masterclass-Sensors-and-Activation/skill.md">skill</a>
+            <a href="./Study_AIML_Module_2/13_2026-11-13_Revisiting-Masterclass_Revisiting-Masterclass-Sensors-and-Activation/links.md">links</a>
+          </span>
+        </div>
+      </div></div>
+        </div>
+            <div class="flow-arrow">
+              <svg width="34" height="28" viewBox="0 0 34 28"><path d="M17 0 L17 22 M9 15 L17 24 L25 15" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+        <div class="stage-box mc-stage">
+          <div class="stage-head">
+            <strong>Pair 3 · ROS 1 &amp; ROS 2</strong>
+            <span class="when-pill">Day 7 Evening</span>
+          </div>
+          <div class="stage-sub">MC 3 (catkin_make, Master) -&gt; Rev 3 (rclpy, ros2 topic hz)</div>
+          <div class="nodes-wrap">
+      <div class="node" data-aids="86544,86545" data-num="27" style="--c:#4D7C0F;">
+        <div class="node-top">
+          <span class="bub" style="background:#4D7C0F;">27</span>
+          <span class="n-title">MC 3: Introduction to ROS</span>
+        </div>
+        <div class="n-foot">
+          <span class="n-date">2026-11-21</span>
+          <span class="n-links">
+            <a href="./Study_AIML_Module_2/18_2026-11-21_Masterclass_Masterclass-3-Introduction-to-ROS/summary.md">summary</a>
+            <a href="./Study_AIML_Module_2/18_2026-11-21_Masterclass_Masterclass-3-Introduction-to-ROS/skill.md">skill</a>
+            <a href="./Study_AIML_Module_2/18_2026-11-21_Masterclass_Masterclass-3-Introduction-to-ROS/links.md">links</a>
+          </span>
+        </div>
+      </div>
+      <div class="node" data-aids="86894,86895" data-num="29" style="--c:#0369A1;">
+        <div class="node-top">
+          <span class="bub" style="background:#0369A1;">29</span>
+          <span class="n-title">Rev: Introduction to ROS</span>
+        </div>
+        <div class="n-foot">
+          <span class="n-date">2026-11-27</span>
+          <span class="n-links">
+            <a href="./Study_AIML_Module_2/22_2026-11-27_Revisiting-Masterclass_Revisiting-Masterclass-Introduction-to-ROS/summary.md">summary</a>
+            <a href="./Study_AIML_Module_2/22_2026-11-27_Revisiting-Masterclass_Revisiting-Masterclass-Introduction-to-ROS/skill.md">skill</a>
+            <a href="./Study_AIML_Module_2/22_2026-11-27_Revisiting-Masterclass_Revisiting-Masterclass-Introduction-to-ROS/links.md">links</a>
+          </span>
+        </div>
+      </div></div>
+        </div>
+            <div class="flow-arrow">
+              <svg width="34" height="28" viewBox="0 0 34 28"><path d="M17 0 L17 22 M9 15 L17 24 L25 15" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+        <div class="stage-box mc-stage">
+          <div class="stage-head">
+            <strong>Pair 4 · Navigation &amp; Control</strong>
+            <span class="when-pill">Day 8 Morning</span>
+          </div>
+          <div class="stage-sub">MC 4 (SLAM, A*, UKF 2n+1, MPC) -&gt; Rev 4 (ToF c*t/2, Kinematics)</div>
+          <div class="nodes-wrap">
+      <div class="node" data-aids="86959,86960" data-num="30" style="--c:#3730A3;">
+        <div class="node-top">
+          <span class="bub" style="background:#3730A3;">30</span>
+          <span class="n-title">MC 4: Autonomous Navigation Technologies</span>
+        </div>
+        <div class="n-foot">
+          <span class="n-date">2026-11-28</span>
+          <span class="n-links">
+            <a href="./Study_AIML_Module_2/23_2026-11-28_Masterclass_Masterclass-4-Autonomous-Navigation-Technologies/summary.md">summary</a>
+            <a href="./Study_AIML_Module_2/23_2026-11-28_Masterclass_Masterclass-4-Autonomous-Navigation-Technologies/skill.md">skill</a>
+            <a href="./Study_AIML_Module_2/23_2026-11-28_Masterclass_Masterclass-4-Autonomous-Navigation-Technologies/links.md">links</a>
+          </span>
+        </div>
+      </div>
+      <div class="node" data-aids="87407,87408" data-num="32" style="--c:#991B1B;">
+        <div class="node-top">
+          <span class="bub" style="background:#991B1B;">32</span>
+          <span class="n-title">Rev: Autonomous Navigation Technologies</span>
+        </div>
+        <div class="n-foot">
+          <span class="n-date">2026-12-04</span>
+          <span class="n-links">
+            <a href="./Study_AIML_Module_2/27_2026-12-04_Revisiting-Masterclass_Revisiting-Masterclass-Autonomous-Navigation-Technologi/summary.md">summary</a>
+            <a href="./Study_AIML_Module_2/27_2026-12-04_Revisiting-Masterclass_Revisiting-Masterclass-Autonomous-Navigation-Technologi/skill.md">skill</a>
+            <a href="./Study_AIML_Module_2/27_2026-12-04_Revisiting-Masterclass_Revisiting-Masterclass-Autonomous-Navigation-Technologi/links.md">links</a>
+          </span>
+        </div>
+      </div></div>
+        </div>
+    </div>
+  </div>
+
+  <div class="merge-arrows">
+    <svg width="42" height="30" viewBox="0 0 42 30"><path d="M21 0 L21 24 M11 16 L21 26 L31 16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/></svg>
+    <svg width="42" height="30" viewBox="0 0 42 30"><path d="M21 0 L21 24 M11 16 L21 26 L31 16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/></svg>
+  </div>
+
+  <div class="merge-box">
+    <h2>CONVERGENCE: Fri Dec 18 Weak Queue Sweep &rarr; Sat Dec 19 Evaluation (12:00–8:00 PM · 90 Mins)</h2>
+    <p>Clear missed questions in <strong>Study_Practice_Arena.html</strong> · Prepare 2-page Handwritten Formula Sheet (camera-visible) · <strong>25% Weightage · No Negative Marking (Attempt Every Question)</strong></p>
+  </div>
+</div>
+
+<script>
+try {
+  const st = JSON.parse(localStorage.getItem('Study_practice_arena_v1') || '{}');
+  const best = st.best || {};
+  const subj = st.subjStatus || {};
+  document.querySelectorAll('.node').forEach(el => {
+    const aids = (el.dataset.aids || '').split(',').filter(Boolean);
+    if (aids.length && aids.some(id => best[id] || subj[id] === 'done')) {
+      el.classList.add('is-done');
+    }
+  });
+} catch (e) {}
+</script>
+</body>
+</html>

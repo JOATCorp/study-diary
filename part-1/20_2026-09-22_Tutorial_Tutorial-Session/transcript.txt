@@ -1,0 +1,588 @@
+0:00All right. Hello, everyone.
+0:30evening i hope i'm audible please confirm in the chat box am i audible yes all right great how are you guys
+0:40doing how's your day going good great good good what about others how's it going great
+1:00that's great good to know all right guys so in today's session we will be discussing about last
+1:06week's tutorials and whatever queries you're having will be discussing on all the things so let me just
+1:13give you an idea what exactly we'll be discussing i do understand that chale will be discussing on
+1:18that as well so in today's tutorial session we will be discussing about two things which is nampai
+1:25which is covered in your last saturday session and second one is regarding
+1:30autonomous vehicles we'll be discussing about both the things first half now let's discuss about
+1:35numpai and the second half now we'll be discussing about autonomous vehicles i know many people are
+1:40loaded with all the questions and all so we'll be discussing all the things in detail so no need to
+1:46worry we'll have a good time and we'll discuss a lot many things and we'll make sure that you guys
+1:52have a better understanding on what exactly happened in the previous lectures all right so can we
+1:58start yes everyone can we start yes can we start yes can we start all right great so starting
+2:09with nampai can you tell me what is nampai according to you yes i'm being great angush thank
+2:16you thank you for asking hope all of you have joined the session all right what is nampai very good
+2:26absolutely correct that nampai is numerical python that's in full form but i'm asking
+2:32what exactly is nampi numerical python is the full form but exactly what's nampai good githendra
+2:40indra good swasti good it's basically a python library am i right so there are many libraries
+2:49in python what is the major use of this particular library can anyone tell me that
+2:56what is the use of this particular library definitely whenever we have to work with numbers
+3:04especially when we have to work with numbers this particular thing will be very helpful am i right
+3:10yes all right before starting with nampai guys let's have a we have a small announcement
+3:19so just give me a moment uh yes chandram molly you may please come on to the mic
+3:26i've given you the mic access as well yeah first for students i do know that we have
+3:39all overwhelmed with the previous session on maybe but uh let's be clear onto the session so whatever
+3:47session we have seen on master class so i know that so we can't able to understand what is going on with
+3:53all the topics and then it is actually too much to digest at a time so i have to i have
+4:00to mention two points over here the first point yes it is not beginner friendly so we noticed
+4:06noticed you are reviews as well as the feedback which we collected through the feedback form so
+4:12we are taking necessary steps so i think you have by this time you have checked out your
+4:18assignments so which are drastically decrease the complexity so then which is actually set to
+4:23uh learn increase the learning's perspective and then the second point is
+4:30in this case i have to admit the so whatever the concepts which you have seen on the master
+4:35class the piece the upper limit in this case so we have to attain to such an extent that we
+4:41could able to understand all those topics okay so i'll be clear on to this so that is not a
+4:47pepler friendly but eventually we have to attain to such a level that we can understand we can
+4:52understand we can able to understand all those topics okay having said that so we'll
+4:56will be helping you out along the path okay so for today's session so as ma'am
+5:03so we'll be getting an overview onto nampi as well as av technology so in this case uh the av
+5:09discussion will be a simple to digest so we can understand what is going on so as it is a beginner
+5:14a detection session of pav so i believe that it is much more easy to understand if you have
+5:19any questions regarding tv you can ask in the session
+5:22itself okay can you get a yes i don't know
+5:26okay so by addressing this oh yes oh so yeah so in this case that is a major issue
+5:46we got we got we got to see in many feedbacks so that is why i've i thought to address this
+5:51what is it once okay so if you are good to go you can continue with the session
+6:02thank you so much then i believe that we are good to go and start the session
+6:05yeah over to you amma great adding to that point one more thing i just want to mention to all the
+6:12students that one thing will make sure guys that whatever the feedback you have mentioned
+6:17that everything will be taken into consideration so in their previous session
+6:21we have seen few topics that maybe you felt that's on a very higher level but we'll make
+6:27sure that the basics and all will be covered and in the tutorials and in the classes as well i'll be just
+6:34explaining you all the things as well and also from your end also try to put some more efforts to understand
+6:39as they are you know iM sessions so you also have to do some groundwork from your end but definitely
+6:46the levels and all will be again considered by from your feedback as well and they'll check
+6:51they'll definitely the team is working on it from the next sessions they'll definitely do the
+6:55necessary steps and for today whatever has been happened from the last week we'll be once again
+7:01discussing about those things and i'll make sure that you'll be having a better idea what exactly
+7:07we have discussed in the previous sundays class so do not get stressed out because of that
+7:11session and all the feedback has been noted we'll definitely make sure that that session
+7:17will again be explained in tutorial sessions as well
+7:21and please do some groundwork from your end as well to understand autonomous vehicles
+7:24in a better way all right great then starting with python with numpy let's discuss about
+7:34numpy a bit so yes it's a numerical python it's a python library that helps with working on
+7:40numbers right whenever see you might have a question that okay to work with numbers do we
+7:46really need python or what exactly you might have n number of questions
+7:51but the usage of numpy is not only at this point guys even when you go to machine learning
+7:56when you go to deep learning when you go to advanced topics in generative AI all those concepts
+8:01always whenever we are talking about an algorithm algorithm always lies with numbers so lot many commands
+8:08are there in numpy which actually helps in understanding those things as well all right so there are
+8:15few things especially that we have to understand from numpy so those things i'll be addressing
+8:20today initially talking about numpai so what is the nampi's object you might have already
+8:27heard about it what is nampai's object tell me everyone what is nampi's object
+8:33no it's not npi's no it is array array you might have heard about this right nampi's object
+8:45but majority i got the answer as np what is np np is kind of nickname
+8:49So let's say we have these huge names, Wiley 2 always address with that huge name.
+8:54Imagine my name also is Divya Sri Roy. Everyone may not call me with my full name.
+8:59Maybe people will call me Divya in shortcut, right? Similarly, Nampai will not call Nampai each and every time.
+9:05Instead, we'll call with Np. So that is exactly why this NP name came. You don't have to call with
+9:11Np only but that's the standard format everyone will talk. All right? So now Nampai we have Array.
+9:18tell me what is the use of array anyone what is the use of array yes what is the use of array
+9:30okay the list multiple data storage all right what else
+9:41array is set of similar object stores okay to make it in more simple words array is basically again to
+9:48store the data. But what kind of data it is? What kind of data it will store?
+9:56What kind of data it will store? All right. I'm getting multiple answers, string, integers,
+10:02large, homogeneous data. Very good. Very good. The correct answer is homogeneous data.
+10:08So that what is homogeneous data? What is homogeneous data? Can you confirm what is homogeneous data?
+10:16Yes.
+10:22All right? Homogeneous data means nothing but similar kind of data. Am I right? It's basically similar kind of data.
+10:32Do you agree with me? Yes. Do you agree with me?
+10:36Great. So just quickly let me ask you a question where multiple people will confuse. Let's say, let's create an array initial.
+10:45an array initially. How to create an array? For that we have to import numpy, import
+10:51numpy as np, and then let's say if I have to create an array taking name as x, what can I do? Can I directly
+11:00give np. array and create an array in this way? Yes. Or should I put bracket and in this, this,
+11:07tell me which way is correct? First I have to create a numpi array. Let's put string,
+11:15Let me put Python. Let me also give 9.6. Will this work or not? Will this work or not?
+11:28Okay, majority of you are giving no, yes, it will work. Okay, give me a proper answer. Will this work or not?
+11:37So one thing, let me make sure. Usually we are clearly giving arrays homogeneous data type. Am I right?
+11:43When we are saying, array is homogeneous data type, but I'm giving three different data types here.
+11:49One is integer, one is string, one is plot. So will this work?
+11:57Very good, Shalini, very good, Darnishri. Good, good, guys.
+12:04Then why instantly many people gave me an answer? No.
+12:08Actually, the correct answer is it's a yes. Why?
+12:13Because at the end, it is violating the rule that Nampa is homogeneous, but no, it is following the rule.
+12:19Because when you see the output, the entire particular array will change into single data type.
+12:25Which is that data type? Tell me, what's the data type?
+12:30Very good, Githendra, very good. It is string.
+12:33Do anyone have this question? Why string? Why it is string?
+12:39Yes. Why it is string?
+12:43No, it's not a default case. Apart from that, any other answers? Why it is changing it to string?
+12:53Nampai automatically typecast each element to higher data type. Absolutely correct.
+12:59So, considering a very giving a small example to you, if I'm taking a number.
+13:04One, can I change this into float or a string? Tell me, can I change this into a float or a string? Tell me, can I change this into a float or a string? Yes, 1.0.
+13:13And if I want to make this a string, I can just put it under quotes, right?
+13:18Similarly, if I'm discussing about a float value, can you make it into an integer? Tell me, can you change this into an integer?
+13:30A float value, can you directly change it into an integer? You can, but again, there is a problem. There is a data loss.
+13:39So, to be frank, if you don't want to lose the data, there is no chance.
+13:43that you cannot change a data type from float to integer. But float to string is still a possible case, right? But when you're talking about an integer, especially with a number like this, can you change this into an integer or float? Can you change this into an integer or float? Absolutely no. So who is having more power? Who is having more power here? String. String cannot easily change to any other data.
+14:13Whereas when we are talking about other data types like integer or float, they can still be converted to other data types. Am I right?
+14:22So this is the reason why exactly NAMPai array will change according to the highest data type.
+14:29So the strongest and highest powerful data type is again a string. Am I right?
+14:36So again here is it following? Is Nampai following?
+14:39the homogeneous rule? Yes. So here we can exactly inform that, exactly declare that
+14:49this particular entire array is converting into an homogeneous array which follows the string data
+14:56type. That's a good question, second. So let's say, for example, if we are removing this
+15:01Python, now tell me, we have one integer and one float, which is powerful among them, which is
+15:09powerful among them? Float. Absolutely float. Why? Float is having actually much more
+15:15power than integer. Why? Because an integer can be converted to float, but a float can never be converted
+15:21into an integer. That's the rule we are following here. Am I right? Yes? Yes. So this, you can confirm that
+15:32yes, Nampa is a homogeneous data type. A very, very important question even Aditya has discussed in the previous
+15:38classes, difference between arrays and list. So both are useful. If you talk about the
+15:47flexibility, then list is very much flexible data type compared to arrays. But arrays are computationally
+15:54is very fast and when you have to deal with, you know, huge amount of data, then arrays are actually
+16:00more helpful. Right? So each and everyone has its own benefits depending upon the problem statement,
+16:07depending upon the requirement, you have to select one.
+16:11Hope this thing is clear to you, right? Yes.
+16:15This is very important question, guys.
+16:19And moving forward, what other things we knew?
+16:22Tell me, if you want to generate a data, then how to generate a data?
+16:27Yes.
+16:28If you want to generate a data using Nampai, we all know that Nampai does allow generating a data.
+16:35What all the comments we are having?
+16:37Yes. What are the comments we are having? Tell me everyone.
+16:46Come on, what all the comments we have to generate the data? No, not deaf or not written.
+16:52Not event as well. Generating the data means whenever if we are giving some sort of commands, it is actually trying to generate the data.
+17:01Like you might have heard zero's command, one's command, link space, comment.
+17:07arrange command, all these are actually the commands which are helpful to generate the data and these are built-in functions, right?
+17:17Yes or no? Yes, everyone, please confirm me in the chat box. All right. Let's try to discuss on this even more detail. For example, we have a command called zeros. If I want to generate a data or generate an array with
+17:37complete zeros. I don't have to actually manually go ahead and do it. Instead, I have a command directly and p.0s. Can I do this? Yes. Inside that, we have to give a shape.
+17:51In Java, when you talk arrays are not about, it's still data storage, but not exactly. We have arrays in Nampai.
+17:59See, when you're talking about Java, arrays are built-in data types like how we have in integer floats and listen it. But here, it's an object from NAMPy.
+18:07Python and Java works differently in terms of arrays here. It's very different.
+18:12NP.0s when we are discussing, here we have to give a shape.
+18:16For example, what shape can we give?
+18:183.3? Can I directly give in this way? Will it run?
+18:23No. Then how am I supposed to give? Can I give one more bracket here?
+18:29Will this work now?
+18:31Will this work now? Yes.
+18:35It is working. Why? Why is it not working earlier?
+18:41Because np.0s itself is a comment. When you are giving both rows and columns, you were supposed to give it in another bracket, rows and columns.
+18:50Similarly, you can give exactly np.1s, np.f full. NP.1 also we have one comment.
+18:57Similarly, let's say I'm giving once in the sense you can give 4.5, any sort of rows and columns.
+19:03It will generate the date.
+19:05where you can see here very clearly, right?
+19:09Now talking about zeros and ones, there are other commands also.
+19:13Let's say here you are only giving zeros or ones.
+19:16Do anyone know that if I want to fill a command with maybe a number 7, how can I do that?
+19:22Any idea?
+19:24Instead of zeros or instead of ones, if I want to give it some other number, consider 7 or 8 or 100.
+19:32How can I do that?
+19:34Replace is also there, but we do have a command also for that, very good Githendra.
+19:40It's np.fool.
+19:42Np.fool is a command where we can actually customize it with a number where we want.
+19:48Maybe this has been not discussed in the class, but yes, there is an option for this as well.
+19:52Let's say 3.3 and I want to fill with 100.
+19:56Imagine instead of 1 and 0, I want to fill this with 100.
+20:00Let me run.
+20:02See?
+20:03Maybe.
+20:04Every time we may not need zeros or ones, maybe sometimes we may need customized number as well.
+20:09So that time, this kind of things will actually help us to understand better.
+20:14Right?
+20:15Hope this thing is clear to everyone?
+20:18Yes.
+20:19Please confirm in the chat box.
+20:23Great, good.
+20:25And after that, we do have one more command called np.i.
+20:30Any idea?
+20:32NP.I?
+20:33np.i.
+20:35All right, we have a good question.
+20:39What is the difference between mutable and immutable data types?
+20:44Let me answer that question.
+20:46Mutable data types means a data type which can be changed.
+20:51Immutable data types means the data types which cannot be changed.
+20:55For example, when we are talking about list,
+20:59list is a mutable data type.
+21:01Why? I can change the list.
+21:02I can change the list.
+21:03add something in the list, I can delete, I can replace, I can do anything inside a list because it is a mutable data type. I can change the things. But when we are talking about immutable data types, they are something which cannot be changed once created. The best example is tuple. Tupil is something which we don't want it to be changed. So this is the example. You may feel like, okay, why do we exactly need this? Why do we need some data type where we don't want to change?
+21:33it.
+21:34For example, we have an Adar card, guys.
+21:37Do you think we can change our Adar card number whenever we want?
+21:40Yes.
+21:41Do you think we can change?
+21:43No, right?
+21:44There are some things which are actually very particular which cannot be changed,
+21:48like our birthday, like our Adar card.
+21:52There are few things that cannot be changed.
+21:55To store that kind of data, we need this tuple as well.
+21:59And there are some things which we have to change each and every time, let's say,
+22:03in our mobile, I should be able to install more and more apps.
+22:07So things can get changed.
+22:09So that time, list is more better.
+22:11Sometimes, Tuftle is more better, depends upon our use case.
+22:15All right?
+22:16Clear?
+22:18Everyone?
+22:20Is this point clear?
+22:23Great.
+22:24Good.
+22:26So NP.I is also a command where you can actually create a diagonal matrix, identity matrix.
+22:33Do anyone know what is identity?
+22:36Yes.
+22:37Do anyone know what is identity metrics?
+22:42It's okay, you can say yes or no.
+22:44No problem.
+22:45Good, Githendra.
+22:49Okay, let me tell you, when we are talking about a matrix, okay, the diagonal when we are having
+22:56one, apart from that, we have all the zeros in upper triangle and lower triangle.
+23:03triangle as well.
+23:06So this is called an identity matrix.
+23:10So to get these kind of metrics, we use this np.i.
+23:15All right?
+23:15You can just give rows and columns.
+23:17It will give you an identity matrix.
+23:20For example, 3.3 am giving, all right?
+23:25All right.
+23:26Okay.
+23:27See, tuple can be, tuple object cannot be interpreted as integer.
+23:31So what we can give here?
+23:33You give me, you tell me what we can give here directly.
+23:37See, whenever we are talking about an identity matrix, do you think the rows and columns has to be equal?
+23:43Yes.
+23:44Do you think the rows and columns has to be equal?
+23:47Can I create an identity matrix with different number of rows and columns?
+23:52Yes.
+23:52If we are having three rows and four columns, can I create an identity matrix?
+23:58Can I create an identity matrix?
+24:00In that case, we cannot.
+24:02Am I right?
+24:03those four columns will not give an identity matrix.
+24:06So rows and columns has to be ultimately same.
+24:10Good, Githendra, according to that, can I directly give three?
+24:14Yes, or four, whatever it is, four rows, four columns, three rows, three columns.
+24:19Let's try to run this.
+24:21See?
+24:22Are we getting clearly here?
+24:24The diagonal is one.
+24:26This is also one of the different type of command, so which you can actually understand.
+24:32Okay, we have a.
+24:33question how do list tapples set differ when we when we should use this all right that's a good
+24:40question ankush but the point is to discuss this we have to actually understand lot of commands
+24:46but i'll just clearly give you a short idea about this let me just give you that okay
+24:51list is whenever you want to change the things you can use list the most flexible data type
+24:57the most flexible data type just a moment guys let me just a moment guys let me just
+25:03just check my background noise.
+25:20I hope it's better now.
+25:22So list is basically a very flexible data type.
+25:27Talking to Tuple, very stubborn and immutable data types.
+25:33set is something which is unordered, unordered and it will not allow duplicates.
+25:41So it completely depends upon exactly how you want to use it there.
+25:45So list we can use it as whenever you want to change n number of things you can actually change.
+25:50Tuple, you can never change its second Adar card number.
+25:53Set is unordered and duplicates.
+25:55Let's say, for example, in an attendance I'm adding two names.
+25:59Let's say, Ankush name itself, I'm adding two to three times.
+26:03So according to this, only one person has to be there with the same initial.
+26:08So at times, whenever you want to remove the duplicated data also, set will be helpful.
+26:13We do have one more data type, which is dictionary.
+26:17So dictionary is about keys and values.
+26:19Currently, this concept is, I guess, not done.
+26:22So it happens a clear idea and I'll be telling you lots of commands on this.
+26:27Once this topic is covered.
+26:29But to address this question, I had explained you this point.
+26:33I hope you got a clear idea right now, right, regarding Nampai.
+26:36Yes, everyone.
+26:41All right, great.
+26:44I hope all of you had a clear idea.
+26:50Okay, no problem, Vishal will discuss on it.
+26:53You'll be having your deadline accordingly.
+26:55So don't worry.
+26:56I'll just inform to the team as well regarding this list up will attend dictionaries once.
+27:01Don't worry.
+27:03And to talk about this now, as the half an hour is done, we have to discuss about, I guess, everyone is waiting for the same concept from very long.
+27:14So just give me a moment. Let me share my screenbar.
+27:33Just a moment, guys. Let me just open.
+28:03All right, again, a good question from Charith.
+28:24Charith, if you want to change the numbers from NP.I, then why would you choose NP.I?
+28:33an identity matrix only in that case you have to go with np.i. Otherwise, there is no
+28:37point of using np.I. All right, I hope all of you are interested to know more about this
+28:44autonomous vehicles, right? So we'll discuss some important things in this as well. Are you ready?
+28:51Yes. Are you guys ready? Everyone? Great. Good.
+28:59Okay, so what we will be understanding today. Let's see. Let's.
+29:03Let me give a good check-up once. That what exactly makes vehicles autonomous and how exactly the flow goes and how the sensors work and what kind of sensors we have, computer vision, what are the driving assistance levels and the real road conditions, and does autonomous vehicles really sustainable or not?
+29:26And one complete workflow will be checking regarding this. All right?
+29:31So discussing more about.
+29:33this thing? All right. First tell me, guys, let's say when we are talking about
+29:40vehicle, especially when we are discussing about autonomous vehicle, tell me what's your views? Why do we need
+29:46autonomous vehicles? Give me your perspective. What are this autonomous vehicles according to you? No need of
+29:54any Google definition, nothing, just completely your own perception on this. Yes. Comfort without
+30:03driver, all right. And safety, okay. That car can drive itself, okay.
+30:13Any other, any other answers? Okay, many people will have this understanding that, okay,
+30:21autonomous vehicles is all about vehicles without humans, so humans are not required to drive.
+30:28It can completely drive. To be frank, I wouldn't say that's the correct definition.
+30:33because we have multiple things which involved in this autonomous vehicles because there are different levels.
+30:40Maybe at few levels, still a driver is required, but he or she doesn't have to control everything.
+30:47So autonomous vehicle doesn't mean that a humanless cars or human less vehicles, we do have levels for it.
+30:54So accordingly, we have to decide, all right?
+30:57So simple thing, what exactly we need when we, you know, driving a car or when we are driving any,
+31:03sort of vehicles that we exactly have to understand. What is the main checkpoints of someone
+31:07is driving? May I know here how many actually knows driving? Yes. How many of you actually
+31:15knows driving? No, yes, yes, yes. Surroundings, okay, yes. Okay, can anyone from you can come
+31:26on to the mic and actually tell me what are the few checkpoints would you check when you're driving a car?
+31:33Maybe few things that you have to make sure when you're driving a car.
+31:37Anyone?
+31:39Yes, you can raise your hand. I can give you a mic access.
+31:43Come on, guys. Let's interact.
+31:46Yes, anyone who wants to actually discuss.
+31:49It's okay.
+31:50Up to your case. I mean, whatever things.
+31:53All right, we have one person.
+31:55Yes, Abdul, please come on to the mic.
+31:59I've given you the mic access to here.
+32:01Like, we'll have to check the, first of all, the fuel levels and also tire pressure and also
+32:09about the oil levels in the car. And also, we should check the surroundings before starting
+32:17because we have parked the car, you know, we should check the surroundings correctly.
+32:24Thank you, thank you for sharing Abdu.
+32:26And I can see a lot many things in the chat box also. We have to check vehicles. We have to check vehicles. We have
+32:31to check curve lines, we have to check back, everything, right? There are multiple things
+32:35which actually we have to check when we are driving. Am I right? Yes. So the same way if
+32:42you feel like, okay, a car has to drive by itself without a human invention over there, then what are
+32:48the things it has to check? First of all regarding the information of the car. Is it ready to go or
+32:54not? And the sensors, whatever the information we are having, it should be able to understand.
+32:59So we have a flow here when you're thinking a vehicle like a human driver. What exactly it has to do?
+33:06There are a set of things that it has to do. Initially, it has to collect the information and then AI has to understand because in autonomous vehicles right now, AI is completely involved in it.
+33:16So the situation and all, AI has to analysis.
+33:20Then based on analysis, it has to take a decision. So this is the way how we follow, right? Let's understand more about this.
+33:28what happens when you drive? First of all, you see, you notice the road, okay, are we good to go or not?
+33:36Then you'll understand. Okay, okay, this is the case. So I have to do in this way. And then I'll decide,
+33:42okay, maybe at this point, this road is not good or there is too much traffic. I have to slow down.
+33:47Am I right? There are four important steps that we have to see, see, understand, decide and act.
+33:54These are the four important steps that we have to understand.
+33:58Okay. So what are those four steps? Yes. Yes, everyone. What are those four steps? What are those four steps? See, we are just looking. We are just understanding the things. We are just deciding. We are just acting via same. So this is the main logic exactly our system is also checking. Okay. So in the simple AV pipeline is.
+34:28having the same thing instead of seeing it is perceived because our car doesn't have eyes like humans.
+34:35So what it does, it collects the information, which is called perceive, collecting the information.
+34:41The second thing is understanding. Okay, what's happening currently?
+34:46Okay, maybe this road or this road, which is good, which way the traffic is actually better.
+34:51So for that, we do have a GPS also. We have to act accordingly. Okay, the beside car is actually trying to
+34:57crosses, then we have to slow down or the traffic is really huge, the people are crossing the road,
+35:03the signal, you have to take a decision and you have to act accordingly. Am I right? For example,
+35:11a pedestrian appears ahead. Senses collect the scene, okay, someone is walking and you're actually
+35:17collecting the scene. Okay, AI will identify, okay, there is a person who is walking. And then the system
+35:22will decide, okay, you break it. Then the brake system will act. So these are the simple
+35:27four steps that we have to understand before understanding the complex technology,
+35:32how exactly A.B works, right? And exactly, if you are taking a person who is walking onto the road,
+35:39how exactly? Okay, he's walking onto the road. The sensors will collect the information about the person
+35:45on the road. The AI will recognize that it's a person. Can I ask you a quick question here?
+35:51Okay, when we are talking about AI system recognizes the person as and, it's a person.
+35:57It will estimate where they are. So can you tell me who recognizes?
+36:01AI means exactly what's that? I mean, this thing has been discussed in the previous class also,
+36:08but I believe that as you don't have a basic understanding on it, so that is becoming challenging.
+36:14So don't well, we'll understand about it.
+36:17No, not sensors, not radar, no.
+36:22When I'm talking about AI system, exactly what AI is working over there.
+36:27No, it's not an LLM, not a camera.
+36:33When we are talking about AI system recognizes, definitely we do have cameras, radars, sensors,
+36:39everything, but there is an underlying AI system which is called
+36:43Computer Vision and Convolutional Neural Networks, CNN. I hope you have heard about it.
+36:50Yes, Convolutional Neural Networks. What exactly is that? So let's say, if I'm seeing something,
+36:57imagine if I'm seeing a car okay so when i'm you know looking at this particular car
+37:04how do you understand that this is a car tell me because by seeing it structure by seeing few
+37:11edges by seeing the way how it is you know n number of ways are there similarly let's see if you're
+37:17seeing some spider man again how would you recognize him by his eyes by his colors there are
+37:24end number of ways similarly CNN will work in such a way it's basically your concept of neural
+37:30network which is very important in object detection okay it will see the structure okay eyes are there
+37:38and this is how the person is so then it will match parts like how our eyes are looking at a humans
+37:43our system will not work on the same it will check some edge points edges okay a person is having
+37:50two eyes he's having his hands in this way so okay that means
+37:54he might be a human being that's an understanding so AI system when we are talking about here
+38:00we are talking about convolution neural networks and there are many models like object
+38:05detections and computer vision there are so many concepts underlying here all right and the system
+38:12will decide the braking is safer and then the vehicles actually applies the brakes and it
+38:18will act accordingly this is how the things will work okay there is a question for you
+38:24a camera captures an image of the road what is the vehicle doing at the moment tell me what is the vehicle doing at the moment give me the answer
+38:54so let me just click on it which is absolutely correct because it is capturing it is
+38:58collecting the information so a is absolutely correct very good so how much of driving task is
+39:06automated here we are having different levels guys starting from l0 to l5 so they are different
+39:13different levels so let's understand this much more better l zero means there is no automation here
+39:19human itself will drive the car l1 means one one one driving function
+39:24helps it's not about completely the human will do it or completely the system will be
+39:29automated it's one driving function only the car will help and the driver also has to be there
+39:35still l2 is also still not completely automated steering plus speed help will be there
+39:41l3 means system drives in conditions it cannot take any decisions over there it will just drive in
+39:49conditions when we are talking about l4 system drives in conditions when we are talking about l4 system drives
+39:54in defined areas because those areas it actually knows how the conditions are there only in
+39:59those cases itself it will do when we reach l5 l5 is a case where it's fully driving task
+40:07l1 simply consider you can consider as a gear car where a few things are systematic compared to your
+40:14old cars or the new many vehicles got changed few automated things came but still all the things
+40:22are didn't automated few cars have been upgrades these are something called upgrade
+40:26and system drives in defined areas maybe when you are going to any hill stations or anything
+40:32the car is not ready for that so it depends we cannot say all the functions are same l1 has multiple
+40:38examples l0 to l5 we do have multiple things here l0 means human drives whereas l5
+40:45means completely a human is not needed a car itself can drive on its own
+40:52so simple rule is the higher the level more of the driving task the automated system
+40:57performs all right so here l0 to l5 the advanced one is absolutely l5 it doesn't need human invention
+41:05over there all right okay what changes we'll discuss about it here what changes from l0 to l5
+41:14let's understand it more better l0 means there is no automation collision warning simple
+41:22the car may still give the warnings that's all as we are talking about autonomous vehicles
+41:27human only will drive only the things car may still give only the warnings that's all
+41:33or when we are talking about driver assistance l1 means the system helps with one driving
+41:39function let's say example steering assistance or speed control anything one only that it can
+41:45handle l2 is partial automation the system can help with the steering and speed together but
+41:52human still supervises example highway driving assistance l3 means conditional
+41:58automation automated driving on supported highway at some particular points only at a
+42:04defined areas only it can actually get it and l4 is highly automation the system can
+42:11drive without a driver inside a defined or operating area or a situation
+42:16maybe at a particular map this one maybe if i'm giving a particular route like banglou to
+42:21to Hyderabad or something like this at a particular journey only it can actually do which
+42:26is high automation right and after that we do have fully automation which is like the system
+42:34is completely designed to made it's on in on its own nowhere the human is required
+42:40everything it can be able to manage by its own so no defined driving areas required by the
+42:46automation concept this is the advanced version of everything right
+42:51right who is expected to take over tell me at which level can the system drive
+42:59under defined conditions but still ask human to take over defined conditions we have
+43:05discussed about this come on defined conditions is at l1 l2 l5
+43:11majority wins i got few b's but majority is c can i opt to the c yes can i opt to the c yes can i
+43:21see good great good answer then we do have different sensors and different sensors
+43:31answers answers different questions which one way to use exactly when what is its
+43:37functionality let's understand it in a better way talking about camera what is the main
+43:43purpose of camera guys to capture yes what does it looks like it basically sees the
+43:49the colors the signs the traffic lights and the cars the people it is used for traffic
+43:56sign and object recognition capturing the things surroundings or we have to follow certain
+44:01rules when a car or a vehicle is going am i right for example especially the traffic signals the
+44:06border lines every single thing we have to check so camera captures over there and we do have
+44:13lider so what is the use of it it sends that laser pulses and measure how far the object
+44:19that means let's say for example we have to maintain a certain distance between car and car am i right
+44:26yes or no i do have two cars let's say we have to maintain a certain distance between cars right exactly
+44:34it does helps in parking as well and whenever there is a traffic we cannot keep it very near we have to
+44:40maintain some certain distance all this 3d things and it will measure exactly how far the objects are
+44:47in parking or in the traffic signals all these cases ladder will help you then a radar
+44:53and many people will confuse here ladder will help you to understand the distance between you
+44:59and the object right and radar will help you in how fast also let's say if other car is trying to
+45:07you know is coming at a very speed level have to manage your speed you also cannot match with the
+45:13same speed you have to change your speed accordingly so these kind of things
+45:17it will adaptive see used for adaptive cruise control at these cases radar is very useful it
+45:23uses radio waves to measure the distance and relative movement it will actually check the speed
+45:29and also it will check the distance both the things radar will check right and we do have
+45:36ultrasonic as well what is very close it does uses again the sound waves and whatever very short
+45:43distances ultrasonic is never used for long distance
+45:47especially when we are talking about parking sensors let's say if you want to take your
+45:52car back at that cases you have to check is there anything coming behind you and how far is something
+45:57there very near objects it can actually check so everyone here has its own importance so you have
+46:05to use it accordingly similarly gnss or gps means global navigation satellite system
+46:11GPS is also one of the gnss autonomous vehicles definitely
+46:17definitely need to check this navigations so to use that wisely gnss will be much more
+46:23helpful and i am u i am humans any idea what is i am u yes whenever your your vehicle is in
+46:34the motion okay the other vehicles it could be it's basically inertial measurement unit
+46:41what exactly the use of it whenever you have to take you tons or whenever your car is in the
+46:47the controls and everything is guided by this i m u so all these are six different sensors
+46:54we are having which are useful for different different situations we have to use again no single
+47:00sensor is perfect everything has its you know drawbacks as well for example camera camera camera
+47:08is good at capturing but at times of if it is very dark if it is rainy if it is very foggy so at these
+47:16kind of cases it cannot be able to capture the image as well lighter also it gives the accurate
+47:21distance in 3d shape but it performance can affect during weather a cars and all weather conditions
+47:28can impact really really bad so at that times cameras laden radar radar ultrasonic everything can get
+47:34affected if one sensor struggles other sensors may provide useful information this is one of the
+47:41reason autonomous vehicles use multi types of sensors
+47:46right earlier also someone asked me if radar also can check the speed and distance why do we need lighter so because
+47:53there are situations where one of them may not work good due to n number of conditions because traveling can have
+48:00multiple issues so at that point some other sensor can actually work and help you to give the
+48:06idea how exactly we have to go so multiple sensors are really really required right yes or no do you
+48:15agree with me here they are important right although everything has its benefits
+48:21everything has its drawbacks also multiple sensors are always required right how several
+48:28sensors become in one picture we have camera we have lighter we have radar we have
+48:34have IMU or GNSS which is navigation sensor fusion we will be having where it will combine
+48:41all the information and it will give a better view of road and the car
+48:45condition and how exactly it has to proceed right for example camera is saying it's a car
+48:52okay radar says 25 meters away and it is moving later gives it's 3d position okay how that car
+49:00is moving is it towards us or is it going in a straight condition or is it trying to take it as a
+49:05left and together the system has more information rather than one sensor alone so multiple
+49:11things will gather the information and sensor fusion will be there
+49:15it combines the information and it will update itself right so these are how several sensors
+49:21will work give me with sensor help most here a vehicle needs distance information while
+49:28driving through heavy fog which sensor is generally more reliable for this task tell me
+49:36distance information guys when we are talking about distance you can understand camera is
+49:42about capturing gnss is about
+49:45navigation now ultrasonic is about capturing the near images the near objects
+49:51is it radar are you sure can i opt yes everyone can i opt for radar good which is
+50:01correct because it uses radio waves and can continue to provide useful distance and
+50:08movement right and next four simple questions that a i can answer all right all right
+50:15see AI i completely understand guys let me just give a clear idea before teaching this itself
+50:23currently you have not even entered to machine learning you are still on the python end am i right
+50:28you have to also understand machine learning deep learning to understand these things in much more
+50:34better way right but yes AI can do multiple things let's say for example if you have an image
+50:42a vehicle can be a car a vehicle can be a car a vehicle can
+50:45be a bike can be a truck can be a lorry anything any big vehicle there are multiple
+50:50vehicles first of all when it is a vehicle it should be able to classify am i right yes or no
+50:57so that classification is also done by AI in machine learning there is a sub algorithm of
+51:03supervised which is classification which you will be learning also so classification does very
+51:09simple task as simply it will help you to understand what is this image okay we have an image
+51:15it a car or is it a truck or is it an auto anything it could be that is something
+51:20i will check then we have object detection the model identifies an object and shows with location
+51:28with the box let's say okay we are here the other car is at here where it is exactly that object
+51:35detection thing will be there and whenever let's say for example when you are checking an image
+51:40you can understand okay this is a car okay this is a mobile you can understand a i i
+51:45has no eyes how it can understand see guys simply to tell you what is an image what is an image
+51:54yes how can you recognize that it's an image let's say uh let me just take a random puppy photo
+52:15let me just take a random puppy photo all right how can you decide it's a puppy yes how can you
+52:22decide it's a puppy tell me based on its eyes its structure its nose image has some
+52:28specifications you are looking at an image all at once but do you know how an image is
+52:34formed do you know how an image is formed image is formed with pixels it is with pixels
+52:45multiple pixels will combine and form one single image so that kind of pixels that
+52:52that AI will only see the pixels and understand based upon the pixels only when you're
+52:58checking any image an image is a combination of pixels so AI will not look at the
+53:04image directly it will understand the image based upon its pixels itself hope you're
+53:09getting my point right yes yes everyone so similarly this will
+53:15also check based upon its pixels semantic segmentation it will check the pixels and it will
+53:21actually understand okay this is the road this is how we are going it will basically check because
+53:26image capturing is easy by the camera to understand that image to AI we need AI over there
+53:33yes or no do you agree with me everyone so there is a lots of significance of AI in our autonomous
+53:42vehicles so first of all we have already
+53:45taken your feedback will make sure that we'll be covering a set of basics to you before
+53:49proceeding to this when last time as i'm a TA of that as well i've informed to the team very
+53:54clearly about the situation and all so do not worry i hope till now whatever we have discussed
+54:00do you got a clear idea understanding about autonomous vehicles yes how it will proceed what
+54:07kind of sensors we are having yes we got an idea all right let's not rush it as the time is already
+54:15up so i'm just assuming that okay whatever things which we have discussed till now
+54:22are they clear but we still have to cover a lot many basics before that whatever the tutorials
+54:27i'm taking definitely i'll try to cover as much as possible from the very basic very scratch level
+54:33all right i hope all of you understood today's session well is it possible to have one
+54:40more class of years we'll definitely try shalny you may mention in the feedback as well i'll also try to
+54:44to mention the same because to cover the two hours class in two days of class in one hour class
+54:51is being tough so we'll see for the extension of the time i'll check with the team as well but till
+54:57now whatever we have discussed i hope the things are clear right yes what about the sensors
+55:05whatever the vehicles we are having i hope you got a clear idea right now so we'll discuss we'll
+55:10continue learning in the next session guys all right
+55:14and meanwhile let me raise a feedback poll as well definitely shalny i'll inform from my end you
+55:22may also please mention in the feedback hope all of you have enjoyed today's session guys yes
+55:28did it help my whatever my perception is at least you got a little bit of understanding about
+55:34autonomous vehicles as well because you already have a good idea on numpai so i thought regarding
+55:40autonomous vehicles also a basic idea you got can i assume that
+55:44yes can i assume that basic basic knowledge yes sure we'll definitely
+55:55try to cover from the basics only guys don't worry about this as per my tutorials
+56:00will promise that i'll not go definitely to to to advance level i'll just go in the
+56:05same way compared to lectures also will follow the same from my end i'll just give the
+56:10feedback as the learners are asking in this way so we'll do we'll take
+56:14the necessary actions but yes please try to do from your end also i'll try to
+56:20suggest you a few books which can actually give you understanding from the basics i'll try
+56:26suggesting and i'll try to upload via lms i hope that will help yes thank you shalini thank you so
+56:34much for the comment and what about others yes what about others
+56:44all right uh you didn't got the poll just a moment please everyone please give the
+56:55feedback poll of today's session did you understood about the basic idea of autonomous
+57:00vehicles in a very basic idea and did you got an idea about nampai only i'm asking the
+57:05feedback about today's session the rest of the feedback has already taken we'll definitely
+57:11try to take one more session goerb thank you
+57:14and what about others a few materials definitely i'll suggest with others as well i'll try
+57:21to share with the program coordinator they will give it in the lms i hope that should work yes
+57:28and i request others also to please share the feedback you might got a feedback poll
+57:34and it's not submitting sorry we shall i don't know about it thank you danestri that's a sweet comment
+57:44thank you for always making things simple i'm glad that you understood what about others
+58:00and don't worry guys don't get stressed on maybe few sessions could be in that way but not every
+58:08session so don't get stressed out so we are here to guide you the things well
+58:14maybe sometimes that can happen but we definitely make sure that everything should go well
+58:19and no need to worry about anything we'll make sure everything should be good right
+58:27that's great uncush any other queries or any other request from your end please mention in the
+58:32chat box i'm happy to take it yes all right then that's all right then that's all from my end if
+58:44anyone who have not given the feedback please give the feedback and apart from that i guess
+58:50things are good sure sure shalny will definitely inform to the team about the same and
+58:58ptots documentation that that's actually good githendra ptots is always good to learn so yes
+59:05you may check and thank you once again everyone no problem no problem no problem
+59:14will definitely try to take one more session as you mentioned in the feedback
+59:18also i'll be also mentioning the same to the team thank you once again have a great day and
+59:23good night guys thank you regarding the next master class you'll get an update you are
+59:29because as of now even i'm not having the information all right then good night everyone take
+59:36care have a great day thank you thank you once again
+59:44Thank you.

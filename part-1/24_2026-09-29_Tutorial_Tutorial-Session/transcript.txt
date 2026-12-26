@@ -1,0 +1,636 @@
+0:00a very good evening everyone i hope i'm audible kindly please confirm me in the chat box
+0:12am i am i audible all right just allow me a moment now you can chat via chat box
+0:22so we will be starting the class in next five minutes guys meanwhile whatever doubts you're
+0:28having please be comfortable to put it in the chat box we'll be starting the session by 75 thank you
+0:58you know.
+1:28Thank you.
+1:30Thank you.
+2:00Thank you.
+2:30Thank you.
+3:00Thank you.
+3:30Thank you.
+4:00Thank you.
+4:30Thank you.
+5:00Very good.
+5:03Very good evening.
+5:30kindly please confirm me in the chat box. Am I audible purely to everyone?
+5:36Yes.
+5:38Please confirm me in the chat box.
+5:40All right.
+5:41Thank you for confirming.
+5:43And how are you guys doing?
+5:46How are you guys doing?
+5:49Is everything going good?
+5:52Great.
+5:55What about others?
+5:57Busy with assignments?
+5:59busy with assignments. All right. Great. Nice. All right. I hope everyone of you are doing really, really good.
+6:12So yes, in today's sessions, we will be discussing many more things related to your previous lectures, especially on Nampai, Pandas, right?
+6:23How is Nampai and Pandas going? Is it good? How is Nampai?
+6:29and Pandas going? Is it good? Is it going good? Yes, please confirm me in the chat box? Good, easy? Is it going easy or tough?
+6:43Good and easy? Nambi and Pandas are pretty much easy concepts, guys, and it's only about a continuous practice, lots of commands. Okay? We'll be discussing about it.
+6:59Yes.
+7:01Alright, so discuss more about it.
+7:05First of all, let me just give you some pointers initially on Nampai.
+7:09So in Nampai previously also we have discussed about few concepts, right?
+7:15Nampai, what exactly is the array, the difference between list and array,
+7:19how to create an array.
+7:21And is Nampai homogeneous or heterogeneous?
+7:24Do let me know in the chat box, guys.
+7:26Is Nampai homogeneous or heterogeneous?
+7:28Or heterogeneous?
+7:29It is clearly homogeneous. Very good. So what does that mean? Homogeneous is nothing but in one array we can only store one type of data.
+7:41Either everything has to be float, everything has to be int or everything has to be string.
+7:46If you're not giving that, it will by default convert into the highest priority one.
+7:51Also we have discussed this in our previous class. Am I right? Yes.
+7:56Okay. To identify how,
+7:59How many dimensions and arrays having? What was the command?
+8:03Tell me, what's the command to identify the number of dimensions?
+8:09No, no.
+8:13Many people are mistaking in this, good Danesri.
+8:17See, we have two things. We have dimensions and we have shape.
+8:23When shape probably gives you the number of rows and columns, which we have the number of rows and columns, which we have shape.
+8:28and columns which we are having in a single array.
+8:31Okay?
+8:32So then we can use the shape command.
+8:34It will basically tell you the number of rows and columns.
+8:37Whenever you need the dimensions, the dimensions are completely
+8:41on which command?
+8:43N-D-I-M.
+8:45Am I right?
+8:46This is the dimension of array.
+8:49Do you know the cheat trick how to know the number of dimensions of a particular array?
+8:53Yes.
+8:55Do you know the cheat trick?
+8:57Do you know the cheat trick?
+8:59Okay.
+9:01Let me tell you that cheat trick today, guys.
+9:05Just asking you, let's say if I'm giving you any array and asking you what is the dimension of this particular array, how do you find it?
+9:14How do you understand it or how can you decide what was the dimension of a particular array?
+9:19Tell me in the chat box please.
+9:22Everyone. Do let me know in your chat box?
+9:26Yes.
+9:34It's okay if you don't know, just do mention that.
+9:37Do you know that or no?
+9:39It's okay if you don't know, totally fine.
+9:41You can just feel free to, you know, tell me that if you know or don't know.
+9:46Do you want to know the trick then?
+9:48Do you want to know the trick then?
+9:51Yes.
+9:52All right.
+9:55All right.
+9:56All right.
+9:58Let the collab open.
+9:59I'll show you that trick.
+10:01So basically when we are talking about any Numpai array or anything, it's basically it forms a matrix.
+10:08We all know that when we are talking about Numpai array, it's all about forming a particular matrix.
+10:14Let's say, let me change this into Numpai revision.
+10:21Okay.
+10:22Now let's say if I'm taking a Numpai array X, I'm taking a Nampai array, X.
+10:25I'm taking a NAM.
+10:26by array x np dot array over there what i'm doing imagine if i'm giving one two three now if someone is asking what was the dimension of this without command how you can tell me i'll be letting you know how many brackets you can see at the starting how many brackets you can see at the starting at the starting continuous brackets two brackets am i right always the ending number and the starting number would
+10:56be same. At the ending also it is two brackets, right? Now if you want to check the dimension of this, then what would it be? It is 2D. Basically, the cheat trick here is the number of brackets you are having that will decide the dimension of the array as well. It's a cheat trick. So let's say if I'm giving X dot NDIM, let's see the output. Initially we have to import the Nampai array also. Let's just import Numpai as NP.
+11:26And then let's run this. Let it connect to Python.
+11:36See, isn't it 2D? Is this trick working or not? Now imagine I'm giving.
+11:56Can you tell me what could be the dimension?
+12:01Now what could be the dimension?
+12:03Absolutely. Very good. Everyone. Now what could be the dimension of this particular array?
+12:10Are you sure? Are you sure about this? It is too because starting number of the brackets and ending number of brackets is still two.
+12:21So if you see this, it is still. But here again, one. One of the brackets.
+12:26important thing we have missed see how many elements here we are having three elements right
+12:32how many elements we are having here it is five how many elements we are having here three so is this
+12:40forming a proper matrix is this forming a proper matrix no now if i change everything is
+12:49into the particular three number of elements now you can see again the dimension is two
+12:56Understood my point. There are some set of rules that we have to know.
+13:00It will not, by default, it will not take the null values dear.
+13:04Now can anyone tell me what was the dimension of this?
+13:09Now can anyone tell me what was the dimension of this? Yes.
+13:14What was the dimension of this?
+13:18Is it five? Are you sure?
+13:23Are you sure is it five?
+13:26One answer we got six as well. Is it five or six? One answer required from everyone. Is it five or six?
+13:36Very good. It is six. Maybe people are confusing with the brackets. One, two, three, four, five, six. This is such a cool trick, guys. Okay. Now the final question. Okay. The final question. What is the dimension of this?
+13:56What is the dimension of this particular array?
+14:00Do let me know, everyone. What is the dimension of this?
+14:07Are you sure it is six?
+14:10Okay, one I got error, one I got zero as well.
+14:14What's your final answer here?
+14:16Zero or six or any error?
+14:21Zero or six or any error?
+14:24Let me tell you.
+14:26answer is still six. No matter if you're having elements or not, still the brackets are
+14:31given. So automatically, the dimension will be taken in this case. Understood? Yes. Yes,
+14:39everyone. Understood this point clearly? I hope this thing is clear, guys. Yes. Please confirm me in the
+14:48chat box. Great. So now similarly, we do have indexing. We do have slicing in Nampai Arrays.
+14:56Already you might have heard about this.
+14:58And Nampai array, when you're doing the slicing, the formula would be start, end and step.
+15:06This would be the formula.
+15:07Am I right?
+15:08Start, end and step.
+15:11So now, let's say if I'm giving any array, now let's see how many people will give the correct answer.
+15:16You all know about the slicing, right?
+15:19Yes.
+15:20You all know about the slicing?
+15:22Are you sure?
+15:23You know about the slicing?
+15:25Okay. Now let me give NP dot array. Okay. Over there I'm giving 10, 20, 30, 40, 50, 60, 70, 80, 90, 100. Now I want elements from 80 to 100. So it has to be my output should be 80, 90, 100. How can I print this?
+15:55How can I print this? Can anyone tell me how can I print this?
+16:04That's good. That's good, Sada. Very good, Githa. Whenever I'm asking the corner elements,
+16:12it's not like you always have to prefer the negative indexing. But negative indexing is very close to the
+16:17edge elements as 80, 90, 100 are lying on the edge side. So what I can actually do, first let me run this.
+16:25then from minus 3 I want to print all the things. See? You will get it printed. 80, 90, 100. Right? If I want to print
+16:37190, 80. Now can you tell me what was the logic here?
+16:4419080. What was the logic here? Try, try. Everyone try. What's the logic here? What's the logic here?
+16:55Yes. What was the logic here? Okay. One answer required? 190, 80. Where you want to start from? Okay. One common answer I'm getting, which is minus 1, 2, 3. Let's see. Where you want to start the number from? Obviously, it's from 100. So can I put it as minus 1? Okay.
+17:25and I want it till 80. So can I give minus 3 directly?
+17:30Is this the correct answer?
+17:34Are you sure that this is the correct answer?
+17:37Yes. Okay, let me run it for you.
+17:40Can I do it in this way? Is it giving a good answer?
+17:45No, it's not. Now, if I want 190, 80, what logic I should prefer?
+17:52Yes.
+17:54What logic?
+17:55logic I should prefer. Everyone. I want the answer from you. What logic I want to prefer?
+18:03Yes. Okay. Few people are giving minus 4. Can I run this? Still I'm not getting it properly.
+18:15What else are we missing with? Is minus 1 if you are taking? Is this correct? If you are going in this way, or? If you are going in this way, or
+18:25Okay, let's try with positive indexing.
+18:27Via positive indexing, this is 10, right?
+18:31And what was this? What was 80? 80 was basically 8.
+18:37If you want numbers from 8, can I give it minus 7?
+18:42Can I give it minus 7 or 7? Imagine.
+18:48Can I give minus 1 because the step is going backward?
+18:51Can I try in this way?
+18:52Here we got 100 and 90. What about 80 then?
+18:58Whenever we give 7, 7 will give you 70. What if I'm giving 10 to 6?
+19:08Do I got the correct output here? Yes. Do I got the correct output here? Why? Because here 10 minutes, when we are talking about positive indexing, it is 0. 20 minutes.
+19:221.30 means 2. 40 means 3. Similarly, 4, 5, 6, 7, 8, 9.
+19:36Am I right? First of all, we don't have to take it 10. Okay? So then what I can do? Let me change it to
+19:449. All right. Good. So then if I want the number 80, that number, if I want to include. That number, if I want to
+19:52include I have to choose the number before that, which is 6. And the line is not going in
+19:58this way. It is going in backwards. So that's why we can say it is minus 1. Now did I got a proper answer?
+20:06Yes. Yes. Then can I give you one more example, guys? Will you try doing this?
+20:16Can I give you one more example? Will you try? Will you try? Will you try? Will you try?
+20:22If you want to try, then I'll be giving you one more example.
+20:29Okay, then let me give. If everyone of you are ready.
+20:34So my question is, let's say, 80, 60, 40, 40, 40, 20.
+20:52I want this output to be get printed. So now what I can do here?
+20:57Tell me everyone giving you two minutes time. Try with positive indexing initially or negative indexing totally up to you.
+21:06Positive or negative, anything will work.
+21:09Waiting for your answers, please give your answer in the chat box.
+21:15Everyone, please give your answers in the chat box.
+21:22All right, Sikindar, are you sure it is correct?
+21:29Because check once.
+21:32If 20 is giving you one, if 20 also wants to get printed.
+21:37So can you give one over there at the end point? Check.
+21:43Okay, we got one more answer from Sada. Good, good Ghorov.
+21:50Remember, guys.
+21:52start and step. End is always excluded over there.
+21:57So when you're giving, let's say if you want to end at 20, don't prefer this number.
+22:02Prefer the before elements number.
+22:05Here, many people will confuse actually, right?
+22:13Okay, Githendra, but the point is when you're starting with ending point,
+22:20then how would you exactly, I'm asking.
+22:22I have asked you from 80, not from 100, then how would that work?
+22:27Check, how would that work?
+22:31When I'm involving 100 also here, then your logic would be correct, but not in this case, check.
+22:37So here what I can do is, again, as per 80, 80's number is 7, right?
+22:45I'll be giving here 7.
+22:49And then I want it to be end.
+22:52by 20. 20's number is 1. So now 1 will go before 0. So I have to give 0. I should not give 1 in that case. Right? So after that, after that, what am I supposed to do? Now, the reference between both the things are 2. Then I'm giving minus 2. Right? Let me run. See, I got the output which I wanted, right? Yes. I want the output which I wanted exactly. Now try this.
+23:22same with negative indexing as well.
+23:27We'll explain you regarding this, Githindra. Don't worry.
+23:30Githindra, don't worry. So let's say the same thing if we want to do with negative indexing.
+23:37Okay. Now, where exactly are we starting the negative indexing from 80?
+23:42So can I consider 80 minus 3? Yes. 80 means minus 3. Right?
+23:50So now when I give 80 as minus 3. What was 20? 20 means minus 3 minus 4, 5, 6, 7, 8, 9. So I have to take minus 10.
+24:03What will this will get printed? It will just give you all the empty slide because why?
+24:09From way to where exactly you are giving, you have not defined this properly. For example, okay?
+24:15Now consider, do you have to take entire things?
+24:20negative indexing? Okay, we have one more thing. For example, whenever we are starting
+24:26at this point, see, minus 2 months 60, minus 2 means 40, minus 2 months 20, 20 minus 2, we don't have
+24:33an element. So that's why whenever you want to take at the end, you don't have to give anything,
+24:40right? So, and what was the step? Do I have to give minus 2 or 2? It is going in this way or this way.
+24:47Is it going in a positive way or negative way? Tell me everyone.
+24:51It is going in a negative way.
+24:53Whenever it is going in the negative way, you have to give minus 2.
+24:57Right?
+24:58So this is absolutely correct.
+25:01Hope you got it.
+25:02And Githra, very good work.
+25:04Hope this point is clear.
+25:06Because majority of the people will actually confuse at the point of slicing.
+25:09So that's why I want you to clear it out regarding this.
+25:13Right?
+25:14Yes.
+25:16Everyone, I hope this is clear.
+25:17yes. Kindly acknowledge in the chat box. Is this point clear? All right. My next point would be in that case. My next point would be. Okay. Now we have discussed a lot many points. Now I want you to tell me about pandas. All of you know about pandas, right? So now tell me
+25:47what is the main use of this pandas? Yes. What is the main use of this pandas?
+25:56Please do let me know in the chat box. What is the main point in this pandas? What is pandas?
+26:03Someone is asking you why do we use pandas in Python or what is the main significance of pandas?
+26:09Good, Gora, Ghanra, good.
+26:14So to be telling you exactly in my version of.
+26:17words, completely normal, not at all, any definitions or anything. Let me tell you in a simple way.
+26:23So pandas are majorly helpful for data manipulation. Manipulation once changing the data that
+26:30includes handling, that includes cleaning, that includes analyzing, data manipulation. And it
+26:38deals with structured data. Structured data in the sense, it deals with tabular data where we have
+26:44clear rows and columns. It could be Excel, it could be CSP,
+26:47files, all these things we can use. Till now, if you see, you have never used any sort of
+26:53data sets anywhere. Am I right? Yes or no? Till now, you have not used any sort of data sets.
+27:02Nowhere. Do you agree with me? Yes.
+27:08You have not used any sort of data sets here. Right? Yes or no? Kindly acknowledge in the chat box.
+27:17So, but when coming to the pandas, you will be using the data sets.
+27:24That's the main challenge here.
+27:25And that's the main real world example, because when you go outside the data, the bunch of
+27:31data, you can actually deal with pandas, some lacks of data.
+27:35But that has to be structured.
+27:36You have some other types where unstructured data also can be dealt with.
+27:41But at this point, pandas actually deal with structured data.
+27:44It can handle a huge amount of data at once.
+27:47So there might be a few comments which you have learned.
+27:51Let's say, for example, when you are having a data, okay, this is the data, right?
+28:00Imagine this is how the data is.
+28:02Like Nampai, we are having a ray, pandas is having two things.
+28:06What are they? Tell me everyone. What are they?
+28:10They are series and data frames. Am I right?
+28:15Series and data frame?
+28:17So what is series? What is series? What exactly series? Tell me everyone.
+28:24What exactly is series? How do you define a series?
+28:28Series is basically a one-dimensional. Am I right?
+28:33Series is basically a one-dimensional data.
+28:36But when you're talking about data frame, it is more than one, two-dimensional data.
+28:43Series means one-d column. You'll be having a column, not a row.
+28:47When you're talking about data frame, you're having a 2D table where you're having both rows and columns as well.
+28:54Am I right? Yes?
+28:57Yes or no?
+29:00Exactly. Like the way how you import Nampai as Np, and P, you can also import Pandas as PD.
+29:07I'll be also showing how to take a data.
+29:10Do you know how we have to load the data?
+29:12Yes.
+29:14Do you know how we have to load the data?
+29:15Do you want me to show once again or are you pretty much clear about it?
+29:22Yes.
+29:23Are you pretty much clear about it or do you want me to show once?
+29:29Clear means please give me a answer clear.
+29:33If you want me to show once, then please ask me, I'm ready to show once again for you.
+29:38Okay.
+29:40Because this step is very important.
+29:42Even when you move to machine learning or when you move to any other.
+29:45things also.
+29:47First of all, any step to do any analysis or to apply model to do trainee,
+29:52as you were supposed to load the data.
+29:54That is very important.
+29:55Do you agree with me?
+29:57I hope all of you do, right?
+29:59So let's say here you have an option, files.
+30:02Click on files and just select the data.
+30:06Okay.
+30:07Here you may select, I have some random data, guys.
+30:10So I'm just selecting insurance data.
+30:15Any data. I have my CSV file here.
+30:19CSV, full form, how many of you know?
+30:21What is CSV?
+30:23CSV means comma separated values.
+30:27comma separated values.
+30:29Even you can download the data also from here.
+30:32You have this option.
+30:33You can rename and all.
+30:35So let's say I am importing pandas as PD.
+30:41Okay?
+30:42Let me run this.
+30:44Now, X equals to.
+30:45So is this a CSV file?
+30:48We already know the extension itself is dot CSV.
+30:51Am I right?
+30:52Yes.
+30:53Am I right?
+30:54So I can just give any.
+30:57This is my file name, guys.
+30:58I can give data.
+31:00I can give any, any, anything.
+31:02PD dot read underscore CSV.
+31:06What does this mean?
+31:07Whatever the CSV file we are having, we're asking it to read it completely, whatever there in that particular file.
+31:13So which file?
+31:14So for that, you can simply copy path here, you can paste it here, right?
+31:21And you can give data run.
+31:24See?
+31:26Is it working or not?
+31:29The data got loaded completely.
+31:31Am I right?
+31:32This is how you have to work with this.
+31:35And you might also learn a few more commands called dv.
+31:39Dot head.
+31:40Whenever, see, almost I have 1338 rows.
+31:44Whenever I want to display the top rows, display the top rows.
+31:50Okay, for example, I want to display first five.
+31:54By default, head command will give you first five.
+31:57My data name is data, right?
+31:58Let me write data.
+32:00See?
+32:01Or if you want first 20 rows to get printed, you can give 20.
+32:05Or if you want first 50 rows to get printed, you can give 50.
+32:08You can give 50.
+32:09Anything works here.
+32:11Okay?
+32:12You will be not creating a full.
+32:14file, Gowarov, you will be taking the data sets.
+32:18So it's basically if you want to check the file also, let's say, download.
+32:26Let me download it once again.
+32:29Okay, let me show you this particular file here.
+32:36Let it open.
+32:39If you see, it looks exactly like an Excel file only, I'll show that to you.
+32:44See?
+32:49Isn't it looking like an Excel file?
+32:52Yes.
+32:53So this is basically a simple Excel file where you can change the extension of it.
+32:57See, here we have an age column.
+32:59Here we are having a sex column, BMI column, BMI column, children column,
+33:03Smoker column, Rizian column, charges column.
+33:06You're having so many things here.
+33:09Okay?
+33:11All right, Sada, this is the file.
+33:14Okay.
+33:14couldn't able to see my screen, just a moment.
+33:20I hope right now you can see my screen.
+33:22When I open this particular CSV file, this is how the data is.
+33:27See?
+33:28It looks like an Excel.
+33:29You can simply go out and file, save as Excel file.
+33:34You can just save it.
+33:35Very easy, right?
+33:40Simply fill your Excel file, save it at dot CSV.
+33:44It will be.
+33:44saved into CSV format car.
+33:47I hope you got this point pretty much clearly, right?
+33:50Similarly, you have tail command, which will allow you to, you know, handle the last few rows.
+33:56You have info command.
+33:59Everyone, do you know, tail command?
+34:01Tail command will help you to check the last few rows, right?
+34:05Let me run this.
+34:07By default, last five rows.
+34:09Similarly, you're having info comment.
+34:12Info command will give you the information related to.
+34:14to the data. So what kind of information is it?
+34:18Non-null values. How many non-null values? How many original values you are having?
+34:23It will give the data along with its data type, right?
+34:28Similarly, data dot info command is done, data dot tail command. We have data.
+34:35Data. Shape command also we have.
+34:37Shape basically gives you number of rows and columns in your data.
+34:42If you want to access all the columns,
+34:44Data.com columns. You can actually get this as well.
+34:51No, you can change this into different formats go out directly with Python. You cannot.
+34:57You can change the format. Let's say if I'm having an Excel file. I can change that into a CSV file.
+35:02Simply pd.2 Excel, pd.d.2 CSV. You can change from one format to other format. You need a proper structure.
+35:10Otherwise, you create a data frames. Let's say, for example, I'm creating a data frame.
+35:14give a data what is X, give a data what is Y, create new columns, and then you can convert that into CSV file.
+35:22Directly you cannot. First, create a data, and then simply PD.2 CSV, PD.2 Excel, or any other extensions, there are many other extensions which actually pandas can deal with.
+35:34Right? Very good question, dear.
+35:36See, data dot columns, we have not given, you know, bracket.
+35:41Data. Dot shape we have not given. But data dot shape we have not given. But data dot info, we have not given.
+35:44have given. Why? Because shape is an attribute. It's not a function. Functions are different.
+35:53Attributes are different. That's why for shape, we will not give this bracket. See, if you give the bracket,
+35:59it will not work. And tappel object is not callable. This is the error you will get because shape is an
+36:05attribute. Shape just tells you what exactly we are having. What exactly the number of rows and columns.
+36:11It's the behavior attribute. So that's why.
+36:14will not give the bracket. Two functions only we have to give the bracket. Here we are accessing
+36:20okay, the number five top five rows or top bottom five rows or the information. But here we are
+36:27actually just checking the attribute of it. Right? Yes, yes, Durgananth. There is a difference between
+36:36tappel and array. Array is again homogeneous and you can actually add any elements, remove any elements, but
+36:43when coming to tuple, tuple is immutable data set.
+36:47Tuple means once a tuple is created, you cannot change anything. You cannot add any elements.
+36:52You cannot delete any elements. Tuple is completely immutable. A data type where you cannot
+36:58change anything is tuple. So tuple and array is very different, guys. Okay? Hope you got my point
+37:06here. Right? So guys, as you have even asked me last time as well, are you ready? Are you ready?
+37:13for a game quiz? Yes. Are you ready for the gaming quiz? Yes, everyone? How many of you are ready? How many of you are ready?
+37:28Okay, then please enter into the game. Columns means, I mean, I mean, rose, see, whenever you are having a data.
+37:43These are rows.
+37:45Okay?
+37:46These are columns.
+37:48Let's say if I'm having age, if I'm having gender, if I'm having favorite movie or something, these are columns.
+37:57Now I'll be entering, okay, Divya, so-and-so age, so-and-so, gender, so-and-so-favor-favorite movie.
+38:05So for everything we are adding, columns are the headers.
+38:09Hope you got my point here.
+38:13So please enter into the game. I'm waiting for all of you to join.
+38:22Everyone, please enter into the game.
+38:32Still only six people have joined. I want others also to please join so that we can go ahead and start with the game.
+38:43Hope all of you are excited because today I've taken my time and created this because you're enjoying this quiz.
+38:51I can see that.
+38:52And this is a fun, healthy competition and an interactive one.
+38:57I hope everyone will enjoy ultimately.
+39:00Others also, whoever can join, please join via this QR code.
+39:05And people who couldn't able to join, you may please respond via chat box as well.
+39:09All right?
+39:10Can we enter into the game now?
+39:13Yes.
+39:17Okay, waiting for the players. Players are ready.
+39:21Still, if anyone wants to join, still the QR code is here. Please join.
+39:27Yes.
+39:30All right. Start quiz.
+39:33Give your names, guys, via that I can understand who have scored good.
+39:37Just for the healthy competition, nothing else here.
+39:41Okay, your first question is already.
+39:43on the screen.
+39:46Why is NAMPai generally preferred over a standard Python list for numerical data manipulation?
+39:55Yes. Please answer this.
+40:04Everyone, if anyone wants to join, I'm giving you the QR code at the site, please join.
+40:13All right, majority of you have given correct answer.
+40:21So NAMPai is optimized for numerical operators.
+40:25Okay, the first one is absolutely wrong.
+40:27It can also store many things, not only strings, right?
+40:30Nampai automatically creates data frames, absolutely not correct.
+40:35Pandas creates data frames, guys, not NAMPai, right?
+40:38Nampai doesn't require indexing.
+40:40Obviously, it does require.
+40:42So the correct.
+40:43The correct answer is NAMPai is optimized for numerical operations.
+40:47Good. It's okay who have got wrong? Try. Good for the next questions.
+40:51And all the very best for your quiz guys.
+40:54And others also who couldn't able to answer here, I'm requesting you to please put it in the chat box.
+41:00Once again, the QR code is still visible.
+41:04People who wants to join, still you may please join.
+41:13attribute of an umpai tells you that's a good question easy question i hope everyone will
+41:19answer this we have just discussed about this others also please respond in the chat
+41:25box and many people please check whether you are responding to everyone or not because
+41:31personally many people are chatting in the chat box so couldn't able to see here
+41:37yes yes chandrakant you can just scan this and you'll be entering into the game
+41:43The correct answer is number of dimensions.
+41:49People may confuse but very good.
+41:51The majority of you have given the correct answer, very good.
+41:54NDIM means the number of dimensions.
+41:57Next question.
+42:00Hope everyone of you are ready.
+42:03Good, good people who have given in the chat box.
+42:08Good.
+42:10What is the key?
+42:12What is the question?
+42:13key advantage of a panda's data frame for a tabular data.
+42:17Okay, good question.
+42:21What is a key advantage of a panda's data frame for a tabular data?
+42:27It supports different data types by column.
+42:29It contains only numerical values.
+42:32It doesn't support row selection.
+42:35It cannot be loaded from CSV files.
+42:38Check what is the correct answer here.
+42:425, 4, 3, 2, 1.
+42:47All right.
+42:49Good.
+42:50Still many people have given the correct answers.
+42:52Very good.
+42:53So in different, different data types,
+42:56in every column, different data types are actually supported.
+43:00Right?
+43:01So this is the major advantage here.
+43:04Next.
+43:05Next.
+43:10I'm showing the QR, guys.
+43:17If anyone wants to still join, please join.
+43:20Which statement currently describes LOC in Pandas.
+43:24I hope you already know this.
+43:27L.O.C. I guess Mr. Aditya have already discussed about this in the class.
+43:37It always uses numerical positions.
+43:39It performs.
+43:40only a column selection.
+43:4214 people have answered.
+43:44Others also please try to give your answers.
+43:47One more second left.
+43:50Okay.
+43:51And the correct answer is C.
+43:53When do we use lock?
+43:55We have two comments, lock and I lock.
+43:58Lock is used whenever you select the row and column labels.
+44:03I lock is used whenever you want to select the integer position.
+44:07I'll be even showing you the hands-on of this in the comment.
+44:09of this in the coming class guys i'll be showing you how exactly you can access this also all right
+44:17next question on the screen a company wants to display the three most recent month sales even after a new
+44:29months are added which approach is best a company wants to display three most recent months of sales
+44:38even as new new ones are also added which approach is best fix the starting index negative indexing always select the first three elements update the index manually which one would you prefer
+44:54yes everyone please answer in the chat box okay multiple answers let me explain you a company wants to display three most recent of the sales okay
+45:08let's say okay even three most recent month of the sales even as new months are also added let's say for example we are having the sales three most recent one imagine jan feb march so and so we are adding okay and then we do have um new months also let's say currently the month is september september before that august july
+45:38right imagine october is also added so is it at the starting or is it at the ending tell me is it at the starting or is it at the ending yes everyone is it at the starting or is it at the ending so when it is at the ending which indexing would you prefer these are the applications guys whenever we understand it seems to be easy whenever we have this kind of practical questions then exactly we should be able to apply this as well
+46:08right next question on the screen sixth question please give your answers here a student need the last element of nampai array whose size is unknown so which approach should they use
+46:26student needs a last element of an umpai array the size of it is not known so what it would be what is the easiest way you don't know the size you have to access the last element in
+46:38an array very easy question guys very easy question good good the people who are giving
+46:46in the chat box good so the correct answer here is absolutely index of minus one let's say if i'm
+46:56having 10 elements guys 1 2 3 4 so on 10 irrespective of whatever size this is i can if the list
+47:03name is x imagine the list name is x i can give x of minus
+47:08or index of minus 1 automatically i'll get to know this right so negative
+47:15indexing would be helpful in this case when you don't know the size but still you want to
+47:18access the last element hope this point is clear right next question 7 of 10 okay a
+47:36a data frame has name marks age and attendance how can you select name and marks as a data frame good good question you have name marks and age and attendance you want to only select name and marks how can you select check check carefully
+47:55the quiz is more on pandas but we have to also discuss more on pandas but i believe these things are already covered in the lecture class but we will be taking one proper data set and we'll be doing this all
+48:06in the coming hands on i wanted to do a proper hands on on pandas okay many people have
+48:14mistaken but no problem let me explain you whenever you want to select the just names and marks and
+48:22age or attendance in this only two things you want to select df of over here you are selecting only two columns
+48:29location when you'll be selecting when you know the labels properly rows and columns but do you know both rows and columns but do you know both rows and columns
+48:36in this case no you don't so the best way to go is option b not option b where many
+48:44people actually got confused no worries still you have tried no problem
+48:50eighth question on the screen a data frame contains 500 student records and six columns
+49:06What will df. shape return?
+49:10Nice. 500 student records and six columns. What would be the answer? Easy guys. It is easy.
+49:21Give your answers.
+49:29Give your answers in the chat box or here, whoever joined via game.
+49:36code you may please ask very good few people have confused always whenever you you
+49:43give df dot shape even i've shown you also the rows and columns it will give here 500 student records
+49:49are the rows and six are columns so rows comma columns so the proper way is 500 comma six not
+49:57six comma 500 always rows first columns next okay hope this point everyone is clear
+50:06on the screen. You receive a new data set and want its row count, non-nall
+50:14values, data types. I've showed you this command as well. Please check.
+50:23Sure, Durgana, that is much more required. You may please mention this in the feedback as well.
+50:28The concerned team will check and definitely schedule the sessions on it. Even I'll be passing
+50:33it from the student's feedback, but you may also please mention the feedback form regarding this.
+50:42And yes, what's your answer on this? Good. Df.F. Head will always give you the top five rows.
+50:49When I want non-null values, when I want data types, I have to absolutely go with info, informant's
+50:56information. Hope this point is clear. The last question for today.
+51:03A data frame has default label 01234, which statement about df.l.O.C is correct. Yes.
+51:17Give your answers.
+51:28Give your answers. Ten people have given your answers.
+51:33Df.Lock.
+51:39All right. The correct answer is C. Why? Because let's see. I mean, this multiple people have given very diverse answers.
+51:47Locke always uses labels. Earlier also we have discussed about it. It uses labels. So when we are
+51:53talking about minus 1 is not automatically the last row. See 0, 1, 2, 3, 4 we are having. So whenever it is using labels, why minus 1 would be taken
+52:03as last row, no, it doesn't. That's what exactly it is explaining here, right? See,
+52:09I do understand in this tutorial I've not covered Pandas much because this tutorial Nampa is last for
+52:15this. So that's why Pandas next class I'll be covering. But why I have included the questions on
+52:22Pandas here is, I wanted to know how strong you are in Pandas. Depending on that, one or two
+52:28sessions, I will decide. That's the main point why I've connected this. Even though you got wrong,
+52:33answers. Do not take it. You know, don't take it bad. You have just started with Pandas.
+52:38It takes time to understand Pandas. Are you ready for the leader board? Yes. Are you ready for the leader board?
+52:47Okay. Let's see. I don't know who is this GK. But he's got good. That's great, Gour. Good. Good. Very good. Very good.
+53:03Good work. And yeah, hope everyone. How was the quiz? Did you enjoyed?
+53:10How was the quiz? Did you enjoy?
+53:14But Pandas are definitely important, guys. I would definitely discuss one more proper tutorial on only Pandas because
+53:24pandas is important. Right? So can I mean, I want your opinion also on this. Can I conduct the next
+53:32complete tutorial on Pandas? Yes. Because I feel like we need more practice on this.
+53:40Am I correct? Please do let me know from your end as well. Okay. Great. Noted. Your feedback is noted.
+53:49And we need two classes a week as well. Shalini, that you have to talk to the team once. From my end, I'll
+53:56definitely mention but from your end, please do let the team know about it. Okay? I'll explain.
+54:02in there. One small thing I want to inform to everyone. When even I got some
+54:07mails also that ma'ampa is having too many things. I don't know how exactly I can remember all
+54:14these comments. How many of you are having this? I got like four to five mails, few of them.
+54:21I guess two messages out of LinkedIn. To messages out of my mail, personal mail, I got that.
+54:26Nampai, it is really tough to understand the things and all. So what I have done, I have created
+54:32a cheat sheet for you. Okay, either you can do it in dark mode or the light mode. You can see
+54:38here. So I have taken my time today before the session of one hour pack and I have created you few
+54:45commands and when to use what? For example, first of all, when to create an array, zero's full
+54:52arrange. Because even we have collab files, but I feel like, I mean, I personally like these kind of
+54:59things because it makes our work very easy. Whenever we are having.
+55:02any sort of exams or anything, this kind of things actually make everything, you know, much more
+55:08easy. Let's say if I want to access the last 10 elements, if I want to access the whole column,
+55:14if I want to access the specific rows and columns, all the NAMPai commands are here, and when to use
+55:20what, you can actually check. And these are basics, element types, the speed on numbers,
+55:27everything, and how to create arrays, NAMPai. Array, examples.
+55:32what would be the result and what to remember exactly from this.
+55:37Lumpi.0s, Rumpi.1s, Arrange, Linspace, all the commands which we have discussed is here.
+55:45Okay? I have added even few more comments which, you know already, I have discussed in the previous
+55:51tutorial, like full eye reshape, which is not in your syllabus, but which I believe, these are still important.
+55:56So I've added even those things as well. Arrange and Linspace, people wear, majority,
+56:02people will confuse, you can even copy this in practice, inspecting arrays, element-wise,
+56:08what all the match you have to learn, people who are confusing and indexing, and people who are
+56:15confusing in slicing, and multiple rows whenever you're having, how you can exactly access this,
+56:22all the aggregate functions. These are built-in functions, guys, nampi dot sum, mean, median.
+56:28So all these things have created, and where majority of the people,
+56:32can actually confuse. I have just mentioned the common traps. Give me genuinely, did you like
+56:38this? Yes. Thank you, Gowarov. That means a lot. Did you, did you liked it? Because earlier,
+56:47I didn't got anything, but in the previous class, lecture class also, when I'm checking the Q&A, I got these
+56:55requests that, ma'am, this is being very tough to remember, can you just give us any easy way? No problem, Shalini.
+57:02I felt this could somehow make the things easy.
+57:07Exactly.
+57:08The nashri, way to use which brackets, that is very important.
+57:13But here, for attributes, we'll be not at all using brackets.
+57:17For functions, we have to use brackets.
+57:19That completely depends upon the given situation, and there are some rules.
+57:23I will be discussing about that as well.
+57:26Initially, let me raise a feedback poll as well, and also,
+57:31I'll be sharing this file via chatbox, please check, and please do let me know whether you could be able to access this or not.
+57:44Can you please confirm whether you can access this or not?
+57:48And this is an HTML file, guys. It's not a PDF file. I believe HTML file, I mean, I can make it more interactive.
+57:56So that's why I've created this. Please confirm me whether you can access this or not.
+58:00everyone? Can you access this? Yes. Can you access this? Can anyone please confirm in the chat box? Okay, working. And when you're opening it, please download it and then double click on it. Do not directly open. And in mobile, it's tough to open. So please check these things. You can just in mobile also if you want to open. Open HTML downloader.
+58:30and then you upload this file and then open it.
+58:34Not only for this, maybe for future exams, module one exams, for any interviews, I hope this files will be helpful for you.
+58:42So please go through it and whenever if you feel like this topic is being tough, you can always mention whenever I have time, I'll create it for you and I'll inform guys.
+58:54All right?
+58:56And one more thing I want to mention that although you might have to be able to.
+59:00already got your form, right? And one more thing, let me just send you. Okay, via your chat box.
+59:09So we have this feedback form for you guys. I hope you can access that feedback form. Can you? Can you? Can you access that feedback form? So what this feedback form, you can mention which things you're liking and which things you want to improve. Let's say a few people are giving two classes of tutorials would really help.
+59:30Or few people are telling that these files are looking good or few people, maybe, whatever your genuine feedback, up to whatever happened till now, your learning experience in tutorials, in lecture sessions by Aditya Jain, can be mentioned.
+59:45And even whatever things you felt, you can genuinely mention it over here.
+59:50All right?
+59:52Hope this point is clear.
+59:54Yes, this is September feedback form and yes, you can mention this.
+59:59Hope you can see.
+1:00:00see the feedback form, right? Everyone, please confirm. Can you see the feedback form?
+1:00:10Please check. This is the feedback form I got it from the team Gora. Just check one's
+1:00:20whether you can access this or not. And please give your feedback over there. Already responded to
+1:00:27the feedback form, great.
+1:00:30only give if you are liking the whole experience, you can read it 9 or 10 or if you feel like
+1:00:36anything could have been changed. You can mention that as well in the comments. Feel free. The feedback
+1:00:41is very important because if the team wants to do any changes and all, the feedback is always taken.
+1:00:47Whatever things you're liking, you can mention that. Whatever things if you feel like you're not
+1:00:52liking, then you may mention that also. The team will take the necessary improvements. All right?
+1:01:00for Pandas also can you create? Yeah, definitely I'll create this kind of file once it's done.
+1:01:06Next class, we'll be discussing more about Pandas, guys. Hope that's clear. Right?
+1:01:14And thank you once again, everyone. I hope you enjoyed the session and we'll discuss more in the upcoming sessions.
+1:01:21Thank you everyone and have a great day. Thank you. Good night, guys. Thank you.
+1:01:26Thank you. Thank you, Shalini. Thank you, everyone.
+1:01:30day. Thank you.

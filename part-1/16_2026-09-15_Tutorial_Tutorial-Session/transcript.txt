@@ -1,0 +1,450 @@
+0:00Very good evening, everyone. I hope I am audible and visible.
+0:13Kindly, please confirm in the chat box.
+0:20Divya, can you please enable the chart?
+0:23Yes, please give me a moment.
+0:30It is enabled.
+0:33Guys, you can actually chat in everyone mode.
+0:39Please check.
+0:42And we will be starting the session in next two to three minutes.
+0:46Let others also join.
+0:47Meanwhile, whatever doubts you're having or any concepts,
+0:51the doubts whichever you're having in the previous discussed,
+0:54you know, in lectures, you may please mention the chat box.
+0:57I would love to hear from you.
+1:00that whatever concepts which are not covered or not cleared completely from your end or
+1:04some more examples would definitely help in that cases you may mention those kind of topics
+1:10we can discuss or we can focus more on that concept as well all right
+1:16and meanwhile just give me a moment let me open my collab file
+1:30Thank you.
+2:00All right, guys, very good evening.
+2:30evening, everyone.
+2:32So how is your weekend and how's the festival?
+2:36Are you guys enjoying?
+2:40Very good evening.
+2:43How's your festival week going?
+2:52I guess everyone can access the chat box, right?
+2:57Great, good good.
+2:58Doing practice and assignments, great, of course, enjoying. Very good.
+3:04What about others?
+3:07Very special, nice.
+3:11All right, I hope everyone of you are having great festival time.
+3:15And adding to that, we'll be also discussing so many points today, which happened in your previous classes.
+3:23Right?
+3:26Let me take all the questions.
+3:28So guys, tell me, please all the topics which are covered.
+3:34Yes.
+3:35Please do.
+3:58Please check your mic. Please do not unmute it. If not needed, please check about that.
+4:28All right, functions, data signs, probabilities, files,
+4:37a lot, many things has been discussed in the previous classes, right?
+4:40So adding to that point, so tell me what all the topics which we have discussed in the previous concepts.
+4:46Initially, there are some concepts like control statements, break, continue and pass.
+4:53Yes, those topics are discussed, right?
+4:56Yes, do let me know in the chat,
+4:58folks, everyone.
+5:28Guys, please, you know,
+5:58me a minute, please. Please give me a minute.
+6:28Thank you.
+6:58Thank you.
+7:28All right.
+7:58So yeah, in the last concept, we had the many concepts which are covered.
+8:03So to discuss about all those concepts we have connected today, especially about.
+8:09So we have discussed about control flow statements.
+8:12Can you just confirm?
+8:13Did we discuss about the same things in last tutorial?
+8:16Control statements which is break, continue and pass.
+8:19Did we discuss about all these three things?
+8:22Yes or no?
+8:24In the previous tutorial, we have discussed, right?
+8:27right? Yes, we have discussed right? So after that what all the concepts covered?
+8:34After that, what all the concepts covered? How about functions? Okay, pass is still remaining.
+8:43Okay, then let's discuss about pass also. It's very easy and important as well.
+8:50So can we discuss about pass? Are you guys ready? Can we discuss about pass? Are you guys ready? Can we discuss about pass?
+8:56Are you guys ready?
+8:57all right so pass is basically one of the control flow statement let me tell you about that so talking about pass let's say if i'm writing any condition imagine a equals to five okay a equals to five if a is greater than zero okay i can write it many conditions i can write for imagine i can write print it's a positive number
+9:27it's a positive number or else i can write print it is greater than zero i can write it in n number of ways am i right i can write it in n number of ways
+9:44is it like only these two conditions are pending or can i write more conditions as well tell me can i write more conditions see it's totally up to me maybe phase greater than zero i can write
+9:57either of it or any one of them i can totally write it am i right so but here is the catch if i don't know at the moment maybe i don't know what condition i have to keep but i want to keep some condition in the future in those cases what i can do simply i can write here pass okay else else i'm writing here also else else else print
+10:27it's a negative number or anything maybe i know one condition and i don't know the next condition if you are not writing here anything it will give you an error let's see if it is giving an error or not let it run tell me will the output will you will it give an output or not will this code will this code revert an output or not yes please no why not because after if there is no condition
+10:57but imagine if you don't know any condition currently but if you want to give the condition at that times this pass will help see if i'm giving pass this will not give any sort of error so pass is like a placeholder am i clear about this pass yes am i clear about this pass yes everyone am i clear about this pass all right
+11:27So now talking to the next statement which is functions, can you tell me what are functions in your own words? Yes, everyone.
+11:57Thank you.
+12:27All right, guys, okay, I'm getting few answers, parameters, arguments, making of any
+12:50event not completely so simply i can say function is a block of code okay so what is block of code why do we call function as a block of code that helps us to you know let's say doing one task multiple times is something which we don't want to repeat for that we do have the option called loops am i right we do have an option called loops to do this task but if you want to repeat but if you want to repeat one kind of task but if you want to repeat one kind of task
+13:20multiple times why to do it in that many number of times when you can just name it see initially functions are of two different types the first type of function is built-in functions do you know this we we do have two type of functions one is built-in functions the second one is user defined functions do you have idea regarding this guys yes everyone do you have idea regarding this what are built-in functions what are built-in?
+13:50What are built in functions? Functions which are already defined in Python.
+13:56Let's say for example, it could be print, it could be if, it could be if it could be if is a keyword, print is a function.
+14:04Likewise we do have many number of functions.
+14:08It could be length, max, min, you have so many options which you can do. So all these are built in functions.
+14:16Can you just give me an example of user defined functions?
+14:20Thank you.
+14:50Alright, good, good guys, that you are giving very good examples. Very good. So to define a function or to name a function, what is the important keyword that we have to use?
+15:12Tell me everyone. To define a function or to name a function, what is the important keyword that we have to use?
+15:18Very good. It is deaf.
+15:20So define and you have to give a function name, like how we have our own name.
+15:26Function also we should give a name.
+15:29So is there any rules to give a function name?
+15:31Tell me, is there any rules to give a name of a function?
+15:36You just cannot use any built-in functions to it.
+15:39It's like a variable.
+15:41So let's say for example, now I'm giving function as x.
+15:45Okay, and always whenever you're naming a function, parenthesis is important.
+15:51You always have to give a parenthesis, right?
+15:54So now I'm giving a brackets and let's say, if someone is calling define X, what it has to return?
+16:02A simple function if I want to write print, hello.
+16:07Hello everyone.
+16:10Happy, Ganesh, Chathurur.
+16:15Okay? Let's say if I've given this.
+16:20Is my code done? Is my code done? If I want to use this code, can you tell me how to use this?
+16:26Yes. Can you tell me how we have to use this code?
+16:31Everyone. Very good, seconder. What about others? How we can use this? Call a function.
+16:38You have defined a function till this particular point. If you want to use the function, then you have to call the function.
+16:44that is very much important. Am I right?
+16:48So to do that, let me run this. Let me just call the function.
+16:52Our function name is X and giving a bracket will give you the output print.
+16:57Hello everyone, happy, Ganeshya Thuddi, right?
+17:00So this is one way of doing.
+17:03Now, very important things we have to understand about parameters and arguments.
+17:10Do you know what are these things called parameters and arguments?
+17:14Yes, anyone, parameters and arguments, what are this?
+17:21So let's say, for example, in the same way, I'm defining a function add. Okay, I'm defining a function add.
+17:30I am giving two values, okay? So now, if someone is calling this function, so automatically it has to return A plus B.
+17:41Okay?
+17:42So now let's say.
+17:44for example, if I want to call the function, let me run and let me just do this, add
+17:50of, okay, 2, 3. So what will it return? What will it return? Tell me everyone. What will
+18:01it return? It will return 5, right? This is arguments. Exactly, this is arguments, right? So now tell me
+18:11what are parameters and what are arguments which are written inside the function are called
+18:17params. Am I right? Yes. Tell me in this, what are A and B and what is 2 and 3. What are A and 3? What is
+18:272 and 3? Names which are written inside the definition of the function when you're defining are called
+18:34parameters. Am I right? So here A and B are params or parameters.
+18:41Anything we can call. Whereas 2 and 3 are called. Tell me what are 213 called? Yes. What are 213 called? They are arguments. Am I right? I hope this point is clear to both of you.
+18:59Acknowledge in the chat books everyone. Yes. So now let me ask you a very important quick question. What is the difference between print and written and when to use print? When to use
+19:11written. Tell me, print versus written. When to use print? When to use written.
+19:19Everyone acknowledge in the chat books when to use what. How can you decide that?
+19:26ANPR parameters? That's a quite good answer. Now my question is, when to use print and when to use
+19:33written. I want that logic. Very good. Print, replace the output. Absolutely correct. Then what will
+19:41written does? Return will be used in the function but this is also function still I'm using
+19:48print. So how can you answer this when to use print when to use written? Give me clearly. Yes,
+19:56everyone. When to use print, when to use written. Not exactly. Very, very simple answer, guys.
+20:05When you're talking about function, function what it does. Usually, whatever, sometimes we don't want to
+20:11Here, here, hello everyone, happy Ganesh Shatuddy. Simply, it has to print the value. Am I right? Simply, it's a statement we have to print the value. Am I right? But when we are talking about this kind of, you know, program or a function, A and B are there. We are replacing A and B into 2. So here 2 has to substitute in place of A, 3 has to substitute in the place of B, whereas 2 plus 3 has to come, which should be the output, has to be 5. Am I right?
+20:41Return value, what it does? It actually holds the function. It returns the function. It calls the value.
+20:48Exactly. Return will return back the values to the caller.
+20:52Here I'm asking about, okay, add 2.3. What it is doing, it is actually placing this 2 in the place of A and 3 in the place of B and trying to give the output.
+21:03This is the logic difference between the both.
+21:05Hope you understand about this thing. Yes.
+21:09Everyone, yes.
+21:11this point clear? To everyone. Is this point clear?
+21:19All right. Good. Great. So now talking about the next thing. What all the other things which
+21:25has been discussed? Yes. What all the other things which has been discussed in your classes? And
+21:34okay, you want me to repeat, Mohamed? See, simple thing. Try to understand this guys, when to you
+21:41when to use return. Whenever you have to simply display the output, here I just want to display the output.
+21:48If anyone is asking X, then simply print, hello everyone, happy Ganesh Shatrti. You just have to
+21:53print this thing. Nothing else you have to do. But whenever you are having a logic, this is logic. Are you
+22:00printing A plus B here? Tell me, are you printing A plus B here? No. You actually want your numbers
+22:07to substitute in this place and give you the logic. So at this, at this,
+22:11This kind of places you have to use return. Because return will return back the value when we call a function. That is the difference between return and print. I hope this point is clear to everyone. Yes. Is this point clear?
+22:31All right. Great. Now talking about the next concept which is file handling.
+22:41So in file handling, what is file handling? Tell me everyone, what is file handling?
+22:48You have understood about few commands where I'll be letting you know now.
+22:52So basically, according to me, file handling is something, it allows the code to create, to read, read from the files, to modify the files without any, let's say I can also go and edit the files.
+23:03But we don't want to edit it manually. Instead, we want to use the codes to actually change it or create it.
+23:11modify it. Right? So for example, we have three main access modes, which is initially
+23:18W. What is double humans? What is double humans? Tell me everyone. What is double humans?
+23:25It is right. It is right. So write what it does? It will create a new file. Am I right? What it does? It will create a new file. It will overwrite.
+23:41So let's say, for example, I already have a file name Python. Okay?
+23:47So if I am applying a command of W, tell me, is it like, will it add a new file or will it edit in the same file?
+23:57You tell me. Will it create a new file or will it edit the same file? Yes.
+24:05Everyone. Will it create a new file or will it edit in the same file?
+24:11I want the clear answer from everyone. If you are giving edit, if you are giving new, I want one common difference.
+24:20See, we have two important commands, which is write and append. To answer this question, you should have a clarity between right and append.
+24:29Whenever you are opening a file in W mode, which is right mode, it recreates everything from the scratch, erasing all the previous content.
+24:38But when you are opening in A mode, append mode, what?
+24:41it does it will also preserve the previous mode and also creates a new file so right will
+24:50not save the previous form whereas append will save the previous form also and appends the new form
+24:57this is the difference whenever whenever you just want to erase the previous and create everything
+25:03from scratch use w whenever you don't want to completely erase but you want to keep the old one and
+25:09also create a new one then you have to use
+25:11use append. Is this clear? Everyone. And this is one of the important
+25:18question in this particular concepts which is write and append. Done? Clear? Clear with
+25:24this? Everyone. Everyone. Everyone. All right, very good. Now tell me about, we
+25:36have discussed a lot many things about data science as well, if I'm not wrong. Right?
+25:41In the concept of data science also, a lot many things has been discussed.
+25:48So you tell me what is data science according to you? What is data science according to you? Simple question.
+25:55What is data science according to you?
+25:59Yes. What is data science?
+26:04What is data science? D.S.
+26:07Raw of information, learning patterns from data, very good.
+26:12Analysis of data and making use of it, that's a very good statement.
+26:17Study based on data, good again.
+26:21Collection of information, good.
+26:24What else?
+26:28What else? Any other answers?
+26:31Using for structured data, very good.
+26:34So basically, when you're talking about data science,
+26:37especially, yes, the name itself is telling you about data, right?
+26:42So data, what exactly is data?
+26:44Data is basically raw information, collect about any concept.
+26:49It could be anything, medical, financial, whatever things in the world.
+26:54A data point is a single observation.
+26:57In whole data, we do have a data points also.
+27:00Now, what is data science?
+27:01Data science is basically a process of using all the programming, status,
+27:07analytics, analytical thinking, to convert the raw data into useful information.
+27:13Because we have a lot of amount of data.
+27:17But if you want to use it in a wise way, if you want to actually make it useful in a good
+27:22insight way, then you need this data science.
+27:26Understood?
+27:27I guess I've told you, maybe, do anyone know in one day how much data is being
+27:34generated in this world? Any guesses? Any guesses?
+27:41I give a random guess. In one day, how much data is being generated in the whole world,
+27:47whole world? Random guess. Totally fine. You can just give a guess. Trillions, anything, anything you can
+27:58can give a guess. Come on, guys, just give a guess. In one day, in the whole world, in the whole world,
+28:04How much data is being generated?
+28:06That's my question.
+28:10Trillions, petabyte, okay.
+28:13Trillions.
+28:14Trillions? Any other answers?
+28:21Come on, guys.
+28:22Give a random guess.
+28:25Give a random guess.
+28:30500 trillions.
+28:34As per the recent study, this might not be the accurate one. It can be more or maybe less.
+28:41But as per that, according to recent study, it was 2.5 quintrillions of data, quintrillion bytes of data. That means 2.5 after that, 17 zeros I have to add.
+28:57Almost 17 zeros. Imagine how big the data is.
+29:032.5 quintrillion.
+29:04trillions of data. So, in daily life, in every single day, this much amount of data is
+29:09being generated, but not every data is useful. You want to convert this into the useful way
+29:15by understanding and exploring and analyzing the data. So to get a study on this, there the data
+29:22science is very important. And this is why we use data science. So data science is all about
+29:29a process. Anyone know what is the process of data science, the workflow?
+29:34Yes. The workflow. What is the flow of data science? Very good. What is the first step?
+29:44What is the first step? Initially, we have to collect the data. So wherever the data is there, we need to
+29:51collect the data. Very good. Absolutely correct. Second one. What we have to do? What we have to do?
+29:59segregate? Okay, data cleaning. Okay. So is it correct? Can I write data cleaning? Are you sure?
+30:10Is it right? Can I write data cleaning directly?
+30:14Yes. How many of you are saying yes?
+30:20Okay, data cleaning because majority of you are giving the same. Data cleaning. Any data
+30:25cleaning any data if you wanted to do a task if you want to do the analyzing part
+30:30what all the things you are doing it's basically we can call it as data science pipeline so what
+30:36could be the third step tell me everyone what could be the third step yes what could be the third step
+30:44come on guys give me an answer good analyzing the data
+30:52analyzing the data and what could be the data and what could be
+30:55be the next step? What could be the next step? After analyzing? Okay, finding patterns and all.
+31:05Actually, yes, correct. Find patterns. Next, whatever predictions or anything that we want to do, that could be making
+31:20decisions or predictions, absolutely correct.
+31:25predictions or decisions okay so i can say there is one mistake in this flow can
+31:34anyone tell me what's the mistake from from this what is the mistake from this yes what is the
+31:42the mistake in this everyone the goal is data science pipeline now whatever i'm showing you is a pipeline
+31:53the process of a data exactly it does depends upon the problem statement if i'm asking you to
+31:59predict something let's say the goal is to predict a person is having a heart disease or not
+32:05first it has been given to you a data has been given to you what exactly you'll be doing as for the
+32:11data science that's the question that's the problem statement so according to this all the steps you have told
+32:18me is completely good but i felt there is one point where that can be even
+32:23proved yes can you tell me what was that yes everyone can you tell me what was that step
+32:34not model not goal go on guys okay pre-processing okay good you over karen but where you want me to put
+32:45the pre-processing where you want me to put the pre-processing
+32:53everyone please do let me know okay in the step of data cleaning itself pre-processing
+33:00has to be there am i right so after data cleaning pre-processing has to be done isn't it that's
+33:07what are you mentioning yes am i correct so now is it looking properly good or is there
+33:17any other mistake still is there any other mistake still
+33:23yes is there any other mistake please do let me know is there any other mistake
+33:34if you feel there is no mistake please give me no if you feel there is a mistake then give me yes
+33:45and what's the mistake okay everyone is saying no are you sure yes yes we
+33:53what happened to you i mean i can see very less number of replies in the chat box yes
+34:00navita chaitanya janvi harshit pavan shivram krishna shiva krisna shiva
+34:07shiva please try to answer in the chat box okay for the next five minutes i'll be telling
+34:16you something really important something really necessary for you to understand at this point
+34:21because majority of the people will not explain you this thing but trust me this is very
+34:26important for you to understand are you ready are you with me in this yes are you ready
+34:51I don't know
+35:21you know
+35:51still i'm not getting the replies guys come on not from everyone can i say this is wrong i'll tell you
+36:11why okay i'll tell you why for example if i'm having fever guys imagine i'm having fever
+36:21so now let's say if you're having fever then will you go for a surgery directly and do some
+36:29operation and remove the fever or else would you go for some checkups and then if required
+36:36medicines or if not required some you know if required medicines or surgery depending upon
+36:42the reports which would you go for which would you go for directly surgery or checkup
+36:50check up right that's basic am i right everyone okay one more example let's say uh you felt
+37:00that you are going to a new house okay you're going to a new house or some new place
+37:07would you just go and directly clean the floor or will you check first whether the room is
+37:13clean or not then you will go for cleaning yes will you will you
+37:20directly go for cleaning or will you actually check maybe the room is already clean how
+37:25would you know am i right that's a possibility right so check first exactly this is the
+37:34step majority of the people will mislead and will not understand the significance so
+37:39data the first is pre-processing after pre-processing only we have to go for data cleaning
+37:50you might feel like both are same but no both are very different data cleaning and pre-processing are two different things maybe sometimes data cleaning is not required but people will assume okay we have to clean the data no absolutely no that's not how it works you will not do the surgery unless you go for a checkup am i right so first check the data pre-processing means checking the data understanding the data okay whether the data is actually good
+38:20or not what problem the data is actually facing let's say maybe data is having some null values
+38:27some missing values data is having that can be done right yes or no yes confirm in the chat box guys
+38:36that that is that could be also a case so first i'll be checking is there any missing values or not
+38:43is there any duplicate values or not maybe there are duplicates maybe the data is completely fine that is also a
+38:50and maybe the data is having any outliers i guess all these concepts in the lecture class
+38:58also covered right yes or no null values duplicates and outliers so first you'll be checking
+39:05whether the data is having any sort of null values or any sort of duplicate values or any sort of outliers
+39:12if these are there then you have to go for data cleaning without actually knowing the problem
+39:19you should not go for data cleaning am i right yes or no these concepts also will be
+39:25discussed guys don't worry we'll be doing your hands-on on on it as well but right now i'm just
+39:31giving your context when you're starting with the data signs you should understand how the flow goes
+39:37okay we have to load the data then we have to you know people will think that okay we have to clean the
+39:43data first understand the data whether is it really required to clean the data or not do you
+39:49you agree with me yes now tell me pre-processing or data cleaning which is primary step
+39:56pre-processing or data cleaning which is primary step yes pre-processing why why pre-processing
+40:05because understand the data first accordingly act yes or no understand the data first
+40:12accordingly act so this point many of you you know will not understand that's the reason why
+40:19i want to clearly explain you this particular concept understood now what exactly is this
+40:26yes okay now let me talk about one more important concept which are outliers
+40:36can you tell me what are outliers everyone can you tell me what are outliers
+40:49okay which does not belongs to the list or different pattern all right
+41:04okay partially correct but what else what else do you understand about outliers some deviation
+41:12accepted what else in median mode that out of majority of the data okay
+41:19a value that is out of proportion okay misleading all right so let's say usually
+41:26one major thing everyone will say is odd one out am i right odd one out
+41:32odd one out why why do we call this odd one out yes tell me because let's say if we
+41:43we have some numbers one two three four and thousand okay and
+41:49thousand so everyone will say what is an outlier means you'll be giving clearly
+41:53thousand is an outlier am i right yes or no thousand is an outlier based on what you're
+42:01telling this thousand is an outlier based on what are you mentioning here thousand is an
+42:07outlier i'll tell you a simple example simple definition what is an outlayer guys
+42:13outlier is basically a data point which exhibits different features
+42:19let's say if you see one two three four are very close enough when you're comparing
+42:25thousand thousand is exhibiting different properties from one two three four why because
+42:30they're all acting as a group of numbers where the belongs to you know very near family but
+42:36whereas this thousand is again a far number compared to all others so that's why we call
+42:42thousand as an outlier am i right but here is my question tell me okay we have found outlayer
+42:49do we have to remove the outliers yes do we have to remove the outliers yes or no do we
+42:58have to remove the outliers okay if you of you are saying no handle yes no tell me how
+43:07you can handle the outliers okay surprisingly many of you are giving no so you'll be keeping
+43:15the outliers with you isn't it is that
+43:19your answer is that your is that your answer will handle outliers okay what else what else
+43:29yes tell me what else centralized data will remove the outliers okay okay let me tell me
+43:42let me tell you let's say for example guys i have taken five members okay can you can you can you
+43:49tell me what is the average heartbeat of a person average heartbeat of a person what was the
+43:56average heartbeat of a person it is 72 am i right it is 72 i have taken five numbers okay
+44:05five members five people first person is having 72 second person is having 65 third person is having
+44:14around 72 again fourth person is having 91 5th person is having again imagine 71 okay this is how the
+44:27situation is now i'm doing an average of all these things and i'm mentioning that okay the
+44:35average of the person heartbeat is imagine consider in a rough amount i'm telling you 85 so would you
+44:43agree with this or not would you agree with this
+45:13So how many of you will agree with
+45:4385 is the correct answer yes tell me everyone how many of you will agree if 85 is a correct
+45:51option so do you think can i keep this outliers in this way yes do you think in this case can i
+45:58keep the outliers
+46:13so now tell me according to you do we have to remove the outliers or do we have to
+46:23you know keep the outliers
+46:43Okay, using medium, using different ways to manage outliers, okay, using different ways to manage outliers, okay, let's, okay, let's,
+47:13let me tell you. So, again, we have here a few things, how we can deal with the outliers
+47:18is even that concept is not covered for you but let me tell you, keeping the outliers in the
+47:23data is not a good case. There are two options here either to remove the outliers, either to remove
+47:31the outliers or to replace the outliers, remove or replace. These are the two cases which we
+47:38are having. So considering removing the outliers, if you are
+47:43talking about removing the outlayers on what percentage the data loss should not be there you have to check the
+47:50percentage of outliers understood if the percentage of outliers is less than 5% or 10% again
+47:57subjective to problem statement requirement then you may remove but if the outlayers are a lot and more
+48:05than 10% sometimes the benchmark would be 15% or 30% then you have to replace them
+48:13understood completely subjective to the requirement i hope you're getting my point yes i hope you're
+48:21getting my point yes kindly acknowledge in the mean yes so completely depending upon the situation we
+48:35either have to remove it or we either have to replace it yes there are situations
+48:43where we can remove there are situations where we have to replace i'll be letting you
+48:46know first of all removing it totally depends upon the data loss and all now talking about the
+48:52replacing now tell me one two three four and thousand what is the mean value of this what is the mean
+49:06value of this confirm in the chat box what is the mean value of this let's say how can you calculate the mean
+49:13you know how to calculate the mean yes do you know how to calculate the mean let's do this
+49:18as a hands-on x equals to imagine one two two three four thousand okay let's say let me
+49:30import num pi also here import num pi i guess this concept has been covered covered to you right as np be
+49:41now np dot okay simply i'm giving we have to check the mean of it how can we check
+49:48np dot mean can i give inside that x what is the mean value mean is two not two but if you
+49:59remove thousand in this scenario if you remove thousand in this scenario what is the updated mean
+50:05what is the updated mean it is two to two not two is there a very
+50:11Is there a variation? Yes or no? It's a lot, a lot difference. So you tell me,
+50:20is the outlier affecting the mean value or not? Is the outlier affecting the mean value or not?
+50:27Clearly it is affecting the mean value. If you see thousand here clearly affecting the mean value.
+50:33Am I right? Yes or no? Thousand here is clearly affecting the mean value. But let's check.
+50:41median okay let's check median in the same case i want to check the median
+50:49let's see median here also i want to check the same to median let's see
+50:57median okay let me run this when there is an outlayer what is the median when there is an outlayer
+51:04what is the median three here there is no outlayer and let me run what is the outlayer 2.5
+51:112.5 to 3 is there a much variation among them is there a lot of difference between them yes no there isn't no right there is no a big major difference so understand this thing
+51:27mean will affect outliers outliers when there is an outliers in the data mean will get affected very easily because it will just take the average of all so whenever there is an outlayer which one you have to use mean or median
+51:40mean or median which one you have to use you have to use clearly median because median will
+51:48not affect by the outlayers up to certain extent okay this is also one of the
+51:55important question in the even in interviews also people will ask when you're having outlayers
+52:02how you can handle them okay i hope you're getting my point still there are some concepts of
+52:09probabilities also but even last time also many of you have asked me that can we attempt
+52:16quiz in tutorials because that is actually boosting us up so can we do that yes tell me genuinely is
+52:25this quiz helping you is this quiz helping you yes we can use z score as well dear
+52:33is this quiz helping you because i'm creating this quizzes by taking some of my time and
+52:39if it is genuinely useful for you i can create this okay we'll do it fast so let's
+52:47enter name our class for now let me enter just my name okay what would be the answer of this
+52:59yes yes gaurov we'll be discussing about that as well don't worry yes tell me for i in range
+53:061.8 if i mod 2 is 0 continued yes tell me b or c the majority answer is c
+53:19simply what we are asking whatever the even numbers we are having it has to continue that
+53:25means it has to skip absolutely the answer is 1 357 which is correct next for i in range 010.2 if i
+53:36equals to 5 break what could be the answer what could be the answer
+53:44guys i want one answer if you are giving a b c all the answers you are giving only one answer
+53:50required okay majority of you are giving b should i give b
+54:01okay now i am getting the answers majority are giving a but a lot of
+54:06of you have confused also they have opted c also they have opted a also a lot many things
+54:13happen but let me tell you what was the correct answer here let's say for example 0 10 2 what was the
+54:20answer guys 0 10 2 what was the answer 0 0 okay 2 means the step right 2 4 6 8 again 10 will not include right this is the answer
+54:36so what is the condition if i equals to 5 break is there any 5 here is there any 5 here if there is no 5 why would this break
+54:46very good who have given the option b but there are so many people who have given the answer a
+54:53which is again giving this confusion so answer is b good yes great
+55:06now define calculate x x there is a figure out what is this is this an multiplication is this an
+55:15exponential what is this into 2 if i'm giving calculate 5 what would be the answer
+55:20calculate 5 what would be the answer yes one answer required what would be the answer
+55:30okay now i'm getting multiple answers as c can i opt c
+55:36sure can i opt see all right which is correct why it will give you none tell me why it will give you none
+55:47why will it give you none yes why will it give you none because you're using print function
+55:56if you're using print then by default it will give you none if you don't want none to be get printed
+56:02then what you have to use in place of print
+56:06in place of print what you have to use absolutely correct you have to use a written if you are using here a return instead of print this none you will not get so you have to check that carefully right
+56:19all right one more question we will do now tell me define check there is x inside it if x is greater than 10 return big otherwise it is directly giving written small print done
+56:36now check 15 what would be the answer what would be the answer yes what would be the answer
+56:44big done small done big error one answer required a or c okay few of you are giving a few of
+56:53you are giving c one answer required few of you are giving error as well but majority i can see c
+57:01so i'm printing c which is correct answer
+57:06why because whenever it is 15 is greater than 10 it will return big the written statement will absolutely immediately ends the function if this is working it will not go to this particular point whenever this particular logic didn't work then only the other things will get printed so whenever the written statement is executing there itself the function is getting ended this is something you have to understand very good yes what if it is nine what if it is nine
+57:36then it has to return small and also print done am i right am i right yes or no will it print done in that case or not tell me will it get print
+57:48done also will get printed or not let's check will it get printed or not let's say see 15 means clearly it is giving nine i'm giving one one is less than 10 right so here also written statement
+58:06is executing once written statement is executed irrespective of whatever it is there it will not get
+58:12printed yes or no either here or here if written statement is done it is not going to the next line
+58:20this is something which you have to understand okay hope this particular point is clear to you yes
+58:28okay the last question please try to do this reminding questions i'll be giving that to you yes
+58:36details a comma b written a plus b comma a comma a into b if you are giving three
+58:42four and print type of result and also print list what it will get printed check check what it
+58:52will get printed yes okay people are giving three comma four
+59:06you are giving c b or c or a or d are you sure it's b can i opt b because everyone of you are
+59:14giving b it is correct why because whenever you are giving the mark let's say see three four right
+59:22three plus four a plus b means what is three plus four it is seven a into b three into four is
+59:30twelve so the it is seven comma twelve by default whenever we are giving this it will
+59:36given the parenthesis if you are if you want it to be list you have to convert it to a list
+59:40that's where the correct answer is tuffled understood so moving ahead there are even more
+59:47tougher questions but as we have less time but i'll be creating more questions in this way do you
+59:52want me to share this file do you want to do the other ten questions also yes do you want me to share this
+59:59file okay i'll share this file but meanwhile i want your genuine feedback in one
+1:00:06thing do you want me to conduct last 10 minutes quiz every tutorial last 10 or 15
+1:00:12minutes quiz or do you feel like even i want to include the subjective questions also but as
+1:00:19sometimes the time is becoming less but i'll definitely try to add every particular tutorial the
+1:00:24subjective questions and apart from that more hands-on and apart from that do you need quiz
+1:00:30yes like this okay
+1:00:36this everyone is positive so i'll definitely do it exactly for the better understanding
+1:00:43the quiz will let you know did you understood the concept well or not that is very much required
+1:00:48i'll be sharing the file to you guys just confirm me whether you have received or received it or not
+1:00:55i'll try to create this for every particular tutorial did you receive the file yes did you receive the file
+1:01:04meanwhile let me launch the feedback poll also please give your feedback over there
+1:01:09and please try to attempt this quiz attempt this quiz guys if you attempt the quiz then only you'll
+1:01:18get to know how many marks you are getting or any mistake or any misunderstanding because of you i have
+1:01:24added the explanation also because sometimes when you wants to do from your end these kind of
+1:01:30explanations will help you out okay this is why this answer and
+1:01:34i'm getting that explanation is required so that's why please try to attempt that from
+1:01:39your end so that it will actually help you out okay i hope you will be doing this yes or no
+1:01:47will you be doing this everyone will you be doing this that's great that's great thank you everyone
+1:01:58i have taken some extra time of yours and thank you thank you everyone have a great have a great
+1:02:04great day and yes thank you happy ganesh shadudh to everyone enjoy your festival and please
+1:02:13do some more practice as well i've shared you the link thank you the nashri but yeah the team
+1:02:20will decide the number of hours but definitely will try whenever the advanced topics are coming will
+1:02:24try to extend the timing as well okay i hope you're getting my point thank you thank you thank you
+1:02:34thank you everyone have a great day i've already shared guys maybe few of you have
+1:02:40not received it due to maybe mobile if you have logged in but thank you thank you sure
+1:02:46and thank you everyone have a great day thank you thank you

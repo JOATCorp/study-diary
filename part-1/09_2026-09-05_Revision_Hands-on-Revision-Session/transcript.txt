@@ -1,0 +1,805 @@
+0:00All right, everyone, very, very, very good afternoon. I hope I'm audible. First of all,
+0:23thank you everyone for your warm wishes. Thank you, Kalyan, Jeevan, Baladji, everyone.
+0:30for all your wishes and yes, we will be starting the session now.
+0:38Hope you can chat over there.
+0:44All right.
+0:47Can you hear me properly?
+0:49Can you please confirm in the chat box?
+0:51Thank you, Durganas.
+0:52Thank you for your wishes.
+0:56Thank you as me.
+1:00I'm not sure about the class attendance, guys. I guess it is not mandatory for today.
+1:06Thank you. Thank you, Danesri.
+1:11Thank you, thank you everyone for all your wishes, Ankush, Phyrus and everyone.
+1:17Thank you, Shivani.
+1:25Thank you, Yovakirang. Great. I'm very happy to see you.
+1:30all your wishes. Thank you so much to each and every one of you. And I'm glad we met today.
+1:37All right. So, regarding today's session, I would like to give you a few inputs. Okay.
+1:45Revision session.
+1:51Thank you. Once again, thank you everyone for all your wishes. So yeah, we'll be starting the
+1:57class. And now here, as you already,
+2:00know, we met last Tuesday, right, regarding all the revision parts. Do you remember? Yes.
+2:06I guess Ashok attendance might be not mandatory for this class. Please check your LMS if it is
+2:12written optional or not. Because today, no new topic will get started. That thing I can give you the
+2:18confirmation on. Okay. But please check your LMS whether it is mandatory. Okay, it is mandatory as per
+2:28Ankush. Thank you for the confirmation, Ankish. It's mandatory. Great.
+2:33So, all right, today, there is no new topic which is going to start. But yeah, just let's understand
+2:41few important things. Okay, till now, we have discussed a lot many things in our classes. Am I right?
+2:48From starting with Python. And regarding variables, regarding data types, regarding type conversions.
+2:57Am I right?
+2:58Yes or no? Regarding variables, data type. How to convert one data type to other data type.
+3:05All right. Then, what else we have discussed regarding operators? Am I right? And what else?
+3:14What else? Operators? Conditional statements?
+3:18These are all the things which we have covered in the previous classes.
+3:22Today, a class was supposed to take by Mr. Aditya Jain, but he's not.
+3:28available. So instead of starting with some new topic, still I just wanted to ask you once again,
+3:35among all these topics, is there any topic where you were still confused on? Yes. Please do
+3:42let me know genuinely. Is there any other topic in this particular things which we have already
+3:49discussed in your class where you are still doubt of? Yes. Please give your inputs. Variables.
+3:58Okay, variables is basically whenever we are storing data. Let's say if I'm giving A equals to 5. Here we are storing 5 in A. Now, A is a variable, Nanda. If you have any doubts regarding that, please do let me know. And once again, I want the confirmation from everyone that. Tell me among these topics, is this things clear? Yes. Is it like all the things which we have discussed are clear or not?
+4:28Are you sure about all the things?
+4:34Yes. Are you sure?
+4:38Regarding Python, variables, data types, operators, conditional statements, clear?
+4:46Okay, to just cross-verify once again, I just want to discuss conditional statements few questions.
+4:56Okay.
+4:58So, Nanda, regarding that, you may raise the ticket also, and we'll look into that as well regarding your practical assignments once. I'll check the questions also once, what sort of questions they're asking. So, tell me how many of you are pretty much confident? If I'm giving a question on conditional statements, how many of you can actually answer that? Yes. How many of you are actually, how many of you can actually answer that?
+5:28please keep this question and I'll be discussing about this question also today.
+5:32Today we have good amount of time.
+5:35Tell me, if I'm giving one problem statement regarding conditional statements, how sure are you?
+5:43My motto is simple, guys, as till now, whatever has been discussed in theory class or tutorial class,
+5:51every single topic has to be cleared for you as well. If you are very sure, let me ask you two to three questions.
+5:58and if you are very sure, then I'll be taking other questions also.
+6:01We'll be even talking more interesting things about AI if you are ready.
+6:07Initially, can I ask you a few questions?
+6:09Can you try implementing them?
+6:11Yes.
+6:12Can you try implementing them?
+6:16Okay.
+6:18So choose one.
+6:20Can we start with simple questions followed by intermediate and advance?
+6:24Can we do this in this way?
+6:27Simple.
+6:28and advance. Works for everyone? Okay. Quickly please open your
+6:34collab files as well from your end. If you are opening in laptop, if not even in phone also you have Python
+6:42also you have Python online compilers where you can still do even Google Collap supports in mobile.
+6:46You can still use that. Yes. So can I start asking you?
+6:58simple question can i start asking you a simple question i need answer from everyone
+7:08not just one or two can i ask your simple question okay so basically my very question is i am taking
+7:16two numbers two numbers okay which is a and second one is b a and b a and b simple right so now i want
+7:28you to tell me let's say if a equals to 15 b equals to 10 can you tell me which is
+7:34greater a or b which is greater yes please confirm me which is greater
+7:46we all know a is greater because a value is 15 am i right am i right so now in the same way if i'm
+7:55i'm giving this to the code taking two numbers it has to tell me which is greater whether a
+8:01is greater or b is greater can you try doing this can you try doing this can you try doing this everyone
+8:13meanwhile let me plug in my charger can you try doing this okay please give it a try
+8:21and it's okay if you are doing wrong it's completely fine but still please give your
+8:28answers here that was fast seconder everyone please give it a genuine try if two numbers we are
+8:40taking i just want which number is greater simply take two numbers and print the greater
+8:46one let's say a is greater right right now so the output is
+8:51has to be 15 the output has to be 15 why 15 because 15 is the highest number
+9:02let me change question a bit print the highest number print the greatest number between the
+9:09those two okay that's really really impressive impressive yes others also please give your answers
+9:21yes please give your answers
+9:32a equals to 15 and b equals to 10 whichever is highest number it has to get print
+9:42let's say now hundred is the highest number output has to be 100 because hundred is highest than 15
+9:49understand my problem problem statement is the highest number has to print
+9:55let's say the highest number is 100 so the output has to be 100 not a is greater than b or b is
+10:03greater than a no my simple question is the highest number has to get printed that's my question
+10:11please check everyone please check and give your answers
+10:19okay can i start doing this can i start doing this yes can i start doing this
+10:30yes can i start doing this okay can you also tell me people who is having confusion
+10:36regarding doing this question who is really having confusion to solve this particular
+10:43question please be genuine no one is less no one is more it's all about practice difference
+10:49that's all so how many people are facing difficulty to do this please do let me know
+10:56in the chat box or you can even raise your hand okay i can see that every one of you are able to do
+11:09okay i can see one hand raise good thanks for being very genuine dear let me tell you let's say i'm
+11:18i'm giving a question same a equals to 15 b equals 200 now what i want to print whichever
+11:26is highest i want to print that particular number let's say imagine if a is greater than b that means
+11:35which is greater obviously a is greater right then what i'll be asking in this case you print a i'm just
+11:43saying please print a in this case otherwise else
+11:48in else we should never ever give a condition in those cases what we'll be doing we'll be just
+11:54simply printing b run let's see the output let it connect as it was the first time running here
+12:18I don't know
+12:48you know.
+13:18sorry for that guys i guess i have disconnected i guess currently you guys can hear me right
+13:31please confirm me okay great sorry for that some internet issue i guess right now it is
+13:38fine i've changed my wifi so now let me run this google club always needs internet if we don't
+13:47have internet it will not run so that's the reason earlier we had that issue see now it is getting
+13:54printed right is it working good now tell me is it working good now is it working good now
+14:03now let's say two numbers are good to go what if you are giving three numbers now this is a question
+14:12so let's say if i'm giving three numbers currently a b
+14:17see now among this whichever the biggest number is there that has to get printed can you try doing
+14:25this can you try doing this as well yes can you try doing this as well everyone
+14:36earlier i have taken only two numbers now we have very simple condition now i want you to
+14:41check for three conditions what if we are giving three numbers i want to get the printed which
+14:47whichever the highest number among three that has to be the output so please check and
+14:53share your answers in the chat books next five minutes you have time hurry up after this we'll
+15:00be having a very good quiz today so i'm very excited for that and i want you to give the answer for
+15:08this till now we have done it for two questions now if we have to do the same for three now what we have to do
+15:17that's very fast very good guys very good i guess i guess mohmat sad sad i'm not sure if i'm
+15:30not sure if i'm pronouncing your name correct very good gowra very good
+15:35seconder very good so now this is very simple question where we are having only two
+15:46questions now three numbers we have we have to compare each and every number with the other
+15:52number as well now you check and tell me
+16:05okay good from shalini and sadda good
+16:13others also please try sharing your answers everyone come on guys this is revision
+16:19session whenever we are having revision sessions rather than me you guys
+16:23have to be very active because revision session is all about students learning
+16:27different things different set of problems so i want you to be very excited for this and
+16:32please be very active
+16:35please give your answers we do have three numbers among them which number is
+16:51highest if i need this then how can we get okay here i'm getting two set of options where
+17:03few people are using only greater than few people are using greater than or equals to
+17:08two conditions that's a smart githendra good if we want to use nampai commands that would be
+17:20even more easy but as we are doing conditional statements this is the process we have followed
+17:25but that's really smart good all right let me give the answer
+17:33if i'm giving a as imagine 10 b as 15 and c as 12 clearly who is the winner here
+17:43clearly who is the winner here b right b is the winner so let's say if i want to do the same
+17:50process how i can proceed with this if let's say how we can take a is greater than
+17:57b and see right now earlier case we have compared only with b if a has to be the winner
+18:06then we have to compare a with b also a with c also if it is greater than both b and c then only a is the
+18:14winner so what i'm doing if a is greater than b and if a is greater than c also then then what i can say
+18:24the highest number is a that's why to print a am i right this is the case where we have
+18:30to check and can i use or or should i use only and tell me everyone can i use or also or should i
+18:39use only and absolutely only and because both of the conditions has to satisfy whenever both
+18:47things has to satisfy we have to use condition and either one of them has to satisfy in that case we'll use
+18:54or so it totally depends upon the situation here we want both of the conditions to satisfy
+18:59that's why we are using and then moving to the next point we have elif so now if b has to be the winner
+19:08now b has to be greater than a and b has to be greater than c also now i'm giving if b is greater than
+19:15a and b is greater than c then i can say print b okay so next
+19:24next can i use elif or should i use only else tell me can i use elif or should i use definitely only else
+19:35only else are you sure or can i also give it in this way i'm giving one more condition called
+19:44elif if c is greater than a and c is greater than b then print c
+19:54So what will this give me?
+19:56What will this give me?
+19:59Is it like some error or what exactly?
+20:03What will this give me?
+20:04Give a random guess.
+20:07What will this give me?
+20:12What will this give me?
+20:15Very good, very good. That's good.
+20:19So let's say let me run this. Let me run this. I'm not getting this. I'm not getting
+20:24any other it is getting printed. Now what can be the output? Now tell me what can be the output.
+20:35Now what can be the output? Error, are you sure? See, 120. Exactly tell me what will be the output.
+20:48Exactly tell me what will be the output. Okay, let me run this. Okay, let me run this.
+20:54I'm getting 120. So it's not like we have to use a lift, but the standard good format to use this
+21:00instead of the third condition is else. Because that is easy. Why to give other condition? There is no point
+21:07to check one more condition, right? If these two are not satisfying, ultimately we are considering
+21:12C as the highest number. This is much more easy. But it is not mandatory that we should have else every
+21:21single time. This is something which you have to understand.
+21:24Okay. If and elif is also fine. We don't definitely need this else each and every time. Okay. Clear? Are you sure is it clear? Everyone. Sure is it clear? Everyone. Okay.
+21:43So are you interested to do one more question? Are you interested to do one more question?
+21:53Sure. Once, if this question is also completed, then we may move to quiz. Okay, this question could be definitely not complex, easy, but important, easy also.
+22:08Calculator question. Have you ever used calculator?
+22:13Have you ever used calculator? So let's say for calculator what all the things you need?
+22:19Let me open calculator. Just a moment. So, calculator is something. I can do that six plus, let's say nine, is 15. So what all the things? The input we need to give to now.
+22:43numbers we have to give one operin. Do you have, do you want to do addition or subtraction or multiplication or division? You have to decide which one you want to give. Am I right? Am I right about this?
+22:58So now using our knowledge, using the conditional statements, are you ready to build a calculator? Are you ready to challenge yourself? Can I give this advanced question now? Yes. Can I give you this advanced question now? Yes. Can I give you this advanced question now?
+23:13I'll be giving you time as well, 10 minutes, but can I trust you on this?
+23:19Okay, I'm already getting answers, but yeah, let me just give the conditions what exactly I wanted.
+23:25So you'll be also getting a clear idea.
+23:27So I want to give input as a user, I should be able to select which is number A, okay, which is number B, and I should be able to select the operation also, whether I want to do addition or subtraction or multiplication or multiplication or.
+23:43or division. Currently only these things I need. Addition, subtraction, multiplication,
+23:50division. These four things my calculator should be able to do and it should be able to give me the answer.
+23:58Okay? So currently the time is around 230. I'm giving you time till 240. Please do not use any
+24:07sort of AIs or anything. Please genuinely question yourself whether you will be able to be able to
+24:13give that or not. Okay? Yes. Can I consider it as yes? Ten minutes is a good time,
+24:23guys, but why I'm giving you 10 minutes is I want genuinely you guys have to do it from the start to end.
+24:29Do not take any help of AI or do not take any help from anywhere. Try genuinely.
+24:36Please give me a good thumbs up. Are you starting the question? Yes.
+24:43Are you starting the question?
+24:48Only two people have started Ankush and Charith. What about others?
+24:54Yes, come on, guys. Arushi, Avni, Abinav, Chaitanya, Durganath, Janavi, started already.
+25:05That's great.
+25:05Rajesh, Rahul, Shvani, Karun, Yuvakiran.
+25:13Thank you. Great. Let me also quickly grab some water and please complete and share your answers in the chat box.
+25:23Again, that's great. Githendra. Smart work, nice. Please share your answers, guys. I'll be waiting for your answers.
+25:43Thank you.
+26:13Thank you.
+26:43Thank you.
+27:13I hope all of you guys are doing
+27:248 more minutes.
+27:27I want you guys to build a calculator where it is supported with additions, subtraction, multiplication and division
+27:33and it has to give answers and it should be able to handle the errors also.
+27:39Good, good Gaurup.
+27:43please do not check other answers. Try genuinely from your end and share your answers once you are done.
+27:50I'll be waiting for your answers.
+28:13Thank you.
+28:43Thank you.
+29:13I'm still waiting.
+29:43Once you're done, please share your answers. I'm checking everyone of your answers.
+29:47Please make sure whenever I'm giving the operators it should be able to handle the error as well. That's the main challenge. Please try.
+29:55Last five more minutes.
+30:13Thank you.
+30:43Thank you.
+31:13Last.
+31:43minutes, please complete and share your answers.
+32:13Thank you.
+32:43Thank you
+33:13Thank you
+33:43Thank you
+34:13All
+34:17All right.
+34:18All right.
+34:19As the time
+34:21So,
+34:22can we all
+34:23we start
+34:25everyone,
+34:40can we start doing
+34:42this question.
+34:43Very good. First of all, I would like to say very good that I've got many answers. Could be correct, could be wrong. Please correct yourself. Few people missed. Few people has not given how you can handle the errors. That is one mistake which I've seen in the majority of the answers. But yeah, let's start doing.
+35:02So initially, majority of you have taken. What I said, I want you to take the inputs from the user. Am I right? So if you want to take the inputs from the user. Am I right? So if you want to take the inputs from the user,
+35:13What exactly you will be doing? You have to use input function. Is that clear for everyone that we have to use input function?
+35:21Yes, please confirm me in the chat box.
+35:25Confirm me in the chat box.
+35:29Okay, let me just give this then. So now, let's start. A.
+35:36So now, majority of you have given integers, but guys tell me, Ken, can't we do it?
+35:43it in this way that let's say 6.3 into 9.5. Can I do this? This is also a valid
+35:54calculator, right? Is it like a calculator is only for this? Only for integer values? No. But
+36:00majority of you have done that one thing that by taking the integer values. I can take the float
+36:06as well. What's wrong in this? Float input off. Enter the first.
+36:13number. First number. I'm taking the same. And let's give, just a moment. Let's give the same.
+36:31For B as well, by changing it to B, enter the second number. Am I right? I was supposed to give this right?
+36:39Enter the second number.
+36:43point was clear, right? Absolutely correct Githendra. So C, what is C? Or I can give
+36:50operand. Operend means input of, because this is string, I should be able to give enter operator.
+36:59I can even give addition, subtraction, multiplication, division. I ask you to create these things.
+37:09We have other operators also, but these are some things which I have mentioned that.
+37:13have to do. Okay? Now, let's say if a person is opting for addition, okay? If the right side and the left
+37:24hand is same, that's why here we have to use double equal to, not single equals to, is addition. If someone
+37:30is giving addition, okay? Then what exactly has to reply? Tell me, print what it has to print
+37:38a plus B. Simple right? It has to do A plus B. Many people can do this in
+37:46hundred of ways, guys. I'm just giving it in my way. Maybe your solution can be a bit different,
+37:51but ultimately the end goal has to be same. Okay. Now, alif. If the operant is
+37:59if the operand is subtraction, okay? Then what we have to do? Then what we have to do? Then what we have to do? Print.
+38:08minus B. Subraction is also sorted. Again, eliph. If the operant is equals to multiplication,
+38:19okay? Considering multiplication, then what I have to do? Then print A into B. Okay? Till now,
+38:29any doubts? If someone is asking addition, print A plus B. If someone is asking subraction, print A minus B. P, if someone is asking for
+38:38multiplication, print A into B. Am I right? Yes or no? I hope this point is clear to everyone.
+38:47Yes. Can I consider it as yes? Okay. So now again, let's discuss about one more thing, which is
+38:57LF. If operand is division. They can choose division as well, right? They can choose division as well. Now if someone is choosing
+39:08division. What it has to do? Print A divided by B. Now here one more question.
+39:14So let's say, can I do 0 divided by 10? Absolutely I can do, which I'll get zero. Can I do any number? Can I
+39:23divide the number with zero? Any number on the top, can I divide a number with zero? Tell me everyone,
+39:32can I divide any number with zero? Is it a possible case or not?
+39:38Definitely it's a straight, strict note. Let me run this. So you are getting an error called zero division error. Am I right? So if I'm giving this division symbol, if I'm directly asking print A divided by B, maybe if the person is selecting the denominator as zero, then ultimately it will give us an error. This is also a possible case right. This is also a possible case right. That's why I'm asking you to handle the errors as well.
+40:08That is something which I'm asking from the starting.
+40:11So for that case, what we have to do?
+40:14Again, writing a condition in this.
+40:16Okay, if someone is choosing division operant, then what are we supposed to do?
+40:20then if B is not equals to 0, we have a symbol not equals to also.
+40:27If it is not equals to 0, then good to go. A divided by B I can do.
+40:31Else, if it is equals to 0, then print.
+40:38print cannot divide choose another number as B. Okay? I have just given this so that if someone is selecting zero as B then it can be able to handle that particular error also. Very good. Is my code completed? Can I run this? Is my code completed? Can I run this? Is my code completed? Can I run this? Say yes.
+41:08No? Is my code completed? Can I run this?
+41:16Everyone? Okay, if you are saying yes, we are saying no. There is no mistake in this, but there is one very important factor which we are missing.
+41:25Exactly else. How much are you sure will someone will select among these operators? Maybe someone may select the floor division, someone may select exponential, which is not possible for our calculator.
+41:38So, if someone else is using some other operand, simply give print invalid.
+41:48Choose among, addition, subtraction, multiplication, division. Simple, let me run this.
+42:00Can I try now? Can I try now? Can I try now? I'm giving nine. I'm giving nine.
+42:04First number. Second number is consider 10. Okay. Third number is, can I choose multiplication? Is my answer correct? 9 into 10 is 90. Is my answer correct? Yes. Is this working cool?
+42:26Yes or no? Is this working good? Absolutely. It is working good. Am I right?
+42:34Even if you want to make it present even more good, give some gaps so that even it will understand, okay, what operator are you choosing?
+42:46See, let's say now this time I'm giving 6, second number is 3, now I'm giving division symbol. See, 2.0.
+42:56Now even though if I'm giving 10 divided by 0, let's say I'm giving division symbol, cannot divide,
+43:04another number as B. See? How good it is giving? Am I right? So now with conditional
+43:13statements itself, we can able to do a lot many things, which you can see right now. Yes or no?
+43:21Yes or no? So better to take float itself rather than int. Okay, that's a very good question. So let's say if I'm giving here int,
+43:34if I'm giving here, clear int. Integer I'm giving. Let me run. I'm saying 9.5.
+43:44Here itself it is giving error because when you are giving integers, float numbers cannot be taken as integers.
+43:51So when you're taking float, even you can give integers also, even you can give float also. That's where taking float is much more better than taking integer.
+44:00Right now I can take any number. See?
+44:04So I'm getting a clear answer. So this is what exactly we want. Float is the correct way to proceed.
+44:18Okay. Is this point clear? Is this point clear? Can I give one more question? Can I give one more real world question? Can I give one more real world question which is close to real world? I mean, yeah, that question.
+44:34will be good. Can I give that question? Yes. Tell me what's the common app that everyone uses? WhatsApp, Instagram. Do you use it?
+44:47Definitely, Balaji. So division means as we cannot use, as we cannot divide any number with zero. I have given a case that, okay, if someone is using division, in that also I have given a condition. If B is not equals to zero, well and good.
+45:03If they are giving zero, then clearly give it cannot divide.
+45:09Choose another number. That's what I have given.
+45:13So division rules also, we have to calculate.
+45:16See, multiplication is supported with any two numbers.
+45:19Similarly addition, similarly subtraction.
+45:21Division has that conflict. So we have to give a specification for that also so that we should be able to handle the errors.
+45:29Okay?
+45:30Okay. All right. So can I consider that everyone of you are using Instagram, one of the most common used app at this point? Yes. So for Instagram, we will be having a login ID and password.
+45:49Log in ID and password. Am I right? Let's say if I set login ID as imagine deviant.
+46:00Divya Sri. Let's say this is my login ID and my password is Adred Divya 1,2, 3. Imagine this is my password. Okay? This is my login ID and this is my password. You tell me should I have to give the same password or can I also give a different password still it will get login?
+46:27Tell me, if I'm giving the same password,
+46:30ID and same password. Only in that case it will, you know, actually work. Otherwise it will not work.
+46:37Agree? Agree everyone? Yes. Tell me guys, agree. Or consider Divya at rate 1, 2, 3, anything. Okay? So now the point is, this is my
+46:53login ID and password. Now write a conditional statement. If someone is giving this login ID and password,
+47:00password only then it has to print successfully logged in. Otherwise, invalid credentials
+47:11credentials, please try again. This is something which has to print. So can you try doing? So can you
+47:24try doing this? Understand this thing, both login ID and password has to correct. Then only
+47:30will login. Even one of them is wrong. Still, it should be not able to log in.
+47:35So check that. I'm giving you next five minutes for this. Please try doing this and share your
+47:40answers. I've already given you the login ID and password as well. Now you have to check whether
+47:46the given person is also giving the same login ID and password or not. Simple question.
+48:00Everyone, I'm waiting for your answers. Please try to share your answers in next five minutes.
+48:30Thank you.
+49:00Last few minutes left, please try to give your answers guys, I'll be waiting for your answers. Please try to give your answers.
+49:30Thank you.
+50:00Thank you.
+50:30Thank you.
+51:00Thank you.
+51:30Thank you.
+52:00Thank you.
+52:30Thank you.
+53:00Last.
+53:30your answers in the chat box. All right, I guess I guess I can start with this now.
+53:37So what we can give here. Let me just let me just tell you. For example, if you are doing the same. For example, if you are doing the same, let me take the user ID from the user itself. For that, I'm just taking
+53:51input function and enter your user ID. Okay? Enter your user. Enter your user. Enter your user. Enter your user
+54:00ID or login ID, anything. Enter your login ID or user ID. And next I'm giving
+54:06password. Password. Okay. Again, input function I'm taking and I'm giving enter your password. Okay? Enter your
+54:18password. Good. This is also fixed. Now, what we have to do whenever user ID is matching with Divya
+54:29underscore 3 and also password is matching with this, then only we have to log in.
+54:35Am I right? Then only the system has to show okay, login. Otherwise no. So now what I'm giving is
+54:42whenever the login ID, now how to match this? That's the question. Am I right? Yes or no? Can I write
+54:52directly if user ID equals to Divya.
+54:59slash three, sorry, and password equals to, can I give it as divyadrette 1, 2, I guess this would work, right?
+55:13Can I do directly in this way or is there any mistake in this? Check carefully and confirm me. Can I do this?
+55:20So whenever these two conditions are satisfying, I'm giving print, logged in.
+55:29Otherwise, else, if it is not working, then print invalid.
+55:36Let me run.
+55:41So now I'm entering Divya underscore Street.
+55:46Password I'm entering Divya at the rate 1, 2, 3.
+55:52Enter, logged in.
+55:54Imagine if I'm giving something else.
+55:56User ID also, some random thing I'm giving.
+55:58random thing I'm giving. Password also I'm giving something random. See invalid credentials. This is working good, right? Am I right? Yes.
+56:08So now genuinely tell me regarding the conditional statements, whatever examples we have done today, are you confident enough on them? Yes. Are you confident enough on them? Everyone. Are you confident enough on them?
+56:28I'll answer that question as well, Garima.
+56:31Regarding the practice questions where you can, there are some websites.
+56:35I'll be showing that also, please ask me this question at the end.
+56:38I'll be sharing you some websites like Hackera and Leadcote, Code Chef.
+56:41There are so many platforms, I'll suggest you few.
+56:44So after this question, we actually have a Python fundamental challenge also.
+56:50Each question will be having 60 seconds.
+56:53But before this, let's take a small break because till now you guys have also
+56:57also worked a lot on assignment questions and all. Let's take a small break and then are you ready for this 25 questions challenge? Yes. After this, are you ready for this 25 questions challenge? Everyone?
+57:12Great, very good. So currently let me give you a break. Let me pause the recording.
+57:21Right? So can I start the quiz? I'll be starting the quiz guys. So now, let me.
+57:27let me be very clear. So as this is something which everyone of us are doing at a time, I'll be even sharing this quiz with you also after this.
+57:36When you can check how many marks you're getting. But right now, all of you are in one thing.
+57:41So it's like whether it is correct or wrong, if majority of you are selecting one option, I will just select it.
+57:47I'm just here opting behalf of you. That's all. Can I go ahead with this? Yes. If majority of you are giving wrong answer, I'll be opting the wrong answer.
+57:57it is everyone's responsibility that to give the correct answer. Great. Let's dig in.
+58:05Okay. What does the expression? 5 greater than or equals to 5 returns to? A common answer needed.
+58:18I should get answers guys. Come on. Everyone, please do the answer.
+58:27So almost all of you are giving true. So can I, can I select this?
+58:36Let me select. True is the correct answer. Let's check. Absolutely true. In case, a little change. If
+58:445 greater than 5, if the sequel to symbol is not there, then what would be the answer? Is it same?
+58:51Then what would be the answer? If there is a question 5 greater than 5, then what would be the answer?
+58:57Answer. Very good. Then it is false. It will not give error guys, but it will give false instead. Okay? Moving to the next question. What is the purpose of an ELIF block? Check the answers.
+59:12To always execute after the if block regardless of conditions or to handle errors during runtime.
+59:19To replace the need for an if statement entirely to check an additional condition only if the previous if or ELIF conditions were false.
+59:27Yes. Are you sure about D? No other changes?
+59:37I like this thing that when everyone gives one common answer, great. So, all right, let me, okay, I got an answer
+59:45A as well, but still majority of you are giving D. So can I continue with D?
+59:53All right. Absolutely correct. So why D? D? Because why D? Because why?
+59:57Whenever actually the above conditions are not met. If or elif is not exactly accepting and if we are having multiple other conditions, then this elif block is actually helpful, right?
+1:00:10So again, very good, correct answer.
+1:00:14What happens when you run age equals to input enter age and then try age plus one?
+1:00:24Okay, I got an answer D, B, C. All three answers. I'm getting.
+1:00:27Check, check carefully and give your answer.
+1:00:32Now this creates a bit issue.
+1:00:34Few of you are giving B, few of you are giving D.
+1:00:38Give me one common answer, B or D?
+1:00:44B or D?
+1:00:49A also we have few people giving.
+1:00:54Come on, guys, if 50% is B, B, if 50% is, B, is,
+1:00:57is D, then I'll not answer anything which will lead to cross the question. Okay, I'm getting
+1:01:04majority B, so I'm giving it as B. Majority are giving B, guys, so I cannot do anything,
+1:01:10which is absolutely wrong answer. I can see this time, many of you are giving B also,
+1:01:16many of you are giving D also, but there are people who are giving B a lot many times, which is
+1:01:23wrong answer. Guys, tell me, up to what we know.
+1:01:27Whenever we are using input function, what is the exact, you know, the data type it saves in?
+1:01:34By default, it saves in string.
+1:01:37So let's say a string data we have, okay, to the string data, if we are adding plus one, can we do plus one?
+1:01:46Yes, tell me.
+1:01:47Here they are asking age plus one.
+1:01:50Can we do that?
+1:01:52Yes, it will raise a type error.
+1:01:54You cannot add an integer to the string.
+1:01:57Good that people who have opted D, very good, but people who have opted B or A or any other answers,
+1:02:05please look after this thing.
+1:02:07Input always saves in string format.
+1:02:10So by default, you couldn't able to do many more things in this, okay?
+1:02:16Can I move to the next question?
+1:02:19Everyone, can I move to the next question?
+1:02:22Okay.
+1:02:23Check this question.
+1:02:26Check this question.
+1:02:27everyone.
+1:02:35Check this question with statement correctly uses a membership operator to check if
+1:02:41Apple exists in a list called fruits.
+1:02:46Are you sure?
+1:02:47Okay.
+1:02:49Now we are getting a unanimous answer.
+1:02:52Okay.
+1:02:53Let me put C then.
+1:02:56See is the correct.
+1:02:57answer okay let me check which is absolutely correct okay one operator is in what is
+1:03:03the second operator in membership what is the second operator in membership tell me everyone
+1:03:09what is the second operator in membership in not in not is in not in in not in okay very good what
+1:03:23does the expression evaluate to what it what it will give
+1:03:27Quick, quick answers, guys, come on.
+1:03:34Okay, we have few answers C, we have few answers D, we have few, not few, I guess, two, three answers of B.
+1:03:43Come on, guys, C or D or B, or maybe A, according to you.
+1:03:51One common answer still, I can see people who are giving C, who are giving D.
+1:03:57Okay, but majority this time is D.
+1:04:03Let me give D then.
+1:04:05I'm opting D.
+1:04:06Can I?
+1:04:09Okay.
+1:04:11Which is correct answer.
+1:04:13I'm not sure why majority of you have given C, but let me check.
+1:04:17So what is this answer?
+1:04:19What is the symbol?
+1:04:21It is not equals to.
+1:04:23It is not equals to.
+1:04:25Okay.
+1:04:26So what does this?
+1:04:27this expression is giving, 10 is not equals to 7.
+1:04:30It is correct statement right.
+1:04:3210 is not equals to 7.
+1:04:33That is actually correct.
+1:04:35So that's why we will be giving true.
+1:04:37And 10 is not equals to 7.
+1:04:40Not 10 is greater than 7.
+1:04:42This is wrong.
+1:04:43The symbol here is not equals to not greater than or less than.
+1:04:47You have to check this question carefully.
+1:04:50Hope you got this point?
+1:04:51Yes.
+1:04:53Yes, everyone, hope you got this point?
+1:04:55all right great
+1:04:58next question
+1:05:00what is the key difference
+1:05:02between equal to and double equals to
+1:05:04I have explained to this question
+1:05:06in the previous tutorial as well
+1:05:08please answer this
+1:05:09equals to and double equals two
+1:05:12difference
+1:05:13which one is responsible for what
+1:05:16okay
+1:05:19unanimous answer
+1:05:21it is C
+1:05:24good good
+1:05:25Good. Can I consider it as C then?
+1:05:30So single
+1:05:31according to you, single equals to is useful
+1:05:34for assigning a value to the variable
+1:05:36double equals to.
+1:05:38Okay, tell me single equals to comes under which operator
+1:05:41double equals to comes under which operator quickly.
+1:05:45Which operator?
+1:05:48Single equals two comes under assignment operator
+1:05:52double equals to comes under comparison operator.
+1:05:55That's why answer C is absolutely correct.
+1:05:58Again, good work.
+1:05:59next question
+1:06:04what does
+1:06:07false or false evaluate
+1:06:09to false or false?
+1:06:11This thing also have explained I believe
+1:06:13false or false.
+1:06:18You have to check the operator or
+1:06:20okay
+1:06:23one more unanimous answer I believe
+1:06:26I believe
+1:06:26all right what if there is and in place of or then what if there is and in place of or
+1:06:38still it is false very good
+1:06:42which is absolutely correct answers again very good
+1:06:46can i proceed further
+1:06:50i guess these questions are definitely achievable for you
+1:06:55because you were really, really well prepared.
+1:06:58Okay, let me move to the next question.
+1:07:01What is the difference between implicit and explicit type conversion?
+1:07:06But firstly, tell me, are you aware of this?
+1:07:09There are two types of conversions which is implicit and explicit.
+1:07:14Okay, I believe I cannot pause this question, but all right.
+1:07:21Okay, but still majority of your giving D, so let me
+1:07:25opt it, but let me also explain you this question. Okay? Very good. The correct answer
+1:07:31is D, but let me explain you this question. For example, A is eight guys, okay? B equals to
+1:07:41eight point, imagine just 2.5. Okay. Now, print A plus B. What is the answer? What is the answer? Tell me.
+1:07:55What is the answer? Now here eight is an integer. Am I right? Here eight is a clear integer.
+1:08:022.5 is a clear float. Am I right? Now when we are doing one integer and one float, the answer is 10.5 which is float.
+1:08:12Now tell me, are you doing any conversion by yourself here? Are you applying any int command or any string command or any float command here?
+1:08:23No. So it is by default happening. You are not explicitly giving the push to change from one conversion to other conversion. Am I right? This kind of things will come under implicit typecasting. Implicit typecasting means based upon the situation, based upon the values which are given, automatically Python will be changing the operating. Python will be changing the data type. You can see here. I have given one
+1:08:53integer and one float. But the answer isn't float. So we are not changing. Python is changing itself. That situation is typecasting. But imagine if we are having something called 9.5 or 9. Now I'm doing B equals to float of A. Now here what we are trying to do. Tell me what we are trying. We are converting it forcefully. We want to convert it. When you yourself want to convert it. When you yourself want to convert it,
+1:09:23that is explicit. When Python itself is molding it, then it is implicit.
+1:09:29Understood the difference? Yes. Understood the difference between both? Now you check the answer. You'll get
+1:09:35more clarity. Implicit conversion is done automatically by the Python as we have discussed.
+1:09:41When explicit conversion require programmer to call a function, we are using in command, we are using string
+1:09:47command, we are using float command. So whoever I have given the answer as T, very good, but I
+1:09:53guess. So maybe this topic is skipped in your theory classes, but good, this question came up so
+1:09:59that we have a moment to discuss about it, right? Can I proceed with the next question? Can I proceed with
+1:10:07the next question? We have 25 questions. Only eight were done. Which function would you convert
+1:10:14string of 42 into an integer into an integer? Okay, few B's also have seen, A's, B. B.
+1:10:23But majority of you are giving A.
+1:10:27So we are trying to convert a string to integer.
+1:10:31So if we want to convert it into integer, then the command which we have to use is int.
+1:10:36That is what given by you.
+1:10:39So the answer is absolutely correct.
+1:10:42So whichever type you wanted to change, you have to use that command.
+1:10:46Int integer means int command, float means float command, string means STR command will be used.
+1:10:52Very good.
+1:10:53If an if condition evaluates to false and there is no elif or else block, what happens?
+1:11:02Yes, what happens?
+1:11:05Tell me what happens?
+1:11:07If an if condition evaluates to false, then there is no elif condition or else block.
+1:11:13What happens?
+1:11:17The majority of you are giving D, if you are giving A.
+1:11:21D, are you sure?
+1:11:23C also. The program terminates immediately. Which one? One common answer needed from everyone?
+1:11:30I'm getting fewer as a, few C, but majority of you are giving D. Can I block the answer D? Are you sure
+1:11:36about it? As majority of you are giving D? Okay. But still, there are few people who are giving
+1:11:44C as well, but let me give D because majority of you have given D and which is absolutely correct answer.
+1:11:51So, imagine, I've shown you one of the problem statement also, what I've shown you.
+1:11:56If you remember, if there is only, imagine, A equals to negative 9.
+1:12:02If I'm giving if A is greater than 0, print, A is positive number.
+1:12:11So now, here the main point is, how can you consider?
+1:12:15If I'm giving negative, it is not giving any output, am I right?
+1:12:18What it is doing, it is skipping the entire block and just going to the next statement.
+1:12:23That is what we have discussed here as well.
+1:12:26So yes, this is absolutely correct and good work, guys.
+1:12:31Next question.
+1:12:34What happens when you run int of A, B, C? Good question.
+1:12:39What happens if you run int of A, B, C? Tell me everyone.
+1:12:43Int of A, B, C, what you'll be getting?
+1:12:52Please give your answers in the chat box.
+1:12:54What you'll be getting?
+1:12:58Are you sure?
+1:13:00A and D, come on, anything, anyone, any one of the answer needed, not the both?
+1:13:07A, okay.
+1:13:10The majority of you are giving A, so I'm opting A for now.
+1:13:13which is correct answer.
+1:13:15See, first of all, regarding errors also, even I'll be also explaining you in the coming tutorial session,
+1:13:22as it is not covered in the theory yet.
+1:13:24So, int of A, ABC means I've already clearly mentioned that whenever we are having number, we could be
+1:13:30able to change.
+1:13:30But whenever we are having some sort of strings or alphabets, then we cannot change it.
+1:13:36At that time, what it will be doing?
+1:13:38It will raise a value error.
+1:13:39We cannot able to change the value.
+1:13:41That's the reason why this error is giving.
+1:13:43Okay.
+1:13:45Next question.
+1:13:47For the expression, X is greater than zero and X is less than done to evaluate to true, what must be true?
+1:13:56Okay.
+1:13:58That's a nice question.
+1:14:02If I want to get this true and then this both statements, what exactly it must be true?
+1:14:11We have and.
+1:14:13have and check this carefully we have and that decides the entire question yes are you
+1:14:22sure it is a and gate will only give you true when both conditions are true so the correct
+1:14:31answer is absolutely a very good which operator would you choose would you use to check if two
+1:14:39variables hold exactly same value you can give it in just one second
+1:14:43we have we this is very important guess that's where you can see multiple
+1:14:48questions on the same concept very good b let me move to the next question
+1:14:54what does not true evaluate to okay this is a bit confusing question but still can
+1:15:04be answered what does not true evaluate to not we have discussed about three
+1:15:10operators and or not what exactly not
+1:15:13what we'll do it gives the opposite maybe am i right so in that case the correct
+1:15:20answer which you have given is d let's check which is absolutely correct not in the sense it
+1:15:25will try to give you the opposite case that's what exactly i have given here as well okay
+1:15:31good what does the statement x plusor equals to five does tell me guys what does this
+1:15:41actually does which is the correct statement according to this 10 more questions
+1:15:50which is correct according to this are you sure it is b can i consider it as b adds 5 to the
+1:16:03current value of x and stores the result back in x okay let me check the answer
+1:16:11it is correct good okay if x equals to five and then x multiply
+1:16:19equal to two is executed what is the value of x afterward afterward and first tell me
+1:16:28which operator is this which operator is this which operator is this which operator is this which operator is this
+1:16:41very good ardematic operator it is ardomatic operator is it is ardomatic operator it is
+1:16:52not ardematic it is assignment please do not confuse whenever you are having only multiplication
+1:16:58it is basically arthematic operator when we are having equal to then it is assignment operator you might
+1:17:06have equal to with multiple things plus or equals to or equal to or
+1:17:11okay let me first answer you so sorry couldn't able to answer but yeah first let's
+1:17:19listen to this carefully uh if we are having minus plus or equals to or minus or equals to or
+1:17:25multiplication or equals to all this comes under assignment operator assignment operator is a merge
+1:17:32of ardematic operator with equal to symbol so yes the correct answer is d sorry correct answer is a 5 into 2 is 10
+1:17:41which is correct good next which of the following directly affects a program control flow
+1:17:51program control flow the file extension the number of comments the name convention
+1:17:58very good majority of you are again giving me d as the answer so can i continue with this
+1:18:11is correct answer so it will check the code how many times it has to execute or whether
+1:18:16it is correct or wrong everything will be decided the flow will be decided by this conditional
+1:18:20statements which is correct can a single if statement have multiple elif blocks followed by
+1:18:28one else block can a single if statement have multiple ellif blocks followed by one else block yes no or yes
+1:18:41no or yes but only if there is no if block or check check which is correct a b cd which
+1:18:49is correct good very good that is correct answer why are conditional statements essential in most
+1:19:02real world programs tell me the correct answer why are conditional statements essential in most real world programs
+1:19:11real world programs the correct answer is sure it is d i can see one a
+1:19:21one b but still majority of you are giving d so let me opt d why are conditional statements essential
+1:19:30they allow programs to respond differently depending upon varying input or circumstances this is the
+1:19:37majority people's answer which is absolutely correct
+1:19:41okay so why are conditional statements used it will just give you the perceptions in the real
+1:19:47world let's say if this is happening this has to print if this is happening this has to print so it
+1:19:52just decides that point also so yes definitely this is the main point here
+1:19:59what is the primary purpose of decision-making structures in programming
+1:20:05what is the primary purpose of decision-making structures in programming
+1:20:11sure it is a to allow a program to execute different code parts based upon conditions
+1:20:20all right let me check the answer it will be correct very good what does the in operator checks for
+1:20:30in python in python usually what is the main significance of this in operator check check and confirm
+1:20:38me what is the main significance sure it is d sorry sure it is c are you sure
+1:20:47whether a value is existing within a sequence it could be list string or tuple or anything
+1:20:54these topics also you'll you'll get it soon guys so do not worry so let me give the answer
+1:21:02which is correct so in is basically whether something let's say is p is there in python
+1:21:08yes it is okay so it simply verifies whether something is there in another thing or let's say
+1:21:15if we are giving a string or if we are giving a box are these balls inside this box or not anything
+1:21:21it will check its existence whether it is there or not okay good you want to accept a user's
+1:21:29age as a number and add five to it what must you do first okay that's a good question please check
+1:21:38you should be able to add five to it as well
+1:21:48okay initially i got answers as d but right now i'm getting few answers as a a or d give me one
+1:22:00a or d or maybe b or c you can choose anything sure it is a because because because because
+1:22:08because by default input function will store it as string so if you want to add five to it
+1:22:15then this int command is much more needed what is the data type of value returned by python
+1:22:22python's input function what is the data type of the value written by python inputs function
+1:22:29string just now we have discussed what would x not in
+1:22:38b c evaluate to what would x not in a b c there is a list and inside that
+1:22:45a and b and c is there what it will evaluate to are you sure it is b because majority of the answers
+1:22:54are b sure let me give again the correct answer what does the term controls low refers to
+1:23:05when in programming last but not the expression please answer what does the term
+1:23:12control flow refers to in programming how exactly the things are being executed or called so the
+1:23:21correct answer is absolutely a very good i'll be giving one more mark for you here because i forgot
+1:23:28to opt over there so the correct answer here you got 24 marks all together guys so very good
+1:23:35good work whichever question you have mistaken please make sure that next time you're not doing that
+1:23:42so did you enjoyed the quiz now did you got the confidence yes i can do the python all the things
+1:23:48even i'll be sharing you this file as well so that you'll be having that idea whenever you feel confident
+1:23:53then you can do this that's great congratulations to all of us good all of you have done a really good
+1:24:02so as today i cannot start the new topic so i felt that the old topics whichever are
+1:24:09there they has to be revised thoroughly that's the reason which i have conducted quiz and conditional
+1:24:14statements problems as well now i want to address two questions which are asked by multiple
+1:24:22people in the previous session also so first can you confirm is today's
+1:24:26a quiz helpful for you are you confident now regarding the quiz you are right
+1:24:35because you have done an amazing job good great so okay let me answer the two questions
+1:24:42which i got from many more people okay so let me tell you initially what are those questions
+1:24:49so the very first question is the career outcomes okay second question is
+1:25:02where can we practice let me answer these two questions today so that you'll be also getting a
+1:25:09clear idea now may i know what is your career how you what's your dream role what are you expecting
+1:25:17what's your dream role yes what's your dream role
+1:25:27everyone please confirm what's your dream role it's okay you can just mention anything
+1:25:32up to really what you are up to okay that's good AI engineer AI expert anything right
+1:25:42so in this particular course i'm just talking about this course and also the skills what
+1:25:47exactly you wanted okay let's say let me just talk about few you know important rules
+1:25:53initially let's come from easy task which is data analyst have you ever heard about data
+1:26:00analyst data analyst is someone who major task is about analyzing the data and bringing the
+1:26:07insights managing the data where here python SQL place the key role both of them place a really really
+1:26:17key role and even if you are interested power bi could be also really helpful okay
+1:26:25but in the second way let me talk about data scientists and majority of the people's passionate
+1:26:32role so for this if you want to see your career over this okay then here i would say that
+1:26:40machine learning is very very very important not only machine learning deep learning
+1:26:46generative AI these things will always evaluate it can be never enough always you have
+1:26:52to upgrade yourself with the technology which is evaluating see from machine learning to deep
+1:26:58learning deep learning to generative air generate to agentic air maybe if upcoming new
+1:27:02technology is coming you have to be aware of that particular technology also so data
+1:27:07scientist is someone who can actually build the solutions build the models for your tasks so here all
+1:27:16these things will play a very key role i would definitely suggest you have to focus on
+1:27:21how exactly the architectures are going if i'm saying that okay machine learning is exactly this one
+1:27:29machine learning via machine learning you can actually build a model so now the point is see guys for
+1:27:34writing a code right now we have hundreds of options but you have to understand what's going in the
+1:27:40code am i right if you want to generate a code chat gpti can actually help you with this
+1:27:46that but you should be able to understand what exactly happening over there and how exactly
+1:27:52we can build one solution so the flows the architectures everything you have to understand in order
+1:27:59to pursue your role in data scientists okay and we do have ML engineers we do have AI engineers
+1:28:07AI experts ML ops data engineer pipeline management engineer we have so many roles so the
+1:28:14the major point would be building the models deploying the models understanding the
+1:28:19data it's all everything starting from understanding the data to building the solutions deploying
+1:28:26the solutions from starting to end to end production level is something where companies are looking
+1:28:32out right now so here whatever you're learning is really good but let me be very clear with you and
+1:28:39as per my experience you should always learn something new always there is
+1:28:44never an endpoint for anything imagine right now agent care you have learned
+1:28:49completely you cannot just feel like okay now i've studied too much now let me get a good job
+1:28:55no some other technologies may start coming you always have to adapt to it right so yes perfect
+1:29:03is always a learner that's a good word wankha trama krisna so yes always be a learner and ready to
+1:29:10accept new challenges but if you want to understand deep learning
+1:29:14generative AI agentic AI all these things you'll be basically coding in python so python
+1:29:20is based of everything now to do all these languages we use python we have other language also but
+1:29:26there is no other language which is easy as python to do all these tasks so we are on the correct
+1:29:32path please do more practice please do more you know keep yourself busy in learning new new things
+1:29:38new technologies new updates every single day okay
+1:29:44depends on the problem statement gitendra pi torch is also good tensor flow is good when
+1:29:49you're working especially with neural networks on a base level but pi torch has many more things as well
+1:29:56but keras is something built top on the tensor flow you cannot differentiate that pi torch is also good
+1:30:03that completely depends upon the problem statement which you're using dear okay so yeah and
+1:30:10regarding the practice if you ask me let me show you that as well
+1:30:14i mean this is something where i used to do hacker rank and python questions
+1:30:21okay lead code is also one good source but if you are a beginner start with hacker rank
+1:30:28you may feel like already we have assignments should we really do these things yes you should
+1:30:34so assignments are something which are not completely enough to make yourself into more much more
+1:30:40upskill yourself and all so i would definitely recommend you to use this thing
+1:30:43use this kind of websites like hacker rank lead code lead code is also good but
+1:30:52if you are a beginner start with hacker rank dc i you should check with the syllabus regarding that
+1:31:01githenra so because currently i have the syllabus of you till python only so i'm not sure about the next
+1:31:07level so dsa is there or not you should check with the support team only or check your curriculum you'll get an
+1:31:12idea so when python questions you'll be having here as well this also but i would suggest hacker rank
+1:31:19only for python chat gpt is also good but yeah i would recommend you to do hacker rank and lead
+1:31:26code also to actually understand what would interview questions as well they would put these kind of
+1:31:33questions in hacker rank so that it would be helpful for you also right so i would suggest to go with
+1:31:38hacker rank start with hacker rank you even have this code chef
+1:31:42so there are many more platforms if you want to practice so please start it's never too late i would
+1:31:49say just keep a target daily a day you can easily complete your target am i right daily one or two
+1:31:56problems statements will take you 15 to 30 minutes and overall in a month you will be ending up
+1:32:01doing to 60 70 problems right exactly you can never relay on we have wonderful tools guys if you are
+1:32:12interested i'll be sometimes when i'm taking revision sessions or tutorial classes i'll
+1:32:17be when introducing you to new tools as well if you are interested can you just confirm your
+1:32:21interest regarding that yes if you're interested whenever the time exists or then i'll be also
+1:32:29helping you out with new tools or new AI tools which you can actually use all right great
+1:32:38i'll be noting that and you can also please mention the same in the feedback as well regarding
+1:32:42this so that will be implemented and yeah these are the main things and from tomorrow
+1:32:48again new concepts will start right i understand your point dear so that is also good practice
+1:32:57aryan but again using these questions will help you to solve a real interview level questions
+1:33:04okay so try via both ways so it's never too late okay okay okay
+1:33:12so till this point i hope all the things are clear and just confirm me one thing the main
+1:33:17motto of this particular session is till now whatever all the topics are there are they clear can i
+1:33:23assume it is very clear to each and every one of you yes starting from python variables
+1:33:30data types conditional statements even operators type conversions every single thing can i assume
+1:33:35it is clear to you yes tomorrow mr aditya chain will take the class and
+1:33:42probably next Tuesday will be meeting once again regarding the other things as well
+1:33:46and if you guys have any doubts meanwhile you may please raise your hand i'll be giving you the mic
+1:33:51accesses as well but just confirm me i hope the entire point of this revision session is it helpful
+1:33:58for you yes is it helpful for you so whenever we got time we'll try to revise all the things
+1:34:07in this way with revision sessions i'll try to bring more quizzes also
+1:34:12i've created this quiz page so that you know always keeping on learning without testing
+1:34:17ourselves is also not good practice learn test yourself learn test yourself this is how it
+1:34:23has to go according to me so please follow the same process and i hope the session is you also
+1:34:31enjoyed the session and you have learned something new today and please keep practicing
+1:34:35rejects it is dear but not mandatory that you have to learn but there are
+1:34:42some points where rejects is actually important for expression's point in some mathematical concepts
+1:34:48of mL and AI it is important meanwhile let me launch the feedback poll also please give
+1:34:54your feedback over there and once again thank you so much for all your wishes regarding
+1:35:00teachers day today i'm very glad i could be connect today with all of you and thank you really
+1:35:05for all your warm wishes and in the next class possibly we'll be try discussing new tools
+1:35:12and new concepts in python so please try to explore more and more things in python trust me
+1:35:19python is important and it it gives you the base foundation for all the things so please try to focus
+1:35:27more on this as well all right and regarding lead code and hacker rank you also have let me just
+1:35:33give the platforms here as well code chef lead code hacker rank i'm giving in the
+1:35:41chat box as well people who are interested can actually copy those things so that you'll be also having
+1:35:46a good practice thank you onkush all right so tell me what your plans for the weekend as today
+1:35:56is saturday and tomorrow is sunday regarding clod credentials will it give by the organization on
+1:36:03you have to check with the organization itself dear that's great ramakrishna good to hear
+1:36:09yes what about others what's your plan for the weekend everyone what's your plan for the weekend
+1:36:20okay mobile games practice python family and kids great no plan no plan is a good plan
+1:36:27steady great learning japanese that's
+1:36:33that's great so schmidt interesting rest on the flow attending family functions
+1:36:42will be busy okay and what else all right i guess the poll got stopped so can can you guys
+1:37:00please give the poll once again can you guys please give the poll once again
+1:37:07and building someone and i would really suggest guys one thing if possible i'll be discussing
+1:37:14that also everyone is mostly relaying on chat gpt please use clod clod is having some of the
+1:37:21amazing things i request everyone to please use clod as well claude is having some amazing tools so
+1:37:30if you if we have time if we can connect once again i'll explain few things about clod as well
+1:37:35but trust me clod has so many things we should never only relay on one thing or chat jpt or anything else
+1:37:42you have other options as well so please explore explore to the other options as well then you can figure
+1:37:50out you have connectors you have design there are so many things in glott tell me how many of
+1:37:55you are actually using clod yes how many of you are actually using clod yes how many of you are actually using
+1:38:00clod how many of you are actually using clod good very good people who are not using clod
+1:38:10i mean it's not compulsory to use clod but claude is really good trust me and use it
+1:38:16up to some limits it is possible dear claude is really good thenishry please try using
+1:38:25it for coding for automation for project
+1:38:30buildings clod is really good and only 60% people have polled i want the other people
+1:38:39also to please share your feedback to please opt the poll regarding today's session whether
+1:38:45the revisions are helpful for you or not tokens are really expensive in clod true but it works
+1:38:52also in that way i can say so smith if there is a real requirement then definitely you can use
+1:39:00i hope the things are clear till now yes and if you guys still have any sort of
+1:39:11doubts please put your doubts in the chat box everyone please put your doubts in the chat box if
+1:39:19you have any other doubts otherwise we can wrap up the meeting today is there still any other
+1:39:27doubts to anyone if there are no doubts then we can wrap up and upcoming topics okay
+1:39:40let me answer that question so coming to the upcoming topics you'll be learning about loops
+1:39:45and you'll be learning about different types till now in variable we can only store one thing right there
+1:39:50are something called list tuples set and dictionaries also where you'll be learning all the other things
+1:39:57well so what exactly how we can store other things and all you'll be learning those
+1:40:03things as well so please be ready for all the concepts and yes i don't know why this poll
+1:40:10is not saving so let me relaunch once again can you guys please give the feedback poll once again
+1:40:18i'm so sorry that asking multiple times it is not getting saved that's the reason please do not mind
+1:40:24and excuse me for this and please give your feedback over there
+1:40:33and thank you once again for all your wishes and i wish all the very best thank you for all your
+1:40:38wishes please practice well and we'll meet again in the upcoming session until then thank you
+1:40:44you can leave the meeting guys thank you so much but please give the feedback before leaving
+1:40:50requesting you to please give the feedback
+1:40:54ma'am do we do they have any student subscription for clod
+1:41:05samara for this question support team can help you with this better because as it is
+1:41:12from the organization's end i'm not sure about this so please ask from the organization
+1:41:19try to raise a ticket for it so then they can reply as of my remembrance i don't
+1:41:25think so but yeah cross-checking would be always better so check from the organizations
+1:41:30and if they are giving anything that would be helpful for you as well
+1:41:36all right then thank you thank you once again have a great day yes you can leave thank you
