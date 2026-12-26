@@ -1,6 +1,17 @@
-# Personal AI & ML Study Diary (Part 1 & Part 2)
+# Study Diary — Learning Protocol & Knowledge Hub
 
-> Personal AI, Python, Data Science, Machine Learning, and Robotics study diary: notes, Jupyter notebooks, skill guides, and 67 self-practice problem sets (321 objective questions + 33 coding prompts + 1 coding challenge).
+> **Study Diary Learning Protocol (SDLP):** *Context before answers. Intuition before memorization. Understanding before progression.*
+> Every answer should leave the learner with a better mental model than they had before asking the question.
+>
+> **How Any AI Should Use This Hub:** Read the foundational SDLP specs below first (standards of understanding, not a rigid template), load `knowledge-base/learner_context.json` for learner pacing/background, and fetch the relevant `knowledge-base/*.md` or entry files when answering questions.
+
+## Core Methodology & Context Architecture (SDLP)
+- [PHILOSOPHY.md](./PHILOSOPHY.md) — Core learning philosophy and design principles
+- [METHODOLOGY.md](./METHODOLOGY.md) — 8-stage Study Diary Learning Framework (Context, Foundations, Intuition, Conceptual Explanation, Application, Connections, Limitations/Misconceptions, Consolidation)
+- [RESPONSE_PROTOCOL.md](./RESPONSE_PROTOCOL.md) — Mandatory AI response principles & adaptive presentation rules
+- [CONTEXT_SCHEMA.md](./CONTEXT_SCHEMA.md) — 5-layer context hierarchy (Global, Subject, Learner, Resources, Session)
+- [KNOWLEDGE_STRUCTURE.md](./KNOWLEDGE_STRUCTURE.md) — Concept graph, prerequisites, and multi-subject expansion structure
+- [Learner Context Profile (JSON)](./knowledge-base/learner_context.json) — Prior foundations, active focus, pacing & tracked exam traps
 
 ## Single-Fetch Static Endpoints for AI Assistants
 - [Part 1 Consolidated Notes & Skills (Markdown)](./knowledge-base/part1_notes.md)

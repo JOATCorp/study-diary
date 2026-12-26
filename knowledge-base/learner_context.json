@@ -1,0 +1,34 @@
+{
+  "protocol": "Study Diary Learning Protocol (SDLP)",
+  "version": "1.0",
+  "learner_profile": {
+    "academic_stage": "Class 12 PCM graduate preparing for undergraduate CSE / AI-ML & early research",
+    "learning_style": "Builds from scratch step-by-step; values context and intuition before memorization; prefers active self-testing over passive lecture watching",
+    "pacing_note": "Deep study takes ~2.5-3 hours per 2-hour technical topic; protects 7-7.5h sleep"
+  },
+  "subject_progress": {
+    "completed_foundations": [
+      "Python Basics (variables, data types, operators, floor division //)",
+      "Conditionals & Loops (if/elif/else, for/while, range)",
+      "Functions & File Handling (return vs print, r/w/a modes)"
+    ],
+    "active_study_queue": [
+      "Statistics & Probability",
+      "NumPy Arrays, Views & Axes",
+      "Pandas Cleaning, loc/iloc & Filtering",
+      "Matplotlib & End-to-End EDA",
+      "Scikit-Learn Preprocessing, Regression, Trees, Metrics, Clustering & Pipelines",
+      "Autonomous Vehicles, Sensors, ROS 1/2 & Navigation"
+    ],
+    "deferred_or_unneeded": [
+      "Deep OOP architectures (not required beyond basic ROS 2 Node subclassing)"
+    ]
+  },
+  "key_exam_traps_tracked": [
+    "-10 // 3 == -4 (floor toward negative infinity) vs int(-10 / 3) == -3",
+    "df.loc[a:b] inclusive vs df.iloc[a:b] exclusive",
+    "NumPy slicing creates a view; use .copy() to avoid mutating source array",
+    "Always run train_test_split before fitting SimpleImputer or scalers to prevent data leakage",
+    "Precision vs Recall vs F1 formulas and zero-division guards"
+  ]
+}
